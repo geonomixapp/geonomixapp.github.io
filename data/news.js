@@ -2987,35 +2987,31 @@ window.GEOCO.news = [
     "label": "Australie"
    }
   ],
-  "title": "Australie : l'État de Victoria vote ce samedi, les sondages annoncent une débâcle des travaillistes et une percée du parti anti-immigration One Nation",
-  "summary": "Les électeurs de Victoria, l'État de Melbourne, dans le sud-est de l'Australie, renouvellent ce samedi 28 novembre leur Parlement régional, soit 88 sièges de députés. Les derniers sondages donnent la coalition de droite en tête et le parti populiste One Nation devant les travaillistes, vainqueurs largement en 2022 [1][2][3][4].",
+  "title": "Australie : la droite remporte l'État de Victoria par un raz-de-marée, fin de douze ans de gouvernement travailliste, le parti anti-immigration One Nation entre au Parlement",
+  "summary": "La coalition libérale-nationale de Jess Wilson a largement gagné samedi 28 novembre les élections de Victoria, l'État de Melbourne, dans le sud-est de l'Australie, mettant fin à douze ans de gouvernement travailliste. Le Premier ministre sortant, Ben Carroll, perd son propre siège ; One Nation gagne ses premiers élus [5].",
   "points": [
+   "Mise à jour, 21 h 55 : selon la chaîne publique ABC, la coalition remporte une victoire écrasante et Jess Wilson, première femme à diriger les libéraux de Victoria, deviendra la 51e Première ministre de l'État [5]. Au décompte provisoire, la coalition avait déjà 50 sièges, plus que les 45 nécessaires pour gouverner seule, contre 4 aux travaillistes et 7 aux Verts, 27 sièges restant indécis [5].",
+   "Mise à jour, 21 h 55 : Ben Carroll a reconnu sa défaite en appelant Jess Wilson avant 20 h 30, heure locale, et a perdu sa circonscription de Niddrie, réputée sûre pour les travaillistes : c'est le premier chef du gouvernement de l'ère moderne à Victoria à perdre son siège, selon ABC [5]. Le parti One Nation, qui n'avait aucun député, est en voie d'en obtenir cinq, surtout dans les campagnes [5].",
    "Un sondage Lighthouse pour le quotidien Herald Sun donnait fin novembre 31 % à la coalition libérale-nationale, 24 % à One Nation, 22 % aux travaillistes (ALP) et 15 % aux Verts [3].",
    "Projetés en sièges par le site spécialisé The Tally Room, les derniers sondages donneraient 55 sièges à la coalition (entre 45 et 61), 13 aux travaillistes, 12 à One Nation et 8 aux Verts [2].",
    "En 2022, les travaillistes avaient gagné 56 sièges avec 36,66 % des voix au premier tour, et les libéraux 19 [4].",
    "Samedi, au début du dépouillement, la chaîne publique ABC affichait encore les 88 sièges « en suspens », aucun n'étant attribué [1]."
   ],
   "why": [
-   "Ce qu'il faut retenir : si les sondages se confirment, les travaillistes passeraient de 56 sièges en 2022 à une poignée, et One Nation, opposé à l'immigration, deviendrait une force majeure dans un grand État australien [2][3][4].",
-   "Les projections restent très incertaines : selon The Tally Room, la coalition pourrait obtenir entre 45 et 61 sièges, sur 88. Il en faut 45 pour avoir la majorité absolue et gouverner seul [1][2]."
+   "Ce qu'il faut retenir : les travaillistes, qui avaient 56 sièges en 2022, sont balayés, et One Nation, opposé à l'immigration, entre au Parlement d'un des plus grands États australiens [4][5].",
+   "Selon The Tally Room, les derniers sondages donnaient à la coalition entre 45 et 61 sièges sur 88 ; il en faut 45 pour gouverner seul, seuil déjà franchi au décompte provisoire [2][5]."
   ],
   "forMe": "La montée d'un parti anti-immigration dans une démocratie riche comme l'Australie fait écho aux débats européens, où des partis de ce type progressent aussi. Le résultat dira si cette vague touche jusqu'aux bastions de la gauche.",
   "figures": [
    {
-    "value": "31 % contre 22 %",
-    "label": "coalition de droite contre travaillistes dans le sondage Lighthouse",
-    "src": 3
+    "value": "50",
+    "label": "sièges déjà acquis par la coalition au décompte provisoire (45 pour la majorité)",
+    "src": 5
    },
    {
     "value": "88",
     "label": "sièges de députés en jeu",
     "src": 1
-   }
-  ],
-  "next": [
-   {
-    "when": "28 novembre 2026",
-    "what": "Dépouillement des votes, résultats suivis en direct par ABC [1]."
    }
   ],
   "culture": [],
@@ -3040,8 +3036,14 @@ window.GEOCO.news = [
     "short": "Wikipédia",
     "name": "Wikipedia, « Results of the 2022 Victorian state election (Legislative Assembly) »",
     "url": "https://en.wikipedia.org/wiki/Results_of_the_2022_Victorian_state_election_(Legislative_Assembly)"
+   },
+   {
+    "short": "ABC News",
+    "name": "ABC News (Australie), « Victorian election 2026 updates: Coalition wins in landslide, Labor faces wipe-out after 12 years in power » (28 novembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
    }
-  ]
+  ],
+  "updated": "21:55"
  },
  {
   "id": "2026-11-28-allemagne-bundestag-vote-budget-2027",
@@ -4813,9 +4815,12 @@ window.GEOCO.news = [
     "label": "Taïwan"
    }
   ],
-  "title": "Taïwan vote samedi : 22 mairies en jeu, enquêtes sur des ingérences et premier grand test pour Lai Ching-te face à Pékin depuis 2024",
-  "summary": "Les Taïwanais élisent samedi 28 novembre les maires et chefs des 22 villes et comtés de l'île, ainsi que 919 conseillers. Ce premier grand scrutin depuis 2024 est surveillé de près par Pékin, accusé de chercher à peser sur le vote, ce qu'il dément [3][4].",
+  "title": "Taïwan : le parti de Lai Ching-te double son nombre de villes et arrache Taichung, mais l'opposition proche de Pékin garde Taipei et le nord",
+  "summary": "Aux élections locales du samedi 28 novembre, le Parti démocrate progressiste (DPP) du président Lai Ching-te passe de 5 à 10 des 22 villes et comtés de Taïwan et prend Taichung, la deuxième ville de l'île. Le Kuomintang (KMT), favorable au rapprochement avec la Chine, tombe à 11 mais garde Taipei, Nouveau Taipei et Taoyuan [9][10].",
   "points": [
+   "Mise à jour, 21 h 55 : selon les résultats provisoires, le KMT ne dirige plus que 11 des 22 villes et comtés, le DPP passe de 5 à 10, et le candidat indépendant Kao Hung-an garde le dernier [9]. À Taichung, la députée du DPP Ho Hsin-chun l'emporte avec environ 50,6 % des voix face à Johnny Chiang (KMT), qui a reconnu sa défaite et l'a félicitée ; la ville était dirigée par le KMT depuis huit ans [9][10].",
+   "Mise à jour, 21 h 55 : à Taipei, le maire sortant Chiang Wan-an (KMT) est réélu avec plus de 780 000 voix, près de 54 %, face à Puma Shen (DPP) [12]. Le KMT conserve aussi Nouveau Taipei, où Lee Shu-chuan bat Su Chiao-hui, et Taoyuan [10][11]. Le DPP reprend en revanche au KMT les comtés de Hsinchu, de Changhua et de Yilan ainsi que la ville de Chiayi [9][11].",
+   "Mise à jour, 21 h 55 : à Yunlin et à Hualien, l'écart est si mince que les perdants demandent un recomptage [11]. Les deux camps se partagent les six grandes municipalités, trois chacun [10].",
    "Le Kuomintang (KMT), le parti d'opposition favorable à un rapprochement avec la Chine, dirige aujourd'hui 14 des 22 exécutifs locaux [4]. Le Parti démocrate progressiste (DPP) du président Lai Ching-te veut lui reprendre du terrain [4].",
    "À Taipei, bastion historique du KMT, le candidat du DPP Puma Shen défie le maire sortant Chiang Wan-an [4]. À Nouveau Taipei, la plus grande ville de l'île, les sondages placent Lee Shu-chuan (KMT) et Su Chiao-hui (DPP) au coude-à-coude [4].",
    "Les deux grands candidats de Taipei ont annulé leurs meetings de rue après une polémique sur la fermeture de routes qui avait bloqué la circulation du centre-ville ; ils font campagne en ligne [2]. Vendredi soir, Lai Ching-te et l'ex-présidente Tsai Ing-wen doivent soutenir Puma Shen et Su Chiao-hui [1].",
@@ -4825,37 +4830,31 @@ window.GEOCO.news = [
   ],
   "why": [
    "Ce qu'il faut retenir : ce vote local donne la température politique de Taïwan à deux ans de la présidentielle de 2028, et Pékin s'en servira pour juger sa stratégie de pression [4][8].",
-   "Selon le centre de réflexion américain CSIS, un bon score du KMT serait lu par Pékin comme un rejet de la ligne du DPP envers la Chine [4]. Un rapport de la commission du Congrès américain sur la Chine estime que Pékin observera ce scrutin pour mesurer si la pression peut rapprocher l'île de l'unification [8].",
+   "Selon le centre de réflexion américain CSIS, un bon score du KMT aurait été lu par Pékin comme un rejet de la ligne du DPP envers la Chine [4] : avec 11 villes et comtés au lieu d'une majorité, l'opposition recule, mais garde la capitale et le nord peuplé [9][10]. Un rapport de la commission du Congrès américain sur la Chine estimait que Pékin observerait ce scrutin pour mesurer si la pression peut rapprocher l'île de l'unification [8].",
    "Les maires n'ont pourtant aucun pouvoir sur la politique chinoise, et la campagne a surtout porté sur des sujets locaux, rappellent des analystes [3]. Pékin nie toute ingérence [3].",
    "L'enjeu est aussi budgétaire : le résultat pèsera sur le bras de fer entre le gouvernement Lai et le Parlement, contrôlé par l'opposition, sur les dépenses de défense [5]."
   ],
   "forMe": "Taïwan est un maillon clé des puces électroniques qu'on trouve dans ton téléphone ou ta voiture. Un vote qui rassure ou inquiète Pékin change le niveau de tension dans la région, et donc le risque qui pèse sur cette production et sur les prix de l'électronique en Europe.",
   "figures": [
    {
-    "value": "22",
-    "label": "villes et comtés qui élisent leur maire ou chef samedi",
-    "src": 4
+    "value": "10 sur 22",
+    "label": "villes et comtés remportés par le DPP, contre 5 auparavant",
+    "src": 9
    },
    {
-    "value": "14 sur 22",
-    "label": "exécutifs locaux détenus par le KMT avant le vote",
-    "src": 4
+    "value": "11 sur 22",
+    "label": "villes et comtés gardés par le KMT",
+    "src": 9
    },
    {
-    "value": "30",
-    "label": "cas d'ingérence étrangère présumée sous enquête",
-    "src": 3
+    "value": "≈ 54 %",
+    "label": "des voix pour Chiang Wan-an, réélu maire de Taipei",
+    "src": 12
    }
   ],
   "culture": [],
   "dossiers": [
    "semi-conducteurs"
-  ],
-  "next": [
-   {
-    "when": "28 novembre 2026",
-    "what": "Élections locales « neuf-en-un » à Taïwan [3][4]"
-   }
   ],
   "sources": [
    {
@@ -4897,8 +4896,29 @@ window.GEOCO.news = [
     "short": "Taipei Times",
     "name": "Taipei Times, « China's Taiwan strategy faces test in upcoming elections: US report » (19 novembre 2026)",
     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/19/2003868031"
+   },
+   {
+    "short": "Focus Taiwan (CNA)",
+    "name": "Focus Taiwan (agence CNA), « DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei » (29 novembre 2026)",
+    "url": "https://focustaiwan.tw/politics/202611290003"
+   },
+   {
+    "short": "SCMP",
+    "name": "South China Morning Post, « Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise » (28 novembre 2026)",
+    "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise"
+   },
+   {
+    "short": "Taipei Times",
+    "name": "Taipei Times, « DPP gains ground as KMT holds Taipei » (29 novembre 2026)",
+    "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572"
+   },
+   {
+    "short": "TaiwanPlus",
+    "name": "TaiwanPlus, « KMT Taipei Mayor Chiang Wan-An Wins Second Term as DPP Expands Local Footprint » (29 novembre 2026)",
+    "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"
    }
-  ]
+  ],
+  "updated": "21:55"
  },
  {
   "id": "2026-11-27-japon-inflation-tokyo-banque-du-japon",
