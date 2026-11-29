@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-11-29",
+    "file": "lettres/2026-11-29.pdf",
+    "titles": [
+      "Ormuz : le chef de l'armée iranienne jure que le détroit « restera fermé », Téhéran annonce un nouveau pétrolier en feu, et l'OPEP+ décide ce dimanche de sa production",
+      "L'Espagne vote aujourd'hui : la droite de Feijóo favorite face à Sánchez, l'extrême droite de Vox en position d'arbitre",
+      "Violences faites aux femmes et vie chère : 44 500 manifestants en France samedi selon l'Intérieur, presque deux fois moins qu'une semaine plus tôt"
+    ],
+    "fileDark": "lettres/2026-11-29-sombre.pdf"
+  },
+  {
     "date": "2026-11-28",
     "file": "lettres/2026-11-28.pdf",
     "titles": [

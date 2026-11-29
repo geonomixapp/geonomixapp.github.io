@@ -8,69 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-11-28-algerie-elections-locales",
-    "date": "2026-11-28",
-    "theme": "geo",
-    "region": "Afrique",
-    "place": "Algérie",
-    "title": "Algérie : élections communales et de wilayas",
-    "why": "Le scrutin renouvelle pour cinq ans les assemblées locales, avec 162 864 candidats recensés par l'autorité électorale, contre 134 140 en 2021 [1][2]. L'opposition dénonce l'écartement de candidats et un boycott exposerait les partis à une dissolution selon la loi de 2026 [1][2].",
-    "sources": [
-      {
-        "short": "Jeune Afrique",
-        "name": "Jeune Afrique, « L'opposition algérienne démunie face aux invalidations de candidats aux élections locales de novembre »",
-        "url": "https://www.jeuneafrique.com/1854836/politique/lopposition-algerienne-demunie-face-aux-invalidations-de-candidats-aux-elections-locales-de-novembre/"
-      },
-      {
-        "short": "Algérie360",
-        "name": "Algérie360, « Élections locales du 28 novembre : pourquoi l'ANIE a écarté des maires sortants »",
-        "url": "https://www.algerie360.com/elections-locales-2026-candidats-ecartes-article-184/"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-28-taiwan-elections-locales",
-    "date": "2026-11-28",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Taipei, Taïwan",
-    "title": "Taïwan : élections locales « neuf en un »",
-    "why": "Environ 19,65 millions d'électeurs choisissent maires, chefs de comté, conseillers et chefs de village, soit plus de 11 000 postes [1][2]. C'est un test national pour le parti au pouvoir (DPP) face au Kuomintang et au TPP, qui discutent d'une alliance [1] : un recul du DPP pèserait sur la ligne de Taipei face à Pékin.",
-    "sources": [
-      {
-        "short": "Wikipédia",
-        "name": "Wikipédia (en), « 2026 Taiwanese local elections »",
-        "url": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
-      },
-      {
-        "short": "Focus Taiwan",
-        "name": "Focus Taiwan (CNA), « 2026 ELECTIONS/Taichung mayoral race polls show conflicting results for Ho, Chiang » (3 nov. 2026)",
-        "url": "https://focustaiwan.tw/politics/202611030029"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-28-australie-victoria-elections",
-    "date": "2026-11-28",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Melbourne, Australie",
-    "title": "Australie : élections dans l'État de Victoria",
-    "why": "Les électeurs du Victoria, deuxième État le plus peuplé d'Australie, renouvellent leur Parlement le 28 novembre ; le vote est obligatoire [1][2]. Le résultat décidera qui gouverne l'État et mène ses choix sur le logement, les impôts locaux et les grands chantiers.",
-    "sources": [
-      {
-        "short": "Parlement du Victoria",
-        "name": "Parlement du Victoria (Parliament of Victoria), « Election » : prochaine élection le samedi 28 novembre 2026",
-        "url": "https://www.parliament.vic.gov.au/election"
-      },
-      {
-        "short": "Wikipédia",
-        "name": "Wikipédia (en), « 2026 Victorian state election »",
-        "url": "https://www.wikipedia.org/wiki/2026_Victorian_state_election"
-      }
-    ]
-  },
-  {
     "id": "2026-11-28-france-senat-partie-recettes-budget",
     "date": "2026-11-28",
     "end": "2026-11-29",
@@ -112,7 +49,8 @@ window.GEOCO.agenda = [
         "name": "ICIS, « Oil falls on supply glut concerns; eyes on 29 Nov OPEC+ meeting » (25 nov. 2026)",
         "url": "https://www.icis.com/explore/resources/news/2026/11/25/11243387/oil-falls-on-supply-glut-concerns-eyes-on-29-nov-opec-meeting/"
       }
-    ]
+    ],
+    "news": "2026-11-29-ormuz-hatami-ferme-opep-reunion"
   },
   {
     "id": "2026-11-29-espagne-legislatives",
@@ -122,7 +60,7 @@ window.GEOCO.agenda = [
     "place": "Espagne",
     "title": "Élections législatives anticipées en Espagne",
     "why": "Pedro Sánchez a convoqué le scrutin après le rejet de deux décrets sur le logement [1][2]. Selon des sondages cités, la droite et l'extrême droite réunies dépasseraient 200 des 350 sièges ; un changement de gouvernement toucherait la politique du logement et du budget.",
-    "news": "2026-11-23-espagne-derniere-semaine-legislatives",
+    "news": "2026-11-29-espagne-legislatives-vote",
     "sources": [
       {
         "short": "Euronews",
@@ -155,7 +93,8 @@ window.GEOCO.agenda = [
         "name": "Teleamazonas, « 51 731 candidaturas en firme para las votaciones seccionales del 29 de noviembre » (nov. 2026)",
         "url": "https://www.teleamazonas.com/actualidad/noticias/politica/51-731-candidaturas-firme-votaciones-seccionales-29-noviembre-132769/"
       }
-    ]
+    ],
+    "news": "2026-11-29-equateur-elections-locales-noboa"
   },
   {
     "id": "2026-11-30-chine-credit-marge-80",
@@ -307,6 +246,53 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-01-afrique-du-sud-pib-t3",
+    "date": "2026-12-01",
+    "theme": "eco",
+    "region": "Afrique",
+    "place": "Pretoria, Afrique du Sud",
+    "title": "Afrique du Sud : croissance du trimestre juillet-septembre",
+    "why": "L'institut Stats SA publie le mardi 1er décembre le PIB du troisième trimestre [1]. Au deuxième trimestre, l'économie avait reculé de 0,2 %, mettant fin à six trimestres de croissance, plombée par les mines, le commerce et l'industrie [2][3] : un second trimestre de recul ferait entrer le pays en récession technique.",
+    "sources": [
+      {
+        "short": "Stats SA",
+        "name": "Statistics South Africa, « Media advisory » : publication du PIB du troisième trimestre 2026 le 1er décembre 2026",
+        "url": "https://www.statssa.gov.za/?p=20157"
+      },
+      {
+        "short": "Stats SA",
+        "name": "Statistics South Africa, communiqué du 8 septembre 2026 : « GDP decreased by 0,2% in the second quarter of 2026 »",
+        "url": "https://www.statssa.gov.za/publications/P0441/Press%20release%20-%20Q2%202026.pdf"
+      },
+      {
+        "short": "SAnews",
+        "name": "SAnews (agence gouvernementale), « GDP records 0.2% contraction in second quarter »",
+        "url": "https://www.sanews.gov.za/south-africa/gdp-records-02-contraction-second-quarter"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-etats-unis-ism-manufacturier",
+    "date": "2026-12-01",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "États-Unis : l'indice ISM de l'industrie pour novembre",
+    "why": "L'Institute for Supply Management publie le mardi 1er décembre à 10 h (heure de Washington) son indice de l'activité industrielle de novembre [1]. En octobre, il était monté à 55,5, nettement au-dessus de la barre des 50 qui sépare expansion et contraction [2] : un chiffre encore solide renforcerait le camp d'une hausse de taux à la Fed les 8 et 9 décembre.",
+    "sources": [
+      {
+        "short": "ISM",
+        "name": "Institute for Supply Management, « Release Dates for the ISM Manufacturing and Non-Manufacturing Report On Business »",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+      },
+      {
+        "short": "ISM",
+        "name": "Institute for Supply Management, « Manufacturing PMI Report », octobre 2026",
+        "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-banques-canadiennes-resultats",
     "date": "2026-12-02",
     "end": "2026-12-03",
@@ -360,6 +346,79 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-02-bresil-pib-t3",
+    "date": "2026-12-02",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Rio de Janeiro, Brésil",
+    "title": "Brésil : le PIB du troisième trimestre, une récession en vue ?",
+    "why": "L'institut IBGE publie le mercredi 2 décembre la croissance de juillet-septembre [1][2]. L'indicateur avancé de la banque centrale (IBC-Br) a reculé d'environ 0,9 % sur le trimestre [1] et des analystes attendent une baisse du PIB de 0,1 % à 0,3 % [2] : un mauvais chiffre accentuerait la pression pour une baisse du taux Selic, une semaine avant la réunion de la banque centrale.",
+    "sources": [
+      {
+        "short": "ISTOÉ",
+        "name": "ISTOÉ, « Prévia do PIB cai 0,86% no terceiro trimestre e acende alerta na economia »",
+        "url": "https://istoe.com.br/previa-pib-cai-terceiro-trimestre-2026-banco-central"
+      },
+      {
+        "short": "NeoFeed",
+        "name": "NeoFeed, « Euforia com Trabuco ameniza efeito de “PIB negativo” (mas abre brecha para mais pressão sobre o BC) »",
+        "url": "https://neofeed.com.br/experts/euforia-com-trabuco-ameniza-efeito-de-pib-negativo-mas-abre-brecha-para-mais-pressao-sobre-o-bc/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-australie-pib-t3",
+    "date": "2026-12-02",
+    "theme": "eco",
+    "region": "Asie",
+    "place": "Canberra, Australie",
+    "title": "Australie : croissance du trimestre juillet-septembre",
+    "why": "Le Bureau australien des statistiques (ABS) publie le mercredi 2 décembre les comptes nationaux du troisième trimestre [1]. Au deuxième trimestre, le PIB avait progressé de 0,4 % (2,1 % sur un an), un peu mieux que prévu, ce qui avait relancé l'hypothèse d'une hausse de taux [2][3] : ce chiffre pèsera sur la décision de la banque centrale du 8 décembre.",
+    "sources": [
+      {
+        "short": "ABS",
+        "name": "Australian Bureau of Statistics, calendrier des publications de décembre 2026",
+        "url": "https://www.abs.gov.au/release-calendar/future-releases/202612/all"
+      },
+      {
+        "short": "ABS",
+        "name": "Australian Bureau of Statistics, « Australian economy grew 0.4% in the June quarter »",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-04-june-quarter"
+      },
+      {
+        "short": "ABC News",
+        "name": "ABC News (Australie), « Australia's economy grows faster than expected, raising RBA interest rate rise risk » (2 sept. 2026)",
+        "url": "https://www.abc.net.au/news/2026-09-02/gdp-june-quarter-2026/107106354"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-inditex-resultats-9-mois",
+    "date": "2026-12-02",
+    "theme": "fin",
+    "region": "Europe",
+    "place": "Arteixo, Espagne",
+    "title": "Inditex (Zara) publie ses résultats sur neuf mois",
+    "why": "Le numéro un mondial de la mode publie le 2 décembre ses comptes de février à octobre, selon son calendrier officiel [1]. Au premier semestre, ses ventes avaient progressé de 7,6 % à 19,8 milliards d'euros, et de 9 % à taux de change constants au début de l'automne [2][3] : le chiffre sur novembre dira si les ménages européens continuent de dépenser avant Noël.",
+    "sources": [
+      {
+        "short": "Inditex",
+        "name": "Inditex, « FY2025 Results » (calendrier : résultats sur neuf mois le 2 décembre 2026)",
+        "url": "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf?t=1773216267196"
+      },
+      {
+        "short": "Inditex",
+        "name": "Inditex, « Interim Half Year 2026 Results »",
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/a2c9b82b-1e27-4582-a7c9-746bc88b744e/interim-half-year-2026-results"
+      },
+      {
+        "short": "FashionUnited",
+        "name": "FashionUnited, « Inditex hits new high: reports profit of 2.98 billion euros with 7.6 percent growth through July »",
+        "url": "https://fashionunited.com/news/business/inditex-hits-new-high-reports-profit-of-2-98-billion-euros-with-7-6-percent-growth-through-july/2026090974511"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-etats-unis-emploi-novembre",
     "date": "2026-12-04",
     "theme": "eco",
@@ -398,6 +457,27 @@ window.GEOCO.agenda = [
         "short": "Hello Banker",
         "name": "Hello Banker, « RBI releases schedule of meeting of Monetary Policy Committee 2026-27 »",
         "url": "https://hellobanker.in/rbi-releases-schedule-of-meeting-of-monetary-policy-committee-2026-27"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-canada-emploi-novembre",
+    "date": "2026-12-04",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Ottawa, Canada",
+    "title": "Canada : les chiffres de l'emploi de novembre",
+    "why": "Statistique Canada publie le vendredi 4 décembre à 8 h 30 (heure d'Ottawa) son enquête sur la population active de novembre [1][2]. En octobre, le pays avait perdu 4 700 emplois et le chômage était monté à 6,7 % [2] : c'est le dernier grand chiffre avant la décision de la Banque du Canada le 9 décembre.",
+    "sources": [
+      {
+        "short": "Statistique Canada",
+        "name": "Statistique Canada, calendrier des diffusions",
+        "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm"
+      },
+      {
+        "short": "Statistique Canada",
+        "name": "Statistique Canada, Le Quotidien, « Labour Force Survey, October 2026 » (6 nov. 2026)",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
       }
     ]
   },
@@ -550,6 +630,28 @@ window.GEOCO.agenda = [
         "short": "RBA",
         "name": "Reserve Bank of Australia, « 2026 Monetary Policy Board Meeting Dates »",
         "url": "https://www.rba.gov.au/media-releases/2025/mr-25-02.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-chine-vanke-vote-creanciers",
+    "date": "2026-12-08",
+    "theme": "fin",
+    "region": "Asie",
+    "place": "Shenzhen, Chine",
+    "title": "Chine : les créanciers de Vanke votent sur un nouveau report de dette",
+    "why": "Les détenteurs d'une obligation de 1,2 milliard de yuans du promoteur Vanke, due le 15 décembre, votent sur le report de trois ans qu'il demande [1][2]. Un refus rapprocherait l'un des plus grands promoteurs chinois du défaut de paiement, un test pour toute la crise immobilière du pays [1].",
+    "news": "2026-11-29-chine-vanke-nouveau-report-dette",
+    "sources": [
+      {
+        "short": "Bloomberg",
+        "name": "Bloomberg, « Vanke Seeks Bond Delay Again as Chinese Builder Distress Deepens » (26 novembre 2026)",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-26/vanke-seeks-bond-delay-again-as-chinese-builder-distress-deepens"
+      },
+      {
+        "short": "Caixin",
+        "name": "Caixin Global, « Vanke Seeks Second Extension on 1.2 Billion Yuan Bond » (27 novembre 2026)",
+        "url": "https://www.caixinglobal.com/2026-11-27/vanke-seeks-second-extension-on-12-billion-yuan-bond-102509069.html"
       }
     ]
   },
@@ -718,6 +820,48 @@ window.GEOCO.agenda = [
         "short": "FinanceCalendar",
         "name": "FinanceCalendar, « SNB Rate Decision December 2026 »",
         "url": "https://www.financecalendar.com/event/snb-rate-decision-december-2026/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-costco-resultats-t1",
+    "date": "2026-12-10",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Issaquah, États-Unis",
+    "title": "Costco publie ses résultats du premier trimestre",
+    "why": "Le géant américain des entrepôts-clubs présente le 10 décembre après la clôture de Wall Street ses comptes du premier trimestre de son exercice 2027 [1]. Les analystes attendent environ 74,4 milliards de dollars de chiffre d'affaires et 4,92 dollars de bénéfice par action [2] : un baromètre de la consommation américaine en pleine saison des fêtes.",
+    "sources": [
+      {
+        "short": "Costco",
+        "name": "Costco Wholesale, relations investisseurs, « Q1 2027 Earnings Call » (10 décembre 2026, 14 h heure du Pacifique)",
+        "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
+      },
+      {
+        "short": "MarketBeat",
+        "name": "MarketBeat, « Costco Wholesale (COST) Q1 2027 Earnings Date, Time & Estimates »",
+        "url": "https://www.marketbeat.com/earnings/reports/2026-12-10-costco-wholesale-co-stock/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-perou-banque-centrale",
+    "date": "2026-12-10",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Lima, Pérou",
+    "title": "Pérou : dernière décision de taux de l'année de la banque centrale",
+    "why": "La Banque centrale de réserve du Pérou (BCRP) réunit son directoire le 10 décembre [1][2]. Le 12 novembre, elle a relevé son taux de 4,25 % à 4,50 %, sa première hausse depuis janvier 2023, face à une inflation au plus haut depuis trois ans et au risque d'El Niño [1][2] : une deuxième hausse renchérirait encore le crédit pour les ménages et les entreprises péruviens.",
+    "sources": [
+      {
+        "short": "Infobae (EFE)",
+        "name": "Infobae, « Banco Central de Perú eleva tasa de referencia a 4,50 % por mayor inflación y El Niño » (13 nov. 2026)",
+        "url": "https://www.infobae.com/america/agencias/2026/11/13/banco-central-de-peru-eleva-tasa-de-referencia-a-450-por-mayor-inflacion-y-el-nino/"
+      },
+      {
+        "short": "La República",
+        "name": "La República, « BCRP sube a 4,50% su tasa de referencia ante inflación en máximos de tres años »",
+        "url": "https://larepublica.pe/economia/2026/11/12/bcrp-eleva-su-tasa-de-interes-a-450-y-rompe-14-meses-de-pausa-ante-inflacion-record-en-tres-anos-hnews-271524"
       }
     ]
   },
@@ -1004,6 +1148,27 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-17-micron-resultats-t1",
+    "date": "2026-12-17",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Boise, États-Unis",
+    "title": "Micron publie ses résultats du premier trimestre",
+    "why": "Le fabricant américain de mémoires présente le jeudi 17 décembre après la clôture ses comptes de septembre-novembre [1]. Il vise 61,5 milliards de dollars de chiffre d'affaires (à 1,5 milliard près), après un record de 54,2 milliards au trimestre précédent [2] : ses prévisions diront si la ruée sur les puces pour l'intelligence artificielle tient toujours.",
+    "sources": [
+      {
+        "short": "GlobeNewswire",
+        "name": "Micron Technology (GlobeNewswire), « Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 »",
+        "url": "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
+      },
+      {
+        "short": "SEC",
+        "name": "Micron Technology, formulaire 8-K, communiqué des résultats du quatrième trimestre de l'exercice 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+      }
+    ]
+  },
+  {
     "id": "2026-12-18-banque-du-japon-taux",
     "date": "2026-12-18",
     "theme": "eco",
@@ -1030,6 +1195,27 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-18-russie-banque-centrale",
+    "date": "2026-12-18",
+    "theme": "fin",
+    "region": "Europe",
+    "place": "Moscou, Russie",
+    "title": "Russie : dernière décision de taux de l'année de la banque centrale",
+    "why": "La Banque de Russie annonce le 18 décembre à 13 h 30 (heure de Moscou) sa dernière décision de l'année [1][2]. Elle avait laissé son taux directeur à 14 % le 23 octobre et relevé sa prévision d'inflation pour 2026 [2] : son choix fixe le coût du crédit pour les entreprises et les ménages russes, et pèse sur le rouble.",
+    "sources": [
+      {
+        "short": "Banque de Russie",
+        "name": "Banque de Russie, « Calendar of key rate decisions »",
+        "url": "https://www.cbr.ru/eng/dkp/cal_mp/"
+      },
+      {
+        "short": "Yahoo Finance (Reuters)",
+        "name": "Yahoo Finance (Reuters), « Russian central bank keeps key rate on hold at 14%, raises 2026 inflation forecast »",
+        "url": "https://finance.yahoo.com/news/russian-central-bank-keeps-key-155153111.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-23-belgique-inflation-decembre",
     "date": "2026-12-23",
     "theme": "eco",
@@ -1052,6 +1238,32 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-23-thailande-banque-centrale",
+    "date": "2026-12-23",
+    "theme": "fin",
+    "region": "Asie",
+    "place": "Bangkok, Thaïlande",
+    "title": "Thaïlande : dernière décision de taux de l'année",
+    "why": "Le comité de politique monétaire de la Banque de Thaïlande se réunit le 23 décembre, sa sixième et dernière réunion de 2026 [1]. Il a maintenu son taux à 1 % le 28 octobre pour la quatrième fois de suite [2], et ses membres jugent la croissance inférieure à son potentiel en 2026-2027 [3] : une baisse soutiendrait l'économie mais affaiblirait le baht.",
+    "sources": [
+      {
+        "short": "Banque de Thaïlande",
+        "name": "Bank of Thailand, « MPC Meeting » (calendrier des réunions)",
+        "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+      },
+      {
+        "short": "Trading Economics",
+        "name": "Trading Economics, « Bank of Thailand Holds Rates Steady »",
+        "url": "https://tradingeconomics.com/thailand/interest-rate/news/465453"
+      },
+      {
+        "short": "The Nation",
+        "name": "The Nation Thailand, « Thailand faces below-potential growth in 2026–2027, MPC minutes show »",
+        "url": "https://www.nationthailand.com/business/economy/40060796"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-altria-imperial-date-limite",
     "date": "2026-12-24",
     "theme": "fin",
@@ -1065,6 +1277,27 @@ window.GEOCO.agenda = [
         "short": "Reuters (US News)",
         "name": "Reuters (US News), « US Marlboro Maker Altria Explores Imperial Cash Bid, Possible Carve-Up » (26 novembre 2026)",
         "url": "https://www.usnews.com/news/top-news/articles/2026-11-26/marlboro-maker-altria-explores-takeover-of-uks-imperial-brands"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-serbie-presidentielle",
+    "date": "2026-12-27",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Belgrade, Serbie",
+    "title": "Serbie : présidentielle anticipée après la démission de Vučić",
+    "why": "Le président par intérim Aleksandar Čupić a fixé le scrutin au 27 décembre, après la démission d'Aleksandar Vučić en septembre et la victoire du mouvement étudiant aux législatives du 25 octobre [1][2]. Le Parti progressiste de Vučić dit ne pas présenter de candidat [1] : une victoire du camp étudiant achèverait le basculement du pays candidat à l'UE, partagé entre Bruxelles et Moscou.",
+    "sources": [
+      {
+        "short": "AP (Washington Post)",
+        "name": "The Washington Post (AP), « Serbia sets presidential election for Dec. 27 after students won parliamentary vote » (26 nov. 2026)",
+        "url": "https://www.washingtonpost.com/world/2026/11/26/serbia-presidential-election-students-vucic/8ef5a16c-e990-11f1-8db0-6f1e3c389e7c_story.html"
+      },
+      {
+        "short": "Anadolu",
+        "name": "Anadolu Agency, « Serbia to hold early presidential election on Dec. 27 »",
+        "url": "https://www.aa.com.tr/en/politics/serbia-to-hold-early-presidential-election-on-dec-27/4138670"
       }
     ]
   },
