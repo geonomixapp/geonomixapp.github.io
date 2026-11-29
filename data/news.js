@@ -1229,6 +1229,110 @@ window.GEOCO.news = [
   ]
  },
  {
+  "id": "2026-11-29-ethiopie-tigre-combats-frontiere-erythree",
+  "date": "2026-11-29",
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique",
+   "Moyen-Orient"
+  ],
+  "geo": [
+   {
+    "coords": [
+     37.78,
+     14.72
+    ],
+    "name": "Badme, Éthiopie-Érythrée",
+    "label": "Éthiopie"
+   },
+   {
+    "coords": [
+     38.93,
+     15.33
+    ],
+    "name": "Asmara, Érythrée",
+    "label": "Érythrée"
+   }
+  ],
+  "title": "Éthiopie : l'armée fédérale avance au Tigré jusqu'aux portes de l'Érythrée, Abiy menace Asmara de « destruction »",
+  "summary": "Samedi 28 novembre, les combats entre l'armée fédérale éthiopienne et les forces du Tigré se sont intensifiés près de la frontière avec l'Érythrée. Selon l'observatoire des conflits ACLED, l'armée a pris la localité de Gual Gemhalo, entre Shiraro et Badme. Deux jours plus tôt, le Premier ministre Abiy Ahmed accusait l'Érythrée d'armer ses ennemis [1][2][3].",
+  "points": [
+   "Des affrontements sont signalés dans deux zones proches de la frontière, Gual Gemhalo et Nafra, selon la presse locale et les autorités du Tigré relayées par l'agence turque Anadolu [1][2].",
+   "D'après ACLED, l'armée fédérale a pris Gual Gemhalo le 26 novembre, puis a progressé vers Geza Tagaru et Sembel [1]. Elle était déjà entrée à Sheraro, ville voisine, le 3 novembre [6].",
+   "Le 12 novembre, toujours selon ACLED, des drones éthiopiens ont frappé des positions érythréennes présumées près de Badme, et l'Érythrée a répliqué à l'artillerie [1].",
+   "Jeudi 26 novembre, devant le Parlement, Abiy Ahmed a accusé l'Érythrée de fournir des armes aux groupes hostiles à l'Éthiopie et de servir de route pour les livraisons [3][4].",
+   "Il a fixé deux conditions à une « coexistence pacifique » : que l'Érythrée cesse d'armer ces groupes et accepte des projets de développement communs [3]. Sinon, a-t-il averti, « la destruction » attendrait l'Érythrée [4].",
+   "Abiy assure que l'Éthiopie, privée d'accès à la mer, veut obtenir un débouché sur la mer Rouge par le dialogue, et non par une invasion [3].",
+   "Côté érythréen, le ministre de l'Information, Yemane Gebremeskel, a balayé ces accusations, qualifiées de « propagande », selon bne IntelliNews [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la paix signée à Pretoria en novembre 2022, qui avait mis fin à deux ans de guerre dans le nord de l'Éthiopie, ne tient plus. Les combats ont repris en septembre entre l'armée fédérale et les forces du Tigré [1].",
+   "Le front se rapproche dangereusement de l'Érythrée. Badme est la petite ville frontalière qui avait déclenché une guerre meurtrière entre les deux pays à la fin des années 1990 [6]. Dès octobre, Addis-Abeba et Asmara s'accusaient l'un l'autre de lancer une nouvelle guerre [7].",
+   "Abiy affirme avoir proposé à l'Érythrée de l'électricité au tarif éthiopien et des routes et des ports communs, propositions rejetées selon lui [4]. Son discours est arrivé huit jours après que Reuters a révélé que les deux armées massaient des troupes le long de la frontière [4].",
+   "Les informations venues du front restent difficiles à vérifier : elles proviennent surtout d'ACLED et des médias locaux [1][2]."
+  ],
+  "forMe": "L'Érythrée borde la mer Rouge, par où passent de nombreux navires entre l'Asie et l'Europe. Une guerre ouverte entre l'Éthiopie et l'Érythrée ajouterait un nouveau risque sur cette route déjà perturbée, avec à la clé des transports plus longs ou plus chers pour les produits importés.",
+  "figures": [
+   {
+    "value": "26 novembre",
+    "label": "prise de Gual Gemhalo, près de Badme, par l'armée fédérale, selon ACLED",
+    "src": 1
+   },
+   {
+    "value": "2 conditions",
+    "label": "posées par Abiy à l'Érythrée : cesser d'armer ses ennemis, accepter un développement commun",
+    "src": 3
+   },
+   {
+    "value": "2022",
+    "label": "année de l'accord de paix de Pretoria, aujourd'hui mis à mal",
+    "src": 1
+   }
+  ],
+  "culture": [],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "sources": [
+   {
+    "short": "Anadolu",
+    "name": "Anadolu Agency, « Fighting intensifies between Ethiopian federal forces, Tigrayan troops near Eritrean border » (28 novembre 2026)",
+    "url": "https://aa.com.tr/en/africa/fighting-intensifies-between-ethiopian-federal-forces-tigrayan-troops-near-eritrean-border/4141394"
+   },
+   {
+    "short": "Ethiopia Observer",
+    "name": "Ethiopia Observer, « Fighting intensifies near Eritrean border between federal forces & Tigrayan troops » (28 novembre 2026)",
+    "url": "https://www.ethiopiaobserver.com/2026/11/28/fighting-intensifies-near-eritrean-border-between-federal-forces-tigrayan-troops/"
+   },
+   {
+    "short": "Addis Standard",
+    "name": "Addis Standard, « 'Stop arming Ethiopia's enemies': Abiy tells Eritrea, says Addis Abeba seeks Red Sea access through dialogue » (26 novembre 2026)",
+    "url": "https://addisstandard.com/stop-arming-ethiopias-enemies-abiy-tells-eritrea-says-addis-abeba-seeks-red-sea-access-through-dialogue/"
+   },
+   {
+    "short": "bne IntelliNews",
+    "name": "bne IntelliNews, « Ethiopia's Abiy accuses Eritrea of arming rebels, warns of consequences as border troops mass » (novembre 2026)",
+    "url": "https://www.intellinews.com/ethiopia-s-abiy-accuses-eritrea-of-arming-rebels-warns-of-consequences-as-border-troops-mass-488766/"
+   },
+   {
+    "short": "Ethiopia Observer",
+    "name": "Ethiopia Observer, « Abiy warns Eritrea of consequences if it fails to change course » (27 novembre 2026)",
+    "url": "https://www.ethiopiaobserver.com/2026/11/27/abiy-warns-eritrea-of-consequences-if-it-fails-to-change-course/"
+   },
+   {
+    "short": "The Africa Report",
+    "name": "The Africa Report, « Ethiopia-Eritrea: Why Badme, the town that sparked a bloody war, is back in the firing line » (novembre 2026)",
+    "url": "https://www.theafricareport.com/437126/ethiopia-eritrea-why-badme-the-town-that-sparked-a-bloody-war-is-back-in-the-firing-line/"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Ethiopia and Eritrea accuse one another of launching war » (9 octobre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/9/ethiopia-and-eritrea-accuse-one-another-of-launching-war"
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-mer-de-chine-asean-code-de-conduite",
   "date": "2026-11-29",
   "region": "Asie",
@@ -1650,6 +1754,168 @@ window.GEOCO.news = [
     "short": "Al Jazeera",
     "name": "Al Jazeera, « Nvidia stock cools after Huang's return-driven surge » (24 novembre 2026)",
     "url": "https://www.aljazeera.com/economy/2026/11/24/nvidia-stock-cools-after-huangs-return-driven-surge"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-cuivre-bond-6-5-pourcent-vendeurs-decouvert",
+  "date": "2026-11-29",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe",
+   "Asie",
+   "Amérique du Nord",
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -0.09,
+     51.51
+    ],
+    "name": "Londres, Royaume-Uni",
+    "label": "Royaume-Uni"
+   },
+   {
+    "coords": [
+     121.47,
+     31.23
+    ],
+    "name": "Shanghai, Chine",
+    "label": "Chine"
+   }
+  ],
+  "title": "Cuivre : le métal bondit de 6,5 % en une séance, sa plus forte hausse depuis janvier, les parieurs à la baisse sont pris au piège",
+  "summary": "Vendredi 27 novembre, le cuivre a gagné jusqu'à 6,5 % à la Bourse des métaux de Londres (LME), au-dessus de 12 600 dollars la tonne. C'est sa plus forte hausse en une séance depuis le 29 janvier. En début de semaine, il était tombé sous 12 000 dollars, au plus bas depuis décembre [1][2].",
+  "points": [
+   "Le moteur principal : des investisseurs qui avaient parié sur une baisse ont dû racheter du cuivre en urgence. Un négociant du groupe chinois China-Base Ningbo parle de rachats « concentrés, déclenchés par le rebond des actions américaines » [1].",
+   "Le rebond de Wall Street a ramené l'appétit pour le risque, après un mois de chute des valeurs de l'intelligence artificielle. Le cuivre, utilisé dans les câbles des centres de données, avait souffert des doutes sur ces dépenses [1][2].",
+   "À Shanghai, le contrat le plus échangé a fini en hausse de 5,51 %, à 93 660 yuans la tonne [2]. À New York, le contrat de mars a touché 5,76 dollars la livre avant de rendre une bonne partie de ses gains [1].",
+   "Le cuivre se dirigeait vers une hausse d'environ 2 % sur la semaine, la première depuis la semaine finie le 9 octobre, selon des données de Bloomberg [2].",
+   "Le rebond reste modeste : le métal est encore environ 20 % sous son record du 9 septembre. Une telle baisse correspond, par convention, à un « marché baissier » [1]. Selon Bloomberg, ce record dépassait 15 000 dollars la tonne [2].",
+   "Les stocks de cuivre de la LME ont augmenté d'environ 3 % sur la semaine : rien n'indique une pénurie de métal à Londres [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la hausse de vendredi vient surtout d'un mouvement de panique chez les vendeurs, pas d'un retour de la demande. Le cabinet chinois Mysteel souligne que ce sont les attentes sur la demande liée à l'IA qui font tanguer les prix [1].",
+   "Le cuivre est souvent vu comme un thermomètre de l'économie mondiale : il sert dans l'électricité, le bâtiment, les voitures électriques et les centres de données. Sa chute depuis septembre reflétait la crainte que le boom de l'IA ralentisse, et la hausse des taux d'intérêt attendue [2].",
+   "Les entreprises minières ont suivi : à Londres, Antofagasta a gagné 4,4 % et Glencore 4,3 %. À New York, Freeport-McMoRan a pris 3,8 %, mais reste en baisse de 34 % depuis le record du métal [1].",
+   "La suite dépend de la Bourse américaine : si les valeurs de l'IA rechutent, le cuivre, qui a bougé avec elles tout le mois, pourrait suivre."
+  ],
+  "forMe": "Le cuivre est partout : câbles électriques, plomberie, moteurs, batteries. Un cuivre moins cher qu'en septembre allège la facture des industriels et des artisans, mais ces mouvements violents compliquent leurs devis. Si tu as un fonds investi dans les mines, attends-toi à des secousses.",
+  "figures": [
+   {
+    "value": "+6,5 %",
+    "label": "le cuivre à Londres vendredi, record de hausse depuis janvier",
+    "src": 1
+   },
+   {
+    "value": "12 600 $",
+    "label": "la tonne, contre plus de 15 000 $ au record de septembre",
+    "src": 2
+   },
+   {
+    "value": "-20 %",
+    "label": "environ, l'écart avec le record du 9 septembre",
+    "src": 1
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : la vente à découvert et le rachat forcé",
+    "text": "Un investisseur qui pense que le cuivre va baisser peut le « vendre à découvert » : il vend aujourd'hui du métal qu'il n'a pas encore, en s'engageant à le livrer plus tard. S'il le rachète moins cher d'ici là, il empoche la différence. Mais si le prix remonte, ses pertes grossissent à chaque hausse. Beaucoup rachètent alors en catastrophe pour limiter les dégâts. Ces achats forcés font encore monter le prix, ce qui pousse d'autres vendeurs à racheter : c'est l'effet boule de neige observé vendredi [1]. Une hausse de ce type peut s'arrêter dès que les vendeurs ont fini de racheter."
+   }
+  },
+  "past": {
+   "title": "Les précédents : les grands coups de chaud et de froid du cuivre",
+   "items": [
+    {
+     "when": "Juillet-décembre 2008",
+     "what": "Le cuivre atteint un record de 8 940 dollars la tonne à Londres le 2 juillet 2008, puis s'effondre avec la crise financière : il finit l'année à 2 996,10 dollars, environ trois fois moins [8], au plus bas depuis trois ans [9].",
+     "lesson": "Quand l'économie mondiale cale, le cuivre est l'une des premières matières premières à plonger."
+    },
+    {
+     "when": "20 mai 2024",
+     "what": "Le cuivre touche 11 104,50 dollars la tonne à Londres, un record, après une hausse de 28 % depuis janvier. Une partie de la flambée venait déjà de vendeurs à découvert pris au piège à New York, et Reuters doutait que la hausse dure [6]. Ce record n'est tombé qu'en octobre 2025 [7].",
+     "lesson": "Les hausses portées par des rachats forcés sont souvent brèves."
+    },
+    {
+     "when": "29 janvier 2026",
+     "what": "Le cuivre bondit d'environ 11 % en cours de séance, jusqu'à un record d'environ 14 527,50 dollars la tonne, puis termine à 13 720,50 dollars et rechute le lendemain [4][5]. Le cabinet Benchmark ne trouvait pas d'explication nette à ce bond [4].",
+     "lesson": "C'est la dernière séance plus forte que celle du 27 novembre : les mouvements extrêmes du cuivre se sont multipliés en 2026."
+    }
+   ]
+  },
+  "culture": [],
+  "dossiers": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Freeport-McMoRan",
+     "ticker": "FCX",
+     "move": "+3,8 %",
+     "why": "Le géant américain du cuivre a fini en hausse vendredi à New York, mais reste 34 % sous son niveau du 9 septembre [1]."
+    },
+    {
+     "name": "Antofagasta",
+     "ticker": "ANTO",
+     "move": "+4,4 %",
+     "why": "Le mineur chilien coté à Londres a profité du rebond du métal [1][3]."
+    },
+    {
+     "name": "Glencore",
+     "ticker": "GLEN",
+     "move": "+4,3 %",
+     "why": "Le géant suisse des matières premières a suivi le cuivre, avec les autres minières du FTSE 100 [1][3]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Mining.com",
+    "name": "Mining.com, « Copper price jumps most since January as short sellers retreat » (27 novembre 2026)",
+    "url": "https://www.mining.com/copper-price-jumps-most-since-january-as-short-sellers-retreat/"
+   },
+   {
+    "short": "Bloomberg (The Edge)",
+    "name": "Bloomberg via The Edge Singapore, « Copper surges most in 10 months as risk appetite returns » (27 novembre 2026)",
+    "url": "https://www.theedgesingapore.com/news/commodities/copper-surges-most-10-months-risk-appetite-returns"
+   },
+   {
+    "short": "Proactive Investors",
+    "name": "Proactive Investors, « FTSE 100 miners rally for second straight day as copper and gold recover » (27 novembre 2026)",
+    "url": "https://www.proactiveinvestors.com/companies/news/1102565/ftse-100-miners-rally-for-second-straight-day-as-copper-and-gold-recover-1102565.html"
+   },
+   {
+    "short": "Benchmark",
+    "name": "Benchmark Mineral Intelligence, « Copper hits another all-time high, but gains fail to hold » (janvier 2026)",
+    "url": "https://source.benchmarkminerals.com/article/copper-hits-another-all-time-high-but-gains-fail-to-hold"
+   },
+   {
+    "short": "Crypto Briefing",
+    "name": "Crypto Briefing, « Copper surges to record price on London Metal Exchange amid tariff expectations » (29 janvier 2026)",
+    "url": "https://cryptobriefing.com/copper-record-price-lme-tariff-expectations/"
+   },
+   {
+    "short": "Reuters",
+    "name": "Reuters (Eric Onstad, Julian Luk) via Republic of Mining, « Copper's record run at risk as US shipments calm speculator frenzy » (20 mai 2024)",
+    "url": "https://republicofmining.com/2024/05/23/focus-coppers-record-run-at-risk-as-us-shipments-calm-speculator-frenzy-by-eric-onstad-and-julian-luk-reuters-may-20-2024/"
+   },
+   {
+    "short": "ING (FXStreet)",
+    "name": "ING via FXStreet, « Copper hits record high » (30 octobre 2025)",
+    "url": "https://www.fxstreet.com/news/copper-hits-record-high-ing-202510300904"
+   },
+   {
+    "short": "Zijin Mining",
+    "name": "Zijin Mining, rapport annuel 2008 (résumé), données de la LME",
+    "url": "https://www.zijinmining.com/Portals/1/Annual2008%20Summary%20Review.pdf"
+   },
+   {
+    "short": "Business Standard",
+    "name": "Business Standard, « Copper at 3-yr low » (décembre 2008)",
+    "url": "https://www.business-standard.com/amp/article/markets/copper-at-3-yr-low-108120501081_1.html"
    }
   ]
  },
@@ -2225,6 +2491,536 @@ window.GEOCO.news = [
   ]
  },
  {
+  "id": "2026-11-29-georgie-manifestation-tbilissi-deux-ans",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     44.79,
+     41.72
+    ],
+    "name": "Tbilissi, Géorgie",
+    "label": "Géorgie"
+   }
+  ],
+  "title": "Géorgie : des dizaines de milliers de manifestants à Tbilissi pour l'Europe, deux ans après le gel des négociations avec l'UE",
+  "summary": "Samedi 28 novembre, des dizaines de milliers d'opposants ont rempli la place de la Liberté, au centre de Tbilissi, avec des drapeaux européens et géorgiens. Ils marquaient les deux ans des manifestations nées quand le gouvernement a mis de côté l'adhésion à l'Union européenne [1][2].",
+  "points": [
+   "Le 28 novembre 2024, le Premier ministre Irakli Kobakhidze avait annoncé que l'ouverture des négociations d'adhésion ne serait pas à l'ordre du jour avant fin 2028 [2].",
+   "Le rassemblement était appelé par cinq partis d'opposition que le parti au pouvoir, le Rêve géorgien, veut faire interdire par la Cour constitutionnelle. Il les accuse de menacer l'ordre constitutionnel [1].",
+   "La Cour a commencé ses audiences le mois dernier et a jusqu'en juin 2027 pour trancher. Le Parlement européen a condamné cette tentative d'interdiction [1].",
+   "Les manifestants réclament de nouvelles législatives, la libération des personnes arrêtées et l'abrogation des lois restrictives [2][3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : malgré les arrestations, les amendes et des lois de plus en plus dures, la contestation ne faiblit pas, et la Géorgie s'éloigne de l'UE [1][2].",
+   "Les critiques accusent le Rêve géorgien de tourner le pays vers la Russie, ce que le parti dément. L'interdiction des principaux partis d'opposition serait un pas de plus dans ce sens, selon eux [1]."
+  ],
+  "forMe": "La Géorgie est à la porte de l'Europe et voisine de la Russie : son éloignement de l'UE pèse sur la stratégie européenne face à Moscou.",
+  "figures": [
+   {
+    "value": "5",
+    "label": "partis d'opposition menacés d'interdiction",
+    "src": 1
+   },
+   {
+    "value": "juin 2027",
+    "label": "date limite pour la décision de la Cour constitutionnelle",
+    "src": 1
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "AFP / Arab News",
+    "name": "AFP via Arab News, « Tens of thousands rally in Georgia for EU » (28 novembre 2026)",
+    "url": "https://www.arabnews.com/world/tens-of-thousands-rally-in-georgia-for-eu-3014421"
+   },
+   {
+    "short": "Georgia Today",
+    "name": "Georgia Today, « Protesters gather in Tbilisi to mark second anniversary of continuous pro-European demonstrations » (28 novembre 2026)",
+    "url": "https://georgiatoday.ge/protesters-gather-in-tbilisi-to-mark-second-anniversary-of-continuous-pro-european-demonstrations/"
+   },
+   {
+    "short": "Civil.ge",
+    "name": "Civil.ge, « Opposition Alliance Launches Protest Campaign With Tbilisi Rally Amid Party Ban Proceedings » (28 novembre 2026)",
+    "url": "https://civil.ge/archives/755905"
+   },
+   {
+    "short": "JAMnews",
+    "name": "JAMnews, « Massive protest march in Tbilisi marks two years since government halted EU accession process » (28 novembre 2026)",
+    "url": "https://jam-news.net/thousands-march-in-protest-in-tbilisi-mark-two-years-since-government-halted-eu-accession-process-video-photo/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-pologne-veto-baisse-impots-nawrocki",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     21.01,
+     52.23
+    ],
+    "name": "Varsovie, Pologne",
+    "label": "Pologne"
+   }
+  ],
+  "title": "Pologne : le président Nawrocki bloque la baisse d'impôts de Tusk, qui le compare au Grinch, voleur de Noël",
+  "summary": "Vendredi 27 novembre, le président polonais Karol Nawrocki a mis son veto à la réforme fiscale du gouvernement de Donald Tusk. Elle devait baisser l'impôt sur le revenu de la classe moyenne, en taxant davantage les grandes entreprises. C'est un nouvel épisode du duel entre les deux hommes, avant les législatives de 2027 [1][2].",
+  "points": [
+   "Le texte relevait le premier seuil de l'impôt sur le revenu de 120 000 à 130 000 zlotys, créait une tranche à 24 % et faisait passer l'impôt sur les bénéfices des grandes entreprises de 19 % à 22 % [1].",
+   "Selon le ministère des Finances, environ 3,5 millions de contribuables y auraient gagné. Le ministre Andrzej Domański parlait de jusqu'à 7 200 zlotys par an pour certaines familles [3][4].",
+   "Pour le président, la baisse ne profitait qu'à une minorité, et la hausse pénalisait les sociétés polonaises, les multinationales pouvant déplacer leurs bénéfices à l'étranger [1].",
+   "Donald Tusk a répliqué : « Seuls le Grinch et Nawrocki peuvent voler l'argent des gens juste avant Noël ». Selon lui, c'est le 50e texte bloqué par le président [1][4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : en Pologne, le président peut bloquer les lois, et Karol Nawrocki use de ce droit contre le gouvernement de Donald Tusk [1][2].",
+   "Ce bras de fer touche aussi la banque centrale et la Cour constitutionnelle, ce qui inquiète les investisseurs, selon Bloomberg [2]."
+  ],
+  "forMe": "La Pologne est un grand partenaire économique de la France dans l'UE : un blocage politique durable à Varsovie peut freiner ses réformes.",
+  "figures": [
+   {
+    "value": "3,5 millions",
+    "label": "de contribuables privés de la baisse, selon le ministère des Finances",
+    "src": 3
+   },
+   {
+    "value": "50",
+    "label": "lois bloquées par le président, selon Donald Tusk",
+    "src": 1
+   }
+  ],
+  "culture": [],
+  "dossiers": [
+   "role-etat"
+  ],
+  "sources": [
+   {
+    "short": "Notes from Poland",
+    "name": "Notes from Poland, « President vetoes Polish government's middle-class tax cuts » (27 novembre 2026)",
+    "url": "https://notesfrompoland.com/2026/11/27/president-vetoes-polish-governments-middle-class-tax-cuts/"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Polish President Blocks Pre-Election Tax Cut in New Blow to Tusk » (27 novembre 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-27/polish-president-blocks-pre-election-tax-cut-in-new-blow-to-tusk"
+   },
+   {
+    "short": "Rzeczpospolita",
+    "name": "Rzeczpospolita (rp.pl), « Prezydent wetuje zmianę w PIT. Tusk: to potrafią tylko Grinch i Nawrocki » (27 novembre 2026)",
+    "url": "https://www.rp.pl/polityka/art45553911-karol-nawrocki-wetuje-zmiane-w-progach-pit-donald-tusk-porownuje-go-do-grincha"
+   },
+   {
+    "short": "Bankier.pl",
+    "name": "Bankier.pl, « „Grinch i Karol Nawrocki”. Tusk komentuje prezydenckie weto » (27 novembre 2026)",
+    "url": "https://www.bankier.pl/wiadomosc/Grinch-i-Karol-Nawrocki-Tusk-komentuje-prezydenckie-weto-9236468.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-serbie-presidentielle-saicic-candidat-etudiants",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     20.46,
+     44.82
+    ],
+    "name": "Belgrade, Serbie",
+    "label": "Serbie"
+   }
+  ],
+  "title": "Serbie : les étudiants vainqueurs des législatives choisissent un professeur de chimie pour la présidentielle du 27 décembre",
+  "summary": "Vendredi 27 novembre, la Liste étudiante, issue du mouvement de contestation et désormais majoritaire au Parlement, a présenté Radomir Saičić, 65 ans, professeur de chimie à l'université de Belgrade, comme candidat à la présidentielle anticipée du 27 décembre [1][2].",
+  "points": [
+   "Aux législatives du 25 octobre, la Liste étudiante a obtenu 140 sièges, contre 103 pour le Parti progressiste serbe (SNS) d'Aleksandar Vučić, au pouvoir depuis longtemps [1][2].",
+   "Membre de l'Académie serbe des sciences et des arts, Radomir Saičić a souvent pris la parole dans les rassemblements étudiants. Il estime que Vučić a outrepassé ses pouvoirs [2].",
+   "« Il est temps de rendre sa dignité à la fonction de président », a-t-il déclaré. Le slogan de campagne : « les étudiants gagnent encore » [2].",
+   "Trois partis d'opposition, dont le Mouvement serbe du renouveau et Dveri, le soutiennent [4]. Vučić a laissé entendre que le SNS pourrait boycotter le scrutin [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : après deux ans de manifestations contre la corruption, le camp étudiant, déjà maître du Parlement, peut aussi gagner la présidence [1][3].",
+   "Le président serbe a surtout un rôle symbolique : il commande l'armée et pèse sur la politique étrangère, sans pouvoir exécutif. Sur l'Union européenne, Saičić juge qu'il faut d'abord de vrais progrès dans le pays [1][2]."
+  ],
+  "forMe": "La Serbie est candidate à l'UE : le nouveau pouvoir à Belgrade peut changer le rythme de son rapprochement avec Bruxelles, et donc avec la France.",
+  "figures": [
+   {
+    "value": "140 contre 103",
+    "label": "sièges de la Liste étudiante face au SNS de Vučić aux législatives",
+    "src": 1
+   },
+   {
+    "value": "27 décembre",
+    "label": "date de la présidentielle anticipée",
+    "src": 1
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "next": [
+   {
+    "when": "27 décembre 2026",
+    "what": "Présidentielle anticipée en Serbie [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "AP / PBS",
+    "name": "AP via PBS NewsHour, « Serbia's student movement proposes a chemistry professor for presidency ahead of Dec. 27 ballot » (27 novembre 2026)",
+    "url": "https://www.pbs.org/newshour/world/serbias-student-movement-proposes-a-chemistry-professor-for-presidency-ahead-of-dec-27-ballot"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Serbia's student-led movement nominates chemistry professor for presidency » (27 novembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/27/serbias-student-led-movement-nominates-chemistry-professor-for-presidency"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « New Serbia Leadership Picks Radomir Saicic to Run for President » (27 novembre 2026)",
+    "url": "https://bloomberg.com/news/articles/2026-11-27/new-serb-leadership-picks-academic-saicic-to-run-for-president"
+   },
+   {
+    "short": "Balkan Insight",
+    "name": "Balkan Insight (BIRN), « Serbia's Student List Names University Professor as Presidential Candidate » (27 novembre 2026)",
+    "url": "https://balkaninsight.com/2026/11/27/serbias-student-list-names-university-professor-as-presidential-candidate/bi/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-irlande-hse-limogeage-ministre-sante",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Europe",
+  "theme": "mix",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -6.26,
+     53.35
+    ],
+    "name": "Dublin, Irlande",
+    "label": "Irlande"
+   }
+  ],
+  "title": "Irlande : la patronne limogée du service public de santé menace d'aller en justice, le gouvernement fait bloc derrière la ministre de la Santé",
+  "summary": "En Irlande, le renvoi d'Anne O'Connor, directrice générale du HSE, le service public de santé, tourne à la crise politique. Ses avocats accusent la ministre de la Santé, Jennifer Carroll MacNeill, de ne jamais l'avoir voulue à ce poste. Dimanche 29 novembre, le Premier ministre et son adjoint ont redit leur confiance en la ministre [1][2][4].",
+  "points": [
+   "Le conseil d'administration du HSE, présidé par Ciarán Devane, a mis fin à son mandat en invoquant ses résultats en matière de gestion financière, de listes d'attente, d'urgences et de réorganisation régionale [3].",
+   "Anne O'Connor affirme qu'elle n'a « pas démissionné » et qu'on ne lui a jamais parlé d'une procédure d'évaluation renforcée [3].",
+   "Dans une lettre, ses avocats affirment que la ministre aurait préféré Derek Tierney, aujourd'hui plus haut fonctionnaire du ministère de la Santé. Ils exigent l'annulation du renvoi, sinon elle saisira la Haute Cour [2][4].",
+   "Le Premier ministre Micheál Martin et son adjoint Simon Harris soutiennent la ministre, qui nie toute ingérence. Micheál Martin dit en revanche n'avoir « jamais » approuvé la décision du conseil [1][5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce renvoi brutal pose la question de l'indépendance du service de santé face au pouvoir politique [3][4].",
+   "L'opposition réclame d'autres réponses à la ministre. Si la justice est saisie, la crise pourrait durer des semaines et fragiliser la coalition au pouvoir [1][2]."
+  ],
+  "forMe": "Listes d'attente, urgences saturées : ces difficultés rappellent celles de l'hôpital français, et montrent qu'elles peuvent ébranler un gouvernement.",
+  "figures": [
+   {
+    "value": "4",
+    "label": "domaines cités pour le renvoi : finances, listes d'attente, urgences, réorganisation",
+    "src": 3
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "RTÉ",
+    "name": "RTÉ, « Government reiterates confidence in Carroll MacNeill » (29 novembre 2026)",
+    "url": "https://www.rte.ie/news/2026/1129/1601024-taoiseach-carroll-macneill/"
+   },
+   {
+    "short": "The Irish Times",
+    "name": "The Irish Times, « Anne O'Connor demanded HSE rescind dismissal or she would seek High Court injunction » (28 novembre 2026)",
+    "url": "https://www.irishtimes.com/health/2026/11/28/anne-oconnor-demanded-hse-rescind-dismissal-or-she-would-seek-high-court-injunction/"
+   },
+   {
+    "short": "The Irish Times",
+    "name": "The Irish Times, « HSE board ends tenure of Anne O'Connor as CEO, says she 'did not resign' » (23 novembre 2026)",
+    "url": "https://www.irishtimes.com/health/2026/11/23/hse-board-ends-tenure-of-anne-oconnor-as-ceo-says-she-did-not-resign/"
+   },
+   {
+    "short": "RTÉ",
+    "name": "RTÉ, « O'Connor claims minister never wanted her as HSE CEO » (27 novembre 2026)",
+    "url": "https://www.rte.ie/news/politics/2026/1127/1600861-hse-anne-oconnor/"
+   },
+   {
+    "short": "The Irish Times",
+    "name": "The Irish Times, « Taoiseach says he 'never expressed any support' for HSE board's decision to sack Anne O'Connor » (25 novembre 2026)",
+    "url": "https://www.irishtimes.com/health/2026/11/25/live-carroll-macneill-to-face-more-questions-over-timeline-of-anne-oconnor-sacking/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-thailande-interdiction-produits-chimiques-mines-birmanie",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Asie",
+  "theme": "mix",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     100.5,
+     13.75
+    ],
+    "name": "Bangkok, Thaïlande",
+    "label": "Thaïlande"
+   },
+   {
+    "coords": [
+     97.75,
+     20.78
+    ],
+    "name": "État Shan, Birmanie",
+    "label": "Birmanie"
+   }
+  ],
+  "title": "Thaïlande : Bangkok va interdire l'export des produits chimiques qui servent aux mines de terres rares birmanes, accusées d'empoisonner ses rivières",
+  "summary": "Samedi 28 novembre, le Premier ministre thaïlandais Anutin Charnvirakul a annoncé que son pays interdirait dès lundi l'exportation de produits chimiques utilisés dans les mines. Bangkok vise les mines de terres rares de l'État Shan, en Birmanie, accusées de polluer des rivières du nord de la Thaïlande [1][2][4].",
+  "points": [
+   "Selon Anutin, qui s'exprimait dans son émission télévisée hebdomadaire, l'ordre sera signé par le ministère de la Défense. Les autorités cherchent aussi d'autres sources d'eau pour les habitants [1].",
+   "Des tests menés en août ont trouvé de l'arsenic au-delà des normes en plusieurs points des rivières Kok, Sai et Ruak [1].",
+   "Le vice-Premier ministre Yodchanan Wongsawat assure que les données désignent les mines de l'État Shan ; la Birmanie demande davantage de preuves [1].",
+   "La Chine a reconnu que ces mines sont exploitées par des entreprises chinoises privées. Bangkok lui a demandé de l'aide pour les localiser, et réclame six mois d'arrêt de l'extraction [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Thaïlande frappe là où elle peut, faute de pouvoir fermer les mines elles-mêmes. La plupart échappent au contrôle du gouvernement birman, ce qui rendra tout contrôle difficile [3]. L'interdiction porterait d'abord sur deux produits chimiques [2].",
+   "Les deux pays ont convenu de créer 12 points de prélèvement d'eau, avec des analyses communes entre décembre et janvier [1]. Des métaux lourds y sont signalés depuis début 2025 [3]."
+  ],
+  "forMe": "Les terres rares servent aux aimants des voitures électriques, des éoliennes et des téléphones. Une partie vient de mines sans contrôle comme celles-ci : le prix écologique de tes objets se paie parfois très loin.",
+  "figures": [
+   {
+    "value": "3",
+    "label": "rivières polluées à l'arsenic : Kok, Sai et Ruak",
+    "src": 1
+   },
+   {
+    "value": "12",
+    "label": "points de prélèvement d'eau communs avec la Birmanie",
+    "src": 1
+   }
+  ],
+  "next": [
+   {
+    "when": "30 novembre 2026",
+    "what": "Le projet d'interdiction passe devant le Conseil de défense, puis devant le gouvernement le 1er décembre [2]."
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "Reuters (The Star)",
+    "name": "Reuters via The Star, « Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday » (28 novembre 2026)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+   },
+   {
+    "short": "The Nation",
+    "name": "The Nation Thailand, « Thailand plans export ban on chemicals used in Myanmar mines » (28 novembre 2026)",
+    "url": "https://www.nationthailand.com/news/general/40074042"
+   },
+   {
+    "short": "The Diplomat",
+    "name": "The Diplomat, « Thailand to Ban Export of Mining Chemicals Believed Responsible For Crossborder River Contamination » (novembre 2026)",
+    "url": "https://thediplomat.com/2026/11/thailand-to-ban-export-of-mining-chemicals-believed-responsible-for-crossborder-river-contamination/"
+   },
+   {
+    "short": "Bangkok Post",
+    "name": "Bangkok Post, « Thailand to issue mining chemical export ban on Monday » (28 novembre 2026)",
+    "url": "https://www.bangkokpost.com/thailand/general/3362825/thailand-to-issue-mining-chemical-export-ban-on-monday"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-inde-quota-femmes-lok-sabha-850-sieges",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     77.21,
+     28.61
+    ],
+    "name": "New Delhi, Inde",
+    "label": "Inde"
+   }
+  ],
+  "title": "Inde : Modi retente le quota de femmes au Parlement, avec une Chambre des députés qui grossirait jusqu'à 850 sièges",
+  "summary": "Vendredi 27 novembre, le gouvernement indien a approuvé un nouveau projet de réforme de la Constitution. Il veut réserver des sièges aux femmes à la Lok Sabha, la Chambre basse, et faire passer celle-ci de 543 à 850 sièges au maximum. Le texte arrive au Parlement dès lundi 30 novembre [1][2][3].",
+  "points": [
+   "Chaque État gagnerait 50 % de sièges en plus, et sa part dans la Chambre serait gelée jusqu'en 2051 [1][2].",
+   "Cette formule vise à rassurer les États du Sud, qui craignent que le redécoupage selon la population donne plus de poids au Nord, plus peuplé [1][4].",
+   "Une première version a échoué en avril, à 54 voix de la majorité des deux tiers nécessaire pour changer la Constitution [1].",
+   "L'opposition reprochait au gouvernement d'avoir promis une hausse égale pour tous les États dans des discours, sans l'écrire dans la loi [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : derrière le quota de femmes se joue un bras de fer sur le poids politique des régions. Le Sud, plus riche et dont la population augmente moins vite, refuse de perdre de l'influence face au Nord, où le parti de Narendra Modi est le plus fort [4].",
+   "Le ministre des Affaires parlementaires, Kiren Rijiju, a appelé l'opposition à participer au débat [2]. Le gouvernement doit convaincre une partie de ses adversaires pour atteindre les deux tiers [1]."
+  ],
+  "forMe": "L'Inde est la plus grande démocratie du monde et un partenaire croissant de la France. Une réforme qui change l'équilibre entre ses régions pèsera longtemps sur sa stabilité politique.",
+  "figures": [
+   {
+    "value": "850",
+    "label": "sièges au maximum à la Lok Sabha, contre 543 aujourd'hui",
+    "src": 1
+   },
+   {
+    "value": "+50 %",
+    "label": "de sièges pour chaque État, parts gelées jusqu'en 2051",
+    "src": 2
+   }
+  ],
+  "next": [
+   {
+    "when": "30 novembre-3 décembre 2026",
+    "what": "Session spéciale : le texte est examiné par la Lok Sabha les 30 novembre et 1er décembre, puis par la Chambre haute les 2 et 3 décembre [1]."
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "Business Standard",
+    "name": "Business Standard, « Cabinet clears fresh women's reservation Bill with 50% seat rise formula » (27 novembre 2026)",
+    "url": "https://www.business-standard.com/amp/politics/cabinet-clears-fresh-women-s-reservation-bill-with-50-seat-rise-formula-126112701271_1.html"
+   },
+   {
+    "short": "Outlook",
+    "name": "Outlook India, « Women's Quota Row: Cabinet Clears 50% Lok Sabha Seat Hike, State Share Freeze Till 2051 » (27 novembre 2026)",
+    "url": "https://www.outlookindia.com/national/women-reservation-delimitation-cabinet-50-percent-lok-sabha-seat-increase-2051"
+   },
+   {
+    "short": "The Tribune",
+    "name": "The Tribune, « Cabinet approves women quota bill » (27 novembre 2026)",
+    "url": "https://www.tribuneindia.com/news/india/cabinet-approves-women-quota-bill-545605"
+   },
+   {
+    "short": "Daily Jagran",
+    "name": "The Daily Jagran, « Delimitation Row: Southern States Lead Strong Opposition To Bill; Where Do Parties Stand Now » (novembre 2026)",
+    "url": "https://www.thedailyjagran.com/india/news/delimitation-row-southern-states-lead-strong-opposition-to-bill-where-do-parties-stand-now-10337873"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-pacte-mecque-turquie-pakistan-arabie-commandement",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient",
+   "Asie",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     73.05,
+     33.68
+    ],
+    "name": "Islamabad, Pakistan",
+    "label": "Pakistan"
+   },
+   {
+    "coords": [
+     46.7,
+     24.71
+    ],
+    "name": "Riyad, Arabie saoudite",
+    "label": "Arabie saoudite"
+   },
+   {
+    "coords": [
+     32.85,
+     39.93
+    ],
+    "name": "Ankara, Turquie",
+    "label": "Turquie"
+   }
+  ],
+  "title": "Turquie, Pakistan, Arabie saoudite : face aux Houthis, les trois alliés du « pacte de La Mecque » s'entendent sur un commandement militaire commun",
+  "summary": "Réunis à Islamabad, au Pakistan, la Turquie, le Pakistan et l'Arabie saoudite ont décidé sur le principe de créer un secrétariat général civil et un commandement militaire commun pour leur alliance de défense, et promis leur soutien à Riyad face aux attaques des Houthis du Yémen [1][2].",
+  "points": [
+   "C'était la deuxième réunion du comité politique et de défense de l'alliance. Certaines questions ont été renvoyées à la prochaine réunion [1].",
+   "Le pacte prévoit qu'une attaque contre un membre est une attaque contre tous. Le Parlement turc l'a approuvé par 279 voix contre 119, malgré l'opposition [2].",
+   "Le texte commun condamne les attaques « persistantes et odieuses de la milice houthie » contre les civils en Arabie saoudite [3].",
+   "Gulf News évoque un « déploiement rapide » de soldats turcs et pakistanais en Arabie saoudite ; des responsables turcs assurent qu'aucun soldat turc n'ira combattre au Yémen [4][3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Arabie saoudite, visée presque chaque jour par les missiles et drones houthis, cherche à renforcer ses alliances militaires. Le Pakistan était déjà lié à Riyad par un pacte de défense depuis septembre 2025 [2][3].",
+   "L'arrivée de la Turquie donne du poids à l'alliance, mais Ankara veut rester sur la défensive pour ne pas être entraînée dans la guerre du Yémen [3]."
+  ],
+  "forMe": "Les attaques contre les raffineries saoudiennes font monter le prix du pétrole. Une défense plus solide du royaume pourrait, à terme, calmer les marchés et donc le prix à la pompe.",
+  "figures": [
+   {
+    "value": "279 contre 119",
+    "label": "le vote du Parlement turc sur le pacte",
+    "src": 2
+   },
+   {
+    "value": "3",
+    "label": "pays dans l'alliance : Turquie, Pakistan, Arabie saoudite",
+    "src": 1
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "Anadolu",
+    "name": "Anadolu Agency, « Morning Briefing: Nov. 28, 2026 » (28 novembre 2026)",
+    "url": "https://aa.com.tr/en/world/morning-briefing-nov-28-2026/4141123"
+   },
+   {
+    "short": "AP via NBC News",
+    "name": "AP via NBC News, « Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact » (27 novembre 2026)",
+    "url": "https://www.nbcnews.com/world/pakistan/pakistan-turkey-pledge-support-saudi-arabia-houthi-attacks-defense-pac-rcna611628"
+   },
+   {
+    "short": "Jerusalem Post",
+    "name": "The Jerusalem Post, « Mecca Pact condemnation of Houthi attacks shows Turkey-Saudi-Pakistan ties are improving - analysis » (novembre 2026)",
+    "url": "https://www.jpost.com/middle-east/article-916385"
+   },
+   {
+    "short": "Gulf News",
+    "name": "Gulf News, « Turkey and Pakistan to Deploy Troops to Saudi Arabia Amid Escalating Houthi Attacks » (novembre 2026)",
+    "url": "https://gulfnews.com/uae/turkey-pakistan-to-deploy-forces-to-saudi-amid-houthi-attacks-joint-statement-1.500699553"
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-mexique-pemex-dette-sheinbaum",
   "date": "2026-11-29",
   "level": 2,
@@ -2489,65 +3285,126 @@ window.GEOCO.news = [
   ]
  },
  {
-  "id": "2026-11-29-pacte-mecque-turquie-pakistan-arabie-commandement",
+  "id": "2026-11-29-zimbabwe-banque-centrale-taux-25",
   "date": "2026-11-29",
   "level": 2,
-  "region": "Moyen-Orient",
-  "theme": "geo",
+  "region": "Afrique",
+  "theme": "eco",
   "zones": [
-   "Moyen-Orient",
-   "Asie",
-   "Europe"
+   "Afrique"
   ],
   "geo": [
    {
     "coords": [
-     73.05,
-     33.68
+     31.05,
+     -17.83
     ],
-    "name": "Islamabad, Pakistan",
-    "label": "Pakistan"
-   },
-   {
-    "coords": [
-     46.7,
-     24.71
-    ],
-    "name": "Riyad, Arabie saoudite",
-    "label": "Arabie saoudite"
-   },
-   {
-    "coords": [
-     32.85,
-     39.93
-    ],
-    "name": "Ankara, Turquie",
-    "label": "Turquie"
+    "name": "Harare, Zimbabwe",
+    "label": "Zimbabwe"
    }
   ],
-  "title": "Turquie, Pakistan, Arabie saoudite : face aux Houthis, les trois alliés du « pacte de La Mecque » s'entendent sur un commandement militaire commun",
-  "summary": "Réunis à Islamabad, au Pakistan, la Turquie, le Pakistan et l'Arabie saoudite ont décidé sur le principe de créer un secrétariat général civil et un commandement militaire commun pour leur alliance de défense, et promis leur soutien à Riyad face aux attaques des Houthis du Yémen [1][2].",
+  "title": "Zimbabwe : la banque centrale baisse son taux à 25 %, le crédit y reste pourtant le plus cher du monde une fois l'inflation déduite",
+  "summary": "Samedi 28 novembre, le gouverneur de la banque centrale du Zimbabwe, John Mushayavanhu, a annoncé une baisse du taux directeur de 27,5 % à 25 %. C'est la troisième baisse d'affilée depuis juin [1][2][3].",
   "points": [
-   "C'était la deuxième réunion du comité politique et de défense de l'alliance. Certaines questions ont été renvoyées à la prochaine réunion [1].",
-   "Le pacte prévoit qu'une attaque contre un membre est une attaque contre tous. Le Parlement turc l'a approuvé par 279 voix contre 119, malgré l'opposition [2].",
-   "Le texte commun condamne les attaques « persistantes et odieuses de la milice houthie » contre les civils en Arabie saoudite [3].",
-   "Gulf News évoque un « déploiement rapide » de soldats turcs et pakistanais en Arabie saoudite ; des responsables turcs assurent qu'aucun soldat turc n'ira combattre au Yémen [4][3]."
+   "Le taux directeur est le taux auquel la banque centrale prête aux banques. Il guide le coût des crédits dans tout le pays.",
+   "La décision a été prise vendredi 27 novembre par le comité de politique monétaire [3]. Le taux d'un dispositif de prêts ciblés est aussi passé de 12,5 % à 10 % [4].",
+   "L'inflation en ZiG, la monnaie locale, est restée stable à 4,25 % sur un an en novembre, comme en octobre [3]. La banque centrale prévoit environ 4 % en moyenne en 2026 et 5 % en 2027 [3].",
+   "Écart entre le taux et l'inflation : 20,7 points. C'est le « taux réel » le plus élevé au monde [1][2]."
   ],
   "why": [
-   "Ce qu'il faut retenir : l'Arabie saoudite, visée presque chaque jour par les missiles et drones houthis, cherche à renforcer ses alliances militaires. Le Pakistan était déjà lié à Riyad par un pacte de défense depuis septembre 2025 [2][3].",
-   "L'arrivée de la Turquie donne du poids à l'alliance, mais Ankara veut rester sur la défensive pour ne pas être entraînée dans la guerre du Yémen [3]."
+   "Ce qu'il faut retenir : avec des prix stables, la banque centrale du Zimbabwe peut rendre le crédit moins cher, tout en voulant préserver la stabilité des prix et de la monnaie [3].",
+   "Le comité parle d'un cycle de « normalisation » lancé en juin, pour ramener peu à peu le taux réel vers un niveau neutre, qui ne freine ni n'emballe l'économie [3]."
   ],
-  "forMe": "Les attaques contre les raffineries saoudiennes font monter le prix du pétrole. Une défense plus solide du royaume pourrait, à terme, calmer les marchés et donc le prix à la pompe.",
+  "forMe": "Peu d'effet direct pour toi. Mais l'exemple montre comment une banque centrale baisse ses taux quand l'inflation recule, le même mécanisme que la BCE pour tes crédits immobiliers.",
   "figures": [
    {
-    "value": "279 contre 119",
-    "label": "le vote du Parlement turc sur le pacte",
-    "src": 2
+    "value": "25 %",
+    "label": "nouveau taux directeur, contre 27,5 %",
+    "src": 1
    },
    {
-    "value": "3",
-    "label": "pays dans l'alliance : Turquie, Pakistan, Arabie saoudite",
+    "value": "4,25 %",
+    "label": "inflation sur un an en novembre",
+    "src": 3
+   }
+  ],
+  "culture": [],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "sources": [
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Zimbabwe Cuts Rate to 25%, Keeps World's Highest Real Yield » (28 novembre 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield"
+   },
+   {
+    "short": "News24",
+    "name": "Bloomberg via News24, « Zimbabwe cuts rate to 25%, keeps world's highest real yield » (28 novembre 2026)",
+    "url": "https://www.news24.com/business/economy/zimbabwe-cuts-rate-to-25-keeps-worlds-highest-real-yield-20261128-0739"
+   },
+   {
+    "short": "The Herald",
+    "name": "The Herald (Zimbabwe), « Reserve Bank cuts policy rate to 25 percent as inflation holds at 4.25 percent » (28 novembre 2026)",
+    "url": "https://www.heraldonline.co.zw/reserve-bank-cuts-policy-rate-to-25-percent-as-inflation-holds-at-4-25-percent/"
+   },
+   {
+    "short": "NewsDay",
+    "name": "NewsDay (Zimbabwe), « RBZ cuts policy rate to 25% as inflation holds at 4.25% » (28 novembre 2026)",
+    "url": "https://newsday.co.zw/article/rbz-cuts-policy-rate-to-25-as-inflation-holds-at-4-25"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-ceeac-malabo-retrait-rwanda-deby",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     8.78,
+     3.75
+    ],
+    "name": "Malabo, Guinée équatoriale",
+    "label": "Guinée équatoriale"
+   },
+   {
+    "coords": [
+     15.04,
+     12.13
+    ],
+    "name": "N'Djamena, Tchad",
+    "label": "Tchad"
+   }
+  ],
+  "title": "Afrique centrale : à Malabo, la CEEAC acte le départ du Rwanda et confie sa présidence au Tchadien Mahamat Déby",
+  "summary": "Vendredi 27 novembre, à Sipopo, près de Malabo, en Guinée équatoriale, les chefs d'État de la Communauté économique des États de l'Afrique centrale (CEEAC) ont pris acte du retrait du Rwanda. Le président tchadien Mahamat Idriss Déby prend la tête de l'organisation [1][2][3].",
+  "points": [
+   "La CEEAC ne compte plus que 10 États membres. Sa Commission doit organiser le retrait concrètement [1][3].",
+   "Le Rwanda avait annoncé son départ en juin 2025. Il dénonçait le refus de lui confier la présidence tournante, laissée un an de plus à la Guinée équatoriale, et accusait la RD Congo d'« instrumentaliser » l'organisation [1][3].",
+   "Mahamat Idriss Déby succède à Teodoro Obiang Nguema Mbasogo, président de la Guinée équatoriale, pour un an [1][5].",
+   "Le sommet s'est inquiété de la situation dans l'est de la RD Congo. Sa résolution réclame la fin des combats du groupe armé M23 et le retrait des forces rwandaises du territoire congolais [1][4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la brouille entre Kigali et Kinshasa fait désormais éclater les organisations régionales. Le Rwanda quitte un bloc où la RD Congo, son grand rival, a obtenu un soutien appuyé [1][4].",
+   "Pour le Tchad, cette présidence d'un an est une vitrine diplomatique [5]."
+  ],
+  "forMe": "La guerre dans l'est de la RD Congo se joue autour de mines de minerais comme le coltan, utilisé dans les téléphones et ordinateurs. Plus la région se divise, plus il est difficile de garantir que ces minerais ne financent pas les groupes armés.",
+  "figures": [
+   {
+    "value": "10",
+    "label": "États membres de la CEEAC après le départ du Rwanda",
     "src": 1
+   },
+   {
+    "value": "1 an",
+    "label": "durée de la présidence du Tchadien Mahamat Déby",
+    "src": 5
    }
   ],
   "culture": [],
@@ -2555,23 +3412,97 @@ window.GEOCO.news = [
   "sources": [
    {
     "short": "Anadolu",
-    "name": "Anadolu Agency, « Morning Briefing: Nov. 28, 2026 » (28 novembre 2026)",
-    "url": "https://aa.com.tr/en/world/morning-briefing-nov-28-2026/4141123"
+    "name": "Anadolu Agency, « Central African States bloc endorses Rwanda's withdrawal » (28 novembre 2026)",
+    "url": "https://www.aa.com.tr/en/africa/central-african-states-bloc-endorses-rwanda-s-withdrawal/4141328"
    },
    {
-    "short": "AP via NBC News",
-    "name": "AP via NBC News, « Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact » (27 novembre 2026)",
-    "url": "https://www.nbcnews.com/world/pakistan/pakistan-turkey-pledge-support-saudi-arabia-houthi-attacks-defense-pac-rcna611628"
+    "short": "Actualite.cd",
+    "name": "Actualite.cd, « CEEAC : le retrait du Rwanda officiellement entériné au sommet de Malabo » (28 novembre 2026)",
+    "url": "https://actualite.cd/2026/11/28/ceeac-le-retrait-du-rwanda-officiellement-enterine-au-sommet-de-malabo"
    },
    {
-    "short": "Jerusalem Post",
-    "name": "The Jerusalem Post, « Mecca Pact condemnation of Houthi attacks shows Turkey-Saudi-Pakistan ties are improving - analysis » (novembre 2026)",
-    "url": "https://www.jpost.com/middle-east/article-916385"
+    "short": "allAfrica",
+    "name": "allAfrica, « Afrique centrale : la CEEAC prend acte du retrait du Rwanda de l'organisation » (28 novembre 2026)",
+    "url": "https://fr.allafrica.com/stories/202611280043.html"
    },
    {
-    "short": "Gulf News",
-    "name": "Gulf News, « Turkey and Pakistan to Deploy Troops to Saudi Arabia Amid Escalating Houthi Attacks » (novembre 2026)",
-    "url": "https://gulfnews.com/uae/turkey-pakistan-to-deploy-forces-to-saudi-amid-houthi-attacks-joint-statement-1.500699553"
+    "short": "allAfrica",
+    "name": "allAfrica, « 27e Sommet de la CEEAC : les chefs d'État et de gouvernement ont réaffirmé leur soutien à la République démocratique du Congo » (28 novembre 2026)",
+    "url": "https://fr.allafrica.com/stories/202611280073.html"
+   },
+   {
+    "short": "Alwihda Info",
+    "name": "Alwihda Info, « Le Tchad participe au 27e sommet de la CEEAC en Guinée équatoriale » (novembre 2026)",
+    "url": "https://www.alwihdainfo.com/le-tchad-participe-au-27e-sommet-de-la-ceeac-en-guinee-equatoriale/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-zambie-manifestation-interdite-limite-mandats",
+  "date": "2026-11-29",
+  "level": 2,
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     28.28,
+     -15.42
+    ],
+    "name": "Lusaka, Zambie",
+    "label": "Zambie"
+   }
+  ],
+  "title": "Zambie : la police interdit une manifestation contre la suppression de la limite des mandats présidentiels, l'Église catholique et les avocats inquiets",
+  "summary": "La police zambienne a annulé une manifestation prévue le 25 novembre contre le projet de supprimer la limite des mandats présidentiels. Les organisateurs ont fait appel. Ce projet pourrait permettre au président Hakainde Hichilema de briguer un troisième mandat [1][2].",
+  "points": [
+   "La police invoque le risque d'affrontements avec un rassemblement rival, organisé le même jour par des partisans du gouvernement [1][2].",
+   "Trois organisations proches du parti au pouvoir, l'UPND, ont demandé au Parlement de supprimer cette limite. Hichilema pourrait alors se représenter après la fin de son mandat actuel, en 2031 [1].",
+   "Le ministre de l'Intérieur, Clement Andeleki, a défendu l'interdiction et nie que le président cherche un troisième mandat. Pour le responsable de la communication de l'UPND, la limite « restreint le choix des électeurs » [1].",
+   "Linda Kasonde, ex-présidente de l'ordre des avocats et co-organisatrice, confirme l'appel. L'Église catholique, très influente, et l'ordre des avocats s'opposent aussi au projet [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la réélection contestée d'Hichilema en août et la détention prolongée d'opposants accusés de trahison inquiètent ses critiques [1].",
+   "Dans le même temps, Hichilema reçoit les 28 et 29 novembre le président congolais Félix Tshisekedi. Au programme : le lancement de deux lignes électriques entre les deux pays, Chambishi-New Kasumbalesa et Kansanshi-Panda [3][4]."
+  ],
+  "forMe": "La Zambie est un grand producteur de cuivre, métal indispensable aux voitures électriques et aux réseaux électriques. Une crise politique dans le pays peut peser sur l'approvisionnement mondial et sur les prix.",
+  "figures": [
+   {
+    "value": "2031",
+    "label": "fin du mandat actuel d'Hichilema, limite que ses partisans veulent lever",
+    "src": 1
+   },
+   {
+    "value": "2",
+    "label": "lignes électriques Zambie-RD Congo lancées pendant la visite de Tshisekedi",
+    "src": 3
+   }
+  ],
+  "culture": [],
+  "dossiers": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Zambia bans protest against push to remove presidential term limits » (26 novembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/26/zambia-bans-protest-against-push-to-remove-presidential-term-limits"
+   },
+   {
+    "short": "Voice of Nigeria",
+    "name": "Voice of Nigeria (radio publique nigériane), « Zambia Bans Protest Over Presidential Term Limit Changes » (novembre 2026)",
+    "url": "https://von.gov.ng/zambian-authorities-have-prohibited-a-planned-demonstration-opposing-efforts-to-abolish-presidential-term-limits/"
+   },
+   {
+    "short": "Zambia Monitor",
+    "name": "Zambia Monitor, « President Tshisekedi expected in Zambia for bilateral talks, launch of power projects » (27 novembre 2026)",
+    "url": "https://www.zambiamonitor.com/president-tshisekedi-expected-in-zambia-for-bilateral-talks-launch-of-power-projects/"
+   },
+   {
+    "short": "Zambian Observer",
+    "name": "The Zambian Observer, « Hichilema, Tshisekedi Meet in Livingstone as Energy Talks Take Centre Stage » (28 novembre 2026)",
+    "url": "https://zambianobserver.com/hichilema-tshisekedi-meet-in-livingstone-as-energy-talks-take-centre-stage/"
    }
   ]
  },
