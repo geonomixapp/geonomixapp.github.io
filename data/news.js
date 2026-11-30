@@ -672,7 +672,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-albanie-manifestations-tirana-rama",
-  "image": {"src": "assets/dessins/2026-11-30-tirana-crayon.svg", "alt": "Dessin : des étudiants avec des drapeaux albanais face à la police anti-émeute, sur la place Skanderbeg à Tirana", "caption": "Dessin Geonomix : étudiants et police anti-émeute face à face sur la place Skanderbeg, à Tirana, le 29 novembre 2026", "credit": "Dessin : Geonomix (illustration, pas une photo)"},
+  "image": {"src": "assets/dessins/2026-11-30-tirana-esquisse.svg", "alt": "Dessin : des étudiants avec des drapeaux albanais face à la police anti-émeute, sur la place Skanderbeg à Tirana", "caption": "Dessin Geonomix : étudiants et police anti-émeute face à face sur la place Skanderbeg, à Tirana, le 29 novembre 2026", "credit": "Dessin : Geonomix (illustration, pas une photo)"},
   "date": "2026-11-30",
   "region": "Europe",
   "theme": "geo",
