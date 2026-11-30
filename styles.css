@@ -332,7 +332,7 @@ h1, h2, h3, .headline, .title, .lead, .copy, .statement, .panel p, .bigstat, .ti
 
 /* ---------- Photo d'en-tête ---------- */
 .hero-img { margin: 32px 0 0; }
-.hero-img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 28px; display: block; background: var(--surface); }
+.hero-img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 30%; border-radius: 28px; display: block; background: var(--surface); }
 .hero-img figcaption { color: var(--muted); font-size: 12px; margin-top: 8px; }
 
 /* ---------- Visuels interactifs ---------- */
@@ -1705,7 +1705,7 @@ section.flash { animation: partFlash 1.6s ease-out; }
 
 /* Photos d'actus (Wikimedia Commons) sur les cartes de la mosaïque, crédit en petit */
 .mc-photo { position: relative; overflow: hidden; padding: 0 !important; }
-.mc-photo img { display: block; width: 100%; height: 100%; min-height: 160px; object-fit: cover; }
+.mc-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .m-side .mc-photo img { min-height: 0; aspect-ratio: 1; }
 .mc-credit { position: absolute; right: 6px; bottom: 5px; max-width: 90%; padding: 2px 6px; border-radius: 6px; background: rgba(0,0,0,.55); color: #ddd; font-size: 10px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hero-img figcaption { font-size: 12px; }
@@ -1864,3 +1864,25 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 .ag-compact .ag-title { font-size: 15px; }
 .ag-compact .ag-meta { font-size: 12px; }
 .ag-compact .ag-bucket { margin-top: 10px; }
+
+/* Accueil façon Euronews / franceinfo (30 nov. 2026) : 2 grandes images puis 3 plus petites, titre dessous. */
+.hgrid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px 18px; margin: 18px 0 28px; }
+.hcard { grid-column: span 2; display: flex; flex-direction: column; gap: 8px; color: var(--text); text-decoration: none; min-width: 0; }
+.hcard.big { grid-column: span 3; }
+.hg-pic { position: relative; aspect-ratio: 16 / 10; border-radius: 14px; overflow: hidden; background: var(--surface); }
+.hg-pic > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+.hg-pic .hg-ill { position: absolute; inset: 0; display: grid; place-items: center; }
+.hg-pic .hg-ill svg { width: 100%; height: 100%; }
+.hcard.breaking .hg-pic { box-shadow: inset 0 0 0 2px rgba(229,56,59,.85); }
+.hg-meta { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.hcard h3 { margin: 0; font: 600 17px/1.3 var(--font); letter-spacing: -.01em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.hcard.big h3 { font: 700 21px/1.25 var(--serif); }
+.hcard:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) {
+  .hgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .hcard, .hcard.big { grid-column: span 1; }
+  .hcard.big:first-child { grid-column: 1 / -1; }
+  .hcard h3 { font-size: 15px; }
+}
+/* Légende sous la photo d'une actu, comme dans la presse : en italique, petite, alignée à droite. */
+.hero-img figcaption { font: italic 13px/1.5 var(--serif); color: var(--muted); text-align: right; margin-top: 10px; }

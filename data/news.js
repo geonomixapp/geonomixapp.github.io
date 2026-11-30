@@ -18,6 +18,7 @@ window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
   "id": "2026-11-30-espagne-feijoo-gagne-legislatives",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_en_Santander_-_52992630177.jpg/1280px-Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_en_Santander_-_52992630177.jpg", "alt": "Alberto Núñez Feijóo, président du Parti populaire, à Santander, le 14 juin 2023", "caption": "Alberto Núñez Feijóo, président du Parti populaire, à Santander, le 14 juin 2023", "credit": "Photo : Partido Popular de Cantabria, CC BY 2.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Europe",
   "theme": "geo",
@@ -139,6 +140,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-opep-reporte-quotas-2027-ormuz",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Wien_-_OPEC-Zentrale%2C_Portal.JPG/1280px-Wien_-_OPEC-Zentrale%2C_Portal.JPG", "alt": "L'entrée du siège de l'OPEP, à Vienne (Autriche), en octobre 2021", "caption": "L'entrée du siège de l'OPEP, à Vienne (Autriche), en octobre 2021", "credit": "Photo : C.Stadler/Bwag, CC BY-SA 4.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Moyen-Orient",
   "theme": "mix",
@@ -250,6 +252,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-ukraine-zelensky-cessez-le-feu-ligne-de-front",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Press_conference_of_Volodymyr_Zelensky_and_Ursula_von_der_Leyen_at_the_EC_-_2025_%281%29.jpg/1280px-Press_conference_of_Volodymyr_Zelensky_and_Ursula_von_der_Leyen_at_the_EC_-_2025_%281%29.jpg", "alt": "Volodymyr Zelensky et Ursula von der Leyen en conférence de presse à Bruxelles, le 17 août 2025", "caption": "Volodymyr Zelensky et Ursula von der Leyen en conférence de presse à Bruxelles, le 17 août 2025", "credit": "Photo : Dati Bendo / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Europe",
   "theme": "geo",
@@ -340,6 +343,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-budget-2027-lecornu-rn-censure",
+  "image": {"src": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg", "alt": "Sébastien Lecornu, le 3 avril 2025", "caption": "Sébastien Lecornu, le 3 avril 2025", "credit": "Photo : Polish presidency of the Council of the EU 2025, domaine public, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Europe",
   "theme": "eco",
@@ -439,6 +443,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-kim-jong-un-visite-etat-chine",
+  "image": {"src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Prabowo_Joins_Xi%2C_Putin%2C_Kim_at_China%27s_Victory_Day_military_parade.jpg", "alt": "Kim Jong-un, Xi Jinping, Vladimir Poutine et le président indonésien Prabowo Subianto au défilé militaire de Pékin, le 3 septembre 2025", "caption": "Kim Jong-un, Xi Jinping, Vladimir Poutine et le président indonésien Prabowo Subianto au défilé militaire de Pékin, le 3 septembre 2025", "credit": "Photo : BPMI Setpres, domaine public, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Asie",
   "theme": "geo",
@@ -557,6 +562,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-congres-retour-shutdown-schumer-huang",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG", "alt": "Le Capitole, siège du Congrès américain, à Washington, en 2013", "caption": "Le Capitole, siège du Congrès américain, à Washington, en 2013", "credit": "Photo : Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Amériques",
   "theme": "geo",
@@ -737,6 +743,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-france-greve-fonction-publique-point-indice",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Manifestation_contre_la_r%C3%A9forme_des_retraites%2C_Paris%2C_le_28_mars_2023_%E2%80%94_01.jpg/1280px-Manifestation_contre_la_r%C3%A9forme_des_retraites%2C_Paris%2C_le_28_mars_2023_%E2%80%94_01.jpg", "alt": "Manifestation syndicale contre la réforme des retraites à Paris, le 28 mars 2023", "caption": "Manifestation syndicale contre la réforme des retraites à Paris, le 28 mars 2023", "credit": "Photo : Jules*, CC BY-SA 4.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Europe",
   "theme": "eco",
@@ -841,6 +848,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-chine-pmi-industrie-novembre",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Electronics_factory_in_Shenzhen.jpg/1280px-Electronics_factory_in_Shenzhen.jpg", "alt": "Une usine d'électronique à Shenzhen, dans le sud de la Chine (photo d'archives)", "caption": "Une usine d'électronique à Shenzhen, dans le sud de la Chine (photo d'archives)", "credit": "Photo : Steve Jurvetson from Menlo Park, USA, CC BY 2.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Asie",
   "theme": "eco",
@@ -940,6 +948,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-israel-netanyahu-eisenkot-sans-accord",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1280px-Gadi_Eisenkot_2.jpg", "alt": "Gadi Eisenkot, ancien chef d'état-major de l'armée israélienne, en juin 2026", "caption": "Gadi Eisenkot, ancien chef d'état-major de l'armée israélienne, en juin 2026", "credit": "Photo : Yahav Trudler, CC BY-SA 3.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Moyen-Orient",
   "theme": "geo",
@@ -1038,6 +1047,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-yemen-ras-isa-djeddah-mer-rouge",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_-_panoramio.jpg/1280px-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%D8%A9_-_panoramio.jpg", "alt": "La ville d'Al-Hodeïda, au bord de la mer Rouge, au Yémen (photo d'archives)", "caption": "La ville d'Al-Hodeïda, au bord de la mer Rouge, au Yémen (photo d'archives)", "credit": "Photo : MAHMOUD, CC BY 3.0, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Moyen-Orient",
   "theme": "mix",
@@ -1148,6 +1158,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-11-30-canada-sante-publique-alberta-carney",
+  "image": {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mark_Carney_in_2025.png/1280px-Mark_Carney_in_2025.png", "alt": "Mark Carney, Premier ministre du Canada, à la Maison-Blanche, le 6 mai 2025", "caption": "Mark Carney, Premier ministre du Canada, à la Maison-Blanche, le 6 mai 2025", "credit": "Photo : Daniel Torok / Maison-Blanche, domaine public, via Wikimedia Commons"},
   "date": "2026-11-30",
   "region": "Amériques",
   "theme": "mix",

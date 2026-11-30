@@ -312,6 +312,32 @@
       </a>`;
   }
 
+  // Accueil façon Euronews / franceinfo (demande de l'auteur, 30 nov. 2026 : « de l'illustration sur la page
+  // d'accueil ») : les 5 premières actus du jour en grille d'images (2 grandes puis 3 plus petites), photo libre
+  // si l'actu en a une, sinon son illustration dessinée ; le titre dessous, la légende sur la page de l'actu.
+  function homeGrid(list) {
+    if (!list.length) return "";
+    let prev = "";
+    return `<div class="hgrid">${list.map((n, i) => {
+      const big = i < 2;
+      // L'illustration dessinée est toujours là, sous la photo : si la photo ne charge pas, elle reprend sa place.
+      let pic = "";
+      if (window.GeocoIllus) {
+        const kind = window.GeocoIllus.pick ? window.GeocoIllus.pick(n, prev) : undefined;
+        prev = kind || prev;
+        pic = `<div class="hg-ill">${window.GeocoIllus.svg(n, kind, false)}</div>`;
+      }
+      if (n.image && n.image.src) {
+        pic += `<img src="${n.image.src}" alt="${(n.image.alt || n.image.caption || "").replace(/"/g, "&quot;")}" loading="${i < 2 ? "eager" : "lazy"}" onerror="var c=this.nextElementSibling;if(c)c.remove();this.remove()"><span class="mc-credit">${n.image.credit || ""}</span>`;
+      }
+      return `<a class="hcard ${big ? "big" : ""} ${n.theme}${isBreaking(n) ? " breaking" : ""}" href="#/actu/${n.id}">
+        <div class="hg-pic">${pic}</div>
+        <p class="hg-meta">${brkBadge(n, true)}<i class="mc-dot ${n.theme}"></i>${n.region || ""}${finLocked(n) ? ` <span class="plus-lock">🔒</span>` : ""}</p>
+        <h3>${n.title}</h3>
+      </a>`;
+    }).join("")}</div>`;
+  }
+
   // Mosaïque des actus (demande de l'auteur, 30 oct. 2026) : un fil continu de cartes de tailles différentes
   // (grande, haute, de côté, texte seul), chacune avec une illustration tirée de ses chiffres et lieux (illus.js),
   // sans grand titre par jour : la date est une petite mention sur la carte.
@@ -319,9 +345,11 @@
   function mosaicCard(n, size, kind) {
     // Photo d'illustration si l'actu en a une (demande de l'auteur, 5 nov. 2026 : « des images de bonne qualité
     // comme Euronews, avec la source ») : photo libre (Wikimedia Commons), crédit en petit sur la photo.
+    // L'illustration dessinée reste sous la photo : si la photo ne charge pas, elle s'affiche à la place.
+    const drawn = size !== "text" && window.GeocoIllus ? window.GeocoIllus.svg(n, kind, size === "side") : "";
     const photo = n.image && n.image.src && size !== "text"
-      ? `<div class="mc-ill mc-photo"><img src="${n.image.src}" alt="${(n.image.alt || "").replace(/"/g, "&quot;")}" loading="lazy" onerror="this.parentNode.remove()"><span class="mc-credit">${n.image.credit || ""}</span></div>` : "";
-    const ill = photo || (size !== "text" && window.GeocoIllus ? `<div class="mc-ill">${window.GeocoIllus.svg(n, kind, size === "side")}</div>` : "");
+      ? `<div class="mc-ill mc-photo">${drawn}<img src="${n.image.src}" alt="${(n.image.alt || "").replace(/"/g, "&quot;")}" loading="lazy" onerror="var c=this.nextElementSibling;if(c)c.remove();this.remove()"><span class="mc-credit">${n.image.credit || ""}</span></div>` : "";
+    const ill = photo || (drawn ? `<div class="mc-ill">${drawn}</div>` : "");
     return `
       <a class="news-card mcard m-${size} ${n.theme}${isNear(n) ? " near" : ""}${isBreaking(n) ? " breaking" : ""}" href="#/actu/${n.id}" data-kind="${size === "text" ? "" : kind}">
         ${ill}
@@ -533,9 +561,12 @@
     glideTo(rail.classList.contains("up") ? window.scrollY + host.top - 64 : window.scrollY + host.bottom - 64);
   });
 
+  // Légende sous la photo, comme Euronews ou franceinfo (demande de l'auteur, 30 nov. 2026) : ce qu'on voit,
+  // le lieu et la date (champ `caption`), puis le crédit (auteur, licence, « via Wikimedia Commons »).
   function heroImage(img) {
     if (!img) return "";
-    return `<figure class="hero-img reveal"><img src="${img.src}" alt="${img.alt || ""}" loading="lazy"><figcaption>${img.credit || ""}</figcaption></figure>`;
+    const cap = [img.caption, img.credit].filter(Boolean).join(" · ");
+    return `<figure class="hero-img reveal"><img src="${img.src}" alt="${(img.alt || img.caption || "").replace(/"/g, "&quot;")}" loading="lazy" onerror="this.closest('figure').remove()">${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`;
   }
 
   // Façon Apple : la première phrase en blanc et en gras, la suite en gris.
@@ -662,8 +693,9 @@
           <p class="eyebrow reveal">L'actu du jour</p>
           <h2 class="title reveal">Aujourd'hui.</h2>
           <p class="near-note reveal">📍 En premier : les actus de ta région, <b>${I18N.regionName(I18N.region)}</b>. <a href="#/reglages">Changer</a></p>
+          ${homeGrid(todays.slice(0, 5))}
           ${lettreCard()}
-          ${todays.map(newsCard).join("")}
+          ${todays.slice(5).map(newsCard).join("")}
           <p class="reveal" style="margin-top:20px"><a href="#/actu">Toutes les actus ›</a></p>
         </div>
       </section>` : ""}

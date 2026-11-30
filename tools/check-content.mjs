@@ -77,6 +77,8 @@ news.forEach((n, i) => {
   if (n.impact != null && n.impact !== "monde") err(w, `impact : seulement "monde"`);
   if (n.level != null && n.level !== 2) err(w, "level : seulement 2 (brève)");
   if (n.breaking != null && !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(n.breaking))) err(w, "breaking : l'heure de Paris au format HH:MM");
+  if (n.image && n.image.src && !n.image.credit) err(w, "image : le crédit (auteur, licence, via Wikimedia Commons) est obligatoire");
+  if (n.image && n.image.src && !/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(n.image.src) && !/^assets\//.test(n.image.src)) err(w, "image : seulement des photos libres de Wikimedia Commons (adresse upload/thumb.wikimedia.org)");
   if (n.updated != null && !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(n.updated))) err(w, "updated : l'heure de Paris de la dernière mise à jour, au format HH:MM");
   // Des actus longues et précises (demande de l'auteur, 31 oct. 2026) : 350-550 mots, 150-250 pour une brève.
   if (n.date >= "2026-10-31") {
@@ -239,6 +241,12 @@ const today = news.length ? news[0].date : "—";
 const verByDay = {};
 news.forEach((n) => { if (n.verify) verByDay[n.date] = (verByDay[n.date] || 0) + 1; });
 Object.entries(verByDay).forEach(([d, k]) => { if (k > 1) warn.push(`${d} : ${k} actus « source à vérifier » ; chercher d'autres sources (une par jour au plus)`); });
+// Photos (demande de l'auteur, 30 nov. 2026) : au moins 5 actus principales illustrées par jour, à partir du 30 nov.
+const photoDay = (news[0] || {}).date;
+if (photoDay && photoDay >= "2026-11-30") {
+  const k = news.filter((n) => n.date === photoDay && (n.level || 1) < 2 && n.image && n.image.src).length;
+  if (k < 5) warn.push(`${photoDay} : ${k} actu(s) avec photo ; en mettre sur au moins 5 (idéalement 8), voir « Photos » dans contenu/ROUTINE_ACTU.md`);
+}
 // « À venir » (data/agenda.js) : dates valides, triées, sourcées ; les dates passées se retirent chaque matin.
 const agenda = ctx.window.GEOCO.agenda || [];
 const agIds = new Set();
