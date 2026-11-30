@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-11-30",
+    "file": "lettres/2026-11-30.pdf",
+    "titles": [
+      "Espagne : la droite de Feijóo gagne les législatives et obtient la majorité avec l'extrême droite de Vox, Sánchez reconnaît sa défaite après huit ans au pouvoir",
+      "Pétrole : l'OPEP+ n'arrive pas à fixer ses quotas de 2027 et repousse la décision à juin, pendant que l'Iran revendique trois pétroliers minés à Ormuz",
+      "Ukraine : Zelensky se dit prêt à geler la guerre sur la ligne de front actuelle, « un très gros compromis », mais Moscou ne bouge pas et les drones pleuvent des deux côtés"
+    ],
+    "fileDark": "lettres/2026-11-30-sombre.pdf"
+  },
+  {
     "date": "2026-11-29",
     "file": "lettres/2026-11-29.pdf",
     "titles": [

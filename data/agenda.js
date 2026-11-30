@@ -204,6 +204,50 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-01-france-greve-fonction-publique",
+    "date": "2026-12-01",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "France",
+    "title": "France : grève des fonctionnaires pour le dégel du point d'indice",
+    "why": "Huit syndicats de la fonction publique appellent à la grève dans l'État, les collectivités et les hôpitaux [1][2]. Ils réclament le dégel du point d'indice, qui sert de base aux salaires de 5,8 millions d'agents [2] ; l'ampleur du mouvement pèsera sur le rendez-vous prévu avec le Premier ministre à la mi-décembre.",
+    "news": "2026-11-30-france-greve-fonction-publique-point-indice",
+    "sources": [
+      {
+        "short": "Sud Radio",
+        "name": "Sud Radio, « Grève du 1er décembre : le dégel du point d'indice au cœur des revendications des fonctionnaires » (novembre 2026)",
+        "url": "https://www.sudradio.fr/sud-radio/greve-du-1er-decembre-le-degel-du-point-dindice-au-coeur-des-revendications-des-fonctionnaires"
+      },
+      {
+        "short": "Intersyndicale FP",
+        "name": "CGT INRAE, « Intersyndicale FP : Grève le mardi 1er décembre 2026 » (novembre 2026)",
+        "url": "https://inrae.ferc-cgt.org/intersyndicale-fp-greve-le-mardi-1er-decembre-2026"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-senat-democrates-chef-schumer-van-hollen",
+    "date": "2026-12-01",
+    "theme": "geo",
+    "region": "Amériques",
+    "place": "Washington",
+    "title": "États-Unis : les sénateurs démocrates choisissent leur chef, Schumer ou Van Hollen",
+    "why": "Les sénateurs démocrates votent à bulletin secret entre Chuck Schumer et son challenger Chris Van Hollen [1]. Le gagnant deviendra chef de la majorité au Sénat en janvier, quand les démocrates prendront le contrôle du Congrès, et pèsera sur les négociations budgétaires et sur la guerre contre l'Iran [1][2].",
+    "news": "2026-11-30-congres-retour-shutdown-schumer-huang",
+    "sources": [
+      {
+        "short": "KALW",
+        "name": "KALW, « Senate Democrats to pick Schumer or Van Hollen as leader on Dec 1 » (25 novembre 2026)",
+        "url": "https://www.kalw.org/show/your-call/2026-11-25/senate-democrats-to-pick-schumer-or-van-hollen-as-leader-on-dec-1"
+      },
+      {
+        "short": "WTOP",
+        "name": "WTOP, « Shutdown fight, Democratic leadership race and Nvidia hearings await Congress » (29 novembre 2026)",
+        "url": "https://wtop.com/us-politics/2026/11/fw-post-holiday-push-for-congress-to-wrap-up-lame-duck-session/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-banques-canadiennes-resultats",
     "date": "2026-12-02",
     "end": "2026-12-03",
@@ -330,6 +374,72 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-02-papouasie-vote-bougainville",
+    "date": "2026-12-02",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Port Moresby",
+    "title": "Papouasie-Nouvelle-Guinée : le Parlement vote sur l'indépendance de Bougainville",
+    "why": "Le Parlement papou doit se prononcer sur le référendum de 2019, où Bougainville a voté à 97,7 % pour l'indépendance [2] ; il faut 89 voix, soit les trois quarts des députés, pour valider le résultat [3]. Un oui ouvrirait la voie à un nouvel État dans le Pacifique, alors que le Premier ministre Marape dit avoir fermé le bureau de Taïwan pour obtenir l'appui de Pékin [1].",
+    "news": "2026-11-30-papouasie-taiwan-chine-bougainville",
+    "sources": [
+      {
+        "short": "Headtopics (Straits Times)",
+        "name": "Headtopics, reprise du Straits Times, « Papua New Guinea leader says closed Taiwan office to secure China backing » (30 nov. 2026)",
+        "url": "https://sg.headtopics.com/news/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-90299618"
+      },
+      {
+        "short": "Gouvernement de PNG",
+        "name": "Bureau du Premier ministre de PNG, « Prime Minister Marape: Parliament Must Now Deal With Bougainville Referendum Result With Respect, Responsibility And Unity » (2026)",
+        "url": "https://www.pmnec.gov.pg/prime-minister-marape-parliament-must-now-deal-with-bougainville-referendum-result-with-respect-responsibility-and-unity/"
+      },
+      {
+        "short": "The National",
+        "name": "The National, « Parliament to follow due process on Bougainville referendum vote: PM » (nov. 2026)",
+        "url": "https://www.thenational.com.pg/parliament-to-follow-due-process-on-bougainville-referendum-vote-pm/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-gambie-fin-campagne",
+    "date": "2026-12-03",
+    "theme": "geo",
+    "region": "Afrique",
+    "place": "Gambie",
+    "title": "Gambie : fin de la campagne présidentielle",
+    "why": "La campagne officielle s'achève deux jours avant le vote du 5 décembre [1]. Adama Barrow y brigue un troisième mandat malgré sa promesse de 2021, face à Ousainou Darboe et Talib Ahmed Bensouda [2].",
+    "news": "2026-11-30-gambie-presidentielle-barrow-troisieme-mandat",
+    "sources": [
+      {
+        "short": "Reuters",
+        "name": "Reuters via US News, « Gambia Clears Barrow to Run for Third Presidential Term, Approves Eight Other Candidates » (16 novembre 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-11-16/gambia-clears-barrow-to-run-for-third-presidential-term-approves-eight-other-candidates"
+      },
+      {
+        "short": "Al Jazeera",
+        "name": "Al Jazeera, « The Gambia election: Can the next president deliver on a decade of promise? » (25 novembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/11/25/the-gambia-election-can-the-next-president-deliver-on-a-decade-of-promise"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-huang-nvidia-audition-senat",
+    "date": "2026-12-03",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Washington",
+    "title": "Nvidia : Jensen Huang auditionné en public par la commission des banques du Sénat",
+    "why": "Après des entretiens à huis clos avec trois commissions de la Chambre le 1er décembre, le patron de Nvidia répond en public au Sénat [1]. Les élus cherchent à savoir si des puces avancées ont été envoyées en Chine malgré les interdictions [1] ; de nouvelles révélations pourraient peser sur l'action et sur les règles d'exportation des puces.",
+    "news": "2026-11-30-congres-retour-shutdown-schumer-huang",
+    "sources": [
+      {
+        "short": "Washington Post",
+        "name": "The Washington Post, « Jensen Huang goes before Congress this week. Here's what lawmakers want to know » (29 novembre 2026)",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-etats-unis-emploi-novembre",
     "date": "2026-12-04",
     "theme": "eco",
@@ -393,6 +503,45 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-04-espagne-decompte-officiel-legislatives",
+    "date": "2026-12-04",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Espagne",
+    "title": "Espagne : décompte officiel des voix des législatives",
+    "why": "Les commissions électorales provinciales procèdent au décompte officiel du scrutin du 29 novembre [1]. Il doit confirmer les 132 sièges du PP et les 52 de Vox, soit 184 sièges sur 350 [1], une majorité qui ouvre la voie à l'investiture d'Alberto Núñez Feijóo.",
+    "news": "2026-11-30-espagne-feijoo-gagne-legislatives",
+    "sources": [
+      {
+        "short": "CNBC",
+        "name": "CNBC, « Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election » (30 novembre 2026)",
+        "url": "https://cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-italie-greve-generale",
+    "date": "2026-12-04",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Italie",
+    "title": "Italie : grève générale de 24 heures",
+    "why": "Plusieurs syndicats de base appellent à une grève générale dans tous les secteurs, sans la CGIL [2]. Les trains seront perturbés de 21 heures jeudi à 21 heures vendredi [1] : un test de la colère sociale en Italie avant la trêve de Noël du 18 décembre [2].",
+    "news": "2026-11-30-italie-greve-generale-4-decembre",
+    "sources": [
+      {
+        "short": "NonRev Travel News",
+        "name": "NonRev Travel News, « Italy: Nationwide General Strike on Dec. 4 to Hit Trains From Evening of Dec. 3 » (26 novembre 2026)",
+        "url": "https://nonrevtravelnews.com/2026/11/26/italy-nationwide-general-strike-on-dec-4-to-hit-trains-from-evening-of-dec-3/"
+      },
+      {
+        "short": "Vivere in Italien",
+        "name": "Vivere in Italien, « Italy: a strike-filled December kicks off with a general strike on 4 December » (novembre 2026)",
+        "url": "https://vivereinitalien.de/en/italy-a-strike-filled-december-kicks-off-with-a-general-strike-on-4-december"
+      }
+    ]
+  },
+  {
     "id": "2026-12-05-gambie-presidentielle",
     "date": "2026-12-05",
     "theme": "geo",
@@ -446,6 +595,28 @@ window.GEOCO.agenda = [
         "short": "NST (Reuters)",
         "name": "New Straits Times, « Eisenkot accuses Netanyahu's Likud of stalling Israeli coalition talks » (nov. 2026)",
         "url": "https://www.nst.com.my/world/world/2026/11/1587482/eisenkot-accuses-netanyahus-likud-stalling-israeli-coalition-talks"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-burundi-liste-candidats",
+    "date": "2026-12-06",
+    "theme": "geo",
+    "region": "Afrique",
+    "place": "Burundi",
+    "title": "Burundi : liste définitive des candidats à la présidentielle de 2027",
+    "why": "La commission électorale doit publier la liste définitive des candidats à la présidentielle du 3 mai 2027 [1]. Elle dira si l'opposant Agathon Rwasa, écarté le 27 novembre, a obtenu gain de cause devant la Cour constitutionnelle [1][2].",
+    "news": "2026-11-30-burundi-rwasa-ecarte-presidentielle",
+    "sources": [
+      {
+        "short": "SOS Médias Burundi",
+        "name": "SOS Médias Burundi, « Burundi : la CENI barre la route de la présidentielle à Agathon Rwasa » (27 novembre 2026)",
+        "url": "https://www.sosmediasburundi.org/2026/11/27/burundi-la-ceni-barre-la-route-de-la-presidentielle-a-agathon-rwasa/"
+      },
+      {
+        "short": "Iwacu",
+        "name": "Iwacu, « Agathon Rwasa hors course : la CENI explique son rejet » (novembre 2026)",
+        "url": "https://www.iwacu-burundi.org/agathon-rwasa-hors-course-la-ceni-explique-son-rejet/"
       }
     ]
   },
@@ -874,6 +1045,28 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-15-haiti-liste-provisoire-candidats",
+    "date": "2026-12-15",
+    "theme": "geo",
+    "region": "Amériques",
+    "place": "Port-au-Prince",
+    "title": "Haïti : publication de la liste provisoire des candidats à la présidentielle",
+    "why": "Le Conseil électoral provisoire doit afficher la liste provisoire des candidats, suivie de 48 heures de contestations [1]. On saura notamment si des candidats sanctionnés à l'étranger, comme l'ex-président Michel Martelly, sont admis à concourir [2].",
+    "news": "2026-11-30-haiti-candidatures-presidentielle-bukele",
+    "sources": [
+      {
+        "short": "CEP Haïti",
+        "name": "Conseil électoral provisoire, communiqué du 26 novembre 2026 sur la clôture du dépôt des pièces",
+        "url": "https://cephaiti.ht/cloture-de-la-periode-dinscription-en-ligne-des-candidats-le-15-novembre-et-de-celle-consacree-au-depot-des-pieces-le-30-novembre-2026"
+      },
+      {
+        "short": "Latin Post",
+        "name": "Latin Post, « Haiti's Historic Presidential Race Opens With a Widow, a Sanctioned Ex-President and a UN-Accused Prosecutor » (17 novembre 2026)",
+        "url": "https://www.latinpost.com/articles/167748/20261117/haitis-historic-presidential-race-opens-widow-sanctioned-ex-president-un-accused-prosecutor.htm"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-colombie-fin-session-loi-sauvetage",
     "date": "2026-12-16",
     "theme": "eco",
@@ -1171,6 +1364,28 @@ window.GEOCO.agenda = [
         "short": "The Nation",
         "name": "The Nation Thailand, « Thailand faces below-potential growth in 2026–2027, MPC minutes show »",
         "url": "https://www.nationthailand.com/business/economy/40060796"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-espagne-constitution-cortes",
+    "date": "2026-12-23",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Madrid",
+    "title": "Espagne : date limite pour l'installation du nouveau Parlement",
+    "why": "La Constitution impose de convoquer le nouveau Congrès des députés dans les 25 jours qui suivent les élections [2] : selon l’agence EFE, le Congrès et le Sénat issus du scrutin du 29 novembre doivent donc être constitués au plus tard ce jour-là [1]. C’est le point de départ de l’investiture : le débat pour élire Feijóo pourrait se tenir les 4 et 5 janvier, ou les 7 et 8 janvier [1].",
+    "news": "2026-11-30-espagne-feijoo-gagne-legislatives",
+    "sources": [
+      {
+        "short": "Infobae / EFE",
+        "name": "Infobae (EFE), « El 29N abre la puerta a una posible investidura de Feijóo como presidente en torno a Reyes » (29 novembre 2026)",
+        "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-29n-abre-la-puerta-a-una-posible-investidura-de-feijoo-como-presidente-en-torno-a-reyes/"
+      },
+      {
+        "short": "BOE",
+        "name": "Bulletin officiel de l’État (BOE), Constitution espagnole, article 68",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
       }
     ]
   },
