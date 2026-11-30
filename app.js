@@ -328,7 +328,7 @@
         pic = `<div class="hg-ill">${window.GeocoIllus.svg(n, kind, false)}</div>`;
       }
       if (n.image && n.image.src) {
-        pic += `<img src="${n.image.src}" alt="${(n.image.alt || n.image.caption || "").replace(/"/g, "&quot;")}" loading="${i < 2 ? "eager" : "lazy"}" onerror="var c=this.nextElementSibling;if(c)c.remove();this.remove()"><span class="mc-credit">${n.image.credit || ""}</span>`;
+        pic += `<img src="${n.image.src}" alt="${(n.image.alt || n.image.caption || "").replace(/"/g, "&quot;")}" loading="${i < 2 ? "eager" : "lazy"}" onerror="this.remove()">`;
       }
       return `<a class="hcard ${big ? "big" : ""} ${n.theme}${isBreaking(n) ? " breaking" : ""}" href="#/actu/${n.id}">
         <div class="hg-pic">${pic}</div>
@@ -348,7 +348,7 @@
     // L'illustration dessinée reste sous la photo : si la photo ne charge pas, elle s'affiche à la place.
     const drawn = size !== "text" && window.GeocoIllus ? window.GeocoIllus.svg(n, kind, size === "side") : "";
     const photo = n.image && n.image.src && size !== "text"
-      ? `<div class="mc-ill mc-photo">${drawn}<img src="${n.image.src}" alt="${(n.image.alt || "").replace(/"/g, "&quot;")}" loading="lazy" onerror="var c=this.nextElementSibling;if(c)c.remove();this.remove()"><span class="mc-credit">${n.image.credit || ""}</span></div>` : "";
+      ? `<div class="mc-ill mc-photo">${drawn}<img src="${n.image.src}" alt="${(n.image.alt || "").replace(/"/g, "&quot;")}" loading="lazy" onerror="this.remove()"></div>` : "";
     const ill = photo || (drawn ? `<div class="mc-ill">${drawn}</div>` : "");
     return `
       <a class="news-card mcard m-${size} ${n.theme}${isNear(n) ? " near" : ""}${isBreaking(n) ? " breaking" : ""}" href="#/actu/${n.id}" data-kind="${size === "text" ? "" : kind}">
