@@ -1,3 +1,4 @@
 .preview/
 node_modules/
 .lettre-tmp.html
+__pycache__/
