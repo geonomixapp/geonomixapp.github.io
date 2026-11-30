@@ -244,8 +244,11 @@ Object.entries(verByDay).forEach(([d, k]) => { if (k > 1) warn.push(`${d} : ${k}
 // Photos (demande de l'auteur, 30 nov. 2026) : au moins 5 actus principales illustrées par jour, à partir du 30 nov.
 const photoDay = (news[0] || {}).date;
 if (photoDay && photoDay >= "2026-11-30") {
-  const k = news.filter((n) => n.date === photoDay && (n.level || 1) < 2 && n.image && n.image.src).length;
-  if (k < 5) warn.push(`${photoDay} : ${k} actu(s) avec photo ; en mettre sur au moins 5 (idéalement 8), voir « Photos » dans contenu/ROUTINE_ACTU.md`);
+  // Les 8 premières actus principales du jour ont toutes une image : une photo libre de Wikimedia Commons d'abord,
+  // une peinture Geonomix (tools/dessins.py) seulement en dernier recours (choix de l'auteur, 30 nov. 2026).
+  const top = news.filter((n) => n.date === photoDay && (n.level || 1) < 2 && n.theme !== "fin").slice(0, 8);
+  const sans = top.filter((n) => !(n.image && n.image.src));
+  if (sans.length) warn.push(`${photoDay} : ${sans.length} des 8 premières actus sans image (${sans.map((n) => n.id).slice(0, 4).join(", ")}${sans.length > 4 ? "…" : ""}) ; photo libre de Wikimedia Commons, sinon peinture en dernier recours (« Photos » dans contenu/ROUTINE_ACTU.md)`);
 }
 // « À venir » (data/agenda.js) : dates valides, triées, sourcées ; les dates passées se retirent chaque matin.
 const agenda = ctx.window.GEOCO.agenda || [];
