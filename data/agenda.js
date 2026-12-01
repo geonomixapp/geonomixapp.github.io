@@ -8,97 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-11-30-chine-credit-marge-80",
-    "date": "2026-11-30",
-    "theme": "fin",
-    "region": "Asie",
-    "place": "Chine",
-    "title": "Chine : l'apport minimum pour acheter des actions à crédit passe de 100 % à 80 %",
-    "why": "Les Bourses de Shanghai, Shenzhen et Pékin assouplissent le crédit pour acheter des actions à partir du 30 novembre, ce qui annule un durcissement décidé en janvier [1][2]. Pékin espère ainsi soutenir des marchés secoués par le krach des valeurs de l'IA ; reste à voir si les particuliers reprendront le risque d'emprunter pour investir.",
-    "news": "2026-11-23-chine-bourse-credit-marge-krach-ia",
-    "sources": [
-      {
-        "short": "Reuters / MarketScreener",
-        "name": "Reuters via MarketScreener, « Chinese exchanges ease margin trading requirements to aid stock markets » (nov. 2026)",
-        "url": "https://www.marketscreener.com/news/chinese-exchanges-ease-margin-trading-requirements-to-aid-stock-markets-ce785ed3d18df725"
-      },
-      {
-        "short": "investingLive",
-        "name": "investingLive, « China cuts margin requirement to 80% in fresh market support push » (nov. 2026)",
-        "url": "https://investinglive.com/stock-market-update/china-cuts-margin-requirement-to-80-in-fresh-market-support-push-but-will-it-work/"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-30-inde-pib-t2",
-    "date": "2026-11-30",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "New Delhi",
-    "title": "Inde : croissance du trimestre juillet-septembre",
-    "why": "Le ministère indien des Statistiques (MoSPI) publie le 30 novembre l'estimation du PIB du deuxième trimestre (juillet-septembre) de l'exercice 2026-2027 [1]. Le chiffre dira si la croissance indienne résiste au pétrole cher, quatre jours avant la décision de taux de la Banque de réserve d'Inde.",
-    "sources": [
-      {
-        "short": "PIB / MoSPI",
-        "name": "Press Information Bureau (gouvernement indien), communiqué du MoSPI annonçant la prochaine estimation trimestrielle du PIB le 30 novembre 2026",
-        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2304949"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-30-chine-pmi-novembre",
-    "date": "2026-11-30",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Pékin",
-    "title": "Chine : les indices officiels d'activité de novembre (PMI)",
-    "why": "Le Bureau national des statistiques publie le 30 novembre ses indices PMI de novembre [1][2]. En octobre, l'indice manufacturier était tombé à 49,3, sous la barre des 50 qui sépare croissance et contraction [3][4] : un nouveau recul alimenterait les appels à une relance et pèserait sur les métaux et les monnaies asiatiques.",
-    "verify": "Date du 30 novembre donnée par Trading Economics ; la ligne PMI du calendrier officiel du NBS n'a pas pu être lue (dates « préliminaires » selon le NBS).",
-    "sources": [
-      {
-        "short": "NBS",
-        "name": "Bureau national des statistiques de Chine, « Regular Press Release Calendar of NBS in 2026 »",
-        "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
-      },
-      {
-        "short": "Trading Economics",
-        "name": "Trading Economics, calendrier économique de la Chine (PMI NBS de novembre le 30 nov. 2026)",
-        "url": "https://tradingeconomics.com/china/calendar"
-      },
-      {
-        "short": "NBS",
-        "name": "Bureau national des statistiques de Chine, « Purchasing Managers' Index for October 2026 » (nov. 2026)",
-        "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html"
-      },
-      {
-        "short": "Mysteel",
-        "name": "Mysteel, « NBS: China's Oct manufacturing PMI contracts to 49.3 » (2 nov. 2026)",
-        "url": "https://www.mysteel.net/news/5147011-nbs-chinas-oct-manufacturing-pmi-contracts-to-493"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-30-allemagne-inflation-novembre",
-    "date": "2026-11-30",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Wiesbaden, Allemagne (Destatis)",
-    "title": "Allemagne : premier chiffre de l'inflation de novembre",
-    "why": "L'office allemand de la statistique Destatis publie le lundi 30 novembre à 14 h son estimation provisoire des prix de novembre [1]. En octobre, la hausse des prix était retombée à 2,8 % sur un an, après 3,3 % en septembre [2] : avec la France et l'Espagne, ce chiffre donne la tendance de la zone euro avant la réunion de la BCE du 17 décembre.",
-    "sources": [
-      {
-        "short": "Aktiencheck",
-        "name": "Aktiencheck, « Inflation in Deutschland (vorläufig) : Termine und Werte » (prochaine publication le 30 nov. 2026 à 14 h)",
-        "url": "https://aktiencheck.de/boersentermine/deutschland-inflation"
-      },
-      {
-        "short": "Destatis",
-        "name": "Destatis, « Inflation rate of +2.8% expected in October 2026 » (communiqué n° 382)",
-        "url": "https://www.destatis.de/EN/Press/2026/10/PE26_382_611.html"
-      }
-    ]
-  },
-  {
     "id": "2026-12-01-zone-euro-inflation-novembre",
     "date": "2026-12-01",
     "theme": "eco",
@@ -397,6 +306,27 @@ window.GEOCO.agenda = [
         "short": "The National",
         "name": "The National, « Parliament to follow due process on Bougainville referendum vote: PM » (nov. 2026)",
         "url": "https://www.thenational.com.pg/parliament-to-follow-due-process-on-bougainville-referendum-vote-pm/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-otan-ministres-affaires-etrangeres",
+    "date": "2026-12-02",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Bruxelles",
+    "title": "OTAN : réunion des ministres des Affaires étrangères à Bruxelles",
+    "why": "Les ministres des Affaires étrangères de l’Alliance se réunissent le 2 décembre au siège de l’OTAN, sous la présidence de Mark Rutte, en Conseil de l’Atlantique Nord et en Conseil OTAN-Ukraine [1]. Marco Rubio y vient pour parler du partage du fardeau de la défense entre alliés et de l’augmentation de la production militaire [2] : le ton de Washington pèsera sur les budgets de défense européens et sur le soutien à l’Ukraine.",
+    "sources": [
+      {
+        "short": "OTAN",
+        "name": "OTAN, avis aux médias « Meeting of NATO Ministers of Foreign Affairs » (13 nov. 2026)",
+        "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs"
+      },
+      {
+        "short": "Département d’État",
+        "name": "Département d’État américain, « Secretary Rubio’s Travel to Belgium » (30 nov. 2026)",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/"
       }
     ]
   },

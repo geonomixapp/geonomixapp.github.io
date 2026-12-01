@@ -7,7 +7,7 @@
 
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.indicators = {
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "latest": [
     {
       "group": "Économie",
@@ -660,6 +660,16 @@ window.GEOCO.indicators = {
           "short": "Brussels Times",
           "name": "The Brussels Times, « Belgian inflation falls in November but remains above 5% » (27 nov. 2026, chiffres de Statbel : 5,09 %) ; voir aussi VRT NWS",
           "url": "https://www.brusselstimes.com/belgium/2426047/belgian-inflation-falls-in-november-but-remains-above-5"
+        },
+        {
+          "short": "Destatis",
+          "name": "Destatis, « Inflation rate of +2.6% expected in November 2026 » (estimation provisoire, 30 nov. 2026)",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+        },
+        {
+          "short": "LaPresse (Istat)",
+          "name": "LaPresse, « Istat: Inflation stable at 5.5 per cent in November » (30 nov. 2026, estimation provisoire de l’Istat) ; voir aussi IndexBox, « Italy CPI November 2026: Annual Inflation Steady at 5.5% »",
+          "url": "https://uk.lapresse.it/economy-en/2026/11/30/istat-inflation-stable-at-5-5-per-cent-in-november-the-so-called-shopping-basket-rises/"
         }
       ],
       "values": {
@@ -869,9 +879,9 @@ window.GEOCO.indicators = {
           "s": 1
         },
         "276": {
-          "v": 2.8,
-          "d": "oct. 2026",
-          "s": 26
+          "v": 2.6,
+          "d": "nov. 2026 (estimation provisoire)",
+          "s": 73
         },
         "288": {
           "v": 5.5,
@@ -959,9 +969,9 @@ window.GEOCO.indicators = {
           "s": 49
         },
         "380": {
-          "v": 5.4,
-          "d": "oct. 2026",
-          "s": 28
+          "v": 5.5,
+          "d": "nov. 2026 (estimation provisoire)",
+          "s": 74
         },
         "384": {
           "v": 1.2,

@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-01",
+    "file": "lettres/2026-12-01.pdf",
+    "titles": [
+      "Ormuz : un avion américain détruit un drone naval iranien avant qu'il ne pose ses mines, Téhéran dit ses soldats prêts à « briser » le blocus",
+      "Argent libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, il échappe pour l'instant à la cellule et se tourne vers la Cour de cassation",
+      "Fonctionnaires dans la rue ce mardi : 5,8 millions d'agents appelés à la grève dans 150 villes, le privé et les étudiants invités, trains et métros épargnés"
+    ],
+    "fileDark": "lettres/2026-12-01-sombre.pdf"
+  },
+  {
     "date": "2026-11-30",
     "file": "lettres/2026-11-30.pdf",
     "titles": [
