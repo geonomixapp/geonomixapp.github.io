@@ -2,12 +2,22 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-02",
+    "file": "lettres/2026-12-02.pdf",
+    "titles": [
+      "Ormuz : l'Iran dit avoir fait sauter trois pétroliers sur ses mines et s'en prend aux remorqueurs, Washington dément, le pétrole bondit de près de 5 %",
+      "Trump veut faire de l'État américain un actionnaire de Nvidia, le jour où son patron s'explique devant le Congrès sur une espionne présumée",
+      "Warren Buffett est mort à 96 ans : l'« oracle d'Omaha », qui a fait de Berkshire Hathaway un géant, laisse ses actions à des fondations"
+    ],
+    "fileDark": "lettres/2026-12-02-sombre.pdf"
+  },
+  {
     "date": "2026-12-01",
     "file": "lettres/2026-12-01.pdf",
     "titles": [
+      "Zone euro : l'inflation recule à 3,7 % en novembre, plus que prévu, grâce à l'énergie, mais la BCE devrait quand même relever ses taux le 17 décembre",
       "Ormuz : un avion américain détruit un drone naval iranien avant qu'il ne pose ses mines, Téhéran dit ses soldats prêts à « briser » le blocus",
-      "Argent libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, il échappe pour l'instant à la cellule et se tourne vers la Cour de cassation",
-      "Fonctionnaires dans la rue ce mardi : 5,8 millions d'agents appelés à la grève dans 150 villes, le privé et les étudiants invités, trains et métros épargnés"
+      "Argent libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, il échappe pour l'instant à la cellule et se tourne vers la Cour de cassation"
     ],
     "fileDark": "lettres/2026-12-01-sombre.pdf"
   },
