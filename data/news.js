@@ -17,6 +17,127 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-01-zone-euro-inflation-novembre-3-7",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+   "alt": "Le siège de la Banque centrale européenne et les tours de Francfort à l'aube",
+   "caption": "Le siège de la Banque centrale européenne (BCE) et les tours du quartier d'affaires de Francfort, vus de l'ouest à l'aube, le 22 avril 2015",
+   "credit": "Photo : DXR, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-01",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     6.13,
+     49.61
+    ],
+    "name": "Luxembourg, Luxembourg",
+    "label": "Zone euro"
+   }
+  ],
+  "title": "Zone euro : l'inflation recule à 3,7 % en novembre, plus que prévu, grâce à l'énergie, mais la BCE devrait quand même relever ses taux le 17 décembre",
+  "summary": "Selon la première estimation d'Eurostat, publiée mardi 1er décembre, les prix ont augmenté de 3,7 % sur un an en novembre dans la zone euro, contre 4,0 % en octobre, leur plus haut niveau depuis trois ans [1][3]. Les économistes attendaient 3,9 % [2]. Une hausse des taux de la BCE le 17 décembre reste pourtant presque certaine [3].",
+  "points": [
+   "D'après l'estimation rapide d'Eurostat, l'office statistique de l'Union européenne, l'inflation annuelle de la zone euro est tombée à 3,7 % en novembre 2026, après 4,0 % en octobre [1][2]. La médiane des économistes interrogés par Reuters était de 3,9 % [2].",
+   "Le recul vient surtout de l'énergie : ses prix restent en hausse de 18,1 % sur un an, mais c'était 21,0 % en octobre [1][4]. Selon CNBC, l'énergie pèse encore à elle seule environ 1,6 point dans les 3,7 % [3].",
+   "L'inflation « sous-jacente », qui laisse de côté l'énergie, l'alimentation, l'alcool et le tabac, recule à 2,4 % après 2,6 % [4]. Celle des services passe de 3,3 % à 3,1 % [5].",
+   "Les écarts restent très larges entre pays : de 6,1 % en Lituanie à 2,2 % en Slovaquie, selon les chiffres d'Eurostat repris par la presse économique [6]. L'Italie ne bouge pas, à 5,6 %, alors que l'Espagne descend de 4,9 % à 4,1 % et l'Allemagne de 2,9 % à 2,7 % [4][7].",
+   "Les plus fortes baisses sont en Grèce (de 5,7 % à 4,5 %) et au Luxembourg (de 4,9 % à 3,7 %) ; l'Estonie fait le chemin inverse, de 3,6 % à 4,3 % [4].",
+   "En France, l'Insee avait annoncé le 27 novembre une inflation de 2,9 % sur un an en novembre, après 3,4 %, et de 3,2 % selon l'indice harmonisé européen, celui qu'utilise Eurostat [8].",
+   "Pour la Banque centrale européenne (BCE), le chiffre ne change pas grand-chose : elle a déjà relevé deux fois ses taux cette année, son taux de dépôt est à 2,50 %, et Christine Lagarde, sa présidente, a répété lundi que les risques sur l'inflation restaient « orientés à la hausse » [3]. Juste après la publication, les marchés voyaient une hausse le 17 décembre à environ 96 % [3]."
+  ],
+  "why": [
+   "L'inflation européenne redescend après 4,0 % en octobre, son plus haut depuis trois ans, mais elle reste presque deux fois au-dessus de l'objectif de 2 % de la BCE. Il y a un an, elle n'était que de 2,1 % [3][9].",
+   "Le mécanisme passe d'abord par l'énergie : le pétrole et le gaz se retrouvent dans le prix de l'essence, du chauffage et des transports. En novembre, les carburants ont moins augmenté, et l'inflation a suivi [4][7]. Hors énergie et alimentation, la hausse des prix n'est plus que de 2,4 %, tout près de l'objectif [4].",
+   "Les économistes ne sont pas d'accord sur la suite. Pour Rory Fennessy, d'Oxford Economics, une nouvelle hausse des taux le 17 décembre est « presque une certitude » ; pour Joe Nellis, du cabinet MHA, c'est « une pause dans la hausse de l'inflation, plutôt que le signe d'une tendance » ; Francesco Pesole, chez ING, y voit le risque d'une hausse « accommodante », c'est-à-dire accompagnée d'un message plus doux sur la suite [3].",
+   "L'Italie montre que le répit n'est pas partout : son inflation est passée de 4,2 % en septembre à 5,6 %, et la baisse des carburants ne s'y voit pas encore [4]. Pour la BCE, qui fixe un seul taux pour tous les pays, ces écarts compliquent la décision [3][6]."
+  ],
+  "forMe": "Les prix montent encore, mais moins vite : 2,9 % en France en novembre, contre 3,4 % en octobre, selon l'Insee. Si la BCE relève ses taux le 17 décembre, les nouveaux crédits immobiliers et à la consommation risquent de coûter un peu plus cher ; l'épargne rémunérée, elle, peut mieux rapporter.",
+  "figures": [
+   {
+    "value": "3,7 %",
+    "label": "inflation sur un an dans la zone euro en novembre 2026, après 4,0 % en octobre",
+    "src": 1
+   },
+   {
+    "value": "18,1 %",
+    "label": "hausse des prix de l'énergie sur un an, contre 21,0 % en octobre",
+    "src": 4
+   },
+   {
+    "value": "2,50 %",
+    "label": "taux de dépôt de la BCE, avant sa réunion du 17 décembre",
+    "src": 3
+   }
+  ],
+  "culture": [],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "next": [
+   {
+    "when": "17 décembre 2026",
+    "what": "Décision de la BCE sur ses taux, et chiffres définitifs de l'inflation de novembre publiés par Eurostat [3][2]."
+   },
+   {
+    "when": "11 décembre 2026",
+    "what": "Chiffre définitif de l'inflation de novembre en France, publié par l'Insee [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Eurostat",
+    "name": "Eurostat, « Euro area annual inflation down to 3.7% », estimation rapide (1er décembre 2026)",
+    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+   },
+   {
+    "short": "Factrail",
+    "name": "Factrail, « Euro Inflation Falls to 3.7%, but ECB Still Faces a Rate Test » (1er décembre 2026)",
+    "url": "https://factrail.ai/news/euro-inflation-november-2026-ecb-december-rate-test"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Euro zone inflation eases from three-year high — but rate hike still looms » (1er décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Eurozone inflation drops to 3.7%: Where did inflation ease most? » (1er décembre 2026)",
+    "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most"
+   },
+   {
+    "short": "Trading & Investment News",
+    "name": "Trading and Investment News, « Euro Zone Inflation Cools to 3.7% as Core Falls to 2.4% » (1er décembre 2026)",
+    "url": "https://www.tradingandinvestmentnews.co.uk/euro-zone-inflation-core-services-wages/"
+   },
+   {
+    "short": "Trading & Investment News",
+    "name": "Trading and Investment News, « Eurozone Inflation Eases to 3.7% as Country Gaps Stay Wide » (1er décembre 2026)",
+    "url": "https://www.tradingandinvestmentnews.co.uk/eurozone-inflation-country-gaps-november/"
+   },
+   {
+    "short": "Eunews",
+    "name": "Eunews, « Cheaper energy, inflation down 0.3 percentage points in November » (1er décembre 2026)",
+    "url": "https://www.eunews.it/en/2026/12/01/energy-prices-fall-and-eurozone-inflation-eases-by-0-3-percentage-points-in-november/"
+   },
+   {
+    "short": "Insee",
+    "name": "Insee, « En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an », Informations rapides n° 295 (27 novembre 2026)",
+    "url": "https://www.insee.fr/fr/statistiques/9161375"
+   },
+   {
+    "short": "Stock Analysis",
+    "name": "Stock Analysis, « Eurozone inflation rises to 4.0% in October, hitting highest level in 3 years » (novembre 2026)",
+    "url": "https://stockanalysis.com/news/eurozone-inflation-rises-october-2026/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-ormuz-drone-naval-iranien-detruit",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/USS_Tempest_%28PC_2%29_transits_the_Strait_of_Hormuz._%2850679762106%29.jpg/1280px-USS_Tempest_%28PC_2%29_transits_the_Strait_of_Hormuz._%2850679762106%29.jpg",
@@ -252,9 +373,10 @@ window.GEOCO.news = [
     "label": "France"
    }
   ],
-  "title": "Fonctionnaires dans la rue ce mardi : 5,8 millions d'agents appelés à la grève dans 150 villes, le privé et les étudiants invités, trains et métros épargnés",
-  "summary": "Ce mardi 1er décembre, les huit syndicats de la fonction publique appellent les 5,8 millions d'agents publics à la grève pour leurs salaires. Des rassemblements sont prévus dans environ 150 villes, avec des salariés du privé et des étudiants. Le point d'indice, qui fixe les salaires, est gelé depuis 2023 [1][3].",
+  "title": "Grève des fonctionnaires : 48 000 manifestants selon l'Intérieur, une mobilisation en baisse, moins de 2 % de grévistes dans les services de l'État",
+  "summary": "Mardi 1er décembre, les huit syndicats de la fonction publique appelaient les 5,8 millions d'agents publics à la grève pour leurs salaires, le point d'indice étant gelé depuis 2023 [3]. Selon le ministère de l'Intérieur, 48 000 personnes ont manifesté en France, dont 6 000 à Paris, presque deux fois moins que le 21 novembre [6][7].",
   "points": [
+   "Mise à jour, 18 h 55 : selon le ministère de l'Intérieur, environ 48 000 personnes ont manifesté en France, dont 6 000 à Paris, contre 82 500 (dont 21 500 à Paris) le 21 novembre [6][7]. À la mi-journée, 1,85 % des agents de l'État et 1,20 % de ceux des collectivités étaient en grève, et 2,56 % des enseignants selon l'Éducation nationale [6].",
    "L'appel est signé par la CGT, FO, la CFDT, l'UNSA, la FSU, Solidaires, la CFE-CGC et la FA-FP. Ils réclament une hausse immédiate du point d'indice et son indexation sur l'inflation, c'est-à-dire une hausse automatique quand les prix montent [3].",
    "Le point d'indice sert à calculer le traitement de base des fonctionnaires. Il vaut 4,92278 euros bruts par mois depuis le décret du 28 juin 2023 et n'a pas bougé depuis juillet 2023 [3].",
    "Selon la CGT et la CFDT, quelque 150 villes accueillent des rassemblements. À Paris, le cortège part à 14 heures [1][2].",
@@ -326,8 +448,19 @@ window.GEOCO.news = [
     "short": "Europe 1",
     "name": "Europe 1, « Ce qui change en France au 1er décembre 2026 : hausse du Smic, augmentation du gaz, nouvelles heures creuses… » (30 novembre 2026)",
     "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929"
+   },
+   {
+    "short": "franceinfo",
+    "name": "franceinfo, « DIRECT. Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, dont 6 000 à Paris, selon le ministère de l'Intérieur » (1er décembre 2026)",
+    "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+   },
+   {
+    "short": "Ouest-France",
+    "name": "Ouest-France, « DIRECT. Grève du 1er décembre : 48 000 manifestants en France selon le ministère de l'Intérieur, une mobilisation en baisse » (1er décembre 2026)",
+    "url": "https://www.ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-la-mobilisation-orientee-a-la-baisse-a-la-mi-journee-le-cortege-parisien-vient-de-selancer-dans-le-calme-3f613496-d23a-45e2-9e4f-443b6324d348"
    }
-  ]
+  ],
+  "updated": "18:55"
  },
  {
   "id": "2026-12-01-kim-jong-un-entre-en-chine",
@@ -362,9 +495,10 @@ window.GEOCO.news = [
     "label": "Corée du Nord"
    }
   ],
-  "title": "Kim Jong-un est entré en Chine dans son train spécial : Xi Jinping lui réserve la première visite d'État d'un dirigeant nord-coréen depuis 44 ans",
-  "summary": "Parti de Pyongyang lundi soir en train, Kim Jong-un serait entré en Chine mardi 1er décembre à l'aube par Dandong, et devait arriver à Pékin dans l'après-midi. C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis son grand-père Kim Il-sung en 1982, deux semaines avant le face-à-face Xi-Trump [1][3][4].",
+  "title": "Kim Jong-un reçu par Xi Jinping à Pékin : deux heures d'entretien pour la première visite d'État d'un dirigeant nord-coréen depuis 44 ans",
+  "summary": "Arrivé en train spécial, Kim Jong-un a été accueilli mardi 1er décembre par Xi Jinping au Palais du peuple, à Pékin, pour environ deux heures d'entretien [13]. C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis son grand-père Kim Il-sung en 1982, deux semaines avant le face-à-face Xi-Trump [1][14].",
   "points": [
+   "Mise à jour, 18 h 55 : Xi Jinping a accueilli Kim Jong-un au Palais du peuple, à Pékin, avec garde d'honneur et fanfare militaire, puis les deux dirigeants ont parlé pendant environ deux heures, selon la télévision d'État chinoise CCTV [13]. Xi a appelé à « libérer le potentiel de coopération concrète », notamment pour les infrastructures frontalières et la circulation des personnes et des marchandises [13][14].",
    "Selon l'agence officielle nord-coréenne KCNA, Kim Jong-un a quitté Pyongyang à bord de son train privé lundi 30 novembre au soir. Il est accompagné de Jo Yong Won, haut responsable du Parti des travailleurs, et de la ministre des Affaires étrangères Choe Son Hui [2].",
    "Son épouse, Ri Sol Ju, fait aussi partie du voyage, selon le média chinois The Paper [5].",
    "D'après la chaîne sud-coréenne SBS, le train est passé par la ville frontalière chinoise de Dandong tôt mardi matin et devait arriver à Pékin dans l'après-midi [4]. Le Korea Herald confirme une entrée probable tôt mardi [3].",
@@ -475,8 +609,19 @@ window.GEOCO.news = [
     "short": "SCMP",
     "name": "South China Morning Post, « Trump administration warns China could punish firms for complying with US laws » (1er décembre 2026)",
     "url": "https://www.scmp.com/news/china/diplomacy/article/3376351/trump-administration-warns-china-could-punish-firms-complying-us-laws"
+   },
+   {
+    "short": "ABC (Australie)",
+    "name": "ABC News, « Xi Jinping and Kim Jong Un meet for talks during first China state visit » (1er décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « China's Xi hosts North Korea's Kim for talks in first state visit » (1er décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
    }
-  ]
+  ],
+  "updated": "18:55"
  },
  {
   "id": "2026-12-01-washington-alerte-risques-chine-robots",
@@ -4236,6 +4381,7 @@ window.GEOCO.news = [
   "title": "États-Unis : le Congrès rentre avec 11 jours pour éviter un 4e « shutdown », Schumer défié par son camp et le patron de Nvidia convoqué",
   "summary": "Lundi 30 novembre, députés et sénateurs américains reprennent le travail après Thanksgiving. Ils ont jusqu'au 11 décembre pour voter le budget de l'État fédéral, sinon les administrations ferment. La guerre contre l'Iran complique les discussions. Dans la même semaine, les démocrates choisissent leur chef au Sénat et Jensen Huang, patron de Nvidia, est entendu [1][2][3].",
   "points": [
+   "Mise à jour, 18 h 55 : Chuck Schumer garde la tête des sénateurs démocrates. Mardi 1er décembre, il a battu Chris Van Hollen par 38 voix contre 12 à bulletin secret, selon l'agence AP citée par plusieurs médias ; il deviendra chef de la majorité au Sénat en janvier [8][9]. C'était le premier vote disputé pour la direction du groupe démocrate depuis une génération [9].",
    "Le financement provisoire de l'État fédéral s'arrête le 11 décembre. Sans nouveau vote, ce serait le quatrième « shutdown » du second mandat de Donald Trump. Un « shutdown », c'est l'arrêt des services publics non essentiels, faute de budget voté [2].",
    "Les chambres ne siègent que dix jours d'ici là. Les élus des deux camps jugent presque inévitable une loi « bouche-trou », qui prolonge le budget actuel pour quelques mois [1].",
    "La Maison Blanche a envoyé sa liste de demandes : elle table sur une prolongation jusqu'au 31 mars et réclame 5 milliards de dollars de plus pour le « Dôme d'or », un bouclier antimissile pour le territoire américain [4]. Les démocrates veulent une durée plus courte [1].",
@@ -4273,10 +4419,6 @@ window.GEOCO.news = [
    "role-etat"
   ],
   "next": [
-   {
-    "when": "1er décembre 2026",
-    "what": "Vote à bulletin secret des sénateurs démocrates : Schumer ou Van Hollen [5]."
-   },
    {
     "when": "3 décembre 2026",
     "what": "Audition publique de Jensen Huang devant la commission des banques du Sénat [3]."
@@ -4321,8 +4463,19 @@ window.GEOCO.news = [
     "short": "The Hill",
     "name": "The Hill, « Jensen Huang set to face Congress over national security scandal amid Nvidia GTC conference » (novembre 2026)",
     "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader » (1er décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+   },
+   {
+    "short": "The Hill",
+    "name": "The Hill, « Schumer survives challenge, beats Van Hollen soundly in secret vote » (1er décembre 2026)",
+    "url": "https://thehill.com/homenews/senate/6251171-schumer-wins-senate-democrat-leader-van-hollen/"
    }
-  ]
+  ],
+  "updated": "18:55"
  },
  {
   "id": "2026-11-30-albanie-manifestations-tirana-rama",

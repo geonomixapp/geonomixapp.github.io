@@ -7,17 +7,17 @@
 
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.indicators = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "latest": [
     {
       "group": "Économie",
-      "value": "4,0 %",
+      "value": "3,7 %",
       "label": "Inflation dans la zone euro",
-      "date": "octobre 2026 (chiffre définitif)",
+      "date": "novembre 2026 (estimation rapide)",
       "link": "#/chiffres/inflation",
       "source": {
         "short": "Eurostat",
-        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
       }
     },
     {
@@ -477,14 +477,14 @@ window.GEOCO.indicators = {
           "url": "https://tass.com/economy/2224837"
         },
         {
-          "short": "Bisnis (BPS)",
-          "name": "Bisnis.com, « Penyebab Inflasi Oktober 2026 Jadi 3,23% (YoY) » (2 nov. 2026, chiffres BPS)",
-          "url": "https://ekonomi.bisnis.com/read/20261102/9/2017542/penyebab-inflasi-oktober-2026-jadi-323-yoy"
+          "short": "Antara (BPS)",
+          "name": "Antara, « BPS catat inflasi tahunan melandai jadi 3,01 persen pada November 2026 » (1er déc. 2026, chiffres BPS)",
+          "url": "https://www.antaranews.com/berita/5890055/bps-catat-inflasi-tahunan-melandai-jadi-301-persen-pada-november-2026"
         },
         {
-          "short": "Korea Times (Yonhap)",
-          "name": "Korea Times, « Consumer prices up 2.8% in October, remain in 2% range for 2nd month » (3 nov. 2026)",
-          "url": "https://www.koreatimes.co.kr/southkorea/20261103/consumer-prices-up-28-in-october-remain-in-2-range-for-2nd-month"
+          "short": "Korea JoongAng Daily",
+          "name": "Korea JoongAng Daily, « South Korea inflation eases to 2.7% in November as farm prices fall » (2 déc. 2026)",
+          "url": "https://www.koreajoongangdaily.com/business/inflation-eases-to-27-in-november-as-agricultural-prices-fall/13001169"
         },
         {
           "short": "Trading Economics (PSA)",
@@ -944,8 +944,8 @@ window.GEOCO.indicators = {
           "s": 42
         },
         "360": {
-          "v": 3.2,
-          "d": "oct. 2026",
+          "v": 3.0,
+          "d": "nov. 2026",
           "s": 36
         },
         "364": {
@@ -1004,8 +1004,8 @@ window.GEOCO.indicators = {
           "s": 60
         },
         "410": {
-          "v": 2.8,
-          "d": "oct. 2026",
+          "v": 2.7,
+          "d": "nov. 2026",
           "s": 37
         },
         "414": {
