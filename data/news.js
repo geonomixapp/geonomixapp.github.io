@@ -17,6 +17,133 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-03-kiev-frappes-ambassade-allemagne-centre-commercial",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/National_Opera_of_Ukraine_P1150634.jpg/1280px-National_Opera_of_Ukraine_P1150634.jpg",
+   "alt": "La façade de l'Opéra national d'Ukraine, rue Volodymyrska, à Kiev, en septembre 2015",
+   "caption": "L'Opéra national d'Ukraine, dans le centre de Kiev, le 12 septembre 2015 ; l'ambassade d'Allemagne se trouve juste en face",
+   "credit": "Photo : Posterrr, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-03",
+  "breaking": "22:00",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     30.5234,
+     50.4501
+    ],
+    "name": "Kiev, Ukraine",
+    "label": "Ukraine"
+   }
+  ],
+  "title": "Kiev sous les frappes russes trois jours de suite : l'ambassade d'Allemagne et l'Opéra touchés, un centre commercial en feu, Berlin convoque l'ambassadeur russe",
+  "summary": "Après deux jours de bombardements meurtriers, une frappe russe a touché jeudi 3 décembre un centre commercial du quartier d'Obolon, à Kiev, tuant quatre personnes selon le maire Vitali Klitschko. La veille, un drone avait endommagé l'ambassade d'Allemagne. Berlin a convoqué l'ambassadeur de Russie [1][2][6].",
+  "points": [
+   "Jeudi 3 décembre, un missile a frappé le toit d'un centre commercial d'Obolon, un quartier du nord de Kiev, et l'a incendié, a déclaré le maire Vitali Klitschko. Il fait état de quatre morts [1].",
+   "Selon l'AFP, cinq personnes ont été tuées jeudi à Kiev, dont quatre dans ce centre commercial [2].",
+   "Mercredi 2 décembre, une attaque russe en pleine journée avait déjà tué au moins 10 personnes et en avait blessé 59 dans la capitale, selon le Washington Post [4]. Dans toute l'Ukraine, les frappes de ce jour-là ont fait au moins 24 morts, selon Al Jazeera [8].",
+   "Le même jour, un drone a frappé tout près de l'entrée de l'ambassade d'Allemagne, située face à l'Opéra national d'Ukraine, d'après le ministère ukrainien de la Défense. La façade et les vitres ont été endommagées, sans blessé parmi le personnel, et l'ambassadeur Boris Ruge a assuré que l'ambassade continuerait de travailler à Kiev [7][3].",
+   "L'Opéra national, dans le centre historique, a lui aussi été touché [5]. La veille, la résidence de l'ambassadeur britannique avait été atteinte par des éclats, et l'Autriche et les Pays-Bas ont signalé ces dernières semaines des dégâts à leurs ambassades [7].",
+   "Le ministre allemand des Affaires étrangères, Johann Wadephul, a fait convoquer l'ambassadeur de Russie à Berlin. Il a reconnu ne pas savoir si l'ambassade était visée exprès, mais y voit un schéma, en rappelant le drone chargé d'explosifs trouvé en août près d'une piste de l'aéroport de Leipzig, attribué ensuite à la Russie par Berlin [6][3].",
+   "L'ambassade de Russie à Berlin répond que l'Allemagne n'a apporté aucune preuve qu'un drone russe, plutôt que la défense antiaérienne ukrainienne, a causé les dégâts [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : trois jours de frappes sur le cœur de Kiev, jusqu'aux ambassades de pays de l'Otan, font monter la peur que la guerre déborde sur ses voisins, au moment même où les diplomates parlent d'un cessez-le-feu [8][9].",
+   "Réunis à Bruxelles mercredi, les ministres des Affaires étrangères de l'Otan ont discuté d'une idée polonaise : abattre les missiles russes au-dessus de l'Ukraine avant qu'ils n'atteignent la Pologne. Trois missiles russes s'étaient écrasés en territoire polonais le 20 novembre [8].",
+   "Le secrétaire d'État américain Marco Rubio a déclaré ne pas voir « pourquoi ce serait controversé », à condition de se coordonner avec Kiev [9]. Il a jugé que le risque d'extension de la guerre avait grandi « d'une manière alarmante » [10]. Le secrétaire général de l'Otan, Mark Rutte, a reconnu qu'il n'y avait « à ce stade, pas de consensus » entre les 32 alliés [8].",
+   "Ces frappes tombent quelques jours après que Volodymyr Zelensky s'est dit prêt, fin novembre, à geler la guerre sur la ligne de front actuelle. Selon lui, Moscou est revenu à des exigences maximales lors des discussions menées par les États-Unis à Abou Dhabi [11]."
+  ],
+  "forMe": "Une guerre qui s'approche des frontières de l'Otan, c'est plus de dépenses militaires en Europe, donc des choix plus durs dans les budgets, y compris en France.",
+  "figures": [
+   {
+    "value": "4 morts",
+    "label": "dans le centre commercial d'Obolon jeudi, selon le maire de Kiev",
+    "src": 1
+   },
+   {
+    "value": "24 morts",
+    "label": "au moins en Ukraine dans les frappes russes de mercredi",
+    "src": 8
+   },
+   {
+    "value": "3 jours",
+    "label": "de frappes russes d'affilée sur Kiev",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "next": [
+   {
+    "when": "Dans les prochaines semaines",
+    "what": "Les 32 pays de l'Otan doivent décider s'ils autorisent la Pologne à abattre des missiles russes au-dessus de l'Ukraine : pas de consensus pour l'instant [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "ABC News (Reuters)",
+    "name": "ABC News Australia, « Russian strike on Kyiv shopping mall kills four, after days of deadly attacks » (4 décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-04/russian-strike-on-kyiv-shopping-mall-kills-four/107459536"
+   },
+   {
+    "short": "France 24 (AFP)",
+    "name": "France 24, « Five killed in Russian attack on Kyiv, shopping centre hit » (3 décembre 2026)",
+    "url": "https://www.france24.com/en/live-news/20261203-four-killed-in-russian-attack-on-kyiv-shopping-centre"
+   },
+   {
+    "short": "Yahoo News",
+    "name": "Yahoo News, « German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say » (2 décembre 2026)",
+    "url": "https://www.yahoo.com/news/world/articles/german-embassy-kyiv-damaged-eight-163144285.html"
+   },
+   {
+    "short": "Washington Post",
+    "name": "The Washington Post, « Russian strike in central Kyiv kills 10, damages German Embassy » (2 décembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/"
+   },
+   {
+    "short": "ABC News",
+    "name": "ABC News Australia, « Russia strikes heart of Kyiv, damaging historic opera house and German embassy » (3 décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
+   },
+   {
+    "short": "ThePrint (Reuters)",
+    "name": "ThePrint, « Germany summons Russian ambassador after Kyiv drone incident » (3 décembre 2026)",
+    "url": "https://theprint.in/world/germany-summons-russian-ambassador-after-kyiv-drone-incident/3116518/"
+   },
+   {
+    "short": "Yahoo News",
+    "name": "Yahoo News, « Germany summons Russian ambassador after drone crash near Kiev embassy » (3 décembre 2026)",
+    "url": "https://www.yahoo.com/news/world/articles/germany-summons-russian-ambassador-drone-101833296.html"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « As Rubio warns Ukraine war could spread, how could NATO be drawn in? » (3 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « 'I don't see why that would be controversial' — Rubio signals openness to Poland's proposal to intercept Russian missiles over Ukraine » (2 décembre 2026)",
+    "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
+   },
+   {
+    "short": "Washington Post",
+    "name": "The Washington Post, « Rubio warns of a growing risk of Ukraine war spreading to other countries » (2 décembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « Ukraine ready for ceasefire along current front line, Zelensky says » (29 novembre 2026)",
+    "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-ormuz-mines-petroliers-remorqueurs",
   "image": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Strait_of_Hormuz_%285732551003%29.jpg",
