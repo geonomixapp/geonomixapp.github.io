@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-04",
+    "file": "lettres/2026-12-04.pdf",
+    "titles": [
+      "Ormuz : à l'ONU, Guterres prévient que la crise des navires peut allumer de nouvelles guerres, pendant que les combats sont au plus fort depuis l'été",
+      "Trump raconte un coup de fil du patron de la Fed et réclame des baisses de taux, à cinq jours d'une hausse que tout le monde attend",
+      "Flotte fantôme russe : Paris et Londres réunissent 40 pays pour serrer l'étau sur les pétroliers de Moscou"
+    ],
+    "fileDark": "lettres/2026-12-04-sombre.pdf"
+  },
+  {
     "date": "2026-12-02",
     "file": "lettres/2026-12-02.pdf",
     "titles": [
