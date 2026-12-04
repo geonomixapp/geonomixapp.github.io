@@ -1498,24 +1498,82 @@ window.GEOCO.resultats = [
     "date": "2026-12-02",
     "time": "close",
     "period": "T3 de l'exercice 2027 (août-octobre 2026)",
-    "lines": [],
-    "summary": "Le numéro un mondial des logiciels de gestion de la relation client publie ses comptes d'automne, très regardés pour savoir si ses agents d'intelligence artificielle relancent sa croissance [1][2].",
+    "lines": [
+      {
+        "label": "Chiffre d'affaires",
+        "unit": "Md$",
+        "exp": 11.45,
+        "act": 11.63,
+        "src": 2
+      },
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$",
+        "act": 4.14,
+        "src": 4
+      },
+      {
+        "label": "Objectif de chiffre d'affaires au T4 (milieu de fourchette)",
+        "unit": "Md$",
+        "exp": 12.34,
+        "act": 12.215,
+        "src": 2
+      }
+    ],
+    "summary": "Salesforce bat les attentes au troisième trimestre et relève son objectif annuel, mais sa prévision pour le quatrième trimestre déçoit et l'action chute d'environ 11 % après la clôture, entraînant d'autres valeurs du logiciel [1][2][3][6].",
     "points": [
-      "Résultats le mercredi 2 décembre après la clôture de Wall Street, a annoncé le groupe le 10 novembre [1].",
-      "Conférence à 14 h, heure du Pacifique (23 h à Paris), selon TechIntelPro, qui cite Business Wire [2]."
+      "Chiffre d'affaires record de 11,63 milliards de dollars, en hausse de 13 % sur un an [1][4], contre 11,45 milliards attendus selon LSEG [2] ; le rachat d'Informatica en apporte 470 millions [4].",
+      "Bénéfice par action ajusté de 4,14 dollars, en hausse de 27 % sur un an [4].",
+      "Le carnet de commandes à facturer dans les douze mois (cRPO) atteint 33,6 milliards de dollars, en hausse de 14 % [1] ; le ralentissement attendu de cet indicateur montre que l'IA n'accélère pas encore la croissance à court terme, selon Reuters [2].",
+      "Les réservations de produits d'intelligence artificielle (Agentforce) bondissent de 180 % sur un an, selon le compte rendu de BigGo Finance [7] et la présentation résumée par Investing.com [5].",
+      "La prévision du quatrième trimestre (12,14 à 12,29 milliards de dollars) reste sous les 12,34 milliards attendus [2] ; la baisse de Salesforce a pesé sur tout le secteur du logiciel, selon Bloomberg [6]."
     ],
     "sources": [
       {
         "short": "Salesforce",
-        "name": "Salesforce, « Salesforce Announces Date of Third Quarter Fiscal 2027 Earnings Release and Webcast », 10 nov. 2026",
-        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+        "name": "Salesforce, « Salesforce Delivers Record Third Quarter Fiscal 2027 Results » (communiqué), 2 déc. 2026",
+        "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
       },
       {
-        "short": "TechIntelPro",
-        "name": "TechIntelPro, « Salesforce to Announce Q3 Fiscal 2027 Results on December 2 »",
-        "url": "https://techintelpro.com/news/AI/Enterprise-AI/salesforce-to-announce-q3-fiscal-2027-results-on-december-2"
+        "short": "Investing.com (Reuters)",
+        "name": "Investing.com (Reuters), « Salesforce shares slide on weaker-than-expected revenue forecast », 2 déc. 2026",
+        "url": "https://www.investing.com/news/stock-market-news/salesforce-shares-slide-on-weakerthanexpected-revenue-forecast-5062856"
+      },
+      {
+        "short": "piqmarkets",
+        "name": "piqmarkets, « Salesforce guides fourth-quarter revenue below estimates, shares fall 11% », 2 déc. 2026",
+        "url": "https://piqmarkets.com/story/salesforce-guides-fourth-quarter-revenue-below-estimates-shares-fall-11"
+      },
+      {
+        "short": "Kalkine",
+        "name": "Kalkine, « Salesforce (NYSE:CRM) Lifts Fiscal 2027 Guidance After a Q3 Beat and 13% Revenue Growth », déc. 2026",
+        "url": "https://kalkine.ca/news/technology/salesforce-nysecrm-lifts-fiscal-2027-guidance-after-a-q3-beat-and-13-revenue-growth"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com, « Salesforce Q3 FY27 slides: record results, AI surge, shares sink on outlook », déc. 2026",
+        "url": "https://www.investing.com/news/company-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5062908"
+      },
+      {
+        "short": "The Spokesman-Review (Bloomberg)",
+        "name": "The Spokesman-Review (Bloomberg), « Salesforce tumbles on gloomy outlook, drags down software stocks », 3 déc. 2026",
+        "url": "https://www.spokesman.com/stories/2026/dec/03/salesforce-tumbles-on-gloomy-outlook-drags-down-so/"
+      },
+      {
+        "short": "BigGo Finance",
+        "name": "BigGo Finance, « Salesforce Raises Full-Year Revenue Guidance to $46.4 Billion as AI Bookings Surge 180% » (compte rendu de la conférence), 2 déc. 2026",
+        "url": "https://finance.biggo.com/news/US_CRM_2026-12-02"
       }
-    ]
+    ],
+    "verdict": "mitige",
+    "guidance": {
+      "dir": "releve",
+      "text": "Salesforce relève de 75 millions de dollars le milieu de sa fourchette annuelle, désormais de 46,25 à 46,40 milliards de dollars de chiffre d'affaires [4], mais vise 12,14 à 12,29 milliards au quatrième trimestre, sous les 12,34 milliards attendus selon LSEG [2]."
+    },
+    "move": {
+      "value": "−11 %",
+      "text": "dans les échanges après la clôture de mercredi, selon piqmarkets [3] ; Investing.com (Reuters) décrit une action qui glisse sur une prévision de chiffre d'affaires inférieure aux attentes [2]"
+    }
   },
   {
     "id": "scotiabank-t4-2026",
@@ -1526,24 +1584,82 @@ window.GEOCO.resultats = [
     "date": "2026-12-02",
     "time": "open",
     "period": "T4 de l'exercice 2026 (août-octobre 2026)",
-    "lines": [],
-    "summary": "La Banque Scotia ouvre la saison des résultats annuels des grandes banques canadiennes [1][2].",
+    "lines": [
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$ CA",
+        "exp": 2.16,
+        "act": 2.16,
+        "prev": 1.93,
+        "src": 3
+      },
+      {
+        "label": "Provisions pour pertes sur créances",
+        "unit": "Md$ CA",
+        "act": 0.991,
+        "prev": 1.113,
+        "src": 2
+      }
+    ],
+    "summary": "La Banque Scotia publie un bénéfice en nette hausse, conforme aux attentes, grâce à ses revenus d'intérêts et à des provisions pour créances douteuses en baisse ; l'action recule légèrement [3][4][5][6].",
     "points": [
-      "Communiqué vers 5 h 30, heure de Toronto, le mercredi 2 décembre, avant l'ouverture de la Bourse [1][2].",
-      "On regardera les provisions pour prêts douteux."
+      "Bénéfice net de 2,78 milliards de dollars canadiens au quatrième trimestre, contre 2,21 milliards un an plus tôt, soit 2,15 dollars par action contre 1,65 [1][4].",
+      "Bénéfice par action ajusté de 2,16 dollars, contre 1,93 un an plus tôt, exactement la moyenne des analystes selon LSEG [3][5].",
+      "Provisions pour pertes sur créances de 991 millions de dollars, contre 1,113 milliard un an plus tôt ; le ratio passe de 58 à 51 points de base [2][5].",
+      "Sur l'exercice 2026, bénéfice par action ajusté de 8,51 dollars, contre 7,09 en 2025 [1].",
+      "Avant la publication, l'action avait gagné 18,7 % depuis début 2026, moins que la Banque de Montréal [4]."
     ],
     "sources": [
       {
         "short": "Banque Scotia",
-        "name": "Banque Scotia, « Scotiabank to Announce Fourth Quarter 2026 Results », 4 nov. 2026",
-        "url": "https://scotiabank.investorroom.com/2026-11-04-Scotiabank-to-Announce-Fourth-Quarter-2026-Results"
+        "name": "Banque Scotia, « Scotiabank reports fourth quarter and 2026 results » (communiqué), 2 déc. 2026",
+        "url": "https://scotiabank.investorroom.com/2026-12-02-Scotiabank-reports-fourth-quarter-and-2026-results"
       },
       {
-        "short": "The Globe and Mail",
-        "name": "The Globe and Mail (Newswire), « Scotiabank to Announce Fourth Quarter 2026 Results », 4 nov. 2026",
-        "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Newswire.ca/8647071/scotiabank-to-announce-fourth-quarter-2026-results/"
+        "short": "Banque Scotia",
+        "name": "Banque Scotia, « Fourth Quarter 2026 Earnings » (communiqué détaillé, PDF), 2 déc. 2026",
+        "url": "https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Q426_Quarterly_Press_Release-EN.pdf"
+      },
+      {
+        "short": "MPA Magazine",
+        "name": "MPA Magazine, « Scotiabank reports fourth-quarter earnings », 2 déc. 2026",
+        "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/scotiabank-reports-fourth-quarter-earnings/599626"
+      },
+      {
+        "short": "BNN Bloomberg (La Presse canadienne)",
+        "name": "BNN Bloomberg, « Scotiabank posts jump in Q4 profit as turnaround plan progresses », 2 déc. 2026",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/"
+      },
+      {
+        "short": "BNN Bloomberg (Reuters)",
+        "name": "BNN Bloomberg, « Scotiabank reports higher quarterly profit on interest income boost », 2 déc. 2026",
+        "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-reports-higher-quarterly-profit-on-interest-income-boost/"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com Canada, « BMO, Scotiabank earnings show diverging performance as investors weigh results », 2 déc. 2026",
+        "url": "https://ca.investing.com/news/stock-market-news/bmo-scotiabank-earnings-show-diverging-performance-as-investors-weigh-results-93CH-4991663"
+      },
+      {
+        "short": "AOL (transcription)",
+        "name": "AOL, « Scotiabank (BNS) Q4 2026 Earnings Call Transcript », déc. 2026",
+        "url": "https://www.aol.com/articles/scotiabank-bns-q4-2026-earnings-002753000.html"
+      },
+      {
+        "short": "The Library",
+        "name": "The Library, « Canada Markets — Closing Report: TSX Leaps 416 Points for a Sixth Straight Gain as Bank Earnings Lead (Dec 2, 2026) »",
+        "url": "https://thelibraryestate.com/canada-markets-closing-report-tsx-leaps-416-points-for-a-sixth-straight-gain-as-bank-earnings-lead-dec-2-2026/"
       }
-    ]
+    ],
+    "verdict": "conforme",
+    "guidance": {
+      "dir": "releve",
+      "text": "La banque dit s'attendre à dépasser ses objectifs à moyen terme dès l'exercice 2027, un an plus tôt que prévu, après un rendement des capitaux propres ajusté de 13,5 % en 2026 [7]."
+    },
+    "move": {
+      "value": "−0,4 %",
+      "text": "à Toronto le jour des résultats, selon Investing.com [6], alors que la Bourse de Toronto gagnait environ 1,2 % [8]"
+    }
   },
   {
     "id": "rbc-t4-2026",
@@ -1554,11 +1670,29 @@ window.GEOCO.resultats = [
     "date": "2026-12-03",
     "time": "open",
     "period": "T4 de l'exercice 2026 (août-octobre 2026)",
-    "lines": [],
-    "summary": "La première banque du Canada publie ses comptes annuels ; il y a un an, elle avait dégagé 5,43 milliards de dollars canadiens de bénéfice au quatrième trimestre [1][2].",
+    "lines": [
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$ CA",
+        "exp": 4.14,
+        "act": 4.13,
+        "src": 4
+      },
+      {
+        "label": "Revenus",
+        "unit": "Md$ CA",
+        "exp": 18.54,
+        "act": 18.25,
+        "src": 6
+      }
+    ],
+    "summary": "La première banque du Canada voit son bénéfice progresser de 6 % mais rate d'un cent les attentes, une première depuis le printemps 2025 selon LSEG, et relève son dividende [3][4][7].",
     "points": [
-      "Communiqué vers 6 h, heure de Toronto, le jeudi 3 décembre, puis conférence avec les analystes à 8 h 30 [1].",
-      "Au quatrième trimestre 2025, RBC avait réalisé un bénéfice de 5,43 milliards de dollars canadiens [2]."
+      "Bénéfice net de 5,785 milliards de dollars canadiens, en hausse de 6 % sur un an et en baisse de 4 % sur le trimestre, soit 4,08 dollars par action [3][8] ; il y a un an, il était de 5,43 milliards [2][4].",
+      "Bénéfice par action ajusté de 4,13 dollars, en hausse de 7 % sur un an [3], un cent sous les 4,14 dollars attendus selon LSEG [4][5] : premier raté depuis le deuxième trimestre 2025 [7]. Les revenus, 18,25 milliards, ratent les 18,54 milliards attendus [6].",
+      "Les marchés des capitaux reculent de 2 %, à cause de provisions plus élevées et de dépenses technologiques ; la banque de détail et la gestion de patrimoine progressent [7].",
+      "Sur l'exercice 2026, bénéfice net de 23,1 milliards de dollars (+13 %) et bénéfice par action ajusté de 16,40 dollars (+14 %) [3].",
+      "Près de 5 milliards de dollars rendus aux actionnaires au trimestre : 2,4 milliards de dividendes et 2,5 milliards de rachats d'actions [10]."
     ],
     "sources": [
       {
@@ -1570,8 +1704,57 @@ window.GEOCO.resultats = [
         "short": "WTOP (AP)",
         "name": "WTOP (Associated Press), « Royal Bank: Fiscal Q4 Earnings Snapshot », déc. 2025",
         "url": "https://wtop.com/news/2025/12/royal-bank-fiscal-q4-earnings-snapshot"
+      },
+      {
+        "short": "RBC",
+        "name": "Banque Royale du Canada, « Royal Bank of Canada reports fourth quarter and 2026 results » (communiqué via Newswire.ca), 3 déc. 2026",
+        "url": "https://www.newswire.ca/news-releases/royal-bank-of-canada-reports-fourth-quarter-and-2026-results-864012592.html"
+      },
+      {
+        "short": "Advisor.ca (La Presse canadienne)",
+        "name": "Advisor.ca, « RBC reports Q4 profit up from year ago », 3 déc. 2026",
+        "url": "https://www.advisor.ca/industry-news/rbc-reports-q4-profit-up-from-year-ago-2/"
+      },
+      {
+        "short": "Yahoo Finance (La Presse canadienne)",
+        "name": "Yahoo Finance Canada, « RBC reports Q4 profit up from year ago, raises quarterly dividend », 3 déc. 2026",
+        "url": "https://ca.finance.yahoo.com/news/rbc-reports-q4-profit-ago-115414727.html"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com Canada, « RBC Q4 2026 slides: record segment revenues, slight EPS miss », 3 déc. 2026",
+        "url": "https://ca.investing.com/news/stock-market-news/rbc-q4-2026-slides-record-segment-revenues-slight-eps-miss-93CH-4993740"
+      },
+      {
+        "short": "MPA Magazine",
+        "name": "MPA Magazine, « RBC's Q4 2026 earnings are in », 3 déc. 2026",
+        "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/rbcs-q4-2026-earnings-are-in/599810"
+      },
+      {
+        "short": "MLQ.ai",
+        "name": "MLQ.ai, « RBC raises dividend 7% as fourth-quarter profit rises 6% to C$5.8 billion », 3 déc. 2026",
+        "url": "https://mlq.ai/news/rbc-raises-dividend-7-as-fourth-quarter-profit-rises-6-to-c58-billion/"
+      },
+      {
+        "short": "BigGo Finance",
+        "name": "BigGo Finance, « RBC Targets 18% ROE for Fiscal 2027 as Q4 Earnings Hit C$5.8 Billion » (compte rendu de la conférence), 3 déc. 2026",
+        "url": "https://finance.biggo.com/news/US_RY_2026-12-03"
+      },
+      {
+        "short": "The Motley Fool (transcription)",
+        "name": "The Motley Fool, « Royal Bank (RY) Q4 2026 Earnings Call Transcript », 3 déc. 2026",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/royal-bank-ry-q4-2026-earnings-call-transcript/"
       }
-    ]
+    ],
+    "verdict": "moins",
+    "guidance": {
+      "dir": "maintenu",
+      "text": "RBC ne donne pas d'objectif de bénéfice chiffré ; elle vise un rendement des capitaux propres de 18 % pour l'exercice 2027, selon le compte rendu de BigGo Finance [9], et relève son dividende trimestriel de 13 cents, à 1,89 dollar [4]."
+    },
+    "move": {
+      "value": "−1,3 %",
+      "text": "en début de séance à Toronto, vers 186 dollars canadiens, selon Investing.com [6]"
+    }
   },
   {
     "id": "cibc-t4-2026",
@@ -1582,10 +1765,30 @@ window.GEOCO.resultats = [
     "date": "2026-12-03",
     "time": "open",
     "period": "T4 de l'exercice 2026 (août-octobre 2026)",
-    "lines": [],
-    "summary": "La Banque CIBC publie ses comptes du trimestre clos le 31 octobre [1][2].",
+    "lines": [
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$ CA",
+        "exp": 2.54,
+        "act": 2.58,
+        "prev": 2.21,
+        "src": 4
+      },
+      {
+        "label": "Revenus",
+        "unit": "Md$ CA",
+        "exp": 8.35,
+        "act": 8.18,
+        "src": 4
+      }
+    ],
+    "summary": "CIBC bat les attentes de bénéfice, rate celles de revenus, mais relève son dividende de 19 % et son action grimpe [3][4][5][8].",
     "points": [
-      "Communiqué vers 5 h 30, heure de Toronto, le jeudi 3 décembre, et conférence à 7 h 30 [1][2]."
+      "Bénéfice par action ajusté de 2,58 dollars canadiens, en hausse de 17 % sur un an [3], contre 2,54 attendus selon Investing.com [4] et environ 2,52 selon Tickeron [6].",
+      "Bénéfice par action comptable de 2,41 dollars, contre 2,20 un an plus tôt, après une charge de 150 millions de dollars liée à sa filiale CIBC Caribbean [3].",
+      "Revenus de 8,18 milliards de dollars, sous les 8,35 milliards attendus [4] ; provisions pour pertes sur créances de 625 millions, en hausse de 3 % sur un an [3].",
+      "Sur l'exercice 2026, bénéfice ajusté de 10,3 milliards de dollars (+21 %) et bénéfice par action ajusté de 10,61 dollars (+23 %) [3].",
+      "Dividende trimestriel porté de 1,07 à 1,27 dollar, soit +19 % [5]."
     ],
     "sources": [
       {
@@ -1597,8 +1800,47 @@ window.GEOCO.resultats = [
         "short": "TradingView (PR Newswire)",
         "name": "TradingView (PR Newswire), « Media Advisory - CIBC to Announce Fourth Quarter 2026 Results on December 3, 2026 »",
         "url": "https://www.tradingview.com/news/prnewswire:e5a2288ca9f06:0-media-advisory-cibc-to-announce-fourth-quarter-2026-results-on-december-3-2026/"
+      },
+      {
+        "short": "CIBC",
+        "name": "CIBC, « CIBC announces fourth quarter and fiscal 2026 results » (communiqué), 3 déc. 2026",
+        "url": "https://cibc.mediaroom.com/2026-12-03-CIBC-announces-fourth-quarter-and-fiscal-2026-results"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com, « CIBC fourth-quarter adjusted EPS beats estimates, revenue misses », 3 déc. 2026",
+        "url": "https://www.investing.com/news/earnings/cibc-fourthquarter-adjusted-eps-beats-estimates-revenue-misses-93CH-5063816"
+      },
+      {
+        "short": "Trend and Ticker",
+        "name": "Trend and Ticker, « CIBC earnings lift dividend 19% as Q4 adjusted EPS rises 17% », 3 déc. 2026",
+        "url": "https://trendandticker.com/news/markets/banks/2026-12-03/cibc-cm-raises-dividend-19-percent-q4-results"
+      },
+      {
+        "short": "Tickeron",
+        "name": "Tickeron, « Canadian Imperial Bank of Commerce (CM) Q4 2026 Earnings Recap: Capping Off a Record Year »",
+        "url": "https://tickeron.com/earnings/CM/"
+      },
+      {
+        "short": "Investing.com (transcription)",
+        "name": "Investing.com, « Earnings call transcript: CIBC tops Q4 EPS forecast as revenue misses, shares rise », 3 déc. 2026",
+        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-cibc-tops-q4-eps-forecast-as-revenue-misses-shares-rise-93CH-5064473"
+      },
+      {
+        "short": "The Library",
+        "name": "The Library, « Canada Markets — Closing Report: Miners and CIBC Lift TSX as TD Falls After Results (Dec 3, 2026) »",
+        "url": "https://thelibraryestate.com/canada-markets-closing-report-miners-and-cibc-lift-tsx-as-td-falls-after-results-dec-3-2026/"
       }
-    ]
+    ],
+    "verdict": "mitige",
+    "guidance": {
+      "dir": "maintenu",
+      "text": "CIBC ne donne pas d'objectif de bénéfice trimestriel ; elle affiche sa confiance en relevant son dividende trimestriel de 19 %, de 1,07 à 1,27 dollar canadien [5]."
+    },
+    "move": {
+      "value": "+3,7 %",
+      "text": "à la clôture à Toronto jeudi, plus forte hausse des grandes banques ce jour-là, selon The Library [8] ; Investing.com note aussi une action en hausse [7]"
+    }
   },
   {
     "id": "bmo-t4-2026",
@@ -1613,20 +1855,30 @@ window.GEOCO.resultats = [
       {
         "label": "Bénéfice par action ajusté",
         "unit": "$ CA",
-        "exp": 3.78,
-        "src": 3
+        "exp": 3.74,
+        "act": 3.74,
+        "prev": 3.28,
+        "src": 7
+      },
+      {
+        "label": "Revenus",
+        "unit": "Md$ CA",
+        "exp": 9.93,
+        "act": 9.68,
+        "src": 7
       }
     ],
     "guidance": {
-      "dir": "attendu",
-      "text": "BMO ne donne pas d'objectif chiffré trimestriel ; au troisième trimestre, son bénéfice par action ajusté avait atteint 3,96 dollars canadiens, en hausse de 22 % sur un an [4]."
+      "dir": "maintenu",
+      "text": "BMO ne donne pas d'objectif chiffré trimestriel ; elle relève son dividende trimestriel de 6 cents, à 1,77 dollar canadien (+4 % sur le trimestre, +6 % sur un an) [6]."
     },
-    "summary": "La Banque de Montréal publie ses comptes annuels le même jour que la Banque Scotia, après un bénéfice par action ajusté en hausse de 22 % sur un an au troisième trimestre [1][4].",
+    "summary": "La Banque de Montréal publie un bénéfice ajusté en hausse de 14 % par action, conforme aux attentes, rate les revenus attendus mais relève son dividende ; son action grimpe [6][7][9].",
     "points": [
-      "Communiqué vers 6 h, heure de Toronto, le mercredi 2 décembre, puis conférence avec les analystes à 8 h 15 [1][2].",
-      "Chartmill attend un bénéfice par action ajusté de 3,78 dollars canadiens et 10,03 milliards de revenus [3].",
-      "Au troisième trimestre, le bénéfice par action ajusté était de 3,96 dollars canadiens, en hausse de 22 % sur un an [4] ; au quatrième trimestre 2025, il était de 3,28 dollars [5].",
-      "On regardera les provisions pour pertes sur créances."
+      "Bénéfice net de 2,520 milliards de dollars canadiens au quatrième trimestre (2,295 milliards un an plus tôt) ; bénéfice ajusté de 2,760 milliards, en hausse de 10 % [6].",
+      "Bénéfice par action ajusté de 3,74 dollars, en hausse de 14 % sur un an [6], conforme au consensus d'environ 3,73 à 3,74 dollars cité par Investing.com [7] ; Chartmill attendait 3,78 dollars [3].",
+      "Revenus de 9,68 milliards de dollars, sous les 9,93 milliards attendus [7][8].",
+      "Sur l'exercice 2026, bénéfice par action ajusté de 14,85 dollars (+22 %) et bénéfice ajusté de 10,903 milliards [6].",
+      "Dividende trimestriel porté à 1,77 dollar, en hausse de 6 % sur un an [6]."
     ],
     "sources": [
       {
@@ -1653,8 +1905,38 @@ window.GEOCO.resultats = [
         "short": "BMO",
         "name": "BMO, « BMO Financial Group Reports Fourth Quarter and Fiscal 2025 Results », 4 déc. 2025",
         "url": "https://newsroom.bmo.com/2025-12-04-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2025-Results"
+      },
+      {
+        "short": "BMO",
+        "name": "BMO Groupe financier, « BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results » (communiqué), 2 déc. 2026",
+        "url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com Canada, « BMO, Scotiabank earnings show diverging performance as investors weigh results », 2 déc. 2026",
+        "url": "https://ca.investing.com/news/stock-market-news/bmo-scotiabank-earnings-show-diverging-performance-as-investors-weigh-results-93CH-4991663"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com, « BMO Q4 2026 slides: record profit, revenue miss as ROE hits 13.3% », 2 déc. 2026",
+        "url": "https://www.investing.com/news/company-news/bmo-q4-2026-slides-record-profit-revenue-miss-as-roe-hits-133-93CH-5061867"
+      },
+      {
+        "short": "Kalkine",
+        "name": "Kalkine, « Why TSX:BMO jumped on the S&P/TSX Composite: higher fourth-quarter profit, lower loan-loss provisions and a dividend hike », déc. 2026",
+        "url": "https://kalkine.ca/news/premium/why-tsxbmo-jumped-on-the-sptsx-composite-higher-fourth-quarter-profit-lower-loan-loss-provisions-and-a-dividend-hike"
+      },
+      {
+        "short": "MarketScreener",
+        "name": "MarketScreener, « Transcript : Bank of Montreal, Q4 2026 Earnings Call, Dec 02, 2026 »",
+        "url": "https://www.marketscreener.com/news/transcript-bank-of-montreal-q4-2026-earnings-call-dec-02-2026-ce7851dcdf81f421"
       }
-    ]
+    ],
+    "verdict": "mitige",
+    "move": {
+      "value": "+3,5 à 4 %",
+      "text": "à la clôture à Toronto mercredi : +3,5 % à 230,73 dollars canadiens selon Kalkine [9], environ +4 % à 231,91 dollars selon Investing.com [7] et MarketScreener [10]"
+    }
   },
   {
     "id": "td-t4-2026",
@@ -1669,26 +1951,23 @@ window.GEOCO.resultats = [
       {
         "label": "Bénéfice par action ajusté",
         "unit": "$ CA",
-        "exp": 2.61,
-        "src": 3
-      },
-      {
-        "label": "Revenus",
-        "unit": "Md$ CA",
-        "exp": 16.044,
-        "src": 3
+        "exp": 2.48,
+        "act": 2.44,
+        "prev": 2.18,
+        "src": 8
       }
     ],
     "guidance": {
-      "dir": "attendu",
-      "text": "La TD ne donne pas d'objectif trimestriel chiffré ; on regardera ses objectifs pour l'exercice 2027 et le dividende annoncé le même jour [2]."
+      "dir": "releve",
+      "text": "La TD relève son objectif de rendement des capitaux propres ajusté à 17 % d'ici l'exercice 2029, contre 16 % [12], vise une croissance de 8 à 10 % de son bénéfice par action ajusté en 2027 et plus de 10 milliards de dollars de rachats d'actions, selon The Fly [7] ; dividende relevé de 4 cents, à 1,16 dollar [12]."
     },
-    "summary": "La Banque TD publie ses comptes annuels, avec en toile de fond la mise en conformité de ses contrôles anti-blanchiment [1][4].",
+    "summary": "La Banque TD rate les attentes, pénalisée par des sinistres liés aux catastrophes naturelles dans l'assurance et des provisions en hausse ; l'action recule de près de 4 % malgré des objectifs relevés [6][8][9][10].",
     "points": [
-      "Communiqué vers 6 h 30, heure de Toronto, le jeudi 3 décembre, puis conférence à 9 h 30 [1][2].",
-      "Chartmill attend un bénéfice par action ajusté de 2,61 dollars canadiens et 16,04 milliards de revenus [3].",
-      "Il y a un an, au quatrième trimestre 2025, le bénéfice par action ajusté était de 2,18 dollars, contre 1,72 un an plus tôt [5].",
-      "Selon Kalkine, on regardera la qualité du crédit, la mise en conformité anti-blanchiment et les sinistres de l'assurance [4]. Le dividende du premier trimestre 2027 doit être annoncé le même jour [2]."
+      "Bénéfice de 4,2 milliards de dollars canadiens et bénéfice par action comptable de 2,43 dollars, contre 3,3 milliards et 1,82 dollar un an plus tôt ; bénéfice par action ajusté de 2,44 dollars, en hausse de 12 % [6].",
+      "Le consensus était de 2,48 dollars selon un sondage Bloomberg [8], de 2,49 selon The Fly [7] ; Chartmill attendait 2,61 dollars [3]. Les revenus ajustés atteignent 16,722 milliards de dollars [6].",
+      "Environ 130 millions de dollars de sinistres liés aux catastrophes, contre 15 millions un an plus tôt ; la gestion de patrimoine et l'assurance gagnent 733 millions, contre 841 millions au troisième trimestre [11].",
+      "Provisions pour pertes sur créances de 1,055 milliard de dollars, contre 917 millions au trimestre précédent [9][11].",
+      "Sur l'exercice 2026, bénéfice par action ajusté de 10,03 dollars, contre 8,37 en 2025 [6]."
     ],
     "sources": [
       {
@@ -1715,8 +1994,48 @@ window.GEOCO.resultats = [
         "short": "TD",
         "name": "Groupe Banque TD, « TD Bank Group Reports Fourth Quarter and Fiscal 2025 Results », 4 déc. 2025",
         "url": "https://stories.td.com/ca/en/news/2025-12-04-td-bank-group-reports-fourth-quarter-and-fiscal-2025-results"
+      },
+      {
+        "short": "TD",
+        "name": "Groupe Banque TD, « TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results » (communiqué, PDF), 3 déc. 2026",
+        "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-q4-earnings-newsrelease-en.pdf"
+      },
+      {
+        "short": "TipRanks (The Fly)",
+        "name": "TipRanks (The Fly), « TD Bank reports Q4 adjusted EPS C$2.44, consensus C$2.49 », 3 déc. 2026",
+        "url": "https://www.tipranks.com/news/the-fly/td-bank-reports-q4-adjusted-eps-c2-44-consensus-c2-49-thefly-news"
+      },
+      {
+        "short": "Yahoo Finance (Bloomberg)",
+        "name": "Yahoo Finance (Bloomberg), « TD Misses Estimates as Wealth, Other Business Lines Fall Short », 3 déc. 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/td-misses-estimates-wealth-other-115622267.html"
+      },
+      {
+        "short": "Proactive Investors",
+        "name": "Proactive Investors, « TD shares fall as higher loan provisions weigh on fourth-quarter earnings », 3 déc. 2026",
+        "url": "https://www.proactiveinvestors.com/companies/news/1102935/td-shares-fall-as-higher-loan-provisions-weigh-on-fourth-quarter-earnings-1102935.html"
+      },
+      {
+        "short": "TradingKey",
+        "name": "TradingKey, « Toronto-Dominion Bank Stock (TD) Moved Down by 3.78% on Dec 3: A Full Analysis », 3 déc. 2026",
+        "url": "https://www.tradingkey.com/news/market-movers/262333757-market-movers-td-20261203"
+      },
+      {
+        "short": "Trend and Ticker",
+        "name": "Trend and Ticker, « TD Bank earnings show Q4 adjusted EPS of C$2.44 », 3 déc. 2026",
+        "url": "https://trendandticker.com/news/markets/banks/2026-12-03/td-td-q4-adjusted-eps-2-44-insurance-claims-wealth-unit"
+      },
+      {
+        "short": "Wisevoter",
+        "name": "Wisevoter, « TD Misses Q4 Earnings Estimates, Lifts Return Target », 3 déc. 2026",
+        "url": "https://wisevoter.com/world/ca/2026/12/03/td-misses-q4-earnings-raises-return-target"
       }
-    ]
+    ],
+    "verdict": "moins",
+    "move": {
+      "value": "−3,8 %",
+      "text": "à Toronto jeudi, selon TradingKey [10] ; Proactive Investors décrit une action en baisse, plombée par des provisions plus élevées [9]"
+    }
   },
   {
     "id": "banque-nationale-t4-2026",
@@ -1825,350 +2144,118 @@ window.GEOCO.resultats = [
     ]
   },
   {
-    "id": "amd-t3-2026",
-    "company": "AMD",
-    "ticker": "AMD",
+    "id": "adobe-t4-2026",
+    "company": "Adobe",
+    "ticker": "ADBE",
     "country": "US",
-    "sector": "Puces et IA",
-    "date": "2026-11-03",
+    "sector": "Logiciels (création)",
+    "date": "2026-12-09",
     "time": "close",
-    "period": "T3 2026",
-    "lines": [
-      {
-        "label": "Chiffre d'affaires",
-        "unit": "Md$",
-        "exp": 13.11,
-        "act": 13.38,
-        "src": 1
-      },
-      {
-        "label": "Bénéfice par action ajusté",
-        "unit": "$",
-        "exp": 1.95,
-        "act": 2.09,
-        "src": 2
-      },
-      {
-        "label": "Objectif de chiffre d'affaires au T4",
-        "unit": "Md$",
-        "exp": 16.3,
-        "act": 17,
-        "src": 3
-      }
-    ],
-    "verdict": "mieux",
+    "period": "T4 de l'exercice 2026 (septembre-novembre 2026)",
+    "lines": [],
     "guidance": {
-      "dir": "releve",
-      "text": "AMD vise environ 17 milliards de dollars de chiffre d'affaires au quatrième trimestre, à 3 % près, au-dessus des 16,3 milliards attendus. Seule ombre : une marge brute visée d'environ 55 %, un peu sous les 55,5 % espérés [3]."
+      "dir": "attendu",
+      "text": "Adobe vise 6,80 à 6,85 milliards de dollars de chiffre d'affaires au quatrième trimestre [2]."
     },
-    "move": {
-      "value": "+5 %",
-      "text": "dans les échanges après la clôture [3]"
-    },
-    "summary": "Chiffre d'affaires record, porté par les centres de données, et un objectif pour la fin d'année bien au-dessus des attentes [1][3].",
+    "summary": "L'éditeur de Photoshop et d'Acrobat publie ses comptes annuels ; ses objectifs 2027 diront si l'intelligence artificielle générative menace ou dope ses logiciels [1][2].",
     "points": [
-      "Chiffre d'affaires de 13,38 milliards de dollars, en hausse d'environ 45 % sur un an, contre 13,11 milliards attendus selon les données S&P citées par StockStory [1].",
-      "Les centres de données, où AMD vend ses puces pour l'intelligence artificielle, atteignent un record de 8,5 milliards de dollars, presque le double d'il y a un an (+97 %) [1].",
-      "Le bénéfice par action ajusté ressort à 2,09 dollars, contre 1,95 dollar attendu [2]. Selon les normes comptables américaines (GAAP), il est de 1,46 dollar, pour un bénéfice net de 2,4 milliards de dollars et une marge brute de 54 % [4][5].",
-      "Ce qui a le plus plu : l'objectif du trimestre suivant. Un saut de 13,4 à environ 17 milliards de dollars en un trimestre montre que les commandes de puces d'IA arrivent [3]."
+      "Résultats le mercredi 9 décembre après la clôture de Wall Street, conférence à 14 h, heure du Pacifique (23 h à Paris) [1].",
+      "Objectif de chiffre d'affaires du trimestre : 6,80 à 6,85 milliards de dollars, fixé en septembre [2].",
+      "On regardera le premier objectif pour l'exercice 2027 et les revenus tirés de l'IA."
     ],
     "sources": [
       {
-        "short": "StockStory",
-        "name": "StockStory, « AMD (NASDAQ:AMD) surprises with Q3 sales, stock soars », nov. 2026",
-        "url": "https://stockstory.org/us/stocks/nasdaq/amd/news/earnings/amd-nasdaqamd-surprises-with-q3-sales-stock-soars"
+        "short": "Adobe",
+        "name": "Adobe, Investor Relations, calendrier des événements (conférence sur les résultats du T4 2026, 9 déc. 2026, 14 h heure du Pacifique)",
+        "url": "https://www.adobe.com/uk/investor-relations.html"
       },
       {
-        "short": "Newsquawk",
-        "name": "Newsquawk, « Advanced Micro Devices Inc. (AMD) Q3 2026: Adj. EPS 2.09 (exp. 1.95), Revenue 13.4bln (exp. 13.1bln) »",
-        "url": "https://www.newsquawk.com/headlines/advanced-micro-devices-inc-amd-q3-2026-usd-adj-eps-209-exp-195-revenue-134bln-exp-131bln"
-      },
-      {
-        "short": "InvestingLive",
-        "name": "InvestingLive, « AMD shares rise after hours as Q4 revenue outlook of $17bn tops forecasts on AI ramp », nov. 2026",
-        "url": "https://investinglive.com/stocks/amd-shares-rise-after-hours-as-q4-revenue-outlook-of-17bn-tops-forecasts-on-ai-ramp/"
-      },
-      {
-        "short": "AMD",
-        "name": "AMD, « AMD Reports Third Quarter 2026 Financial Results » (communiqué, formulaire 8-K)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
-      },
-      {
-        "short": "MarketScreener",
-        "name": "MarketScreener, « AMD Reports Third Quarter 2026 Financial Results », nov. 2026",
-        "url": "https://www.marketscreener.com/news/amd-reports-third-quarter-2026-financial-results-ce785fdedc89f625"
+        "short": "Morningstar (Business Wire)",
+        "name": "Morningstar, reprise du communiqué Business Wire « Adobe Reports Record Q3 Results », 10 sept. 2026",
+        "url": "https://www.morningstar.com/news/business-wire/20260910832552/adobe-reports-record-q3-results"
       }
     ]
   },
   {
-    "id": "cameco-t3-2026",
-    "company": "Cameco",
-    "ticker": "CCO",
-    "country": "CA",
-    "sector": "Uranium",
-    "date": "2026-10-30",
-    "time": "open",
-    "period": "T3 2026",
-    "lines": [
-      {
-        "label": "Résultat net ajusté",
-        "unit": "M$ CA",
-        "prev": 32,
-        "act": -2,
-        "src": 2
-      },
-      {
-        "label": "Production d'uranium du trimestre",
-        "unit": "M lb",
-        "act": 3.5,
-        "note": "−20 % sur un an",
-        "src": 2
-      }
-    ],
-    "verdict": "moins",
-    "guidance": {
-      "dir": "abaisse",
-      "text": "Cameco ne vise plus que 19,5 à 20,5 millions de livres d'uranium produites cette année, contre 19,5 à 21,5 millions avant : le haut de la fourchette disparaît [2]."
-    },
-    "move": {
-      "value": "−7,7 %",
-      "text": "à la Bourse de Toronto le jour des résultats, à 107,60 $ CA [3]"
-    },
-    "summary": "Le géant canadien de l'uranium déçoit : une mine à l'arrêt plus longtemps que prévu a fait chuter la production de 20 % [2].",
-    "points": [
-      "Résultats sous les attentes des analystes [4]. Hors éléments exceptionnels, Cameco affiche une petite perte de 2 millions de dollars canadiens, contre un bénéfice de 32 millions un an plus tôt ; le bénéfice net publié est de 43 millions, soit 0,10 dollar canadien par action [1][2].",
-      "La cause principale : un arrêt de maintenance prolongé à Key Lake, en Saskatchewan, qui a fait tomber la production du trimestre à 3,5 millions de livres d'uranium, 20 % de moins qu'un an plus tôt [2].",
-      "Moins de ventes, des coûts unitaires plus élevés et de moindres gains de sa participation dans Westinghouse ont aussi pesé, en partie compensés par des prix de vente plus élevés [2][5]. Le chiffre d'affaires du trimestre est de 619 millions de dollars canadiens [5].",
-      "Cameco maintient un dividende annuel de 0,24 dollar canadien par action, payé le 15 décembre [2]."
-    ],
-    "sources": [
-      {
-        "short": "RTTNews",
-        "name": "RTTNews, « Cameco 9-Month Profit Falls, Narrows FY26 Guidance », oct. 2026",
-        "url": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
-      },
-      {
-        "short": "Grafa",
-        "name": "Grafa, « Cameco Q3 2026 adjusted loss, uranium production falls », oct. 2026",
-        "url": "https://grafa.com/en/news/united-states/cameco-q3-2026-adjusted-loss-uranium-production-falls"
-      },
-      {
-        "short": "Yahoo Finance",
-        "name": "Yahoo Finance, Cameco (CCO.TO), cours de clôture du 30 oct. 2026",
-        "url": "https://finance.yahoo.com/quote/CCO.TO/analysis/"
-      },
-      {
-        "short": "Investing.com",
-        "name": "Investing.com, « Earnings call transcript: Cameco misses Q3 2026 estimates as shares fall », oct. 2026",
-        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-cameco-misses-q3-2026-estimates-as-shares-fall-93CH-4989724"
-      },
-      {
-        "short": "BNN Bloomberg",
-        "name": "BNN Bloomberg (La Presse canadienne), « Cameco excited, but cautious, about power demand from Big Tech », 30 oct. 2026",
-        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/30/uranium-miner-cameco-reports-43m-q3-profit-revenue-edges-up-from-year-ago/"
-      },
-      {
-        "short": "MarketScreener",
-        "name": "MarketScreener, « Cameco Corporation Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026 »",
-        "url": "https://www.marketscreener.com/news/cameco-corporation-reports-earnings-results-for-the-third-quarter-and-nine-months-ended-september-30-ce785fd8d88df023"
-      }
-    ]
-  },
-  {
-    "id": "cn-t3-2026",
-    "company": "Canadien National (CN)",
-    "ticker": "CNR",
-    "country": "CA",
-    "sector": "Transport ferroviaire",
-    "date": "2026-10-30",
-    "time": "close",
-    "period": "T3 2026",
-    "lines": [
-      {
-        "label": "Chiffre d'affaires",
-        "unit": "Md$ CA",
-        "exp": 4.63,
-        "act": 4.77,
-        "src": 2
-      },
-      {
-        "label": "Bénéfice par action ajusté",
-        "unit": "$ CA",
-        "exp": 2.09,
-        "act": 2.16,
-        "src": 3
-      }
-    ],
-    "verdict": "mieux",
-    "guidance": {
-      "dir": "maintenu",
-      "text": "CN garde son objectif d'une hausse du bénéfice par action ajusté « entre le milieu et le haut d'un seul chiffre » cette année, et dit se diriger plutôt vers le haut de cette fourchette [1]."
-    },
-    "summary": "Le premier réseau ferroviaire du Canada transporte plus et gagne plus : chiffre d'affaires en hausse de 15 %, au-dessus des attentes [1][2].",
-    "points": [
-      "Chiffre d'affaires de 4 771 millions de dollars canadiens, en hausse de 606 millions (+15 %) sur un an [1], contre environ 4,63 milliards attendus selon Investing.com [2] et 4,66 milliards selon FactSet [3].",
-      "Bénéfice par action ajusté de 2,16 dollars canadiens, en hausse de 18 % [1], contre 2,09 dollars attendus selon FactSet [3]. Bénéfice net de 1 209 millions de dollars canadiens, contre 1 139 millions un an plus tôt [3].",
-      "Les volumes transportés, mesurés en tonnes-milles brutes, augmentent d'environ 4 %, et CN a racheté environ 3,9 millions de ses actions pour 676 millions de dollars canadiens pendant le trimestre [3].",
-      "Le ratio d'exploitation ajusté, la part du chiffre d'affaires mangée par les coûts, s'améliore à 61,0 % (0,4 point de mieux) [1].",
-      "Bonne nouvelle pour les prochains mois : CN s'attend désormais à des récoltes de céréales 2026-2027 au-dessus de leur moyenne de cinq ans, et donc à plus de grain à transporter [1]."
-    ],
-    "sources": [
-      {
-        "short": "CN",
-        "name": "CN, « CN Delivers Strong Third Quarter Performance » (communiqué, formulaire 6-K), 30 oct. 2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000016868/000001686826000041/a2026q3pressreleasestatssu.htm"
-      },
-      {
-        "short": "Investing.com",
-        "name": "Investing.com, « Résultats T3 2026 : Canadian National dépasse les prévisions », oct. 2026",
-        "url": "https://fr.investing.com/news/transcripts/resultats-t3-2026--canadian-national-depasse-les-previsions-93CH-3667241"
-      },
-      {
-        "short": "Zonebourse",
-        "name": "Zonebourse, « Le CN affiche un solide rendement au troisième trimestre », 30 oct. 2026",
-        "url": "https://www.zonebourse.com/actualite-bourse/le-cn-affiche-un-solide-rendement-au-troisieme-trimestre-ce785fdbda80f527"
-      },
-      {
-        "short": "CN",
-        "name": "CN, rapport de gestion du troisième trimestre 2026 (formulaire 6-K)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000016868/000001686826000041/a2026q3mda.htm"
-      }
-    ]
-  },
-  {
-    "id": "totalenergies-t3-2026",
-    "company": "TotalEnergies",
-    "ticker": "TTE",
-    "country": "FR",
-    "sector": "Énergie",
-    "date": "2026-10-29",
-    "time": "open",
-    "period": "T3 2026",
-    "lines": [
-      {
-        "label": "Résultat net ajusté",
-        "unit": "Md$",
-        "exp": 8.9,
-        "act": 9.1,
-        "src": 2
-      },
-      {
-        "label": "Résultat net publié",
-        "unit": "Md$",
-        "act": 8.3,
-        "src": 1
-      }
-    ],
-    "verdict": "mieux",
-    "summary": "Bénéfice record pour le groupe français, porté par l'envolée des prix des hydrocarbures et des marges de raffinage [1][5].",
-    "points": [
-      "Résultat net ajusté de 9,1 milliards de dollars, contre 8,9 milliards attendus par les analystes interrogés par le groupe, et plus du double d'un an plus tôt [2].",
-      "Il bat tous les consensus : 8,9 milliards attendus par les analystes interrogés par le groupe [2], 8,73 milliards selon Visible Alpha [4], et 8,3 milliards en moyenne pour les 12 analystes du consensus LSEG [3].",
-      "Il progresse aussi nettement par rapport au deuxième trimestre, où il était de 6,0 milliards de dollars [2].",
-      "Le bénéfice net publié atteint 8,3 milliards de dollars, contre 3,7 milliards au troisième trimestre 2025 [1].",
-      "Le raffinage et le gaz naturel liquéfié ont tiré le trimestre, avec une marge de raffinage de 33,2 dollars par tonne [1]. Le raffinage dégage 3,60 milliards de dollars, plus du double d'un an plus tôt, et le résultat du GNL est multiplié par 2,3, à 1,9 milliard [4].",
-      "Le ratio d'endettement tombe à 9,1 %, 4 points de mieux qu'au deuxième trimestre [4]."
-    ],
-    "sources": [
-      {
-        "short": "AFP",
-        "name": "AFP via Connaissance des énergies, « TotalEnergies engrange un bénéfice net record au 3T avec l'envolée des hydrocarbures », 29 oct. 2026",
-        "url": "https://www.connaissancedesenergies.org/afp/totalenergies-engrange-un-benefice-net-record-au-3t-avec-lenvolee-des-hydrocarbures-261029"
-      },
-      {
-        "short": "Fortuneo",
-        "name": "Fortuneo Bourse, « TotalEnergies : les bénéfices s'envolent », 29 oct. 2026",
-        "url": "https://bourse.fortuneo.fr/actualites/totalenergies-les-benefices-s-envolent-6173808"
-      },
-      {
-        "short": "Boursorama",
-        "name": "Boursorama (Reuters), « TotalEnergies : le bénéfice net au T3 bondit de 127 % sur un an », 29 oct. 2026",
-        "url": "https://www.boursorama.com/bourse/actualites/totalenergies-le-benefice-net-au-t3-bondit-de-127-sur-un-an-cc1c045f02451130f8d019352aabe1fc"
-      },
-      {
-        "short": "ABC Bourse",
-        "name": "ABC Bourse, « TotalEnergies affiche des profits spectaculaires au 3e trimestre, les chiffres dépassent les prévisions », 29 oct. 2026",
-        "url": "https://www.abcbourse.com/marches/totalenergies-affiche-des-profits-spectaculaires-au-3e-trimestre-les-chiffres-d_705173"
-      },
-      {
-        "short": "Zonebourse",
-        "name": "Zonebourse, « TotalEnergies affiche un 3e trimestre solide malgré les tensions au Moyen-Orient », 29 oct. 2026",
-        "url": "https://www.zonebourse.com/actualite-bourse/totalenergies-affiche-un-3e-trimestre-solide-malgre-les-tensions-au-moyen-orient-ce785cd3df80f320"
-      }
-    ]
-  },
-  {
-    "id": "alphabet-t3-2026",
-    "company": "Alphabet (Google)",
-    "ticker": "GOOGL",
+    "id": "costco-t1-2027",
+    "company": "Costco",
+    "ticker": "COST",
     "country": "US",
-    "sector": "Internet et publicité",
-    "date": "2026-10-28",
+    "sector": "Distribution",
+    "date": "2026-12-10",
     "time": "close",
-    "period": "T3 2026",
+    "period": "T1 de l'exercice 2027 (automne 2026)",
     "lines": [
       {
         "label": "Chiffre d'affaires",
         "unit": "Md$",
-        "exp": 127.9,
-        "act": 127.6,
+        "exp": 74.4,
         "src": 2
       },
       {
         "label": "Bénéfice par action",
         "unit": "$",
-        "exp": 3.03,
-        "act": 2.12,
+        "exp": 4.92,
         "src": 2
       }
     ],
-    "verdict": "moins",
-    "guidance": {
-      "dir": "maintenu",
-      "text": "Alphabet garde inchangée sa prévision d'investissements pour 2026, malgré la chute de son flux de trésorerie [3]."
-    },
-    "move": {
-      "value": "−10 %",
-      "text": "et plus dans les échanges après la clôture [1]"
-    },
-    "summary": "Google rate de peu son chiffre d'affaires et nettement son bénéfice : le cloud explose, mais la recherche et YouTube déçoivent [1][2].",
+    "summary": "Le géant américain des entrepôts-clubs publie ses comptes d'automne, un baromètre de la consommation américaine en pleine saison des fêtes [1][2].",
     "points": [
-      "Chiffre d'affaires d'environ 127,6 milliards de dollars, en hausse de 25 %, sous les attentes : 127,9 milliards selon Newsquawk [2], 128,2 milliards selon le consensus LSEG [5].",
-      "Bénéfice de 2,12 dollars par action, en baisse d'environ 26 % sur un an, contre 3,02 dollars attendus selon FactSet ; l'écart vient en bonne partie d'une perte d'environ 8,7 milliards de dollars sur des investissements [1][5]. Même hors éléments exceptionnels, le bénéfice ajusté (2,67 dollars) reste sous le consensus [5].",
-      "Google Cloud a plus que doublé sur un an et dépasse les attentes, mais la publicité (82 milliards de dollars) est en dessous : le mode IA de la recherche ralentit les publicités liées aux recherches [4][5].",
-      "Les dépenses pour les centres de données d'IA pèsent : 51,4 milliards de dollars d'investissements sur le trimestre, et un flux de trésorerie disponible négatif d'environ 9,1 milliards [3][5].",
-      "Le lendemain matin, l'action perdait encore environ 10 % avant l'ouverture de Wall Street [6]."
+      "Résultats le jeudi 10 décembre après la clôture de Wall Street, conférence à 14 h, heure du Pacifique [1].",
+      "MarketBeat attend environ 74,4 milliards de dollars de chiffre d'affaires et 4,92 dollars de bénéfice par action [2].",
+      "On regardera les ventes à magasins comparables et les renouvellements d'abonnements."
     ],
     "sources": [
       {
-        "short": "AP",
-        "name": "AP via NY1, « Google misses revenue expectations, Alphabet stock sinks in early after-hours trading », 28 oct. 2026",
-        "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading"
+        "short": "Costco",
+        "name": "Costco Wholesale, relations investisseurs, « Q1 2027 Earnings Call » (10 décembre 2026, 14 h heure du Pacifique)",
+        "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
       },
       {
-        "short": "Newsquawk",
-        "name": "Newsquawk, « Alphabet (GOOGL) Q3 2026: EPS 2.12 (exp. 3.03), Revenue 127.6bln (exp. 127.91bln) »",
-        "url": "https://www.newsquawk.com/headlines/alphabet-googl-q3-2026-usd-eps-212-exp-303-revenue-1276bln-exp-12791bln"
+        "short": "MarketBeat",
+        "name": "MarketBeat, « Costco Wholesale (COST) Q1 2027 Earnings Date, Time & Estimates »",
+        "url": "https://www.marketbeat.com/earnings/reports/2026-12-10-costco-wholesale-co-stock/"
+      }
+    ]
+  },
+  {
+    "id": "micron-t1-2027",
+    "company": "Micron",
+    "ticker": "MU",
+    "country": "US",
+    "sector": "Puces et IA",
+    "date": "2026-12-17",
+    "time": "close",
+    "period": "T1 de l'exercice 2027 (septembre-novembre 2026)",
+    "lines": [
+      {
+        "label": "Objectif de chiffre d'affaires",
+        "unit": "Md$",
+        "exp": 61.5,
+        "src": 2
+      }
+    ],
+    "guidance": {
+      "dir": "attendu",
+      "text": "Micron vise 61,5 milliards de dollars de chiffre d'affaires, à 1,5 milliard près, après un record de 54,2 milliards au trimestre précédent [2]."
+    },
+    "summary": "Le fabricant américain de mémoires publie ses comptes d'automne ; ses prévisions diront si la ruée sur les puces pour l'intelligence artificielle tient toujours [1][2].",
+    "points": [
+      "Résultats le jeudi 17 décembre après la clôture de Wall Street [1].",
+      "Objectif du trimestre : 61,5 milliards de dollars de chiffre d'affaires, à 1,5 milliard près [2].",
+      "Au trimestre précédent, Micron avait réalisé un chiffre d'affaires record de 54,2 milliards de dollars [2].",
+      "On regardera les prix des mémoires à haut débit (HBM) et l'objectif pour le deuxième trimestre."
+    ],
+    "sources": [
+      {
+        "short": "GlobeNewswire",
+        "name": "Micron Technology (GlobeNewswire), « Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 »",
+        "url": "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
       },
       {
-        "short": "CNBC",
-        "name": "CNBC, « Alphabet (GOOGL) earnings Q3 2026 », 28 oct. 2026",
-        "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html"
-      },
-      {
-        "short": "InvestingLive",
-        "name": "InvestingLive, « Alphabet Q3: Google Cloud revenue jumps 103% but search and ad sales miss forecasts », oct. 2026",
-        "url": "https://investinglive.com/stocks/alphabet-q3-google-cloud-revenue-jumps-103-but-search-and-ad-sales-miss-forecasts/"
-      },
-      {
-        "short": "Boursorama",
-        "name": "Boursorama (Reuters), « Alphabet : le CA déçoit au T3 et la consommation de trésorerie s'aggrave, l'action plonge après la clôture », 28 oct. 2026",
-        "url": "https://www.boursorama.com/bourse/actualites/alphabet-le-ca-decoit-au-t3-et-la-consommation-de-tresorerie-s-aggrave-l-action-plonge-apres-la-cloture-9f358ddb70b70c16a959c70c1c8e6e4e"
-      },
-      {
-        "short": "ABC Bourse",
-        "name": "ABC Bourse, « Alphabet plonge de 10 % à Wall Street malgré des revenus records », 29 oct. 2026",
-        "url": "https://www.abcbourse.com/marches/alphabet-plonge-de-10-a-wall-street-malgre-des-revenus-records_705179"
+        "short": "SEC",
+        "name": "Micron Technology, formulaire 8-K, communiqué des résultats du quatrième trimestre de l'exercice 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
       }
     ]
   }
