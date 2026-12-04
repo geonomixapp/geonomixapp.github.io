@@ -231,7 +231,6 @@ window.GEOCO.agenda = [
     "place": "Washington, États-Unis",
     "title": "Réunion de la Fed : hausse de taux envisagée",
     "why": "Les marchés donnent plus de 80 % de chances à une hausse de 0,25 point [1][2]. Cela renchérirait le dollar et le crédit dans le monde.",
-    "news": "2026-11-19-fed-compte-rendu-waller-unitedhealth",
     "sources": [
       {
         "short": "CNBC",
@@ -642,7 +641,6 @@ window.GEOCO.agenda = [
     "place": "Bogotá",
     "title": "Colombie : fin de la session du Congrès, date limite pour la loi de sauvetage budgétaire",
     "why": "Les sessions ordinaires du Congrès colombien s'achèvent le 16 décembre, et le gouvernement veut que la loi de sauvetage économique soit votée avant la fin de l'année [1][2]. Sans vote, le vice-président Restrepo avertit que le pays pourrait entrer en défaut en 2027.",
-    "news": "2026-11-19-colombie-greve-nationale",
     "sources": [
       {
         "short": "Rio Times",
