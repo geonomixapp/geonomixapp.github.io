@@ -17,6 +17,144 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-04-etats-unis-emploi-novembre-recul",
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chair_of_the_Federal_Reserve_Kevin_Warsh_at_the_White_House_on_May_22%2C_2026_%28cropped%29.jpg",
+   "alt": "Kevin Warsh parle à un pupitre dans l'East Room de la Maison-Blanche, le 22 mai 2026",
+   "caption": "Kevin Warsh lors de sa prestation de serment comme président de la Réserve fédérale, à la Maison-Blanche, le 22 mai 2026",
+   "credit": "Photo : The White House (Daniel Torok), domaine public, via Wikimedia Commons"
+  },
+  "date": "2026-12-04",
+  "region": "Amériques",
+  "theme": "eco",
+  "impact": "monde",
+  "zones": [
+   "Amérique du Nord",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -77.0365,
+     38.8977
+    ],
+    "name": "Washington, États-Unis",
+    "label": "États-Unis"
+   }
+  ],
+  "title": "États-Unis : l'économie perd 6 000 emplois en novembre, contre 86 000 créations attendues, mais la Fed devrait quand même monter ses taux mercredi",
+  "summary": "Vendredi 4 décembre, le Bureau des statistiques du travail (BLS) a annoncé que les États-Unis avaient perdu 6 000 emplois en novembre, alors que les économistes attendaient environ 86 000 créations. Le chômage a pourtant reculé à 4,0 %, surtout parce que 178 000 personnes ont quitté le marché du travail [1][5].",
+  "points": [
+   "Les emplois salariés hors agriculture ont reculé de 6 000 en novembre. Les économistes interrogés par LSEG attendaient entre 86 000 et 90 000 créations selon les sondages [1][2].",
+   "Les mois précédents ont été revus en baisse : septembre ne compte plus que 3 000 créations, et septembre et octobre réunis pèsent 78 000 emplois de moins qu'annoncé au départ [2]. Octobre, d'abord annoncé à 165 000, est ramené à 144 000 selon CNBC [1][10].",
+   "Le taux de chômage est passé de 4,1 % à 4,0 %, mieux que les 4,1 % attendus [1][2]. Mais la population active a fondu de 178 000 personnes : des gens ont cessé de chercher un emploi, ce qui fait baisser le chômage sans qu'il y ait plus d'embauches [5].",
+   "Le chômage au sens large (U-6, qui ajoute les temps partiels subis et les découragés) est tombé de 7,9 % à 7,5 %. Mais un chômeur reste en moyenne 27,4 semaines sans emploi, la durée la plus longue depuis décembre 2021 [4].",
+   "La santé a créé 25 000 postes et les services aux entreprises 17 000, tandis que les transports et l'entreposage en ont perdu 13 000 [9]. Le salaire horaire moyen a progressé de 0,2 % sur le mois, à 38,10 dollars, et de 3 % sur un an [11][2].",
+   "Après la publication, le S&P 500 et le Nasdaq ont reculé, aussi plombés par les valeurs technologiques ; le dollar a faibli et l'or a monté [7].",
+   "Pour Torsten Slok, économiste en chef du fonds Apollo, « il n'est plus évident que la Fed doive monter ses taux la semaine prochaine » [7]. Axios estime au contraire que rien dans ce rapport ne suffit à faire dévier la Fed [8]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'emploi américain cale, mais la Réserve fédérale (Fed) regarde d'abord l'inflation. Avant le rapport, les marchés à terme donnaient entre 92 % et 97 % de chances à une hausse d'un quart de point le 9 décembre, et la plupart des économistes la maintiennent [7][6].",
+   "C'est déjà arrivé cette année : en juillet 2026, l'économie avait perdu 23 000 emplois, le premier mois négatif depuis février [12]. La Fed de Kevin Warsh avait quand même relevé ses taux à sa réunion suivante, parce que l'inflation restait trop forte [5].",
+   "La Fed est coincée entre deux missions : le plein emploi et des prix stables. L'inflation est nourrie notamment par l'énergie chère depuis la guerre avec l'Iran et le quasi-blocage du détroit d'Ormuz [7]. Monter les taux freine les prix, mais aussi l'embauche : si l'emploi continue de reculer, chaque nouvelle hausse sera plus difficile à justifier.",
+   "Le chiffre tombe aussi au milieu d'un bras de fer politique : la veille, Donald Trump réclamait publiquement des baisses de taux à Kevin Warsh."
+  ],
+  "forMe": "Si la Fed monte ses taux malgré tout, le dollar peut se raffermir face à l'euro : voyages et achats en dollars un peu plus chers. Un marché de l'emploi américain qui faiblit annonce aussi une demande moins forte pour les exportations européennes, et donc pour les entreprises françaises qui vendent aux États-Unis.",
+  "figures": [
+   {
+    "value": "−6 000",
+    "label": "emplois en novembre aux États-Unis, contre environ 86 000 créations attendues",
+    "src": 1
+   },
+   {
+    "value": "4,0 %",
+    "label": "taux de chômage en novembre, après 4,1 % en octobre",
+    "src": 1
+   },
+   {
+    "value": "178 000",
+    "label": "personnes de moins dans la population active",
+    "src": 5
+   }
+  ],
+  "dossiers": [
+   "inflation-taux",
+   "dollar"
+  ],
+  "next": [
+   {
+    "when": "9 décembre 2026",
+    "what": "Décision de taux de la Réserve fédérale, une hausse d'un quart de point étant largement attendue [7]."
+   },
+   {
+    "when": "10 décembre 2026",
+    "what": "Inflation de novembre aux États-Unis."
+   }
+  ],
+  "sources": [
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Jobs report November 2026: Payrolls drop 6,000, unemployment 4% » (4 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   {
+    "short": "Fox Business",
+    "name": "Fox Business, « November jobs report: US economy shed 6,000 jobs last month » (4 décembre 2026)",
+    "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+   },
+   {
+    "short": "HousingWire",
+    "name": "HousingWire, « November jobs report shows -6,000 payrolls, unemployment at 4% » (4 décembre 2026)",
+    "url": "https://www.housingwire.com/articles/november-jobs-report-fed/"
+   },
+   {
+    "short": "Haver Analytics",
+    "name": "Haver Analytics, « U.S. Nonfarm Payrolls Unexpectedly Fell in November » (4 décembre 2026)",
+    "url": "https://www.haver.com/articles/u-s-nonfarm-payrolls-unexpectedly-fell-in-november"
+   },
+   {
+    "short": "24/7 Wall St.",
+    "name": "24/7 Wall St., « Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway » (4 décembre 2026)",
+    "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
+   },
+   {
+    "short": "Kiplinger",
+    "name": "Kiplinger, « November Jobs Report Disappoints, but Fed Will Still Raise Rates » (4 décembre 2026)",
+    "url": "https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect"
+   },
+   {
+    "short": "HNGN",
+    "name": "HNGN, « US Unexpectedly Loses 6,000 Jobs as Fed Weighs Rate Hike » (4 décembre 2026)",
+    "url": "https://www.hngn.com/articles/274046/20261204/us-unexpectedly-loses-6000-jobs-fed-weighs-rate-hike.htm"
+   },
+   {
+    "short": "Axios",
+    "name": "Axios, « Slower jobs growth won't thwart Fed's rate plans » (4 décembre 2026)",
+    "url": "https://axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
+   },
+   {
+    "short": "Babypips",
+    "name": "Babypips, « U.S. Jobs Report November 2026: Payrolls Fall 6,000, Missing Forecasts » (4 décembre 2026)",
+    "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"
+   },
+   {
+    "short": "BLS",
+    "name": "Agenda Geonomix d'après le Bureau of Labor Statistics : 165 000 emplois annoncés en octobre",
+    "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+   },
+   {
+    "short": "Morningstar",
+    "name": "Morningstar, « November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts » (4 décembre 2026)",
+    "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+   },
+   {
+    "short": "Axios",
+    "name": "Axios, « Summertime job market remains muggy » (7 août 2026)",
+    "url": "https://axios.com/2026/08/07/bls-jobs-report-rates-july"
+   }
+  ]
+ },
+ {
   "id": "2026-12-04-ormuz-onu-guterres-petrole",
   "image": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/23_September_2016_Security_Council_Meeting_at_United_Nations_%2829825904712%29.jpg/1280px-23_September_2016_Security_Council_Meeting_at_United_Nations_%2829825904712%29.jpg",
@@ -55,6 +193,7 @@ window.GEOCO.news = [
   "title": "Ormuz : à l'ONU, Guterres prévient que la crise des navires peut allumer de nouvelles guerres, pendant que les combats sont au plus fort depuis l'été",
   "summary": "Jeudi 3 décembre, le Conseil de sécurité de l'ONU a de nouveau réclamé la fin des attaques contre les navires marchands et la liberté de passage dans le détroit d'Ormuz. Le secrétaire général António Guterres a averti que ces perturbations font monter les prix et peuvent provoquer de nouveaux conflits. Le pétrole, lui, a reculé de 2,5 % [1][2][6].",
   "points": [
+   "Mise à jour, 21 h 50 : vendredi 4 décembre, la marine des Gardiens de la révolution affirme que trois pétroliers ont sauté sur des mines dans la nuit, deux au nord du port omanais de Khasab et un au large de la péninsule de Musandam ; deux autres auraient fait demi-tour vers le Golfe. L'Iran ne nomme aucun navire et l'information n'a pas pu être vérifiée ; le commandement militaire américain (Centcom) assure que les principaux couloirs de navigation restent sans mines. Le plus haut responsable iranien de la sécurité promet que le détroit restera fermé tant que Washington n'aura pas accepté les sept conditions de Téhéran [8][9][10].",
    "Devant le Conseil de sécurité, António Guterres a expliqué que les restrictions à la navigation étranglent les chaînes d'approvisionnement, font grimper les prix du carburant, de la nourriture et des engrais, et freinent l'aide humanitaire. Elles pourraient, selon lui, nourrir l'instabilité et de nouveaux conflits [1].",
    "Il a cité des chiffres de l'Organisation maritime internationale : 150 attaques contre des navires marchands au Moyen-Orient depuis le début de l'année, au moins 26 marins civils tués et 50 grièvement blessés [1][3].",
    "L'ambassadrice britannique à l'ONU, Sarah MacIntosh, a accusé l'Iran d'attaquer la navigation internationale et de vouloir bloquer le passage. Les États-Unis, le Danemark et Bahreïn se sont joints à elle [1][2].",
@@ -126,8 +265,24 @@ window.GEOCO.news = [
     "short": "Quartz",
     "name": "Quartz, « Oil slides over 2% as U.S. crude buildup outweighs Hormuz fears » (3 décembre 2026)",
     "url": "https://qz.com/oil-slides-us-crude-buildup-hormuz-shipping-fears-120326"
+   },
+   {
+    "short": "AP",
+    "name": "Associated Press (Daily Herald), « Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news » (4 décembre 2026)",
+    "url": "https://www.dailyherald.com/2026/12/04/iran-tankers-mines-strait-of-hormuz-mideast-news/"
+   },
+   {
+    "short": "Asharq Al-Awsat",
+    "name": "Asharq Al-Awsat, « Iran's Revolutionary Guards: 3 Oil Tankers Hit Naval Mines in Strait of Hormuz » (4 décembre 2026)",
+    "url": "https://english.aawsat.com/world/5348938-irans-revolutionary-guards-3-oil-tankers-hit-naval-mines-strait-hormuz"
+   },
+   {
+    "short": "HNGN",
+    "name": "HNGN, « Iran Says Three Tankers Hit Mines, Vows Hormuz Stays Shut » (4 décembre 2026)",
+    "url": "https://www.hngn.com/articles/274042/20261204/iran-says-three-tankers-hit-mines-vows-hormuz-stays-shut.htm"
    }
-  ]
+  ],
+  "updated": "21:50"
  },
  {
   "id": "2026-12-04-trump-warsh-appel-fed-hausse-taux",
@@ -158,6 +313,7 @@ window.GEOCO.news = [
   "title": "Trump raconte un coup de fil du patron de la Fed et réclame des baisses de taux, à cinq jours d'une hausse que tout le monde attend",
   "summary": "Jeudi 3 décembre, Donald Trump a affirmé que Kevin Warsh, le président de la Réserve fédérale (Fed), la banque centrale américaine, l'avait appelé pour vanter l'économie. Le président en a profité pour exiger des taux plus bas, alors que la Fed devrait relever les siens d'un quart de point les 8 et 9 décembre [1][2].",
   "points": [
+   "Mise à jour, 21 h 50 : vendredi, le rapport sur l'emploi a surpris, avec 6 000 emplois perdus en novembre au lieu des 86 000 créations attendues, et un chômage à 4,0 % [7]. Avant sa publication, les marchés donnaient entre 92 % et 97 % de chances à une hausse des taux le 9 décembre, et la plupart des économistes la maintiennent [8].",
    "Selon Donald Trump, Kevin Warsh lui a dit n'avoir « jamais vu une économie comme celle-ci », en citant les chiffres de l'emploi et la construction rapide de nouvelles usines [1][2].",
    "Le président a aussitôt anticipé la suite : « Le problème, c'est qu'il va dire : “Mais maintenant, il faut monter les taux” », avant d'ajouter : « Non, maintenant il faut les baisser » [1][3].",
    "Kevin Warsh refuse de parler de ses conversations avec le président, et la Fed n'a pas voulu commenter [2].",
@@ -228,8 +384,19 @@ window.GEOCO.news = [
     "short": "ABN Amro",
     "name": "ABN Amro, « FOMC Preview - December's hike should be the last » (décembre 2026)",
     "url": "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Jobs report November 2026: Payrolls drop 6,000, unemployment 4% » (4 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   {
+    "short": "HNGN",
+    "name": "HNGN, « US Unexpectedly Loses 6,000 Jobs as Fed Weighs Rate Hike » (4 décembre 2026)",
+    "url": "https://www.hngn.com/articles/274046/20261204/us-unexpectedly-loses-6000-jobs-fed-weighs-rate-hike.htm"
    }
-  ]
+  ],
+  "updated": "21:50"
  },
  {
   "id": "2026-12-04-flotte-fantome-paris-londres",
@@ -3102,11 +3269,11 @@ window.GEOCO.news = [
   "markets": {
    "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
    "items": [
-   {
-    "name": "ADNOC Logistics & Services",
-    "why": "Cette filiale cotée de la compagnie nationale émiratie gère le méthanier touché [2]."
-   }
-  ]
+    {
+     "name": "ADNOC Logistics & Services",
+     "why": "Cette filiale cotée de la compagnie nationale émiratie gère le méthanier touché [2]."
+    }
+   ]
   },
   "sources": [
    {
