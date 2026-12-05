@@ -17,6 +17,3241 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-05-ia-nvidia-nasdaq-kospi-chute",
+  "date": "2026-12-05",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique du Nord",
+   "Asie",
+   "Europe"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "coords": [
+     -74.006,
+     40.7128
+    ],
+    "name": "New York, États-Unis",
+    "label": "États-Unis"
+   },
+   {
+    "coords": [
+     126.978,
+     37.5665
+    ],
+    "name": "Séoul, Corée du Sud",
+    "label": "Corée du Sud"
+   }
+  ],
+  "title": "Le doute sur l'IA fait plonger les Bourses : Nvidia perd 7,8 %, le Nasdaq 2,4 % et Séoul 5 %",
+  "summary": "Vendredi 4 décembre, un article du Wall Street Journal sur la stagnation des ventes d'OpenAI a fait chuter les valeurs de l'IA dans le monde. Le Kospi de Séoul a perdu 5 %, Nvidia 7,8 % et le Nasdaq 2,37 %, le jour d'un rapport sur l'emploi américain décevant [1][3][5].",
+  "points": [
+   "Selon le Wall Street Journal, OpenAI, la société de ChatGPT, a fini novembre avec environ 50 milliards de dollars de revenus annualisés (les ventes du mois multipliées par douze), à peu près autant que deux mois plus tôt et près de 20 % sous son objectif interne du quatrième trimestre [1].",
+   "OpenAI conteste : selon un porte-parole, ses revenus auprès des entreprises ont doublé au troisième trimestre [1].",
+   "À Séoul, le Kospi, qui gagnait près de 3 % le matin, a fini en baisse de 5,01 %, à 5 241,55 points, après six séances de hausse ; des coupe-circuits ont freiné le trading automatique [5][6]. Samsung Electronics a perdu 6,07 % et SK hynix 6,28 % [5].",
+   "À Tokyo, le Nikkei a cédé 2,70 %, à 59 944,73 points, sous la barre des 60 000 ; Taïwan a perdu 2,57 % [7][12]. À Paris, le CAC 40 n'a reculé que de 0,22 % [8].",
+   "À Wall Street, le Nasdaq, riche en valeurs technologiques, a chuté de 2,37 %, à 24 186,78 points, et le S&P 500 de 1,47 %, à 7 297,07 points [2][3]. L'indice des semi-conducteurs de Philadelphie a plongé de 6,40 % [3].",
+   "Nvidia a perdu 7,81 %, aussi pénalisée par le report de ses comptes trimestriels révélé par Semafor [3][4]. AMD a cédé 8,01 % et Broadcom 7,82 % [3] ; Oracle, qui loue des centres de données à OpenAI, près de 10 %, et CoreWeave plus de 12 % [1].",
+   "Le même jour, Washington a annoncé 6 000 emplois perdus en novembre, contre 90 000 créations attendues [9][10]. Les marchés parient toujours sur une hausse des taux de la Fed la semaine prochaine [9]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Bourse a misé des milliers de milliards de dollars sur l'idée que l'IA rapporterait vite beaucoup d'argent ; un seul chiffre qui montre que le leader du secteur cale suffit à faire chuter toute la chaîne, des puces coréennes aux centres de données américains [1][5].",
+   "Le mécanisme : OpenAI achète de la puissance de calcul à Oracle ou CoreWeave, qui achètent des puces à Nvidia, AMD ou Broadcom, qui achètent de la mémoire à Samsung et SK hynix. Si le client final ralentit, les investisseurs craignent un ralentissement des commandes à tous les étages [1][5].",
+   "Les analystes coréens sont partagés. Pour Seo Sang-young, de Mirae Asset Securities, les investisseurs craignent que la faible croissance d'OpenAI pèse sur les investissements dans les centres de données. Pour Kang Jae-gu, de Hana Securities, il serait « excessif » d'y voir une baisse de la demande dans toute l'IA [5]."
+  ],
+  "forMe": "Si tu as un fonds indiciel « monde » ou américain, Nvidia, Broadcom et les autres géants de l'IA en forment une grosse part : sa valeur a baissé vendredi [3]. Une séance ne dit pas que la bulle éclate, mais rappelle qu'un portefeuille concentré sur un seul thème bouge très vite. Prochain rendez-vous : la Fed, la semaine prochaine [9].",
+  "figures": [
+   {
+    "value": "-7,81 %",
+    "label": "la chute de Nvidia vendredi à Wall Street",
+    "src": 3
+   },
+   {
+    "value": "-5,01 %",
+    "label": "le recul du Kospi de Séoul, à 5 241,55 points",
+    "src": 5
+   },
+   {
+    "value": "50 Md$",
+    "label": "les revenus annualisés d'OpenAI fin novembre, près de 20 % sous son objectif",
+    "src": 1
+   }
+  ],
+  "next": [
+   {
+    "when": "Semaine du 7 décembre 2026",
+    "what": "Décision de la Réserve fédérale américaine : les marchés anticipent une hausse d'un quart de point [9]."
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "inflation-taux"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": "-7,81 %",
+     "why": "Premier vendeur de puces pour l'IA ; -7,81 % vendredi, aussi pénalisé par le retard de ses comptes [3][4]."
+    },
+    {
+     "name": "Samsung Electronics",
+     "ticker": "005930.KS",
+     "move": "-6,07 %",
+     "why": "Fabricant de mémoire pour serveurs d'IA ; -6,07 % à Séoul [5]."
+    },
+    {
+     "name": "SK hynix",
+     "ticker": "000660.KS",
+     "move": "-6,28 %",
+     "why": "Grand fournisseur de mémoire pour les puces d'IA ; -6,28 % [5]."
+    },
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "move": "≈ -10 %",
+     "why": "Fournit des centres de données à OpenAI ; a perdu près de 10 % [1]."
+    },
+    {
+     "name": "CoreWeave",
+     "ticker": "CRWV",
+     "move": "> -12 %",
+     "why": "Loue de la puissance de calcul pour l'IA ; plus de 12 % de baisse [1]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg/1280px-Nasdaq_MarketSite_%2851494550508%29.jpg",
+   "alt": "La façade lumineuse du Nasdaq MarketSite à Times Square, à New York, en septembre 2021",
+   "caption": "Le Nasdaq MarketSite, vitrine de la Bourse des valeurs technologiques, à Times Square (New York), le 19 septembre 2021",
+   "credit": "Photo : ajay_suresh, CC BY 2.0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness » (4 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « Nvidia Plunges 8%, OpenAI Revenue Miss Sends Nasdaq Down 2.37% » (4 décembre 2026)",
+    "url": "https://finance.biggo.com/news/771a9882-f23f-4fcb-a59a-a0e21307f5d5"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « Philadelphia Semiconductor Index Plunges 6.4% in a Single Day » (5 décembre 2026)",
+    "url": "https://finance.biggo.com/news/0cfa0dce-491a-4859-bfe3-d9eb810ebdc8"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Nvidia shares slide as Semafor reports company expected to delay 10-Q filing » (4 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+   },
+   {
+    "short": "Korea JoongAng Daily",
+    "name": "Korea JoongAng Daily, « KOSPI plunges 5% as OpenAI revenue concerns trigger AI stock sell-off » (4 décembre 2026)",
+    "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+   },
+   {
+    "short": "Seoul Economic Daily",
+    "name": "Seoul Economic Daily, « Roller-Coaster KOSPI Jumps 3%, Then Plunges 5% as Sell Sidecars Hit Both Markets » (4 décembre 2026)",
+    "url": "https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent"
+   },
+   {
+    "short": "TradingView",
+    "name": "TradingView, « Asia market close: Kospi tumbles 5% on OpenAI revenue report, Nikkei falls below 60,000 » (4 décembre 2026)",
+    "url": "https://www.tradingview.com/news/binance_news:63de75561094b:0-asia-market-close-kospi-tumbles-5-on-openai-revenue-report-nikkei-falls-below-60-000/"
+   },
+   {
+    "short": "Option Finance",
+    "name": "Option Finance, « Le CAC 40 stoppe sa série, l'IA questionne encore » (4 décembre 2026)",
+    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html"
+   },
+   {
+    "short": "Reuters (MarketScreener)",
+    "name": "MarketScreener (Reuters), « Gold pares losses sharply after weak US jobs data eases higher-rate worries » (4 décembre 2026)",
+    "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
+   },
+   {
+    "short": "FinScans",
+    "name": "FinScans, « Gold Rallies to $3,753 as US Payrolls Shrink by 6K in November » (4 décembre 2026)",
+    "url": "https://finscans.com/news/2026/12/04/gold-rallies-to-3753-as-us-payrolls-shrink-by-6k-in-november"
+   },
+   {
+    "short": "24/7 Wall St.",
+    "name": "24/7 Wall St., « Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It » (4 décembre 2026)",
+    "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+   },
+   {
+    "short": "MLQ.ai",
+    "name": "MLQ.ai, « Kospi sinks 5% and Nikkei falls 2.7% as OpenAI report hits AI stocks » (4 décembre 2026)",
+    "url": "https://mlq.ai/news/kospi-sinks-5-and-nikkei-falls-27-as-openai-report-hits-ai-stocks/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-ormuz-sept-conditions-trump-frappes",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Strait_of_Hormuz_connects_the_Gulf_of_Oman_with_the_Persian_Gulf.jpg/1280px-The_Strait_of_Hormuz_connects_the_Gulf_of_Oman_with_the_Persian_Gulf.jpg",
+   "alt": "Vue satellite du détroit d'Ormuz, entre la côte iranienne et la péninsule de Musandam (photo de 2022)",
+   "caption": "Le détroit d'Ormuz, qui relie le golfe d'Oman au golfe Persique, vu depuis l'espace (photo de la NASA, août 2022)",
+   "credit": "Photo : NASA, domaine public, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient",
+   "Amérique du Nord",
+   "Asie",
+   "Europe"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "coords": [
+     56.25,
+     26.57
+    ],
+    "name": "Détroit d'Ormuz, Iran",
+    "label": "Iran"
+   },
+   {
+    "coords": [
+     51.389,
+     35.689
+    ],
+    "name": "Téhéran, Iran",
+    "label": "Iran"
+   }
+  ],
+  "title": "Ormuz : Téhéran exige ses sept conditions « sans exception », Trump juge que de nouvelles frappes israéliennes « auraient du sens », mais le pétrole recule",
+  "summary": "Vendredi 4 décembre, le chef de la sécurité iranienne, Mohsen Rezaei, a répété que le détroit d'Ormuz resterait fermé tant que les sept conditions de Téhéran ne seraient pas toutes remplies. Le même jour, Donald Trump a jugé que de nouvelles frappes israéliennes sur l'Iran auraient « du sens ». Le Brent a pourtant reculé de 1,41 % [1][2][5].",
+  "points": [
+   "Mohsen Rezaei, secrétaire du Conseil suprême de sécurité nationale iranien, a écrit sur X qu'il n'y aurait « aucune exception » et « aucune remise » : les sept conditions pour rouvrir le détroit ne se négocient pas [1][2][7].",
+   "La liste complète n'a pas été publiée. Selon Rezaei et le ministre des Affaires étrangères Abbas Araghchi, elle comprend la levée des sanctions et du blocus naval américain, et la fin des combats sur tous les fronts, surtout les attaques israéliennes au Liban [2].",
+   "En face, le blocus des ports et navires iraniens par l'armée américaine a déjà fait faire demi-tour à au moins 163 navires, selon le commandement militaire américain au Moyen-Orient (Centcom) [1].",
+   "Donald Trump a déclaré que de nouvelles frappes israéliennes contre l'Iran auraient « certainement du sens » [2]. Il a précisé à la chaîne NewsNation que cela viendrait après la formation d'un nouveau gouvernement en Israël : « On verra ce qui se passe » [3].",
+   "Le président iranien Massoud Pezeshkian a, lui, assuré que l'Iran restait « prêt au dialogue » et « accueille vos propositions », tout en rappelant que ceux qui se disent pour le dialogue « nous ont attaqués trois fois » pendant des négociations [4].",
+   "Les Gardiens de la révolution, l'armée idéologique iranienne, revendiquent de nouveaux pétroliers touchés par des mines ; ces affirmations n'ont pas pu être vérifiées de façon indépendante [1][5].",
+   "À Londres, le baril de Brent pour livraison en février a fini à 91,63 dollars, en baisse de 1,41 %, et a perdu près de 4 % sur la semaine [5][6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les deux camps durcissent le ton, mais aucun ne bouge. L'Iran ferme Ormuz, les États-Unis bloquent les navires iraniens, et la seule porte de sortie évoquée par Washington est militaire.",
+   "Le protocole d'accord en 14 points signé en juin devait échanger la levée du blocus américain contre la réouverture du détroit ; il s'est effondré, et chaque camp a gardé son propre blocus [2]. Les médiations sont presque à l'arrêt depuis plusieurs semaines [4]. La guerre a commencé en février avec des frappes américaines et israéliennes sur l'Iran [4].",
+   "Les analystes cités par Al Jazeera pensent qu'aucun camp ne veut revenir à une guerre totale : les coups ciblés et les attaques de navires dans le détroit devraient donc continuer [2]. La phrase de Trump sur Israël ajoute un risque, car Israël est en pleine crise politique pour former un gouvernement [3].",
+   "Paradoxe : le pétrole baisse. Les marchés croient davantage à un surplus de production en 2027, à la hausse des stocks américains et à une demande chinoise plus faible qu'à une aggravation de la crise [5][6]."
+  ],
+  "forMe": "Ormuz reste fermé, mais le prix du baril baisse : à la pompe, ça peut te soulager un peu dans les semaines à venir. Attention : une frappe israélienne sur l'Iran pourrait tout faire repartir à la hausse en quelques heures.",
+  "figures": [
+   {
+    "value": "7",
+    "label": "conditions posées par l'Iran pour rouvrir le détroit, « sans exception »",
+    "src": 1
+   },
+   {
+    "value": "163",
+    "label": "navires détournés par le blocus américain des ports iraniens",
+    "src": 1
+   },
+   {
+    "value": "91,63 $",
+    "label": "le baril de Brent vendredi soir, en baisse de 1,41 %",
+    "src": 5
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes",
+   "sanctions"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "CBS News",
+    "name": "CBS News, « Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would “make sense” » (4 décembre 2026)",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Why are attacks intensifying in the Strait of Hormuz and what’s next? » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+   },
+   {
+    "short": "Jerusalem Post",
+    "name": "The Jerusalem Post, « Donald Trump: Israeli strikes on Iran ‘make sense’ as Tehran signals openness to talks » (4 décembre 2026)",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917124"
+   },
+   {
+    "short": "Times of Israel (Reuters)",
+    "name": "The Times of Israel (avec Reuters), « Iranian president says Tehran is ready for dialogue with US » (4 décembre 2026)",
+    "url": "https://www.timesofisrael.com/liveblog_entry/iranian-president-says-tehrn-is-ready-for-dialogue-with-us/"
+   },
+   {
+    "short": "Ouest-France (AFP)",
+    "name": "Ouest-France, « Le pétrole diminue, les craintes d’un surplus reprennent le dessus » (4 décembre 2026)",
+    "url": "https://www.ouest-france.fr/economie/energie/petrole/le-petrole-diminue-les-craintes-dun-surplus-reprennent-le-dessus-b831de86-f027-11f1-bc2f-c3f38f7e51a5"
+   },
+   {
+    "short": "Rigzone (Bloomberg)",
+    "name": "Rigzone (Bloomberg), « Oil Ends Week Lower Amid Market Slump » (4 décembre 2026)",
+    "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+   },
+   {
+    "short": "Tehran Times",
+    "name": "Tehran Times, « Rezaei: Strait of Hormuz to remain closed until Iran's conditions are fully met » (4 décembre 2026)",
+    "url": "https://www.tehrantimes.com/news/532816/Rezaei-Strait-of-Hormuz-to-remain-closed-until-Iran-s-conditions"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-lagarde-quitte-bce-forum-davos",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Christine_Lagarde_-_20250320_EP-182300A_PB9_134.jpg/1280px-Christine_Lagarde_-_20250320_EP-182300A_PB9_134.jpg",
+   "alt": "Christine Lagarde, présidente de la BCE, s'exprime devant les députés européens à Bruxelles, le 20 mars 2025",
+   "caption": "Christine Lagarde lors de son audition régulière devant la commission des affaires économiques du Parlement européen, à Bruxelles, le 20 mars 2025 (photo d'archives)",
+   "credit": "Photo : Philippe Buissin / Union européenne, CC BY 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Europe",
+  "theme": "mix",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     8.6821,
+     50.1109
+    ],
+    "name": "Francfort, Allemagne",
+    "label": "Allemagne"
+   },
+   {
+    "coords": [
+     6.1432,
+     46.2044
+    ],
+    "name": "Genève, Suisse",
+    "label": "Suisse"
+   }
+  ],
+  "title": "Christine Lagarde quittera la BCE en février pour prendre la tête du Forum de Davos, neuf mois avant la fin de son mandat",
+  "summary": "Vendredi 4 décembre, le conseil du Forum économique mondial, l'organisateur du sommet de Davos, a choisi à l'unanimité la Française Christine Lagarde comme présidente. Elle quittera la Banque centrale européenne (BCE) en février, environ neuf mois avant la fin prévue de son mandat, et l'Espagnol Pablo Hernández de Cos est le favori pour lui succéder [1][2][5].",
+  "points": [
+   "Le conseil d'administration du Forum économique mondial (WEF), basé à Genève, a voté à l'unanimité pour proposer la présidence à Christine Lagarde [2].",
+   "Elle a dit son intention d'accepter et se dit « profondément honorée », mais sous réserve : le comité d'éthique de la BCE doit d'abord examiner ce nouveau poste [1][4].",
+   "Calendrier annoncé : elle partira de la BCE en février, après la réunion annuelle de Davos en janvier, et prendrait ses fonctions au WEF dans la seconde moitié de mars [1][2].",
+   "Christine Lagarde, 70 ans, a été ministre française de l'Économie, puis directrice générale du Fonds monétaire international (FMI) de 2011 à 2019, avant de diriger la BCE [1][3].",
+   "Elle succède au fondateur du Forum, Klaus Schwab, parti en 2025 sur fond d'enquête pour des fautes présumées [1].",
+   "À la BCE, deux candidats ont été proposés pour la remplacer : l'Espagnol Pablo Hernández de Cos et le Néerlandais Klaas Knot [7]. Lors d'un sommet le 26 novembre, une majorité de pays de la zone euro a soutenu Hernández de Cos [5][6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la BCE, qui fixe les taux d'intérêt de la zone euro, va changer de patron environ neuf mois plus tôt que prévu, et le choix de son successeur se joue dès ce mois de décembre [1][5].",
+   "La BCE décide du coût des crédits immobiliers, des prêts aux entreprises et du rendement de l'épargne. Un changement de président peut changer le ton de l'institution : plus prudent face à l'inflation, ou plus attentif à la croissance. Le choix du successeur est donc très politique entre pays du Nord et du Sud [6][7].",
+   "Le Conseil européen, qui réunit les chefs d'État et de gouvernement, doit faire la nomination en décembre, après avoir consulté le Parlement européen et le conseil des gouverneurs de la BCE [5].",
+   "Pour le Forum de Davos, l'arrivée d'une figure aussi connue doit tourner la page de la crise ouverte par le départ de Klaus Schwab [1]."
+  ],
+  "forMe": "Si tu as un crédit à taux variable ou de l'épargne en euros, la personne qui dirige la BCE compte pour toi : ses décisions sur les taux se répercutent sur ce que coûtent tes emprunts et sur ce que rapporte ton livret. Le passage de relais se fera au début de 2027.",
+  "figures": [
+   {
+    "value": "Unanimité",
+    "label": "vote du conseil du Forum économique mondial pour proposer la présidence à Lagarde",
+    "src": 2
+   },
+   {
+    "value": "9 mois",
+    "label": "avance environ du départ de Lagarde de la BCE par rapport à la fin de son mandat",
+    "src": 1
+   },
+   {
+    "value": "2 candidats",
+    "label": "pour lui succéder : Pablo Hernández de Cos (Espagne) et Klaas Knot (Pays-Bas)",
+    "src": 7
+   }
+  ],
+  "next": [
+   {
+    "when": "Décembre 2026",
+    "what": "Le Conseil européen doit nommer le successeur de Christine Lagarde à la tête de la BCE [5]."
+   },
+   {
+    "when": "Janvier 2027",
+    "what": "Réunion annuelle du Forum économique mondial à Davos, la dernière avant le départ de Lagarde de la BCE [1]."
+   },
+   {
+    "when": "Seconde moitié de mars 2027",
+    "what": "Christine Lagarde doit prendre ses fonctions à la tête du Forum [2]."
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Outgoing ECB President Lagarde picked to head World Economic Forum » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+   },
+   {
+    "short": "WEF",
+    "name": "Forum économique mondial, « Christine Lagarde WEF Chair: World Economic Forum Decision » (4 décembre 2026)",
+    "url": "https://www.weforum.org/media/christine-lagarde-wef-chair-world-economic-forum"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Christine Lagarde élue présidente du Forum économique mondial » (4 décembre 2026)",
+    "url": "https://fr.euronews.com/2026/12/04/christine-lagarde-elue-presidente-du-forum-economique-mondial"
+   },
+   {
+    "short": "SCMP",
+    "name": "South China Morning Post, « Christine Lagarde elected as next World Economic Forum chair » (4 décembre 2026)",
+    "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Eurozone leaders back Hernández de Cos to succeed Lagarde at ECB » (26 novembre 2026)",
+    "url": "https://www.euronews.com/2026/11/26/eurozone-leaders-back-hernandez-de-cos-to-succeed-lagarde-at-ecb"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Pablo Hernández de Cos set to succeed Lagarde as ECB president » (26 novembre 2026)",
+    "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
+   },
+   {
+    "short": "Brussels Times",
+    "name": "The Brussels Times, « ECB succession race begins as euro area nominates two for top role » (novembre 2026)",
+    "url": "https://www.brusselstimes.com/eu-affairs/2399877/ecb-succession-race-begins-as-euro-area-nominates-two-for-top-role"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-lycees-etudiants-lecornu-annonces",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/CRS_devant_le_lyc%C3%A9e_C%C3%A9zanne_%C3%A0_Aix-en-Provence_afin_d%27emp%C3%AAcher_un_blocus%2C_le_5_novembre_2026.jpg/1280px-CRS_devant_le_lyc%C3%A9e_C%C3%A9zanne_%C3%A0_Aix-en-Provence_afin_d%27emp%C3%AAcher_un_blocus%2C_le_5_novembre_2026.jpg",
+   "alt": "Des policiers des CRS postés devant l'entrée du lycée Paul-Cézanne à Aix-en-Provence, le 5 novembre 2026",
+   "caption": "Des CRS devant le lycée Paul-Cézanne, à Aix-en-Provence, pour empêcher le blocage de l'établissement pendant le mouvement lycéen, le 5 novembre 2026",
+   "credit": "Photo : Gabriel from92, CC0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Europe",
+  "theme": "mix",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     2.3522,
+     48.8566
+    ],
+    "name": "Paris, France",
+    "label": "France"
+   }
+  ],
+  "title": "Après plus de deux mois de blocages dans les lycées et les facs, Lecornu promet des « annonces importantes » lundi, à glisser dans un budget déjà sous la menace du 49.3",
+  "summary": "Vendredi 4 décembre, Matignon a annoncé que le Premier ministre Sébastien Lecornu tiendra lundi 7 décembre une conférence de presse avec des « annonces importantes » pour les lycéens et les étudiants. Ces mesures doivent entrer dans le budget 2027, alors que le mouvement de la jeunesse dure depuis plus de deux mois [1][4].",
+  "points": [
+   "Les mesures seront intégrées au projet de budget 2027, mais leur contenu reste secret : Matignon dit seulement qu'elles concernent lycéens et étudiants et auront un coût [1][3].",
+   "Le gouvernement s'est déjà engagé sur 15 000 places de plus dans l'enseignement supérieur à partir de 2027, dont 10 000 en BTS et 4 000 en BUT, et sur 500 postes de professeurs [2].",
+   "Il a aussi promis d'indexer sur l'inflation les bourses du Crous à partir de la rentrée 2027, pour un coût de 37 millions d'euros la première année. Sébastien Lecornu s'est dit prêt, dans Le Figaro, à « aller plus loin » sur les bourses des étudiants des classes moyennes [2].",
+   "Selon Sortiraparis, qui n'a pas de confirmation de Matignon, la suppression de postes d'enseignants prévue dans le secondaire pourrait être annulée [3].",
+   "Selon le site Actu Alt Plus, les organisations de jeunesse réclament bien plus : 20 milliards d'euros de mesures d'urgence, 200 euros de plus par mois pour les boursiers, des bourses pour 300 000 étudiants supplémentaires, 250 000 places en plus dans le supérieur et la suppression de Parcoursup [5].",
+   "Les lycéens demandent aussi des classes moins chargées, des professeurs remplacés quand ils sont absents et la fin de l'interdiction du téléphone portable, en vigueur depuis la rentrée 2026 [5].",
+   "Les blocages reculent, mais les organisations disent rester déterminées et accusent le gouvernement d'attendre que le mouvement s'essouffle [4][6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le gouvernement tente d'éteindre le plus long mouvement de jeunes depuis des années avec des mesures chiffrées, au moment même où il cherche à faire voter un budget très serré [1][7].",
+   "Le mouvement porte sur des sujets concrets : places à l'université, montant des bourses, logement, nombre de professeurs. Beaucoup de ces jeunes voteront pour la première fois à la présidentielle d'avril 2027, ce qui pèse sur tous les partis [5].",
+   "Le calendrier est délicat. Sébastien Lecornu veut un budget adopté avant Noël, avec un déficit de 5 % du PIB en 2027, et se dit prêt à utiliser le 49.3, l'article de la Constitution qui permet de faire passer un texte sans vote mais expose le gouvernement à une motion de censure [7][8].",
+   "Il a aussi reconnu que la France, entrée en récession, n'atteindra pas 1 % de croissance en 2027 : chaque euro dépensé pour les jeunes devra être trouvé ailleurs [8]."
+  ],
+  "forMe": "Si tu es lycéen, étudiant ou parent, regarde lundi ce qui sera annoncé sur les bourses et les places dans le supérieur : c'est ce qui peut changer concrètement à la rentrée 2027. Pour tout le monde, ces mesures s'ajoutent à un budget qui pourrait encore faire tomber le gouvernement.",
+  "figures": [
+   {
+    "value": "15 000",
+    "label": "places de plus promises dans le supérieur à partir de 2027",
+    "src": 2
+   },
+   {
+    "value": "37 M€",
+    "label": "coût la première année de l'indexation des bourses du Crous sur l'inflation",
+    "src": 2
+   },
+   {
+    "value": "20 Md€",
+    "label": "de mesures d'urgence réclamées par les organisations de jeunesse",
+    "src": 5
+   }
+  ],
+  "next": [
+   {
+    "when": "7 décembre",
+    "what": "Conférence de presse de Sébastien Lecornu avec ses annonces pour les lycéens et les étudiants [1]."
+   },
+   {
+    "when": "Avant Noël",
+    "what": "Le gouvernement veut faire adopter le budget 2027, au besoin avec le 49.3 [7][8]."
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "franceinfo",
+    "name": "franceinfo, « Le Premier ministre fera “des annonces importantes concernant les lycéens et les étudiants” lors d'une conférence de presse lundi 7 décembre » (4 décembre 2026)",
+    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html"
+   },
+   {
+    "short": "L'Express",
+    "name": "L'Express Éducation, « Sébastien Lecornu dévoilera lundi 7 décembre ses mesures pour les étudiants, et se dit prêt à aller plus loin sur les bourses des classes moyennes » (4 décembre 2026)",
+    "url": "https://lexpress-education.com/actualites/sebastien-lecornu-annonces-lundi-7-decembre-etudiants/"
+   },
+   {
+    "short": "Sortiraparis",
+    "name": "Sortiraparis, « Crise lycéenne et étudiante : Sébastien Lecornu prend la parole ce lundi 7 décembre » (décembre 2026)",
+    "url": "https://www.sortiraparis.com/actualites/a-paris/articles/360324-crise-lyceenne-et-etudiante-sebastien-lecornu-prend-la-parole-ce-lundi-7-decembre"
+   },
+   {
+    "short": "AFP",
+    "name": "La DH (AFP), « La jeunesse mobilisée refuse de voir le mouvement s'essouffler » (26 novembre 2026)",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/11/26/la-jeunesse-mobilisee-refuse-de-voir-le-mouvement-sessouffler-RVSPCATZWBE77K36TLVXUHSF3U/"
+   },
+   {
+    "short": "Actu Alt Plus",
+    "name": "Actu Alt Plus, « Pourquoi les lycéens manifestent le 1er décembre 2026 » (décembre 2026)",
+    "url": "https://www.actu-alt-plus.com/idees-solutions/pourquoi-lyceens-manifestent-1er-decembre-2026-revendications/45815/"
+   },
+   {
+    "short": "La Gazette France",
+    "name": "La Gazette France, « Mobilisation de la jeunesse : les organisations veulent maintenir la pression malgré le recul des blocages » (novembre 2026)",
+    "url": "https://www.lagazettefrance.fr/article/mobilisation-de-la-jeunesse-les-organisations-veulent-maintenir-la-pression-malgre-le-recul-des-blocages"
+   },
+   {
+    "short": "LCP",
+    "name": "LCP, « Budget 2027 : Sébastien Lecornu prêt à recourir au 49.3 » (2 décembre 2026)",
+    "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+   },
+   {
+    "short": "Public Sénat",
+    "name": "Public Sénat, « Budget 2027 : Sébastien Lecornu prêt à avoir recours au 49.3 » (2 décembre 2026)",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-pret-a-avoir-recours-au-49-3"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-russie-sarov-explosion-centre-nucleaire",
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B4%D1%80%D0%B0%D0%BC%D1%8B._%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C_2024_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+   "alt": "Le théâtre dramatique de Sarov sous la neige, en février 2024",
+   "caption": "Le théâtre de Sarov, ville fermée qui abrite le principal centre russe de recherche sur les armes nucléaires, en février 2024 (photo d'archives)",
+   "credit": "Photo : Spectre2272, CC0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     43.324,
+     54.9333
+    ],
+    "name": "Sarov, Russie",
+    "label": "Russie"
+   }
+  ],
+  "title": "Russie : cinq morts dans une explosion au cœur de Sarov, la ville secrète des armes nucléaires, Moscou assure qu'aucune radioactivité ne s'est échappée",
+  "summary": "Vendredi 4 décembre, une explosion suivie d'un incendie a tué cinq employés du Centre nucléaire fédéral de Sarov, le principal centre russe de recherche sur les armes atomiques. Selon les autorités, c'est une charge de poudre qui a explosé seule dans un atelier de munitions classiques, sans fuite radioactive [1][2][4].",
+  "points": [
+   "Le bilan officiel est de cinq morts [1][3]. Euronews parle d'au moins cinq morts sur ce site « ultra-secret » [4].",
+   "Le Centre nucléaire fédéral évoque l'« autodétonation d'une charge de poudre » dans un atelier expérimental qui fabrique des munitions conventionnelles, c'est-à-dire non nucléaires [1].",
+   "L'incendie a été circonscrit et vite éteint. Le centre affirme que cet atelier n'a pas de lien avec le cycle nucléaire et qu'il n'y a eu « aucune menace pour les personnes et l'environnement » [1][3].",
+   "La même nuit, l'armée ukrainienne a dit avoir frappé une usine de munitions à Dzerjinsk, à environ 145 kilomètres au nord de Sarov, mais sans parler du centre nucléaire [1].",
+   "Kiev affirme ne pas être impliqué dans l'explosion de Sarov [2]. Aucun lien n'est établi entre les deux événements [1].",
+   "Le porte-parole du Kremlin, Dmitri Peskov, a promis une aide de l'État aux familles des victimes [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un accident mortel frappe le lieu le plus protégé de l'industrie militaire russe, la nuit même où l'Ukraine dit avoir frappé une usine de munitions à environ 145 kilomètres de là [1][2].",
+   "Sarov est une ville fermée : on ne peut y entrer sans autorisation, car elle abrite le cœur de la recherche sur la bombe atomique russe [1]. Toute explosion y attire l'attention, même si elle touche un atelier de munitions classiques.",
+   "Ce n'est pas le premier drame dans ce secteur. En août 2019, l'explosion d'un moteur de missile sur un site d'essai du nord de la Russie avait tué cinq ingénieurs de l'agence nucléaire Rosatom [5].",
+   "Les autorités russes mettent en avant l'absence de radioactivité. Sans accès indépendant au site, ces informations ne peuvent pas être vérifiées [1][4]."
+  ],
+  "forMe": "Aucun risque de radioactivité n'est signalé, ni en Russie ni en Europe. Cette explosion rappelle surtout que la guerre en Ukraine se joue aussi dans les usines d'armement, loin du front, et que ces sites restent fragiles.",
+  "figures": [
+   {
+    "value": "5",
+    "label": "employés tués selon le bilan officiel russe",
+    "src": 1
+   },
+   {
+    "value": "145 km",
+    "label": "environ entre Sarov et l'usine de Dzerjinsk visée par l'Ukraine la même nuit",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "AP",
+    "name": "The Boston Globe (AP), « Blast at Russia's main nuclear arms research center kills 5, but officials say no radiation leaked » (4 décembre 2026)",
+    "url": "https://www.bostonglobe.com/2026/12/04/business/blast-russias-main-nuclear-arms-research-center-kills-5-officials-say-no-radiation-leaked/"
+   },
+   {
+    "short": "ABC7",
+    "name": "ABC7, « 5 workers killed in explosion, fire at Russian nuclear weapons research center in Sarov; Ukraine says not involved » (4 décembre 2026)",
+    "url": "https://abc7.com/story/russia-news-today-5-workers-killed-explosion-fire-russian-nuclear-weapons-research-center-sarov-ukraine-says-not-involved/20118801/"
+   },
+   {
+    "short": "AP",
+    "name": "Yahoo News (AP), « 5 people dead after gunpowder blast at Russian nuclear center; no radiation leak, say officials » (4 décembre 2026)",
+    "url": "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Explosion dans un site d'armes nucléaires ultra-secret russe à Sarov fait au moins cinq morts » (4 décembre 2026)",
+    "url": "https://fr.euronews.com/video/2026/12/04/explosion-dans-un-site-darmes-nucleaires-ultra-secret-russe-a-sarov-fait-au-moins-cinq-mor"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Russian nuclear engineers buried after 'Skyfall' nuclear blast » (13 août 2019)",
+    "url": "https://www.aljazeera.com/news/2019/8/13/russian-nuclear-engineers-buried-after-skyfall-nuclear-blast"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-pologne-budget-2027-deficit-defense",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2024-09_Sejm_RP_Sala_Posiedze%C5%84_%284%29.jpg/1280px-2024-09_Sejm_RP_Sala_Posiedze%C5%84_%284%29.jpg",
+   "alt": "L'hémicycle vide du Sejm, la chambre basse du Parlement polonais, à Varsovie, en septembre 2024",
+   "caption": "La salle des séances du Sejm, à Varsovie, en septembre 2024 (photo d'archives)",
+   "credit": "Photo : Marek Mróz, CC BY 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     21.0122,
+     52.2297
+    ],
+    "name": "Varsovie, Pologne",
+    "label": "Pologne"
+   }
+  ],
+  "title": "Pologne : les députés votent un budget 2027 avec un déficit géant de 281 milliards de zlotys, dont près de 200 milliards pour l'armée",
+  "summary": "Vendredi 4 décembre, le Sejm, la chambre basse du Parlement polonais, a adopté le budget 2027 par 236 voix contre 206. Le déficit de l'État pourra atteindre 281,2 milliards de zlotys, et la défense recevra 198 milliards, plus de 4,5 % de la richesse nationale [1][2][3].",
+  "points": [
+   "Le budget prévoit 696,4 milliards de zlotys de recettes et 977,6 milliards de dépenses, soit un déficit plafonné à 281,2 milliards [2][4].",
+   "Le vote : 236 voix pour, 206 contre, aucune abstention [2]. Les députés ont rejeté la plupart des quelque 130 amendements, dont celui de la gauche qui voulait retirer 100 millions de zlotys à la chancellerie du président [1][3].",
+   "La défense aura 198 milliards de zlotys, au-delà de 4,5 % du PIB, et la santé 274 milliards [3][5].",
+   "L'État devra emprunter 564,2 milliards de zlotys au total en 2027, et 316 milliards en net une fois les remboursements déduits [3].",
+   "Le ministre des Finances, Andrzej Domański, défend un budget « pour les gens, la sécurité et le développement » [5]. Pour le député d'opposition Zbigniew Kuźmiuk (PiS), c'est le quatrième budget de la coalition « avec un déficit gigantesque » [3].",
+   "Le même jour, le Sejm a rejeté par 231 voix contre 199 une motion de défiance contre le ministre de l'Agriculture, Stefan Krajewski [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Pologne, en première ligne face à la Russie, choisit de s'endetter fortement pour réarmer, et assume un déficit que même la presse qualifie d'« énorme » [1][3].",
+   "Pour comparaison, le déficit représente plus de 40 % des recettes de l'État : sur 10 zlotys dépensés, près de 3 sont empruntés [2][4]. L'opposition accuse Andrzej Domański d'avoir perdu le contrôle des finances publiques [3].",
+   "Le vote tombe en pleine guerre entre le gouvernement de Donald Tusk et le président nationaliste Karol Nawrocki, qui multiplie les vetos et bloque la nomination de juges à la Cour constitutionnelle. Tusk lui a proposé un tête-à-tête pour faire baisser la tension [7].",
+   "Le président ne peut pas mettre son veto au budget, mais il peut le transmettre à cette même Cour constitutionnelle [3]."
+  ],
+  "forMe": "Si tu suis l'Europe de la défense, la Pologne y consacre plus de 4,5 % de sa richesse, une part considérable de son budget. Côté finances, un tel déficit se paie par des emprunts : les taux auxquels Varsovie empruntera seront à surveiller.",
+  "figures": [
+   {
+    "value": "281,2 Md zł",
+    "label": "déficit maximal de l'État polonais prévu pour 2027",
+    "src": 2
+   },
+   {
+    "value": "198 Md zł",
+    "label": "pour la défense en 2027, plus de 4,5 % du PIB",
+    "src": 3
+   },
+   {
+    "value": "236 contre 206",
+    "label": "vote des députés sur le budget, vendredi 4 décembre",
+    "src": 2
+   }
+  ],
+  "next": [
+   {
+    "when": "8 décembre",
+    "what": "Le budget est transmis au Sénat polonais [3]."
+   },
+   {
+    "when": "15 janvier 2027",
+    "what": "Le Sejm examine les éventuels amendements du Sénat [3]."
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Rzeczpospolita",
+    "name": "Rzeczpospolita, « Sejm przyjął budżet na 2027 r. Będzie podwyżka w budżetówce, nie będzie cięcia u prezydenta » (4 décembre 2026)",
+    "url": "https://www.rp.pl/finanse/art45589441-sejm-przyjal-ustawe-budzetowa-na-2027-r-wiecej-na-bezpieczenstwo-i-zdrowie"
+   },
+   {
+    "short": "TVP Info",
+    "name": "TVP Info, « Sejm uchwalił ustawę budżetową na 2027 r. Deficyt nie może przekroczyć 281,2 mld zł » (4 décembre 2026)",
+    "url": "https://www.tvp.info/96869184/sejm-uchwalil-ustawe-budzetowa-na-2027-r-deficyt-nie-moze-przekroczyc-2812-mld-zl"
+   },
+   {
+    "short": "Dziennik.pl",
+    "name": "Dziennik.pl, « Budżet na rok 2027 uchwalony. Olbrzymi deficyt » (4 décembre 2026)",
+    "url": "https://gospodarka.dziennik.pl/news/artykuly/11412380,budzet-na-rok-2027-uchwalony-olbrzymi-deficyt.html"
+   },
+   {
+    "short": "money.pl",
+    "name": "money.pl, « Budżet na 2027 r. Sejm zdecydował » (4 décembre 2026)",
+    "url": "https://www.money.pl/gospodarka/budzet-na-2027-r-sejm-zdecydowal-7357939753400576a.html"
+   },
+   {
+    "short": "Wprost",
+    "name": "Wprost, « Budżet na 2027 rok. Jest decyzja Sejmu ws. ustawy » (4 décembre 2026)",
+    "url": "https://biznes.wprost.pl/finanse-i-inwestycje/12522427/budzet-na-2027-rok-jest-decyzja-sejmu-ws-ustawy.html"
+   },
+   {
+    "short": "zachod.pl",
+    "name": "zachod.pl, « Wniosek o wotum nieufności wobec ministra rolnictwa. Jest decyzja Sejmu » (4 décembre 2026)",
+    "url": "https://zachod.pl/1601244/wniosek-o-wotum-nieufnosci-wobec-ministra-rolnictwa-jest-decyzja-sejmu/"
+   },
+   {
+    "short": "PAP",
+    "name": "PAP, « Tusk offers face-to-face talks with Nawrocki to defuse Poland crisis » (2026)",
+    "url": "https://www.pap.pl/en/news/tusk-offers-face-face-talks-nawrocki-defuse-poland-crisis"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-chine-fujian-incendie-tunnel",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/G15_Feiluanling_Tunnel_%2820170129145005%29.jpg/1280px-G15_Feiluanling_Tunnel_%2820170129145005%29.jpg",
+   "alt": "L'entrée d'un tunnel routier de l'autoroute G15, à Feiluan, dans la région de Ningde (Fujian), en janvier 2017",
+   "caption": "Le tunnel de Feiluanling, sur l'autoroute G15 Shenyang-Haikou, dans la région de Ningde (Fujian), en janvier 2017 (photo d'archives : ce n'est pas le tunnel de Jikeng)",
+   "credit": "Photo : N509FZ, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     120.2167,
+     27.3246
+    ],
+    "name": "Fuding, province du Fujian, Chine",
+    "label": "Chine"
+   }
+  ],
+  "title": "Chine : un camion prend feu dans un tunnel d'autoroute du Fujian, 26 morts asphyxiés par la fumée",
+  "summary": "Dans la nuit du vendredi 4 au samedi 5 décembre, un poids lourd a pris feu dans le tunnel de Jikeng, sur l'autoroute côtière Shenyang-Haikou, près de Fuding (Fujian). La fumée a piégé les véhicules derrière lui : 26 personnes sont mortes, selon la télévision d'État CCTV. La cause de l'incendie reste inconnue [1][3][4].",
+  "points": [
+   "Le feu a pris vers 23 h 50 vendredi, heure locale, selon CCTV [1]. Un semi-remorque lourd s'est enflammé dans le tunnel de Jikeng, sur l'autoroute G15 qui relie Shenyang à Haikou, entre la ville de Fuding et le district de Xiapu, dans la région de Ningde [3][7].",
+   "Selon le bureau de gestion des urgences de Fuding, l'incendie a dégagé une épaisse fumée qui a bloqué les véhicules et leurs occupants derrière le camion. Les secours ont trouvé 26 personnes prisonnières : 22 étaient déjà mortes, 4 ont été emmenées à l'hôpital [4].",
+   "Samedi, CCTV a annoncé que le bilan montait à 26 morts [1][8]. La plupart des victimes sont mortes intoxiquées par la fumée, et non brûlées [5].",
+   "Un chauffeur de poids lourd qui a survécu raconte que le camion en feu roulait dans l'autre sens. D'après lui, la fumée noire et grasse est passée dans son tube du tunnel, sans doute par une galerie d'évacuation qui relie les deux tubes [6]. Un autre rescapé dit avoir couru une centaine de mètres pour sortir [5]. Ces récits n'ont pas été confirmés par les autorités.",
+   "L'incendie a été éteint. La circulation reste coupée sur ce tronçon, et une enquête est en cours, selon les autorités de Fuding [4][8].",
+   "La cause du feu n'était pas connue samedi [1][2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : dans un tunnel, ce n'est pas tant le feu qui tue que la fumée, qui remplit en quelques minutes un espace fermé et empêche de voir et de respirer ; ici, la quasi-totalité des victimes en est morte [5].",
+   "Le tunnel se trouve sur l'autoroute G15, qui relie Shenyang, dans le nord-est, à Haikou, sur l'île de Hainan, en longeant la côte [3][7]. Le récit du rescapé, s'il se confirme, pose une question précise : les galeries entre les deux tubes, faites pour sauver des vies, ont-elles laissé passer la fumée [6] ?",
+   "L'enquête devra dire ce que transportait le camion, comment le feu a démarré et si la ventilation du tunnel a fonctionné. Les médias chinois ont relayé les bilans officiels, qui sont passés de 22 à 26 morts en quelques heures [4][8]."
+  ],
+  "forMe": "Si tu traverses un long tunnel en voiture, en France ou ailleurs, les consignes sont les mêmes : en cas de fumée, ne reste pas dans ta voiture, rejoins à pied l'issue de secours la plus proche, signalée par des panneaux verts. Ce drame rappelle que quelques minutes suffisent pour que la fumée devienne mortelle.",
+  "figures": [
+   {
+    "value": "26",
+    "label": "morts dans l'incendie du tunnel de Jikeng, selon CCTV samedi",
+    "src": 1
+   },
+   {
+    "value": "22 puis 26",
+    "label": "le bilan officiel, passé de 22 morts sur place à 26 après le décès des 4 blessés",
+    "src": 8
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Reuters",
+    "name": "Reuters via KFGO, « Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports » (4 décembre 2026)",
+    "url": "https://kfgo.com/2026/12/04/truck-fire-in-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports/"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says » (5 décembre 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says"
+   },
+   {
+    "short": "ABC (Australie)",
+    "name": "ABC News, « Fire in Chinese traffic tunnel kills 26 people, CCTV reports » (5 décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+   },
+   {
+    "short": "Sina",
+    "name": "Sina, « 沈海高速一隧道内一重型半挂牵引车起火发生事故，现场26名人员被困，其中22人确认已无生命体征 » (5 décembre 2026)",
+    "url": "https://k.sina.cn/article_6105713761_16bedcc6101902gokw.html"
+   },
+   {
+    "short": "Oriental Daily",
+    "name": "Oriental Daily (Malaisie), « 福建高速隧道货车起火夺26命多数烟熏致死 生存者：百米冲刺狂奔逃命 » (5 décembre 2026)",
+    "url": "https://www.orientaldaily.com.my/news/international/2026/12/05/868121"
+   },
+   {
+    "short": "NetEase",
+    "name": "NetEase, « 沈海高速吉坑隧道起火浓烟倒灌 大货车司机亲历惊魂一刻 » (5 décembre 2026)",
+    "url": "https://163.com/news/article/LDCOIFVK0001899O.html"
+   },
+   {
+    "short": "ThePrint (PTI)",
+    "name": "ThePrint (PTI), « Fire breaks out in tunnel in China, killing 26 » (5 décembre 2026)",
+    "url": "https://theprint.in/world/fire-breaks-out-in-tunnel-in-china-killing-26/3118251/"
+   },
+   {
+    "short": "Sina",
+    "name": "Sina, « 宁德福鼎隧道车辆着火事故已致26人死亡，目前火情已扑灭，事故路段暂未恢复通行 » (5 décembre 2026)",
+    "url": "https://k.sina.cn/article_5953190046_162d6789e06703ysd5.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-mercosur-milei-lula-ligne-rouge",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lulamilei.jpg/1280px-Lulamilei.jpg",
+   "alt": "Javier Milei et Luiz Inácio Lula da Silva côte à côte, en décembre 2025",
+   "caption": "Les présidents argentin Javier Milei et brésilien Lula da Silva, en décembre 2025",
+   "credit": "Photo : Gobierno argentino, CC BY 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Amériques",
+  "theme": "mix",
+  "zones": [
+   "Amérique latine",
+   "Amérique du Nord",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -56.1645,
+     -34.9011
+    ],
+    "name": "Montevideo, Uruguay",
+    "label": "Uruguay"
+   },
+   {
+    "coords": [
+     -58.3816,
+     -34.6037
+    ],
+    "name": "Buenos Aires, Argentine",
+    "label": "Argentine"
+   }
+  ],
+  "title": "Mercosur : Milei prend la tête du bloc en refusant tout « veto » à son accord avec Washington, Lula dénonce une « ligne rouge » franchie",
+  "summary": "Vendredi 4 décembre à Montevideo, l'Argentine de Javier Milei a pris pour six mois la présidence du Mercosur, le marché commun sud-américain. Le sommet a tourné à l'affrontement : Milei veut négocier seul avec le monde, Lula accuse l'Argentine et l'Uruguay de franchir une « ligne rouge » [1][3][6].",
+  "points": [
+   "C'était le 69e sommet des chefs d'État du Mercosur. L'Uruguay de Yamandú Orsi a passé la présidence tournante à l'Argentine [6].",
+   "Milei a promis de revoir le tarif extérieur commun (les droits de douane que tous les membres appliquent aux produits venus d'ailleurs) et de « donner plus de liberté pour que chaque pays négocie avec le monde » [4]. Il a aussi proposé une commission régionale contre le crime organisé [3].",
+   "« L'Argentine n'accepte pas de droit de veto sur les accords que notre pays décide de négocier », a lancé Milei, visant son accord commercial avec les États-Unis [1][5]. Ce pacte supprime les droits de douane sur 1 675 produits argentins, en échange de concessions sur 221 produits américains [5].",
+   "Lula a répondu que les accords séparés avec les États-Unis, les Émirats arabes unis ou d'autres violent « la lettre et l'esprit » du Mercosur [2]. Il a ajouté que le Brésil n'aurait « pas d'autre choix » que de chercher lui aussi ses propres accords [1][4].",
+   "Les deux présidents ne se sont pas salués lors de la photo officielle et n'ont eu aucun tête-à-tête [3][4].",
+   "Orsi a défendu une voie médiane : l'Uruguay préfère les accords en bloc, mais veut être libre d'avancer seul faute de consensus [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le Mercosur est une union douanière, c'est-à-dire que ses membres négocient ensemble et taxent pareil les importations ; si chacun signe de son côté, le bloc devient une simple zone de libre-échange et perd son poids collectif [1][4].",
+   "Le différend est aussi politique. Milei avait soutenu Flávio Bolsonaro, le rival d'extrême droite de Lula, à la présidentielle brésilienne d'octobre, et traité Lula de « voleur » ; en retour, Lula ne l'a pas invité à son investiture pour un quatrième mandat en janvier [1].",
+   "L'enjeu est concret pour l'Europe : l'accord entre l'Union européenne et le Mercosur s'applique de façon provisoire depuis mai [1]. Milei promet de lever les obstacles administratifs qui empêchent les exportateurs d'en profiter [1][2].",
+   "Le chef de la diplomatie argentine, Pablo Quirno, avait annoncé un Mercosur « plus ouvert, flexible et compétitif » [6]. Avec l'Argentine aux commandes et le Brésil prêt à faire cavalier seul, la règle de négociation commune, vieille de 35 ans, vacille [2]."
+  ],
+  "forMe": "Le Mercosur, c'est le bloc avec lequel l'Union européenne applique depuis mai un grand accord de libre-échange. S'il se divise, chaque pays pourrait finir par négocier ses propres règles, et les échanges agricoles et industriels avec la France deviendraient plus compliqués.",
+  "figures": [
+   {
+    "value": "1 675",
+    "label": "produits argentins exemptés de droits de douane américains par l'accord défendu par Milei",
+    "src": 5
+   },
+   {
+    "value": "6 mois",
+    "label": "durée de la présidence argentine du Mercosur",
+    "src": 6
+   }
+  ],
+  "next": [
+   {
+    "when": "Premier semestre 2027",
+    "what": "Présidence argentine du Mercosur, avec la révision du tarif extérieur commun voulue par Milei [4][6]."
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Courthouse News",
+    "name": "Courthouse News Service, « Brazil's Lula accuses Mercosur allies of breaching 'red line' on joint negotiations » (4 décembre 2026)",
+    "url": "https://www.courthousenews.com/brazils-lula-accuses-mercosur-allies-of-breaching-red-line-on-joint-negotiations/"
+   },
+   {
+    "short": "Buenos Aires Herald",
+    "name": "Buenos Aires Herald, « Mercosur summit: Milei calls for more flexibility, Lula says 'red line' has been crossed » (4 décembre 2026)",
+    "url": "https://buenosairesherald.com/politics/milei-calls-for-more-flexibility-for-mercosur-avoids-lula-at-bloc-summit"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « Javier Milei asumió la presidencia pro tempore del Mercosur en una cumbre marcada por la tensión con Lula » (4 décembre 2026)",
+    "url": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/"
+   },
+   {
+    "short": "La Nación",
+    "name": "La Nación, « Tensa cumbre del Mercosur: Milei dijo que no tolerará vetos al acuerdo con EE.UU. y Lula advirtió que negociará con otros países » (4 décembre 2026)",
+    "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+   },
+   {
+    "short": "Los Andes",
+    "name": "Los Andes, « Milei advirtió ante el Mercosur que no tolerará vetos al acuerdo con Estados Unidos » (4 décembre 2026)",
+    "url": "https://www.losandes.com.ar/politica/milei-advirtio-el-mercosur-que-no-tolerara-vetos-al-acuerdo-estados-unidos-n6016730"
+   },
+   {
+    "short": "EFE / Infobae",
+    "name": "Infobae (EFE), « Mercosur inicia en Montevideo la cumbre de jefes de Estado y Estados asociados » (4 décembre 2026)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/04/mercosur-inicia-en-montevideo-la-cumbre-de-jefes-de-estado-y-estados-asociados/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-liban-hezbollah-journee-colere",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Grand_Serail%2C_Government_Palace%2C_Beirut.jpg/1280px-Grand_Serail%2C_Government_Palace%2C_Beirut.jpg",
+   "alt": "La façade du Grand Sérail, siège du gouvernement libanais, à Beyrouth (photo d'août 2017)",
+   "caption": "Le Grand Sérail, siège du gouvernement à Beyrouth, près duquel des partisans du Hezbollah ont affronté les forces de l'ordre (photo d'archives, 2017)",
+   "credit": "Photo : Pjposullivan1, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient"
+  ],
+  "geo": [
+   {
+    "coords": [
+     35.5018,
+     33.8938
+    ],
+    "name": "Beyrouth, Liban",
+    "label": "Liban"
+   }
+  ],
+  "title": "Liban : le Hezbollah lance une « journée de la colère » dans tout le pays contre l'État, qui veut juger les convoyeurs de ses 500 kilos d'explosifs",
+  "summary": "Vendredi 4 décembre, pour le quatrième jour d'affilée, des partisans du Hezbollah ont manifesté dans tout le Liban contre le gouvernement. Ils refusent que la justice juge l'affaire d'un camion de 500 kilos d'explosifs appartenant au mouvement chiite. Le parti promet une « nouvelle phase » de mobilisation [1][2][5].",
+  "points": [
+   "Le 5 octobre, les forces de sécurité ont arrêté à un barrage de Dahr el-Baïdar, à l'est de Beyrouth, un camion chargé d'environ 500 kilos d'explosifs, et interpellé deux hommes [2][5].",
+   "Le Hezbollah a reconnu que la cargaison était à lui. Son secrétaire général, Naïm Qassem, a dit que les transporteurs étaient des membres du mouvement et que les explosifs devaient servir contre Israël [2].",
+   "Le 1er décembre, le gouvernement a confié le dossier au Conseil de justice, la plus haute juridiction pénale du pays. Treize personnes sont poursuivies [5]. C'est la première fois que l'État prend une telle mesure contre le Hezbollah, qui y voit une « haute trahison » [2].",
+   "Jeudi soir, près du Grand Sérail, le siège du gouvernement, des manifestants ont lancé des pierres et des feux d'artifice sur les forces de l'ordre, qui ont répliqué au gaz lacrymogène [5]. L'armée a arrêté sept personnes [4].",
+   "Vendredi, les rassemblements ont été les plus étendus depuis le début du mouvement, avec de grandes foules dans les villes du Sud. Des routes ont été coupées à Beyrouth et près de l'aéroport [2].",
+   "Wafiq Safa, haut responsable du Hezbollah, a annoncé une « nouvelle phase » de manifestations et affirmé que le gouvernement ne pourrait pas désarmer le mouvement [2][6].",
+   "Le Premier ministre Nawaf Salam a défendu sa décision sur la chaîne saoudienne Al-Hadath : elle ne vient d'aucune pression étrangère, et chacun a le droit de manifester pacifiquement [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : c'est le plus grand bras de fer entre l'État libanais et le Hezbollah depuis l'arrivée au pouvoir du président Joseph Aoun et de Nawaf Salam, qui veulent désarmer le mouvement depuis près de deux ans [2].",
+   "Le Hezbollah est aussi plus isolé. Ses ministres ont quitté la réunion du gouvernement, mais ceux du mouvement Amal, son allié chiite historique, sont restés tout en votant contre [2]. Le président du Parlement, Nabih Berry, chef d'Amal, a refusé d'appeler ses partisans à descendre dans la rue [5].",
+   "Al Jazeera se demande si le Hezbollah, affaibli par la guerre avec Israël, est en train de perdre sa capacité à imposer ses choix au pays [3]. Vendredi, Nawaf Salam a réuni les chefs de l'armée et des services de sécurité [2].",
+   "L'enjeu dépasse le Liban : l'Iran, allié du Hezbollah, fait de la fin des attaques israéliennes au Liban une de ses conditions pour rouvrir le détroit d'Ormuz."
+  ],
+  "forMe": "Si tu voyages au Liban ou y as des proches, les routes de Beyrouth, y compris celle de l'aéroport, peuvent être bloquées sans prévenir. Plus largement, la question de savoir qui tient les armes au Liban pèse sur la paix avec Israël et sur l'aide internationale dont le pays a besoin.",
+  "figures": [
+   {
+    "value": "500 kg",
+    "label": "d'explosifs du Hezbollah saisis en octobre à Dahr el-Baïdar",
+    "src": 5
+   },
+   {
+    "value": "13",
+    "label": "personnes poursuivies devant le Conseil de justice",
+    "src": 5
+   },
+   {
+    "value": "4e",
+    "label": "jour d'affilée de manifestations, vendredi 4 décembre",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "France 24",
+    "name": "France 24, « Le Hezbollah manifeste à Beyrouth pour protester contre la pression des autorités libanaises » (4 décembre 2026)",
+    "url": "https://www.france24.com/fr/moyen-orient/20261204-le-hezbollah-manifeste-%C3%A0-beyrouth-pour-protester-contre-la-pression-des-autorit%C3%A9s-libanaises"
+   },
+   {
+    "short": "Reuters",
+    "name": "U.S. News (Reuters), « Anti-Government Protesters Gather Across Lebanon in ‘Day of Rage’ Called by Hezbollah » (4 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-04/anti-government-protesters-gather-across-lebanon-in-day-of-rage-called-by-hezbollah"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Is Hezbollah losing its ability to get what it wants in Lebanon? » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon"
+   },
+   {
+    "short": "Arab News (AFP)",
+    "name": "Arab News en français, « Beyrouth : L'armée arrête 7 manifestants pro-Hezbollah après des violences » (décembre 2026)",
+    "url": "https://www.arabnews.fr/monde-arabe/beyrouth-larm%C3%A9e-arr%C3%AAte-7-manifestants-pro-hezbollah-apr%C3%A8s-des-violences-3000797"
+   },
+   {
+    "short": "AFP",
+    "name": "La DH (AFP), « Au Liban, de nouvelles manifestations du Hezbollah marquées par des échauffourées » (4 décembre 2026)",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees-NDGJJME7JFH77DIXQ3ALZHSAIU/"
+   },
+   {
+    "short": "Asharq Al-Awsat",
+    "name": "Asharq Al-Awsat, « Hezbollah Escalates Confrontation in Beirut, Vows ‘Continuous Protests’ » (4 décembre 2026)",
+    "url": "https://english.aawsat.com/arab-world/5349066-hezbollah-escalates-confrontation-beirut-vows-%E2%80%98continuous-protests%E2%80%99"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-panama-chine-ports-mulino",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Balboa_Port.jpg/1280px-Balboa_Port.jpg",
+   "alt": "Le port de Balboa, à l'entrée Pacifique du canal de Panama, en septembre 2013",
+   "caption": "Le port de Balboa, côté Pacifique du canal de Panama, l'un des deux terminaux au cœur du conflit avec la Chine (photo de septembre 2013)",
+   "credit": "Photo : Gualberto107, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Amériques",
+  "theme": "geo",
+  "zones": [
+   "Amérique latine",
+   "Asie",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -79.5199,
+     8.9824
+    ],
+    "name": "Panama, Panama",
+    "label": "Panama"
+   },
+   {
+    "coords": [
+     116.4074,
+     39.9042
+    ],
+    "name": "Pékin, Chine",
+    "label": "Chine"
+   }
+  ],
+  "title": "Canal de Panama : le président Mulino accuse la Chine de « poignarder dans le dos » son pays et promet une riposte dès janvier",
+  "summary": "Le président panaméen José Raúl Mulino a accusé la Chine, dans des entretiens publiés les 3 et 4 décembre, de ne pas jouer « juste ni légal » dans le conflit sur deux ports du canal de Panama. Pékin multiplie les contrôles des navires sous pavillon panaméen ; Mulino annonce une politique « plus agressive » à partir de janvier [1][5].",
+  "points": [
+   "Dans une interview à Radio Panamá, Mulino a accusé la Chine de « poignarder dans le dos » le Panama et prévenu : « Nous allons devoir hausser un peu le ton » avec le gouvernement de Xi Jinping [1].",
+   "« À partir de janvier, je vais commencer une politique plus agressive sur ce sujet », a-t-il déclaré, selon l'agence AP [5]. Il n'exclut pas pour autant d'aller à Pékin rencontrer Xi Jinping [2].",
+   "À l'origine du conflit : en janvier, la Cour suprême du Panama a annulé, à la demande du contrôleur général, la concession de 1997 et sa prolongation de 2021 accordées à Panama Ports Company, filiale du hongkongais CK Hutchison, pour les ports de Balboa (Pacifique) et Cristóbal (Atlantique). L'entreprise est partie en février ; une filiale locale de Maersk gère les ports en attendant un nouvel appel d'offres [1].",
+   "CK Hutchison réclame plus de 2 milliards de dollars à l'État panaméen devant un tribunal d'arbitrage. Mulino nie toute expropriation : l'État n'a saisi « aucun » bien de l'entreprise, dit-il [1].",
+   "Depuis, les inspections et immobilisations de navires sous pavillon panaméen se multiplient dans les ports chinois [1]. Selon les registres du mémorandum de Tokyo, cité par La Prensa, on compte 607 immobilisations de 566 navires entre janvier et novembre 2026 [3].",
+   "L'accord maritime qui garantissait à ces navires un traitement de « nation la plus favorisée » dans les ports chinois a expiré en juillet ; le texte de renouvellement est prêt, mais Pékin ne le signe pas, selon Mulino [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le Panama est pris entre les deux superpuissances ; en écartant une entreprise chinoise des ports du canal, voulu par Washington, il s'expose à des représailles de Pékin sur sa flotte, son principal atout économique [1][3].",
+   "Le Panama tient l'un des plus grands registres de navires du monde : des armateurs étrangers y immatriculent leurs bateaux contre des taxes. Mulino s'est rendu cette semaine à Londres, au siège de l'Organisation maritime internationale, pour convaincre les armateurs de rester, alors que le registre a reculé de 10 % [3].",
+   "Un responsable du ministère panaméen des Affaires étrangères, Carlos Hoyos, reconnaît que les armateurs partent en pesant les ennuis subis dans les ports chinois et l'absence de nouvel accord [3]. Selon la presse panaméenne, Pékin freine aussi l'entrée du Panama à la Chambre internationale de la marine marchande [7].",
+   "Dans le même temps, Donald Trump a de nouveau affirmé avoir éliminé l'influence chinoise sur le canal, une version que le Panama a toujours contestée [6]."
+  ],
+  "forMe": "Une bonne partie des marchandises entre l'Asie, l'Amérique et l'Europe voyage sur des navires sous pavillon panaméen ou passe par le canal : une guerre des ports entre Panama et la Chine peut retarder des cargaisons et alourdir le coût du transport, donc le prix de produits que tu achètes.",
+  "figures": [
+   {
+    "value": "607",
+    "label": "immobilisations de navires sous pavillon panaméen dans les ports chinois, de janvier à novembre 2026",
+    "src": 3
+   },
+   {
+    "value": "+2 milliards $",
+    "label": "réclamés par CK Hutchison au Panama devant un tribunal d'arbitrage",
+    "src": 1
+   },
+   {
+    "value": "−10 %",
+    "label": "recul du registre de navires panaméen cette année",
+    "src": 3
+   }
+  ],
+  "next": [
+   {
+    "when": "Janvier 2027",
+    "what": "Mulino promet une politique « plus agressive » envers la Chine sur le dossier des ports [5]."
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "CK Hutchison",
+     "ticker": "0001.HK",
+     "why": "Sa filiale Panama Ports Company a perdu la concession des ports de Balboa et Cristóbal ; le groupe réclame plus de 2 milliards de dollars en arbitrage [1]."
+    },
+    {
+     "name": "A.P. Møller-Maersk",
+     "ticker": "MAERSK-B",
+     "why": "Une filiale locale du groupe danois exploite les deux ports pendant la transition, jusqu'à une nouvelle concession [1]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "EFE / Infobae",
+    "name": "Infobae (EFE), « Mulino dice que China está “apuñalando por la espalda” a Panamá por litigio de los puertos » (4 décembre 2026)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/04/mulino-dice-que-china-esta-apunalando-por-la-espalda-a-panama-por-litigio-de-los-puertos/"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « Mulino endurecerá su posición frente a China y no descarta viajar a Beijing para reunirse con Xi Jinping » (4 décembre 2026)",
+    "url": "https://www.infobae.com/panama/2026/12/04/mulino-endurecera-su-posicion-frente-a-china-y-no-descarta-viajar-a-beijing-para-reunirse-con-xi-jinping/"
+   },
+   {
+    "short": "La Prensa",
+    "name": "La Prensa (Panama), « Mulino busca atraer armadores en Londres tras caída del 10% del registro de buques de Panamá » (décembre 2026)",
+    "url": "https://www.prensa.com/economia/mulino-busca-atraer-armadores-en-londres-tras-caida-del-10-del-registro-de-buques-de-panama/"
+   },
+   {
+    "short": "BioBioChile",
+    "name": "BioBioChile, « China está “apuñalando por la espalda” a Panamá por conflicto sobre litigio de puertos, acusa Mulino » (4 décembre 2026)",
+    "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/04/china-esta-apunalando-por-la-espalda-a-panama-por-conflicto-sobre-litigio-de-puertos-acusa-mulino.shtml"
+   },
+   {
+    "short": "AP / Yahoo Noticias",
+    "name": "Yahoo Noticias (AP), « Presidente de Panamá dice que adoptará postura más firme frente a China ante diferencias portuarias » (4 décembre 2026)",
+    "url": "https://es-us.noticias.yahoo.com/presidente-panam%C3%A1-adoptar%C3%A1-postura-firme-231500588.html"
+   },
+   {
+    "short": "EFE / Infobae",
+    "name": "Infobae (EFE), « Trump dice que eliminó la influencia china sobre el Canal de Panamá » (5 décembre 2026)",
+    "url": "https://infobae.com/america/agencias/2026/12/05/trump-dice-que-elimino-la-influencia-china-sobre-el-canal-de-panama"
+   },
+   {
+    "short": "La Estrella de Panamá",
+    "name": "La Estrella de Panamá, « China frena ingreso de Panamá a la Cámara Naviera Internacional y escala la disputa por los puertos » (décembre 2026)",
+    "url": "https://laestrella.com.pa/panama/nacional/china-frena-ingreso-de-panama-a-la-camara-naviera-internacional-y-escala-la-disputa-por-los-puertos-KP27827418"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-canada-carney-climat-2030-c39",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mark_Carney_at_the_20th_EU-Canada_Summit_-_2025_-_P067331-991490.jpg/1280px-Mark_Carney_at_the_20th_EU-Canada_Summit_-_2025_-_P067331-991490.jpg",
+   "alt": "Le Premier ministre canadien Mark Carney au 20e sommet UE-Canada, le 23 juin 2025",
+   "caption": "Mark Carney, Premier ministre du Canada, au sommet UE-Canada de Bruxelles, le 23 juin 2025",
+   "credit": "Photo : Dati Bendo / Union européenne, CC BY 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Amériques",
+  "theme": "mix",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -75.6972,
+     45.4215
+    ],
+    "name": "Ottawa, Canada",
+    "label": "Canada"
+   }
+  ],
+  "title": "Canada : Carney admet que le pays ratera son objectif climatique de 2030, le jour où les députés votent sa loi pour accélérer les grands projets",
+  "summary": "Jeudi 3 décembre, le Premier ministre canadien Mark Carney a reconnu pour la première fois que le Canada ne tiendra pas son objectif de baisse des émissions pour 2030. Le même jour, la Chambre des communes a adopté par 169 voix contre 153 la loi C-39, qui accélère les grands chantiers [1][3].",
+  "points": [
+   "Dans une vidéo, Carney a confirmé que le Canada n'atteindra pas sa cible de 2030 : réduire ses gaz à effet de serre de 40 à 45 % sous le niveau de 2005 [1]. Le pays est « sur la bonne voie » pour les réduire, mais sans atteindre ce but, a-t-il dit [6].",
+   "« Les objectifs de réduction des émissions sont des indicateurs en retard », a-t-il justifié : le gouvernement suivra désormais des indicateurs annuels vers la neutralité carbone en 2050 [1].",
+   "Son nouveau plan prévoit de doubler la production d'électricité du pays d'ici 2050, avec de gros investissements dans l'hydroélectricité, le nucléaire, l'éolien et le solaire [2].",
+   "Le même jour, les députés ont adopté la loi C-39, dite « Bâtir un Canada fort », par 169 voix contre 153, presque selon les lignes de partis ; elle part au Sénat [3]. Les conservateurs l'avaient soutenue en deuxième lecture (296 contre 26) avant de retirer leur appui au vote final [3].",
+   "Des associations écologistes accusent le gouvernement d'avoir publié son plan pour détourner l'attention de ce vote [1]. Le texte suscite aussi la résistance de dirigeants autochtones et de quelques députés libéraux [3].",
+   "L'ancien ministre de l'Environnement Steven Guilbeault a jugé que le plan était fait pour moitié « d'espoir et de prière » [4]. Des analystes du secteur de l'énergie à Calgary saluent au contraire une méthode « de la carotte plutôt que du bâton » [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le Canada, gros producteur de pétrole et de gaz, choisit clairement la croissance et les grands chantiers plutôt que ses engagements climatiques de court terme, sur fond de guerre commerciale avec les États-Unis [1][3].",
+   "La loi C-39 vise à accélérer l'autorisation des grands projets d'infrastructures et d'énergie. Ses opposants y voient un recul des protections environnementales [3].",
+   "L'aveu sur 2030 n'a pas surpris les analystes du pétrole albertain [5]. Mais il fragilise la parole du Canada à l'international, puisque la cible de 40 à 45 % avait été promise dans le cadre de l'accord de Paris [1].",
+   "La suite se joue au Sénat, qui doit encore examiner C-39, et dans les chiffres annuels que le gouvernement promet de publier [1][3]."
+  ],
+  "forMe": "Quand un pays riche comme le Canada renonce à son objectif de 2030, c'est autant d'efforts qui retombent sur les autres, Europe comprise. Côté économie, ses nouveaux projets de gaz et de mines peuvent aussi devenir des sources d'énergie pour l'Europe.",
+  "figures": [
+   {
+    "value": "169 contre 153",
+    "label": "vote des députés canadiens sur la loi C-39 sur les grands projets",
+    "src": 3
+   },
+   {
+    "value": "40 à 45 %",
+    "label": "baisse des émissions promise d'ici 2030 par rapport à 2005, que le Canada n'atteindra pas",
+    "src": 1
+   }
+  ],
+  "next": [
+   {
+    "when": "Prochaines semaines",
+    "what": "Examen de la loi C-39 par le Sénat canadien [3]."
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "CBC",
+    "name": "CBC News, « Canada won't meet 2030 climate targets, will lean on yearly indicators instead, Carney says » (3 décembre 2026)",
+    "url": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239"
+   },
+   {
+    "short": "The Japan Times",
+    "name": "The Japan Times, « Carney unveils new climate plan, says Canada to miss emissions targets » (4 décembre 2026)",
+    "url": "https://www.japantimes.co.jp/environment/2026/12/04/climate-change/carney-canada-emissions-target/"
+   },
+   {
+    "short": "EnergyNow",
+    "name": "EnergyNow, « Carney's Major Projects Bill C-39 Clears House Despite Heavy Criticism and After Conservatives Withdraw Support » (décembre 2026)",
+    "url": "https://energynow.ca/2026/12/carneys-major-projects-bill-c-39-clears-house-despite-heavy-criticism/"
+   },
+   {
+    "short": "Yahoo News Canada",
+    "name": "Yahoo News Canada, « Climate plan based on 'hope and a prayer': former environment minister Guilbeault » (décembre 2026)",
+    "url": "https://ca.news.yahoo.com/climate-plan-based-hope-prayer-215350566.html"
+   },
+   {
+    "short": "CBC",
+    "name": "CBC News, « 'Carrots rather than the sticks': Feds' retooled net-zero plan earns praise from energy analysts » (4 décembre 2026)",
+    "url": "https://www.cbc.ca/news/canada/calgary/net-zero-plan-energy-analyst-reaction-9.7447162"
+   },
+   {
+    "short": "Global News",
+    "name": "Global News, « Canada 'on track' to cut emissions but won't reach climate goals: Carney » (3 décembre 2026)",
+    "url": "https://globalnews.ca/news/12177408/canada-climate-target/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-indonesie-papouasie-emeutes-62-morts",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Pasar_Wamena.jpg/1280px-Pasar_Wamena.jpg",
+   "alt": "Des étals et des passants au marché de Wamena, dans les hautes terres de Papouasie, en août 2010",
+   "caption": "Le marché de Wamena, dans les hautes terres de Papouasie (Indonésie), en août 2010 (photo d'archives)",
+   "credit": "Photo : Hardscarf, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     138.9515,
+     -4.0937
+    ],
+    "name": "Wamena, Papouasie des hautes terres, Indonésie",
+    "label": "Indonésie"
+   },
+   {
+    "coords": [
+     122.515,
+     -3.945
+    ],
+    "name": "Kendari, Sulawesi du Sud-Est, Indonésie",
+    "label": "Indonésie"
+   }
+  ],
+  "title": "Indonésie : une fausse rumeur embrase la Papouasie, 62 morts et plus de 11 000 déplacés en quelques jours",
+  "summary": "En Papouasie, à l'est de l'Indonésie, des émeutes ont fait au moins 62 morts, dont 39 dans la ville de Wamena, selon la police jeudi 4 décembre. Elles ont été déclenchées par la fausse rumeur d'un massacre d'étudiants papous, après l'incendie d'un foyer étudiant. Plus de 11 000 habitants ont fui [1][3].",
+  "points": [
+   "Tout part de Kendari, sur l'île de Sulawesi : des inconnus ont incendié un foyer d'étudiants papous, tuant un étudiant autochtone, selon la police et une organisation de défense des droits humains [1]. Les violences ont éclaté après le 1er décembre, anniversaire de la déclaration d'indépendance de la Papouasie en 1961 [1].",
+   "Une rumeur a ensuite affirmé que plus d'une dizaine d'étudiants avaient été tués, a expliqué le porte-parole de la police nationale, l'inspecteur général Johnny Eddizon Isir [1]. Dudung Abdurachman, ministre coordinateur de la Politique et de la Sécurité, assure que cette rumeur était fausse [3].",
+   "Elle a déclenché des incendies volontaires et des attaques à la machette dans plusieurs villes de Papouasie [3]. Selon Cahyo Sukarnito, porte-parole de la police de Papouasie, les émeutiers ont visé les habitants non originaires de la région [2].",
+   "Bilan au 4 décembre, selon la police : au moins 62 morts, dont 39 à Wamena, dans la province des Hautes Terres de Papouasie, et 69 blessés, parmi lesquels 13 policiers et 2 militaires [1][2]. Le Jakarta Post évoque désormais 64 morts [5].",
+   "11 111 habitants se sont réfugiés dans des lieux plus sûrs, la plupart à Wamena [3]. Le gouvernement promet d'aider à rapatrier les corps des victimes dans leurs provinces d'origine [3].",
+   "1 900 policiers supplémentaires ont été envoyés en Papouasie [1]. Le 3 décembre, le ministre de la Défense, Sjafrie Sjamsoeddin, et les chefs de l'armée, de la police et du renseignement se sont rendus à Wamena [3][4].",
+   "Une coalition d'associations papoues demande au président Prabowo Subianto d'ouvrir un dialogue direct [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une simple rumeur a suffi à rallumer en quelques jours les tensions entre Papous autochtones et habitants venus d'autres îles, dans une région où une partie de la population réclame l'indépendance depuis des décennies [1][2].",
+   "La date n'est pas un hasard : chaque 1er décembre, des Papous célèbrent la déclaration d'indépendance de 1961, que Jakarta ne reconnaît pas [1]. Cette année, l'attaque d'un foyer d'étudiants papous à Kendari, loin de la Papouasie, a été vécue comme une agression contre toute la communauté [1][3]. Les émeutiers s'en sont ensuite pris aux habitants venus d'ailleurs [2].",
+   "Pour Prabowo Subianto, le défi est double : rétablir l'ordre avec des renforts de police, sans donner l'impression d'une réponse seulement militaire [4][5]. Les associations papoues réclament un dialogue direct, alors que le gouvernement mise d'abord sur la sécurité [5].",
+   "Le bilan touche aussi les forces de l'ordre, avec 13 policiers et 2 militaires blessés, et plus de 11 000 personnes ont dû quitter leur maison en quelques jours [2][3]."
+  ],
+  "forMe": "La Papouasie est loin, mais ce drame montre la force des fausses informations : une rumeur partie des réseaux a fait des dizaines de morts en quelques jours. Avant de partager une nouvelle choquante, surtout sur un sujet sensible, vérifie qu'elle vient d'une source sérieuse.",
+  "figures": [
+   {
+    "value": "62",
+    "label": "morts au 4 décembre selon la police, dont 39 à Wamena",
+    "src": 1
+   },
+   {
+    "value": "11 111",
+    "label": "habitants réfugiés dans des lieux plus sûrs, surtout à Wamena",
+    "src": 3
+   },
+   {
+    "value": "1 900",
+    "label": "policiers envoyés en renfort en Papouasie",
+    "src": 1
+   }
+  ],
+  "next": [],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "AP",
+    "name": "AP via The Washington Post, « Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary » (4 décembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/12/04/indonesia-papua-unrest-independence-anniversary/e4dca386-efcc-11f1-9a60-dca748881cec_story.html"
+   },
+   {
+    "short": "AP / ABC News",
+    "name": "AP via ABC News, « Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary » (4 décembre 2026)",
+    "url": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932"
+   },
+   {
+    "short": "Antara",
+    "name": "Antara, « Govt to help repatriate Papua unrest victims as death toll hits 62 » (4 décembre 2026)",
+    "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+   },
+   {
+    "short": "Japan Times",
+    "name": "The Japan Times, « Indonesia’s Prabowo seeks to contain deadly unrest in Papua » (4 décembre 2026)",
+    "url": "https://www.japantimes.co.jp/news/2026/12/04/asia-pacific/indonesia-papua-deadly-unrest/"
+   },
+   {
+    "short": "Jakarta Post",
+    "name": "The Jakarta Post, « Papuan leaders press Prabowo for dialogues after deadly unrest » (5 décembre 2026)",
+    "url": "https://www.thejakartapost.com/indonesia/2026/12/05/papuan-leaders-press-prabowo-for-talks-amid-deadly-unrest"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-philippines-sara-duterte-proces-destitution",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/VPSDPortrait_%28cropped%29_%283%29.jpg/1280px-VPSDPortrait_%28cropped%29_%283%29.jpg",
+   "alt": "Portrait officiel de Sara Duterte, vice-présidente des Philippines, en juillet 2022",
+   "caption": "Sara Duterte, vice-présidente des Philippines, sur son portrait officiel de juillet 2022",
+   "credit": "Photo : ministère philippin des Affaires étrangères, domaine public, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     120.9842,
+     14.5547
+    ],
+    "name": "Pasay, Manille, Philippines",
+    "label": "Philippines"
+   }
+  ],
+  "title": "Philippines : Sara Duterte dénonce une « persécution » à la barre, le Sénat votera le 17 décembre sur sa destitution",
+  "summary": "Jeudi 4 décembre, la vice-présidente philippine Sara Duterte a témoigné pour la première fois à son procès en destitution devant le Sénat, accusée d'enrichissement inexpliqué. Elle a nié toute faute et parlé de « persécution ». Le vote des sénateurs est prévu le 17 décembre [1][2][3].",
+  "points": [
+   "Le 4 décembre, 49e jour du procès, Sara Duterte est venue à la barre pour la première et seule fois [3]. Elle a soutenu qu'elle n'avait commis ni faute grave ni violation de la Constitution [3][4].",
+   "Elle a dénoncé une « persécution » contre elle [1]. Avant l'audience, des analystes prévoyaient qu'elle utiliserait son témoignage pour attaquer le président Ferdinand Marcos Jr et ses adversaires politiques [6].",
+   "La défense a terminé sa présentation le même jour. L'accusation avait bouclé la sienne en octobre, après avoir abandonné trois des quatre chefs d'accusation pour se concentrer sur la fortune de la vice-présidente, ses intérêts dans des entreprises et ses déclarations de patrimoine [2][3].",
+   "Le président de la cour, le sénateur Chiz Escudero, a fixé le vote au 17 décembre à 10 heures ; chaque sénateur-juge aura 15 minutes pour expliquer son vote [3][4]. La défense doit déposer la liste de ses preuves au plus tard le 14 décembre [3].",
+   "Le nombre de voix nécessaire pour la condamner est contesté : en septembre, la cour a voté pour abaisser ce seuil, mais le camp Duterte s'en tient à 16 voix [3]. La Cour suprême a demandé au Sénat et à la Chambre des représentants de répondre à un recours contre ce seuil abaissé [3].",
+   "Selon des sondages récents, plus d'un tiers des Philippins pensent désormais qu'elle devrait être condamnée, contre 17 % avant le procès [3][6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le vote du 17 décembre peut écarter du pouvoir la vice-présidente, héritière du clan Duterte, et redessiner la politique philippine, déchirée depuis des mois entre les familles Marcos et Duterte [1][6].",
+   "L'accusation a choisi de resserrer le dossier : elle n'a gardé qu'un chef sur quatre, celui qui porte sur la fortune, les entreprises et les déclarations de patrimoine de la vice-présidente [2][3]. Sara Duterte, elle, présente le procès comme une affaire politique [1][6].",
+   "L'issue reste incertaine. Tout dépend du seuil de voix retenu, que la Cour suprême pourrait encore examiner, et de la façon dont l'opinion évolue : le soutien à une condamnation a nettement progressé pendant le procès [3][6]."
+  ],
+  "forMe": "Les Philippines sont un partenaire clé en mer de Chine méridionale, où passe une grande partie du commerce mondial. Une crise politique à Manille peut changer la façon dont le pays tient tête à Pékin : à suivre le 17 décembre.",
+  "figures": [
+   {
+    "value": "17 décembre",
+    "label": "date prévue du vote des sénateurs sur la destitution",
+    "src": 3
+   },
+   {
+    "value": "3 sur 4",
+    "label": "chefs d'accusation abandonnés par l'accusation, qui s'est concentrée sur la fortune de la vice-présidente",
+    "src": 3
+   },
+   {
+    "value": "16 voix",
+    "label": "le seuil de condamnation que réclame le camp Duterte, contesté devant la Cour suprême",
+    "src": 3
+   }
+  ],
+  "next": [
+   {
+    "when": "14 décembre 2026",
+    "what": "Date limite pour que la défense de Sara Duterte dépose la liste de ses preuves [3]."
+   },
+   {
+    "when": "17 décembre 2026",
+    "what": "Vote des sénateurs-juges sur la destitution de la vice-présidente, à 10 heures [3][4]."
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Philippine VP Duterte blasts ‘persecution’ at impeachment trial » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial"
+   },
+   {
+    "short": "AP",
+    "name": "AP via KSAT, « Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth » (4 décembre 2026)",
+    "url": "https://www.ksat.com/news/world/2026/12/04/philippine-vice-president-testifies-in-her-impeachment-trial-on-charge-of-having-unexplained-wealth/"
+   },
+   {
+    "short": "Rappler",
+    "name": "Rappler, « Sara Duterte impeachment vote tentatively set for December 17 » (4 décembre 2026)",
+    "url": "https://www.rappler.com/philippines/sara-duterte-impeachment-vote-tentatively-december-17-2026/"
+   },
+   {
+    "short": "Philstar",
+    "name": "The Philippine Star, « Sara Duterte impeachment verdict tentatively set for Dec. 17 » (5 décembre 2026)",
+    "url": "https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17"
+   },
+   {
+    "short": "Manila Times",
+    "name": "The Manila Times, « Senate court sets December 17 for impeachment vote » (4 décembre 2026)",
+    "url": "https://manilatimes.net/2026/12/04/news/%20/senate-court-sets-december-17-for-impeachment-vote/2483877/amp"
+   },
+   {
+    "short": "Reuters / US News",
+    "name": "Reuters via US News, « Philippine Vice President Duterte Takes the Stand in 'Politicised' Impeachment Trial » (3 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-03/philippine-vice-president-duterte-set-to-take-the-stand-at-impeachment-trial"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-tunisie-budget-2027-adopte",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Assembl%C3%A9e_des_repr%C3%A9sentants_du_peuple_photo11_%D9%85%D8%AC%D9%84%D8%B3_%D9%86%D9%88%D8%A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8.jpg/1280px-Assembl%C3%A9e_des_repr%C3%A9sentants_du_peuple_photo11_%D9%85%D8%AC%D9%84%D8%B3_%D9%86%D9%88%D8%A7%D8%A8_%D8%A7%D9%84%D8%B4%D8%B9%D8%A8.jpg",
+   "alt": "Le siège de l'Assemblée des représentants du peuple, au Bardo, près de Tunis (photo de mai 2017)",
+   "caption": "L'Assemblée des représentants du peuple, le Parlement tunisien, au Bardo (photo d'archives, mai 2017)",
+   "credit": "Photo : Sami Mlouhi, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Afrique",
+  "theme": "eco",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     10.1347,
+     36.8094
+    ],
+    "name": "Le Bardo, Tunis, Tunisie",
+    "label": "Tunisie"
+   }
+  ],
+  "title": "Tunisie : le Parlement adopte un budget 2027 de près de 69 milliards de dinars, avec un trou de 14,6 milliards à combler",
+  "summary": "Vendredi 4 décembre, les députés tunisiens ont adopté la loi de finances 2027 par 83 voix pour, 27 contre et 5 abstentions. Le budget prévoit 68,9 milliards de dinars de dépenses pour 54,3 milliards de recettes, soit un déficit de 14,6 milliards que l'État devra emprunter [1][2][3][6].",
+  "points": [
+   "Le vote a eu lieu lors d'une séance commune avec le Conseil national des régions et des districts, la deuxième chambre, présidée par Brahim Bouderbala, président de l'Assemblée, en présence de la ministre des Finances, Mechket Slama Khaldi [1][2].",
+   "Dans le détail : 54,28 milliards de dinars de recettes, 68,895 milliards de dépenses, et un déficit de 14,615 milliards [3][6].",
+   "Sur les 80 articles du texte, 68 ont été adoptés tels quels, 8 après modification et 4 rejetés. Les députés ont aussi retenu 22 articles ajoutés sur 101 propositions ; 53 ont été rejetés et 26 retirés [3].",
+   "Contre l'avis de la ministre, les députés ont relevé la prime versée aux agents du Parlement [4].",
+   "Ils ont aussi abaissé à 10 % les droits de douane sur les panneaux solaires importés, pour encourager l'énergie solaire [5].",
+   "Fin novembre, face aux rumeurs, la ministre avait assuré qu'aucune mesure ne toucherait à l'épargne des Tunisiens, démentant une taxe sur les livrets [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Tunisie adopte un budget qui dépense nettement plus qu'elle ne gagne, et devra emprunter près de 14,6 milliards de dinars pour boucher le trou [6].",
+   "Le texte n'est pas encore définitif. Il doit passer devant le Conseil national des régions et des districts ; en cas de désaccord, une commission mixte des deux chambres sera réunie. Le président de la République pourra ensuite le promulguer ou le renvoyer au Parlement, et la loi doit être publiée au plus tard le 31 décembre [8][9].",
+   "Pour des économistes tunisiens, ce budget « gère la contrainte, sans oser la réforme » : il repose de plus en plus sur le financement de l'État par la Banque centrale, c'est-à-dire de l'argent prêté directement par l'institution qui émet la monnaie [10].",
+   "Le vote montre aussi une Assemblée qui s'oppose parfois au gouvernement sur des points précis, mais valide l'essentiel du projet du gouvernement : 68 des 80 articles sont passés sans changement [3]."
+  ],
+  "forMe": "Si tu as de la famille en Tunisie, ce budget ne crée pas de nouvelle taxe sur l'épargne. Mais un État qui emprunte beaucoup à sa banque centrale fait courir un risque d'inflation, qui pèse sur le pouvoir d'achat au quotidien.",
+  "figures": [
+   {
+    "value": "83 contre 27",
+    "label": "voix pour et contre la loi de finances 2027, et 5 abstentions",
+    "src": 2
+   },
+   {
+    "value": "14,6 Md DT",
+    "label": "de déficit budgétaire prévu pour 2027 (milliards de dinars)",
+    "src": 6
+   },
+   {
+    "value": "10 %",
+    "label": "nouveaux droits de douane sur les panneaux solaires",
+    "src": 5
+   }
+  ],
+  "next": [
+   {
+    "when": "31 décembre 2026",
+    "what": "Date limite pour promulguer et publier la loi de finances 2027 [8][9]"
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Business News",
+    "name": "Business News, « Projet de loi de finances 2027 : le Parlement adopte le texte dans son intégralité » (4 décembre 2026)",
+    "url": "https://businessnews.com.tn/2026/12/04/projet-de-loi-de-finances-2027-le-parlement-adopte-le-texte-dans-son-integralite/1432259/"
+   },
+   {
+    "short": "L'Économiste Maghrébin",
+    "name": "L'Économiste Maghrébin, « PLF 2027 : l'ARP adopte le texte par 83 voix pour, 27 contre et 5 abstentions » (4 décembre 2026)",
+    "url": "https://www.leconomistemaghrebin.com/2026/12/04/plf-2027-larp-adopte-le-texte-par-83-voix-pour-27-contre-et-5-abstentions/"
+   },
+   {
+    "short": "Madar",
+    "name": "Madar, « Tunisie : l'ARP adopte la loi de finances 2027 par 83 voix » (5 décembre 2026)",
+    "url": "https://fr.madar.mr/actualites/maghreb/tunisia-parliament-adopts-2027-finance-law-83-votes-22-additional-articles-family-car-68-9-billion-dinars-20261205"
+   },
+   {
+    "short": "Business News",
+    "name": "Business News, « PLF 2027 : l’ARP relève la prime de ses agents malgré l’opposition de la ministre des Finances » (4 décembre 2026)",
+    "url": "https://businessnews.com.tn/2026/12/04/plf-2027-larp-releve-la-prime-de-ses-agents-malgre-lopposition-de-la-ministre-des-finances/1432192/"
+   },
+   {
+    "short": "Business News",
+    "name": "Business News, « Panneaux solaires : l’ARP adopte une réduction des droits de douane à 10% » (4 décembre 2026)",
+    "url": "https://businessnews.com.tn/2026/12/04/panneaux-solaires-larp-adopte-une-reduction-des-droits-de-douane-a-10/1432219/"
+   },
+   {
+    "short": "Webdo",
+    "name": "Webdo, « PLF 2027 : L'ARP adopte un déficit budgétaire de 14,6 milliards de dinars » (décembre 2026)",
+    "url": "https://www.webdo.tn/fr/actualite/national/plf-2027-larp-adopte-un-deficit-budgetaire-de-146-milliards-de-dinars/407996/"
+   },
+   {
+    "short": "Le Temps",
+    "name": "Le Temps News, « PLF 2027 : la ministre des Finances exclut toute imposition de l'épargne » (30 novembre 2026)",
+    "url": "https://letemps.news/2026/11/30/plf-2027-la-ministre-des-finances-exclut-toute-imposition-de-lepargne/"
+   },
+   {
+    "short": "ilBoursa",
+    "name": "ilBoursa, « L'ARP adopte le Projet de Loi de Finances 2027 dans son intégralité » (4 décembre 2026)",
+    "url": "https://www.ilboursa.com/marches/l-arp-adopte-le-projet-de-loi-de-finances-2027-dans-son-integralite_66159"
+   },
+   {
+    "short": "Espacemanager",
+    "name": "Espacemanager, « L’ARP adopte le projet de loi des Finances 2027 dans son intégralité » (4 décembre 2026)",
+    "url": "https://espacemanager.com/larp-adopte-le-projet-de-loi-des-finances-2027-dans-son-integralite/"
+   },
+   {
+    "short": "L'Économiste Maghrébin",
+    "name": "L'Économiste Maghrébin, « Budget 2027 : la Tunisie gère la contrainte, sans oser la réforme » (15 novembre 2026)",
+    "url": "https://www.leconomistemaghrebin.com/2026/11/15/budget-2027-la-tunisie-gere-la-contrainte-sans-oser-la-reforme/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-gambie-presidentielle-barrow-billes",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Adama_Barrow%2C_President%2C_Republic_of_the_Gambia_-_2018_%28cropped%29.jpg/1280px-Adama_Barrow%2C_President%2C_Republic_of_the_Gambia_-_2018_%28cropped%29.jpg",
+   "alt": "Portrait d'Adama Barrow, président de la Gambie, lors d'une conférence à Londres en avril 2018",
+   "caption": "Adama Barrow, président de la Gambie, à Chatham House, à Londres (photo d'archives, avril 2018)",
+   "credit": "Photo : Chatham House, CC BY 2.0, via Wikimedia Commons"
+  },
+  "date": "2026-12-05",
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -16.5779,
+     13.4549
+    ],
+    "name": "Banjul, Gambie",
+    "label": "Gambie"
+   }
+  ],
+  "title": "Gambie : 1,14 million d'électeurs votent avec des billes, Adama Barrow vise un troisième mandat malgré sa promesse de limiter le pouvoir",
+  "summary": "Ce samedi 5 décembre, les Gambiens élisent leur président en un seul tour. Le sortant Adama Barrow, arrivé au pouvoir en 2016 en chassant le dictateur Yahya Jammeh, brigue un troisième mandat face à son ancien mentor Ousainou Darboe et à son ex-allié Talib Bensouda, sur fond de chômage des jeunes [1][2][5].",
+  "points": [
+   "Environ 1,14 million de personnes sont inscrites, réparties dans 1 773 bureaux de vote ouverts de 8 heures à 17 heures [1][2].",
+   "Il n'y a qu'un tour : le candidat qui obtient le plus de voix gagne, même sans majorité absolue [1]. Les résultats sont attendus le lendemain du vote [2].",
+   "Trois favoris : Adama Barrow, 61 ans ; son ancien mentor Ousainou Darboe, 78 ans ; et leur ancien allié Talib Bensouda, 40 ans [1]. Bensouda a quitté son poste de maire pour se présenter, Darboe promet un seul mandat et une limite du nombre de mandats [7].",
+   "On vote avec une bille de verre, glissée dans un bidon peint aux couleurs d'un candidat et portant sa photo. À l'intérieur, la bille fait sonner une sonnette de vélo ; du sable empêche un deuxième tintement [1].",
+   "Ce système date des années 1960, quand très peu de Gambiens savaient lire [1]. Les billes sont comptées sur place, dans des plateaux percés de trous, devant les représentants des candidats [1][4].",
+   "Adama Barrow fait campagne sur la continuité : plus de routes, de meilleurs services et plus d'opportunités, a-t-il promis lors d'un meeting en novembre [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce scrutin est un test pour la démocratie gambienne, dix ans après la chute de Yahya Jammeh, qui avait dirigé le pays pendant 22 ans [5].",
+   "Adama Barrow, ancien agent de sécurité devenu président, s'était engagé en 2016 à limiter le nombre de mandats présidentiels ; ses critiques l'accusent d'avoir renié cette promesse [5][6]. Il répond que l'opposition a bloqué les réformes [3].",
+   "Selon l'agence AP, il reste favori malgré les réformes démocratiques au point mort et le manque d'emplois [4]. Le chômage, surtout chez les jeunes, pousse chaque année des milliers de Gambiens à risquer leur vie en mer pour rejoindre l'Europe [5].",
+   "L'emploi et l'émigration dominent d'ailleurs la campagne [2]."
+  ],
+  "forMe": "Une partie des migrants qui tentent la traversée vers les Canaries vient de Gambie : le choix des électeurs pèsera sur l'emploi des jeunes, et donc sur ces départs. Et tu découvres un mode de vote unique au monde, pensé pour que tout le monde puisse voter même sans savoir lire.",
+  "figures": [
+   {
+    "value": "1,14 million",
+    "label": "électeurs inscrits pour la présidentielle",
+    "src": 1
+   },
+   {
+    "value": "1 773",
+    "label": "bureaux de vote",
+    "src": 2
+   },
+   {
+    "value": "3e",
+    "label": "mandat visé par Adama Barrow",
+    "src": 5
+   }
+  ],
+  "next": [
+   {
+    "when": "6 décembre 2026",
+    "what": "Annonce attendue des résultats, le lendemain du vote [2]"
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Inside The Gambia’s election: Why votes are cast with marbles and bells » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells"
+   },
+   {
+    "short": "Africanews",
+    "name": "Africanews, « Gambians vote on Saturday in polls dominated by jobs and migration » (4 décembre 2026)",
+    "url": "https://www.africanews.com/2026/12/04/gambians-vote-on-saturday-in-polls-dominated-by-jobs-and-migration/"
+   },
+   {
+    "short": "Washington Post (AP)",
+    "name": "The Washington Post (AP), « Gambians prepare to vote with marbles as president seeks a third term » (2 décembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/12/02/gambia-election-president-barrow/e6cd05ac-ee3f-11f1-9a60-dca748881cec_story.html"
+   },
+   {
+    "short": "AP",
+    "name": "The Seattle Times (AP), « Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term » (5 décembre 2026)",
+    "url": "https://www.seattletimes.com/nation-world/gambians-are-voting-with-marbles-for-the-next-president-with-incumbent-barrow-seeking-a-3rd-term/"
+   },
+   {
+    "short": "Reuters",
+    "name": "The Star (Reuters), « Gambia's Barrow, security guard turned president, seeks third term » (1er décembre 2026)",
+    "url": "https://www.thestar.com.my/news/world/2026/12/01/gambia039s-barrow-security-guard-turned-president-seeks-third-term"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera (tribune), « The Gambia’s Barrow seeks re-election on a broken promise » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise"
+   },
+   {
+    "short": "IOL",
+    "name": "IOL, « Who are the key candidates contesting The Gambia's presidential election? » (30 novembre 2026)",
+    "url": "https://iol.co.za/news/africa/2026-11-30-who-are-the-key-candidates-contesting-the-gambias-presidential-election/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-nvidia-comptes-en-retard-enquete-huang",
+  "date": "2026-12-05",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -121.9552,
+     37.3541
+    ],
+    "name": "Santa Clara, États-Unis",
+    "label": "États-Unis"
+   }
+  ],
+  "title": "Nvidia rate la remise de ses comptes, une première depuis 2006 : son conseil enquête sur Jensen Huang et les exportations de puces",
+  "summary": "Vendredi 4 décembre, Nvidia, l'entreprise la plus suivie de Wall Street, a annoncé qu'elle ne déposerait pas à temps ses comptes trimestriels auprès du gendarme boursier américain. En cause : une enquête interne sur son patron Jensen Huang et sur de possibles violations des règles d'exportation. L'action a perdu 7,81 % [1][2][9].",
+  "points": [
+   "Nvidia a déposé un formulaire « NT 10-Q », l'avis de retard, pour le trimestre clos le 25 octobre : elle dit ne pas pouvoir publier son rapport trimestriel « sans effort ou dépense déraisonnable » à cause de l'enquête en cours [2].",
+   "C'est la première fois en vingt ans que le groupe manque cette échéance [4]. Il reconnaît des « faiblesses importantes » dans ses contrôles financiers, liées selon Semafor à ses opérations à Taïwan [4][5].",
+   "L'enquête a été ouverte le 8 novembre par les administrateurs indépendants, avec des avocats extérieurs. Elle porte sur la relation de Jensen Huang avec une ancienne dirigeante de Megaspeed, Alice Huang, et sur de possibles violations des contrôles à l'exportation [1][4].",
+   "Le document révèle une seconde enquête, sur Ajay Puri, ancien haut dirigeant de Nvidia, et sa relation avec une ancienne responsable commerciale de Super Micro Computer. Il affirme que « la direction n'a pas donné le bon exemple au sommet » et n'a pas signalé des relations pouvant créer des conflits d'intérêts [3].",
+   "Nvidia réexamine aussi certaines livraisons de produits contrôlés à Taïwan, pour vérifier qu'elles respectent les règles américaines [3][4].",
+   "Le conseil d'administration avait réintégré Jensen Huang le 23 novembre, à l'unanimité, en disant avoir reçu l'avis de hauts responsables du gouvernement américain [6]. Le 3 décembre, devant le Sénat, il a déclaré : « Je ne croyais pas que Megaspeed détournait des puces vers la Chine » [7].",
+   "Selon Semafor, des désaccords internes sur la rédaction du rapport et le témoignage de Jensen Huang au Congrès ont pesé dans la décision de reporter [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le problème n'est plus seulement la vie privée d'un patron, c'est la fiabilité des comptes et le respect des sanctions envers la Chine par l'entreprise qui pèse le plus lourd dans les indices boursiers [2][4].",
+   "Les comptes trimestriels sont la base sur laquelle les investisseurs fixent le prix d'une action. Quand une société reconnaît des failles dans ses contrôles, ils se demandent si les chiffres déjà publiés sont exacts, et appliquent une décote, c'est-à-dire un prix plus bas pour couvrir le risque [4].",
+   "L'enjeu est aussi géopolitique : Washington interdit la vente de puces d'IA avancées à la Chine. Megaspeed, la société liée à Alice Huang, a été placée sur la liste des clients interdits de Nvidia, et le patron a reconnu avoir poursuivi la relation après cette décision [8].",
+   "Le retard est tombé le pire jour : le marché doutait déjà de l'IA après l'article du Wall Street Journal sur les revenus d'OpenAI, et l'indice des semi-conducteurs a perdu 6,40 % [9]."
+  ],
+  "forMe": "Nvidia est la première valeur de nombreux fonds indiciels mondiaux : si tu as un plan d'épargne en actions « monde » ou une assurance-vie en unités de compte, tu en possèdes sans doute un peu. Une enquête interne peut durer des semaines ; tant que les comptes ne sont pas publiés, chaque nouvelle fuite peut faire bouger l'action et, avec elle, ton épargne [2][9].",
+  "figures": [
+   {
+    "value": "-7,81 %",
+    "label": "la chute de l'action Nvidia vendredi 4 décembre",
+    "src": 9
+   },
+   {
+    "value": "1re",
+    "label": "fois en vingt ans que Nvidia manque l'échéance de ses comptes",
+    "src": 4
+   },
+   {
+    "value": "8 nov.",
+    "label": "date du lancement de l'enquête du conseil sur Jensen Huang",
+    "src": 1
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi un rapport en retard fait chuter une action",
+    "text": "Aux États-Unis, une société cotée doit déposer chaque trimestre auprès de la SEC, le gendarme boursier, un rapport détaillé appelé « 10-Q ». Elle peut annoncer ses résultats avant, mais c'est le 10-Q, relu par ses contrôleurs, qui fait foi. Si elle ne peut pas le remettre à temps, elle dépose un avis de retard, le « NT 10-Q », comme Nvidia [2]. Pour les investisseurs, c'est un signal d'alerte : la société n'est pas sûre de ses propres chiffres ou de ses contrôles. Si le retard dure, la Bourse peut envoyer un avertissement et menacer de radier l'action, ce qui est arrivé à Nvidia en 2006 [10][11]. Résultat : les fonds prudents vendent, et le cours baisse même si l'activité reste solide."
+   }
+  },
+  "past": {
+   "title": "Quand des géants de la tech ont tardé à publier leurs comptes",
+   "items": [
+    {
+     "when": "Septembre 2006",
+     "what": "Nvidia annonce qu'elle ne déposera pas à temps son rapport trimestriel, le temps d'examiner ses attributions de stock-options depuis 1999 ; le Nasdaq lui envoie une lettre de non-conformité [10][11].",
+     "lesson": "L'action est restée cotée pendant la procédure d'appel : un retard de comptes ne mène pas forcément à la radiation, mais il ouvre des mois d'incertitude [10]."
+    },
+    {
+     "when": "28 août 2024",
+     "what": "Super Micro Computer, autre star des serveurs d'IA, reporte son rapport annuel au lendemain d'un rapport accusateur du vendeur à découvert Hindenburg ; l'action perd 19 %, jusqu'à 26 % en séance [12][13].",
+     "lesson": "Quand un retard s'ajoute à des soupçons sur les exportations ou les contrôles internes, le marché sanctionne très vite [12]."
+    }
+   ]
+  },
+  "next": [
+   {
+    "when": "Date non fixée",
+    "what": "Fin de l'enquête du comité d'administrateurs indépendants, qui conditionne le dépôt du rapport trimestriel [1][6]."
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "sanctions"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": "-7,81 %",
+     "why": "-7,81 % vendredi après l'annonce du retard de son rapport trimestriel [9][2]."
+    },
+    {
+     "name": "Super Micro Computer",
+     "ticker": "SMCI",
+     "why": "Cité dans l'enquête : un ancien dirigeant de Nvidia avait une relation avec une ancienne responsable commerciale de Super Micro [3]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg",
+   "alt": "Le siège de Nvidia à Santa Clara, en Californie, en août 2018",
+   "caption": "Le siège de Nvidia à Santa Clara (Californie), le 4 août 2018",
+   "credit": "Photo : Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "The Japan Times",
+    "name": "The Japan Times, « Nvidia delays quarterly filing as board probes CEO Huang and export-control practices » (5 décembre 2026)",
+    "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/"
+   },
+   {
+    "short": "SEC",
+    "name": "SEC, Nvidia, formulaire NT 10-Q pour le trimestre clos le 25 octobre 2026 (4 décembre 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+   },
+   {
+    "short": "NBC News",
+    "name": "NBC News, « Nvidia says 'senior management failed' to report relationships, internal probe is ongoing » (4 décembre 2026)",
+    "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878"
+   },
+   {
+    "short": "Business Today",
+    "name": "Business Today, « Governance crisis deepens: Nvidia misses 10-Q deadline for first time since 2006, probes ex-sales chief Ajay Puri » (5 décembre 2026)",
+    "url": "https://www.businesstoday.in/latest/corporate/story/governance-crisis-nvidia-misses-10-q-deadline-for-first-time-since-2006-probes-ex-sales-chief-ajay-puri-571412-2026-12-05"
+   },
+   {
+    "short": "Semafor",
+    "name": "Semafor, « Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang's DC testimony » (4 décembre 2026)",
+    "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
+   },
+   {
+    "short": "SEC",
+    "name": "SEC, Nvidia, formulaire 8-K sur la réintégration de Jensen Huang (23 novembre 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « 'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing » (3 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+   },
+   {
+    "short": "Fortune",
+    "name": "Fortune, « Jensen Huang says Nvidia blacklisted Megaspeed because it wouldn't open some boxes » (3 décembre 2026)",
+    "url": "https://fortune.com/2026/12/03/jensen-huang-says-nvidia-blacklisted-megaspeed-because-it-wouldnt-open-some-boxes-he-continued-to-sleep-with-alice-huang-after/"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « Nvidia Quarterly Filing Reportedly Delayed; Philadelphia Semiconductor Index Plunges 6.4% in a Single Day » (5 décembre 2026)",
+    "url": "https://finance.biggo.com/news/0cfa0dce-491a-4859-bfe3-d9eb810ebdc8"
+   },
+   {
+    "short": "SEC",
+    "name": "SEC, Nvidia, formulaire 8-K sur la lettre du Nasdaq (septembre 2006)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312506189092/d8k.htm"
+   },
+   {
+    "short": "BetaNews",
+    "name": "BetaNews, « NVidia May Face NASDAQ De-listing » (13 septembre 2006)",
+    "url": "https://betanews.com/2006/09/13/nvidia-may-face-nasdaq-de-listing"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Super Micro Slides on 10-K Delay Following Hindenburg Report » (28 août 2024)",
+    "url": "https://www.bloomberg.com/news/articles/2024-08-28/super-micro-to-delay-10-k-on-assesment-of-reporting-controls"
+   },
+   {
+    "short": "ABC News (AP)",
+    "name": "ABC News, « Super Micro Computer tumbles 25% on 10K reporting delay, accusations of accounting irregularities » (28 août 2024)",
+    "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-samsung-modexus-refroidissement-15-milliards",
+  "date": "2026-12-05",
+  "region": "Asie",
+  "theme": "fin",
+  "zones": [
+   "Asie",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     127.0276,
+     37.4979
+    ],
+    "name": "Séoul, Corée du Sud",
+    "label": "Corée du Sud"
+   },
+   {
+    "coords": [
+     -87.7829,
+     42.7261
+    ],
+    "name": "Racine, États-Unis",
+    "label": "États-Unis"
+   }
+  ],
+  "title": "Samsung prêt à payer 15 milliards de dollars pour refroidir les centres de données de l'IA : l'américain Modexus bondit de 62 %",
+  "summary": "Samsung Electronics est en négociations avancées pour racheter l'américain Modexus Solutions, ex-Modine, spécialiste du refroidissement des centres de données, pour environ 15 milliards de dollars en espèces, selon Bloomberg vendredi 4 décembre. Ce serait le plus gros rachat d'une entreprise sud-coréenne à l'étranger. L'action Modexus a bondi de plus de 62 % après la clôture [1][2][4].",
+  "points": [
+   "Selon des personnes proches du dossier citées par Bloomberg, l'accord, entièrement payé en espèces, pourrait être annoncé dès la semaine prochaine. Aucune décision finale n'est prise, et les discussions peuvent encore échouer [1].",
+   "Modexus Solutions s'appelait Modine. Elle fabrique de gros systèmes de refroidissement pour les grands exploitants de centres de données, sa branche qui grandit le plus vite [1][2].",
+   "Ce serait la plus grosse acquisition jamais faite à l'étranger par une entreprise sud-coréenne, devant les 8 milliards de dollars payés par Samsung pour l'américain Harman, spécialiste de l'électronique automobile, en 2017 [2][6].",
+   "Dans les échanges après la clôture de Wall Street, l'action Modexus a grimpé de plus de 62 % [4][5]. Le prix évoqué représente environ le double de sa valeur en Bourse, d'environ 7,6 milliards de dollars [5].",
+   "Bloomberg avait déjà révélé en novembre l'intérêt de Samsung pour Modine [1]. Modexus n'a pas commenté et Samsung n'a pas répondu dans l'immédiat [3].",
+   "Samsung avait déjà fait un pas dans la climatisation industrielle : le rachat de l'européen FlaktGroup a été bouclé en novembre 2025 [2].",
+   "L'annonce est tombée le jour où l'action Samsung Electronics a perdu 6,07 % à Séoul, dans la chute des valeurs de l'IA [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Samsung ne veut plus seulement vendre les puces mémoire de l'IA, il veut aussi fournir ce qui empêche les serveurs de surchauffer, un marché qui grossit avec chaque nouveau centre de données [1][2].",
+   "Les puces d'IA consomment énormément d'électricité et dégagent beaucoup de chaleur. Sans refroidissement puissant, souvent à l'eau plutôt qu'à l'air, elles doivent ralentir. C'est pourquoi les fabricants de systèmes de refroidissement sont devenus des cibles recherchées [2].",
+   "Pour la Corée du Sud, l'opération dit aussi quelque chose de la géopolitique : en achetant une entreprise industrielle américaine, Samsung s'installe au cœur de la construction des centres de données aux États-Unis, son premier marché pour l'IA [2][6].",
+   "Le prix est élevé : environ deux fois la valeur boursière de Modexus [5]. C'est la « prime de contrôle », ce que paie un acheteur pour prendre les commandes d'une entreprise, et c'est pour cela que la cible s'envole [4]."
+  ],
+  "forMe": "Les centres de données qui font tourner les outils d'IA que tu utilises ont besoin de beaucoup d'électricité et de refroidissement. Que les géants comme Samsung paient aussi cher pour ces équipements montre que la course à l'IA ne se joue pas seulement sur les puces. Rien n'est encore signé : si l'accord tombe à l'eau, l'action Modexus pourrait reperdre une partie de son bond [1].",
+  "figures": [
+   {
+    "value": "15 Md$",
+    "label": "le prix évoqué pour Modexus, en espèces",
+    "src": 1
+   },
+   {
+    "value": "+62 %",
+    "label": "le bond de l'action Modexus après la clôture vendredi",
+    "src": 4
+   },
+   {
+    "value": "8 Md$",
+    "label": "le précédent record, Samsung-Harman en 2017",
+    "src": 2
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi la cible bondit et pas l'acheteur",
+    "text": "Pour racheter une entreprise cotée, l'acheteur doit convaincre les actionnaires de vendre. Il propose donc un prix nettement supérieur au cours de Bourse : c'est la prime. Ici, 15 milliards de dollars pour une société qui en valait environ 7,6 [1][5]. Dès que la nouvelle fuite, les investisseurs achètent l'action de la cible pour se rapprocher de ce prix : Modexus a pris plus de 62 % en quelques heures [4]. Le cours reste souvent un peu sous le prix proposé, car l'accord peut échouer ou être bloqué par les autorités. L'acheteur, lui, ne monte pas forcément : ses actionnaires se demandent s'il ne paie pas trop cher."
+   }
+  },
+  "past": {
+   "title": "Les gros rachats de Samsung et les cibles qui s'envolent",
+   "items": [
+    {
+     "when": "2017",
+     "what": "Samsung rachète l'américain Harman, électronique pour voitures, pour 8 milliards de dollars, jusqu'ici le record pour une entreprise sud-coréenne à l'étranger [2][6].",
+     "lesson": "Samsung fait rarement de très gros rachats : quand il le fait, c'est pour entrer dans un nouveau métier, ici la voiture connectée."
+    },
+    {
+     "when": "Novembre 2025",
+     "what": "Samsung boucle le rachat de FlaktGroup, spécialiste européen de la ventilation et de la climatisation [2].",
+     "lesson": "Ce premier pas dans le refroidissement préparait le terrain : Modexus en serait le prolongement à une tout autre échelle."
+    },
+    {
+     "when": "24 novembre 2026",
+     "what": "Sanofi accepte de racheter l'américain Insmed pour 41 milliards de dollars ; l'action Insmed gagne 14 % [8].",
+     "lesson": "La cible bondit le jour de l'annonce, mais moins quand le marché avait déjà anticipé le rachat."
+    },
+    {
+     "when": "3 décembre 2026",
+     "what": "Capital Power bondit de 19 % après l'accord de rachat de 14 milliards de dollars avec Apollo et la caisse de retraite canadienne CPP Investments [9].",
+     "lesson": "L'électricité et le refroidissement des centres de données attirent les acheteurs prêts à payer cher."
+    }
+   ]
+  },
+  "next": [
+   {
+    "when": "Semaine du 7 décembre 2026",
+    "what": "Annonce possible de l'accord, selon Bloomberg [1]."
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Modexus Solutions",
+     "ticker": "MOD",
+     "move": "+62 %",
+     "why": "La cible : plus de 62 % de hausse après la clôture vendredi [4]."
+    },
+    {
+     "name": "Samsung Electronics",
+     "ticker": "005930.KS",
+     "move": "-6,07 %",
+     "why": "L'acheteur : -6,07 % vendredi à Séoul, avant la fuite, dans la chute des valeurs de l'IA [7]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Samsung_Electronics_Suwon.JPG/1280px-Samsung_Electronics_Suwon.JPG",
+   "alt": "Le siège de Samsung Electronics à Suwon, en Corée du Sud, en avril 2015",
+   "caption": "Le siège de Samsung Electronics à Suwon, au sud de Séoul, le 7 avril 2015",
+   "credit": "Photo : hyolee2, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Samsung Nears $15 Billion Acquisition of Modexus Solutions » (4 décembre 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+   },
+   {
+    "short": "Seoul Economic Daily",
+    "name": "Seoul Economic Daily, « Samsung in Talks for $15 Billion U.S. Data Center Cooling Deal » (5 décembre 2026)",
+    "url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal"
+   },
+   {
+    "short": "SBS",
+    "name": "SBS, « Samsung Electronics in Final Stages of Acquiring US Cooling System Maker Modexus » (5 décembre 2026)",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878805"
+   },
+   {
+    "short": "Seeking Alpha",
+    "name": "Seeking Alpha, « Modexus jumps on report Samsung near $15B takeover » (4 décembre 2026)",
+    "url": "https://seekingalpha.com/news/4679723-modexus-jumps-on-report-samsung-near-15b-takeover"
+   },
+   {
+    "short": "GuruFocus",
+    "name": "GuruFocus, « Samsung Nears $15B Cash Deal for Modexus Solutions (MOD); Shares Jump 60% » (4 décembre 2026)",
+    "url": "https://www.gurufocus.com/news/9240717/samsung-nears-15b-cash-deal-for-modexus-solutions-mod-shares-jump-60"
+   },
+   {
+    "short": "Aju Press",
+    "name": "Aju Press, « Samsung nears $15 billion Modexus takeover » (5 décembre 2026)",
+    "url": "https://www.ajupress.com/view/20261205094045649"
+   },
+   {
+    "short": "Korea JoongAng Daily",
+    "name": "Korea JoongAng Daily, « KOSPI plunges 5% as OpenAI revenue concerns trigger AI stock sell-off » (4 décembre 2026)",
+    "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma's biggest deal in three years » (24 novembre 2026)",
+    "url": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Capital Power bondit après un accord de rachat de 14 milliards $ avec Apollo et CPP Investments » (3 décembre 2026)",
+    "url": "https://fr.investing.com/news/stock-market-news/capital-power-bondit-apres-un-accord-de-rachat-de-14-milliards--avec-apollo-et-cpp-investments-3722400"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-lpp-pologne-record-taxe-colis-shein",
+  "date": "2026-12-05",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     18.6466,
+     54.352
+    ],
+    "name": "Gdańsk, Pologne",
+    "label": "Pologne"
+   }
+  ],
+  "title": "Pologne : le roi du prêt-à-porter LPP s'envole à un record en Bourse, dopé par la taxe européenne sur les colis de Shein et Temu",
+  "summary": "Le polonais LPP, propriétaire des enseignes Reserved et Sinsay, a relevé jeudi 3 décembre son objectif de ventes pour 2027, à 31-31,5 milliards de zlotys, après un troisième trimestre record. Vendredi, son action a bondi jusqu'à 14 % à Varsovie, à un plus haut historique, alors que les marchés reculaient [2][4][6].",
+  "points": [
+   "Au troisième trimestre, les ventes de LPP ont grimpé de 20,8 % sur un an, à 7,4 milliards de zlotys (environ 1,7 milliard d'euros), portées par de nouveaux magasins, des ventes à magasins comparables en hausse de 4,4 % et l'accélération de la vente en ligne [2].",
+   "Le bénéfice net a atteint 1,205 milliard de zlotys, en hausse de 51 % sur un an [4][5].",
+   "Pour 2027, le groupe vise désormais 31 à 31,5 milliards de zlotys de ventes (7,6 milliards de dollars), contre 30 à 31 milliards prévus jusque-là [2].",
+   "Vendredi, l'action a gagné entre 8 % et 14 % selon les moments de la séance, autour de 30 940 zlotys, et a dépassé pour la première fois 30 000 zlotys [1][3][4][5].",
+   "LPP prévient pourtant que sa marge brute baissera à 55-56 % en 2027, contre environ 58 % en 2026, à cause d'achats plus chers en Asie, du fret maritime plus coûteux et du poids croissant de Sinsay, sa marque la moins chère [2].",
+   "Le groupe prévoit environ 650 ouvertures de magasins en 2027, dont plus de 600 Sinsay, contre environ 800 en 2026 [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la taxe européenne sur les petits colis venus de Chine commence à profiter aux enseignes européennes à bas prix, et LPP en est le premier exemple chiffré en Bourse [2][8].",
+   "Depuis le 1er juillet 2026, l'Union européenne a supprimé l'exemption de droits de douane pour les colis de moins de 150 euros et impose 3 euros par article, une mesure qui vise Shein, Temu et AliExpress [7]. Selon le directeur financier de LPP, Przemysław Bojko, les ventes en ligne de Sinsay progressent de 20 à 30 % sur un an depuis la mi-août [8].",
+   "C'est un renversement pour LPP : en mars 2024, un rapport du fonds Hindenburg l'accusant d'être resté en Russie avait fait perdre 36 % à l'action en une séance [9][10]. Le groupe est aujourd'hui la plus grosse réussite de la distribution d'Europe centrale.",
+   "La baisse de marge rappelle cependant que LPP fabrique surtout en Asie : il paie ses achats en dollars et dépend des prix du transport maritime, qui montent avec les tensions sur les routes commerciales [2]."
+  ],
+  "forMe": "Si tu achètes des vêtements à petit prix en ligne, la taxe européenne de 3 euros par article rend les colis venus de Chine moins attractifs [7]. Les enseignes qui ont des magasins et des entrepôts en Europe, comme Sinsay, en profitent. Pour toi, cela veut dire moins de colis à 2 euros, mais aussi plus de concurrence entre enseignes européennes.",
+  "figures": [
+   {
+    "value": "+20,8 %",
+    "label": "la hausse des ventes de LPP au troisième trimestre",
+    "src": 2
+   },
+   {
+    "value": "31-31,5 Md zł",
+    "label": "le nouvel objectif de ventes pour 2027",
+    "src": 2
+   },
+   {
+    "value": "3 €",
+    "label": "la taxe européenne par article sur les petits colis depuis juillet",
+    "src": 7
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi relever ses objectifs fait bondir une action",
+    "text": "Le prix d'une action reflète les bénéfices que les investisseurs attendent dans les années à venir. Quand une entreprise relève elle-même ses prévisions, ici 31 à 31,5 milliards de zlotys de ventes en 2027 au lieu de 30 à 31 [2], les analystes recalculent leurs estimations à la hausse, et l'action monte pour rattraper ce nouveau scénario. Mais le marché regarde aussi la qualité de la croissance : vendre plus avec une marge plus faible, comme LPP l'annonce pour 2027 [2], rapporte moins par article. Le bond de vendredi montre que les investisseurs ont jugé la hausse des ventes plus importante que la baisse de marge."
+   }
+  },
+  "past": {
+   "title": "Les grandes secousses de LPP en Bourse",
+   "items": [
+    {
+     "when": "15 mars 2024",
+     "what": "Le fonds Hindenburg, qui parie sur la baisse, accuse LPP d'avoir fait semblant de quitter la Russie ; l'action perd 36 %, soit 3 milliards de dollars effacés [9][10].",
+     "lesson": "Une accusation liée à la guerre en Ukraine peut faire chuter une valeur en quelques heures."
+    },
+    {
+     "when": "Mars 2024",
+     "what": "Quelques jours plus tard, le patron de LPP promet de ne pas revenir en Russie ; l'action rebondit jusqu'à 35,6 % en une séance [11].",
+     "lesson": "Quand l'entreprise répond vite et clairement, la Bourse peut effacer l'essentiel de la chute."
+    },
+    {
+     "when": "1er juillet 2026",
+     "what": "L'Union européenne supprime l'exemption pour les colis de moins de 150 euros et taxe chaque article 3 euros [7].",
+     "lesson": "Une décision de politique commerciale change les gagnants et les perdants d'un secteur entier."
+    },
+    {
+     "when": "Mi-août 2026",
+     "what": "Les ventes en ligne de Sinsay accélèrent à +20-30 % sur un an, selon le directeur financier de LPP [8].",
+     "lesson": "Les premiers effets de la taxe sont arrivés en quelques semaines, avant d'apparaître dans les comptes."
+    }
+   ]
+  },
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "LPP",
+     "ticker": "LPP.WA",
+     "move": "+8 à +14 %",
+     "why": "Jusqu'à 14 % de hausse vendredi à Varsovie, à un plus haut historique, après ses résultats [1][4]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Why is LPP stock surging today? » (4 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-lpp-stock-surging-today-93CH-5066498"
+   },
+   {
+    "short": "Reuters (FashionNetwork)",
+    "name": "FashionNetwork (Reuters), « Poland's LPP raises 2027 sales goal, online growth picks up after new EU parcel duty » (3 décembre 2026)",
+    "url": "https://us.fashionnetwork.com/news/Poland-s-lpp-raises-2027-sales-goal-online-growth-picks-up-after-new-eu-parcel-duty,1890618.html"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « LPP shares jump 8% after record third-quarter revenue and profit » (4 décembre 2026)",
+    "url": "https://investing.com/news/earnings/lpp-shares-jump-8-after-record-thirdquarter-revenue-and-profit-5066435"
+   },
+   {
+    "short": "FXMAG",
+    "name": "FXMAG, « LPP surged 14%! Record profit and raised forecasts heat up the Warsaw Stock Exchange » (4 décembre 2026)",
+    "url": "https://fxmag.com/stocks/lpp-surged-14-record-profit-and-raised-forecasts-heat-up-the-warsaw-stock-exchange"
+   },
+   {
+    "short": "Forexclub",
+    "name": "Forexclub, « Kurs LPP pierwszy raz powyżej 30 000 zł. Rekordowe wyniki za III kwartał » (4 décembre 2026)",
+    "url": "https://forexclub.pl/kurs-lpp-pierwszy-raz-powyzej-30-000-zl-rekordowe-wyniki-za-iii-kwartal"
+   },
+   {
+    "short": "PAP Biznes",
+    "name": "PAP Biznes, « Kurs LPP najwyżej w historii; notowania rosną przy wysokich obrotach po mocnych wynikach » (4 décembre 2026)",
+    "url": "https://biznes.pap.pl/wiadomosci/firmy/kurs-lpp-najwyzej-w-historii-notowania-rosna-przy-wysokich-obrotach-po-mocnych"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « EU slaps €3 duty fee on SHEIN, Temu and AliExpress imports » (1er juillet 2026)",
+    "url": "https://www.euronews.com/my-europe/2026/07/01/eu-slaps-3-duty-fee-on-shein-temu-and-aliexpress-imports"
+   },
+   {
+    "short": "Logos Press (Reuters)",
+    "name": "Logos Press, « LPP: EU Parcel Duty Boosts Sinsay Online Sales » (2026)",
+    "url": "https://logos-pres.md/en/news/lpp-eu-duty-has-boosted-sinsays-online-sales/"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Poland's LPP Sheds $3 Billion as Hindenburg Alleges Russia Ties » (15 mars 2024)",
+    "url": "https://www.bloomberg.com/news/articles/2024-03-15/poland-s-lpp-plunges-after-hindenburg-takes-short-position"
+   },
+   {
+    "short": "Notes from Poland",
+    "name": "Notes from Poland, « Polish clothing giant LPP sees share price collapse after report alleging sham exit from Russia » (15 mars 2024)",
+    "url": "https://notesfrompoland.com/2024/03/15/polish-clothing-giant-lpp-sees-share-price-collapse-after-report-alleging-sham-exit-from-russia/"
+   },
+   {
+    "short": "Reuters (Yahoo Finance)",
+    "name": "Yahoo Finance (Reuters), « Polish fashion group LPP says it won't return to Russia; shares bounce back » (mars 2024)",
+    "url": "https://ca.finance.yahoo.com/news/shares-polish-fashion-group-lpp-085048179.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-maroc-bmci-opa-holmarcom",
+  "date": "2026-12-05",
+  "region": "Afrique",
+  "theme": "fin",
+  "zones": [
+   "Afrique",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -7.6189,
+     33.5951
+    ],
+    "name": "Casablanca, Maroc",
+    "label": "Maroc"
+   }
+  ],
+  "title": "Maroc : après le départ de BNP Paribas, Holmarcom lance une OPA sur le dernier quart de la banque BMCI, cotation suspendue à Casablanca",
+  "summary": "Vendredi 4 décembre, l'autorité des marchés marocaine a annoncé le dépôt d'une offre publique d'achat obligatoire sur la banque BMCI, et la Bourse de Casablanca a suspendu le titre. Le groupe marocain Holmarcom, qui vient de racheter les 66,74 % de BNP Paribas pour 5,95 milliards de dirhams, vise les 24,88 % restants [1][2][4].",
+  "points": [
+   "Le 30 novembre, Holmarcom Finance Company a finalisé le rachat de la participation de BNP Paribas : 66,74 % du capital et des droits de vote de la Banque marocaine pour le commerce et l'industrie (BMCI) [2][3].",
+   "Le prix : 672,10 dirhams par action, soit environ 5,95 milliards de dirhams au total (environ 550 millions d'euros), une somme qui comprend une « prime de contrôle » selon le communiqué [2][7].",
+   "L'assureur AtlantaSanad, qui détient 8,38 % de la banque, est considéré comme agissant de concert avec Holmarcom : ensemble, ils contrôlent 75,12 % du capital [4][5].",
+   "Franchir ce seuil oblige à proposer le rachat des actions des autres porteurs : l'offre vise donc les 24,88 % restants [1][4]. Vendredi, l'Autorité marocaine du marché des capitaux (AMMC) a annoncé le dépôt du projet et fait suspendre la cotation [1][4].",
+   "Le prix proposé aux petits actionnaires n'est pas encore connu ; il figurera dans la note d'information que l'AMMC doit viser [1].",
+   "Mohamed Hassan Bensalah a pris la présidence du conseil de surveillance de la BMCI [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une banque historique du groupe français BNP Paribas passe sous contrôle marocain, et les petits porteurs vont pouvoir vendre leurs actions au même type de conditions que le gros vendeur [1][2].",
+   "C'est la deuxième banque marocaine détenue par un groupe français que Holmarcom et AtlantaSanad reprennent : en 2023, ils avaient déjà lancé une OPA obligatoire sur le Crédit du Maroc, à 502 dirhams par action [8][9].",
+   "L'opération illustre le recul des banques françaises en Afrique du Nord, où elles étaient présentes depuis des décennies, au profit de groupes marocains qui montent en puissance [2][8].",
+   "Pour la Bourse de Casablanca, la suspension est une règle de protection : elle évite que certains achètent ou vendent en connaissant le prix de l'offre avant les autres [1]."
+  ],
+  "forMe": "Si tu es client de la BMCI ou que tu as des proches au Maroc qui le sont, rien ne change pour les comptes et les crédits : seul le propriétaire change [2]. Pour les petits actionnaires, l'OPA est une porte de sortie au prix fixé par l'offre. Et pour l'Europe, c'est un signe que les grandes banques françaises se recentrent sur leur continent.",
+  "figures": [
+   {
+    "value": "66,74 %",
+    "label": "la part rachetée à BNP Paribas",
+    "src": 2
+   },
+   {
+    "value": "672,10 DH",
+    "label": "le prix payé par action BMCI à BNP Paribas",
+    "src": 2
+   },
+   {
+    "value": "24,88 %",
+    "label": "le capital visé par l'OPA obligatoire",
+    "src": 1
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'OPA obligatoire, une protection pour les petits actionnaires",
+    "text": "Quand un acheteur prend le contrôle d'une société cotée en rachetant un gros bloc d'actions, la loi l'oblige souvent à proposer aussi le rachat des actions de tous les autres actionnaires : c'est l'offre publique d'achat (OPA) obligatoire [4]. Sinon, les petits porteurs resteraient coincés avec un nouveau maître qu'ils n'ont pas choisi. Le gendarme de la Bourse, ici l'AMMC, vérifie le prix proposé et vise une note d'information avant l'ouverture de l'offre [1]. Pendant ce temps, la cotation peut être suspendue pour que tout le monde reçoive l'information en même temps [1]. Le prix de l'offre se compare au prix payé pour le bloc, qui inclut souvent une prime de contrôle [2]."
+   }
+  },
+  "past": {
+   "title": "D'autres OPA obligatoires après le rachat d'un bloc",
+   "items": [
+    {
+     "when": "31 janvier 2023",
+     "what": "L'AMMC vise la note de l'OPA obligatoire lancée par Holmarcom et AtlantaSanad sur le Crédit du Maroc, à 502 dirhams par action [8][9].",
+     "lesson": "Même acheteur, même méthode : la BMCI reprend le schéma du Crédit du Maroc, bloc d'abord, puis offre aux minoritaires."
+    },
+    {
+     "when": "24 novembre 2026",
+     "what": "En France, le fonds HLD et Crédit Agricole Assurances proposent 4,60 euros par action Clariane, une prime de 38 % ; l'action bondit de 38 % [10].",
+     "lesson": "Le cours de la cible saute aussitôt vers le prix de l'offre."
+    },
+    {
+     "when": "3 décembre 2026",
+     "what": "Safran signe pour acheter 70,1 % du grec Theon à 47 euros par action, avant une OPA obligatoire sur le reste du capital [11].",
+     "lesson": "Le schéma « bloc puis OPA obligatoire » est le plus courant quand un actionnaire de référence vend."
+    }
+   ]
+  },
+  "next": [
+   {
+    "when": "Date non fixée",
+    "what": "Publication par l'AMMC de la note d'information, avec le prix et le calendrier de l'offre [1]."
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "BMCI",
+     "ticker": "BCI",
+     "why": "La cible : cotation suspendue vendredi à Casablanca à la demande de l'AMMC [1]."
+    },
+    {
+     "name": "BNP Paribas",
+     "ticker": "BNP",
+     "why": "Le vendeur : a cédé 66,74 % de sa filiale marocaine pour environ 5,95 milliards de dirhams [2]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BMCI_-_Banque_marocaine_pour_le_commerce_et_l%27industrie_si%C3%A8ge_social_le_31_d%C3%A9cembre_2022.jpg/1280px-BMCI_-_Banque_marocaine_pour_le_commerce_et_l%27industrie_si%C3%A8ge_social_le_31_d%C3%A9cembre_2022.jpg",
+   "alt": "La façade du siège de la BMCI, place des Nations unies à Casablanca, en décembre 2022",
+   "caption": "Le siège de la Banque marocaine pour le commerce et l'industrie (BMCI), place des Nations unies à Casablanca, le 31 décembre 2022",
+   "credit": "Photo : Bertrand Soubeyrand, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "Le Desk",
+    "name": "Le Desk, « Le groupe Holmarcom dépose son OPA sur le quart restant de la BMCI » (4 décembre 2026)",
+    "url": "https://ledesk.ma/2026/12/04/le-groupe-holmarcom-depose-son-opa-sur-le-quart-restant-de-la-bmci/"
+   },
+   {
+    "short": "Le Desk",
+    "name": "Le Desk, « Holmarcom prend le contrôle de la BMCI pour 5,96 milliards de dirhams » (30 novembre 2026)",
+    "url": "https://ledesk.ma/2026/11/30/holmarcom-prend-le-controle-de-la-bmci-pour-596-milliards-de-dirhams/"
+   },
+   {
+    "short": "Le Matin",
+    "name": "Le Matin, « BMCI : Holmarcom prend le contrôle de 66,74 % du capital et prépare une OPA obligatoire » (décembre 2026)",
+    "url": "https://lematin.ma/economie/bmci-holmarcom-prend-le-controle-de-6674-du-capital/378489"
+   },
+   {
+    "short": "La Vie éco",
+    "name": "La Vie éco, « BMCI : Holmarcom Finance Company et AtlantaSanad lancent la procédure d'OPA obligatoire » (4 décembre 2026)",
+    "url": "https://www.lavieeco.com/argent/bmci-holmarcom-finance-company-et-atlantasanad-lancent-la-procedure-dopa-obligatoire/"
+   },
+   {
+    "short": "Boursenews",
+    "name": "Boursenews, « OPA sur la BMCI : AtlantaSanad officialise sa participation » (décembre 2026)",
+    "url": "https://boursenews.ma/article/marches/opa-bmci-atlantasanad-holmarcom"
+   },
+   {
+    "short": "Alphabourse",
+    "name": "Alphabourse, « BMCI : Mohamed Hassan Bensalah prend la tête du Conseil de surveillance, OPA à venir » (décembre 2026)",
+    "url": "https://alphabourse.ma/fr/marches/bmci-mohamed-hassan-bensalah-prend-la-tete-du-conseil-de-surveillance-opa-a-venir-6b0d91199ae51"
+   },
+   {
+    "short": "WMC",
+    "name": "Webmanagercenter, « Maroc : Holmarcom prend le contrôle de la BMCI pour près de 6 milliards de dirhams » (3 décembre 2026)",
+    "url": "https://www.webmanagercenter.com/2026/12/03/578562/maroc-holmarcom-prend-le-controle-de-la-bmci-pour-pres-de-6-milliards-de-dirhams/"
+   },
+   {
+    "short": "Médias24",
+    "name": "Médias24, « L'AMMC vise la note relative à l'OPA obligatoire à l'initiative de Holmarcom et AtlantaSanad sur CDM » (1er février 2023)",
+    "url": "https://medias24.com/2023/02/01/lammc-vise-la-note-relative-a-lopa-obligatoire-a-linitiative-dholmarcom-et-atlantasanad-sur-cdm/"
+   },
+   {
+    "short": "Crédit du Maroc",
+    "name": "Crédit du Maroc, note d'information de l'offre publique d'achat obligatoire (31 janvier 2023)",
+    "url": "https://www.creditdumaroc.ma/sites/default/files/ni_opa_cdm-_vf_31.01.23.pdf"
+   },
+   {
+    "short": "ABC Bourse",
+    "name": "ABC Bourse, « Clariane bondit de 38 % après un projet d'OPA de son premier actionnaire HLD » (24 novembre 2026)",
+    "url": "https://www.abcbourse.com/marches/clariane-bondit-de-38-apres-un-projet-d-opa-de-son-premier-actionnaire-hld_706584"
+   },
+   {
+    "short": "Boursorama",
+    "name": "Boursorama, « Safran signe un protocole d'accord en vue de racheter Theon » (3 décembre 2026)",
+    "url": "https://www.boursorama.com/bourse/actualites/safran-signe-un-protocole-d-accord-en-vue-de-racheter-theon-316c6ef7e6a7f701a46712ab875f74ed"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-oracle-coreweave-dependance-openai",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -97.7431,
+     30.2672
+    ],
+    "name": "Austin, États-Unis",
+    "label": "États-Unis"
+   }
+  ],
+  "title": "Oracle perd près de 10 %, CoreWeave plus de 12 % : les loueurs de serveurs d'IA paient leur dépendance à OpenAI",
+  "summary": "Vendredi 4 décembre, Oracle et CoreWeave, qui louent de la puissance de calcul à OpenAI, ont été les plus touchés à Wall Street après l'article du Wall Street Journal sur les revenus d'OpenAI, bloqués autour de 50 milliards de dollars par an [1][2].",
+  "points": [
+   "Oracle, qui fournit à OpenAI une infrastructure de cloud, a chuté de près de 10 %, et CoreWeave, spécialiste de la location de serveurs d'IA, de plus de 12 % [1].",
+   "La baisse d'Oracle est liée à sa forte dépendance aux commandes d'OpenAI, selon 24/7 Wall St. [2].",
+   "OpenAI aurait fini novembre près de 20 % sous son objectif interne de revenus du quatrième trimestre [1].",
+   "OpenAI répond que ses revenus auprès des entreprises ont doublé au troisième trimestre [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : quand une grande partie de tes ventes futures dépend d'un seul client, la moindre mauvaise nouvelle sur ce client fait chuter ton action, même si tes propres chiffres n'ont pas changé [1][2].",
+   "Ces « neoclouds » s'endettent pour construire des centres de données en comptant sur des contrats longs ; si le client ralentit, les investisseurs craignent pour le remboursement de ces investissements [1][3]."
+  ],
+  "forMe": "Ces entreprises pèsent dans les fonds technologiques américains. Leur chute de vendredi montre que, dans l'IA, les fournisseurs portent une partie du risque de leurs clients.",
+  "figures": [
+   {
+    "value": "≈ -10 %",
+    "label": "la chute d'Oracle vendredi",
+    "src": 1
+   },
+   {
+    "value": "> -12 %",
+    "label": "le recul de CoreWeave",
+    "src": 1
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : le risque de concentration client",
+    "text": "Une entreprise dont un seul client représente une grosse part des ventes futures est jugée plus risquée. Si ce client ralentit, renégocie ou ne paie plus, tout le carnet de commandes est menacé. Les investisseurs appliquent donc une décote, et l’action réagit très fort aux nouvelles sur ce client, comme Oracle et CoreWeave vendredi face aux chiffres d'OpenAI [1][2]."
+   }
+  },
+  "past": {
+   "title": "Quand l'humeur sur l'IA ou un concurrent emporte une action",
+   "items": [
+    {
+     "when": "28 août 2024",
+     "what": "Super Micro Computer, vedette des serveurs d'IA, perd 19 % en une séance après le report de son rapport annuel [4].",
+     "lesson": "Les valeurs d'infrastructure de l'IA, très chères, chutent fort au premier doute."
+    },
+    {
+     "when": "1er octobre 2026",
+     "what": "Capgemini bondit de 10 % à Paris grâce aux résultats meilleurs que prévu de son concurrent américain Accenture [5].",
+     "lesson": "La contagion joue dans les deux sens : les nouvelles d'un acteur font bouger tout son secteur."
+    }
+   ]
+  },
+  "dossiers": [
+   "semi-conducteurs"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "move": "≈ -10 %",
+     "why": "Fournisseur de cloud d'OpenAI ; près de 10 % de baisse vendredi [1]."
+    },
+    {
+     "name": "CoreWeave",
+     "ticker": "CRWV",
+     "move": "> -12 %",
+     "why": "Loueur de serveurs d'IA ; plus de 12 % de baisse [1]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/1280px-Oracle_Campus_in_Austin_2018.jpg",
+   "alt": "Le campus d'Oracle au bord de la rivière à Austin, au Texas, vu du ciel en mars 2018",
+   "caption": "Le campus d'Oracle à Austin (Texas), siège du groupe, le 17 mars 2018",
+   "credit": "Photo : DronePhotographer, CC0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness » (4 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   },
+   {
+    "short": "24/7 Wall St.",
+    "name": "24/7 Wall St., « Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It » (4 décembre 2026)",
+    "url": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"
+   },
+   {
+    "short": "SiliconANGLE",
+    "name": "SiliconANGLE, « Nvidia, OpenAI earnings revelations send tech stocks lower » (4 décembre 2026)",
+    "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Super Micro Slides on 10-K Delay Following Hindenburg Report » (28 août 2024)",
+    "url": "https://www.bloomberg.com/news/articles/2024-08-28/super-micro-to-delay-10-k-on-assesment-of-reporting-controls"
+   },
+   {
+    "short": "BFM Bourse",
+    "name": "BFM Bourse, « Capgemini catapulté par les résultats de son grand rival Accenture » (1er octobre 2026)",
+    "url": "https://www.tradingsat.com/capgemini-FR0000125338/actualites/capgemini-capgemini-catapulte-par-les-resultats-de-son-grand-rival-accenture-17-a-wall-street-capgemini-bondit-de-10-et-prend-la-tete-du-cac-40-1171126.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-inde-rbi-taux-6-roupie",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Asie",
+  "theme": "fin",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     72.8355,
+     18.9322
+    ],
+    "name": "Bombay, Inde",
+    "label": "Inde"
+   }
+  ],
+  "title": "Inde : la banque centrale frappe fort avec une hausse de taux d'un demi-point, à 6 %, et la roupie se reprend",
+  "summary": "Vendredi 4 décembre, la Banque de réserve de l'Inde (RBI) a relevé son taux directeur de 0,50 point, à 6 %, alors que les marchés attendaient 0,25 point. C'est sa deuxième hausse d'affilée. La roupie s'est raffermie, autour de 93 roupies pour un dollar [1][2].",
+  "points": [
+   "Le comité de politique monétaire a voté à cinq voix contre une : Nagesh Kumar préférait une hausse de 0,25 point [2][3].",
+   "Le gouverneur Sanjay Malhotra garde une orientation de « resserrement calibré » ; le taux de dépôt passe à 5,75 % et le taux de prêt d'urgence aux banques à 6,25 % [2][3].",
+   "La RBI avait déjà monté son taux de 0,25 point en octobre, à 5,50 % [2].",
+   "Le dollar, qui frôlait 93 roupies, a reculé après la décision, signe que la roupie se raffermit [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : en surprenant les marchés par une hausse plus forte que prévu, la RBI veut défendre la roupie et freiner l'inflation, quitte à rendre le crédit plus cher [1][2].",
+   "Des taux plus élevés rendent les placements en roupies plus rémunérateurs pour les investisseurs étrangers, qui achètent alors la monnaie : c'est l'effet recherché quand la devise faiblit [1]."
+  ],
+  "forMe": "Si tu voyages en Inde ou y envoies de l'argent, la roupie plus ferme change un peu le taux de change. Pour l'économie mondiale, c'est un grand pays émergent de plus qui serre la vis en même temps que la Fed.",
+  "figures": [
+   {
+    "value": "6 %",
+    "label": "le nouveau taux directeur de la RBI",
+    "src": 2
+   },
+   {
+    "value": "5 contre 1",
+    "label": "le vote du comité pour une hausse d'un demi-point",
+    "src": 3
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi une hausse de taux soutient la monnaie",
+    "text": "Quand une banque centrale relève ses taux, les placements dans sa monnaie (dépôts, obligations d'État) rapportent davantage. Les investisseurs étrangers achètent alors cette monnaie pour en profiter, ce qui fait monter son cours. Une hausse plus forte qu'attendu a un effet plus grand, car elle n'était pas déjà intégrée dans les prix : c'est pourquoi la roupie s'est reprise après la décision de la RBI [1]."
+   }
+  },
+  "past": {
+   "title": "Les derniers virages de la RBI",
+   "items": [
+    {
+     "when": "Décembre 2025",
+     "what": "La RBI baisse son taux de 0,25 point, à 5,25 %, alors que l'inflation touche des plus bas records [4][5].",
+     "lesson": "En un an, la banque centrale est passée de la baisse à la hausse : les taux suivent l'inflation et la monnaie."
+    },
+    {
+     "when": "Octobre 2026",
+     "what": "Première hausse de 0,25 point, à 5,50 %, avant celle de décembre [2].",
+     "lesson": "Une première hausse modeste ne suffit pas toujours : la deuxième est plus forte."
+    }
+   ]
+  },
+  "dossiers": [
+   "inflation-taux",
+   "dollar"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Roupie indienne",
+     "ticker": "USD/INR",
+     "why": "Le dollar a reculé autour de 93 roupies après la décision [1]."
+    },
+    {
+     "name": "State Bank of India",
+     "ticker": "SBIN",
+     "why": "Première banque du pays : une hausse du taux directeur se répercute sur le coût de ses crédits et de ses dépôts [2]."
+    }
+   ]
+  },
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Reserve_Bank_Of_India_-_RBI_Mumbai.jpg/1280px-Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+   "alt": "Le siège de la Banque de réserve de l'Inde à Bombay, en février 2020",
+   "caption": "Le siège de la Banque de réserve de l'Inde (RBI) à Bombay, le 26 février 2020",
+   "credit": "Photo : Anurag Vijay 03, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "sources": [
+   {
+    "short": "FXStreet",
+    "name": "FXStreet, « RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected » (4 décembre 2026)",
+    "url": "https://www.fxstreet.com/news/rbi-set-to-raise-interest-rates-in-december-with-hike-size-in-focus-202612040030"
+   },
+   {
+    "short": "Upstox",
+    "name": "Upstox, « RBI MPC December Meeting 2026 Highlights: Repo rate hiked by 50 bps to 6% » (4 décembre 2026)",
+    "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+   },
+   {
+    "short": "Adda247",
+    "name": "Adda247, « RBI Hikes Repo Rate by 50 Basis Points to 6% in December 2026 » (4 décembre 2026)",
+    "url": "https://currentaffairs.adda247.com/rbi-hikes-repo-rate-by-50-basis-points-to-6-in-december-2026/"
+   },
+   {
+    "short": "Outlook Business",
+    "name": "Outlook Business, « RBI Reduces Repo Rate by 25 bps to 5.25%, Maintains Neutral Stance » (décembre 2025)",
+    "url": "https://www.outlookbusiness.com/economy-and-policy/rbi-reduces-repo-rate-by-25-bps-to-525-maintains-neutral-stance-lifts-fy26-growth-forecast"
+   },
+   {
+    "short": "Continuum Economics",
+    "name": "Continuum Economics, « RBI cuts repo rate to 5.25% as inflation hits record lows » (décembre 2025)",
+    "url": "https://continuumeconomics.com/a/a60a048e/rbi-cuts-repo-rate-to-525-as-inflation-hits-record-lows"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-portugal-budget-tva-zero-seguro",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -9.1393,
+     38.7223
+    ],
+    "name": "Lisbonne, Portugal",
+    "label": "Portugal"
+   }
+  ],
+  "title": "Portugal : Montenegro refuse d'appliquer la TVA à zéro votée par l'opposition, le budget 2027 attend le feu vert du président Seguro",
+  "summary": "Le budget portugais 2027, déjà voté, doit arriver chez le président António José Seguro. Le gouvernement de Luís Montenegro refuse d'appliquer des mesures ajoutées par l'opposition, comme la TVA à zéro sur un panier alimentaire, et s'est dit le 3 décembre « en pleine harmonie » avec le président sur l'entrée en vigueur du texte [1][2][4].",
+  "points": [
+   "Mesure contestée : une TVA à zéro sur un panier de produits alimentaires, financée par la suppression d'un taux d'impôt de 10 % sur les loyers modérés. Le gouvernement dit qu'il ne fixera pas la liste des aliments et ne touchera pas à ce taux [4].",
+   "Luís Montenegro écarte un budget provisoire en 2027 et ne saisira pas lui-même le Tribunal constitutionnel [2][3].",
+   "Le président a en principe 40 jours pour promulguer, mais agit d'habitude vite, pour une entrée en vigueur au 1er janvier [4].",
+   "Selon Euronews, un panier de 16 produits de Noël coûte 11 % de plus qu'il y a un an [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le budget est voté, mais le bras de fer entre un gouvernement minoritaire et un Parlement qui a ajouté ses propres mesures n'est pas réglé [1][4].",
+   "Si le président saisissait le Tribunal constitutionnel avant de promulguer, le budget ne pourrait pas entrer en vigueur avant la décision des juges [4]."
+  ],
+  "forMe": "Si tu vis au Portugal, la TVA à zéro sur l'alimentation votée par les députés ne s'appliquera pas tant que le gouvernement refuse de la mettre en œuvre.",
+  "figures": [
+   {
+    "value": "+11 %",
+    "label": "hausse en un an d'un panier de 16 produits de Noël au Portugal",
+    "src": 5
+   },
+   {
+    "value": "40 jours",
+    "label": "délai dont dispose en principe le président pour promulguer",
+    "src": 4
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Observador",
+    "name": "Observador, « OE2027. Governo “em plena sintonia” com Seguro sobre importância da “aprovação e entrada em vigor” » (3 décembre 2026)",
+    "url": "https://observador.pt/2026/12/03/oe2027-governo-em-plena-sintonia-com-seguro-sobre-importancia-da-aprovacao-e-entrada-em-vigor/"
+   },
+   {
+    "short": "TVI",
+    "name": "TVI Notícias, « Montenegro insiste que não vai alterar o Orçamento e revela expectativa em relação a Seguro » (26 novembre 2026)",
+    "url": "https://tvi.iol.pt/noticias/oe2027/luis-montenegro/orcamento-montenegro-espera-promulgacao-de-seguro-e-afasta-duodecimos/20261126/6b08bc560cf29f111c0f4d66"
+   },
+   {
+    "short": "TSF",
+    "name": "TSF, « Montenegro sem intenção de recorrer ao Constitucional e confiante de que Seguro promulgará Orçamento » (novembre 2026)",
+    "url": "https://www.tsf.pt/politica/artigo/montenegro-sem-intencao-de-recorrer-ao-constitucional-e-confiante-de-que-seguro-promulga-orcamento/18152768"
+   },
+   {
+    "short": "ECO",
+    "name": "ECO, « Governo vs. Parlamento: que poderes tem Seguro? » (26 novembre 2026)",
+    "url": "https://eco.sapo.pt/2026/11/26/governo-vs-parlamento-que-poderes-tem-seguro/"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Noël plus cher au Portugal : le panier de 16 produits grimpe de 11 % en un an » (4 décembre 2026)",
+    "url": "https://fr.euronews.com/video/2026/12/04/noel-plus-cher-au-portugal-le-panier-de-16-produits-grimpe-de-11-en-un-an"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-ukraine-paix-reunion-europe-witkoff",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     30.5234,
+     50.4501
+    ],
+    "name": "Kiev, Ukraine",
+    "label": "Ukraine"
+   }
+  ],
+  "title": "Ukraine : Européens, Américains et Ukrainiens accordent leurs positions avant de nouveaux pourparlers, 38 élus américains demandent l'éviction de Witkoff",
+  "summary": "Vendredi 4 décembre, l'Union européenne, l'OTAN, les conseillers à la sécurité de cinq grands pays européens, l'équipe de négociation ukrainienne et les envoyés de Donald Trump se sont réunis en visioconférence pour préparer de nouvelles discussions avec la Russie [1].",
+  "points": [
+   "Côté américain, Jared Kushner et Steve Witkoff participaient à la réunion [1].",
+   "Le soir, Volodymyr Zelensky a assuré que « les rencontres convenues vont bien avoir lieu » [1]. Aucun cessez-le-feu n'est en vue pour l'instant [1].",
+   "Au Congrès, 38 élus ont demandé à Donald Trump de retirer Steve Witkoff des négociations : « Aucun accord ne doit récompenser la Russie pour son agression », écrivent-ils [2].",
+   "Ils lui reprochent d'avoir qualifié Vladimir Poutine d'« humanitaire » en octobre [2][3]. La Maison-Blanche défend un « travail incroyable » de ses envoyés [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les Européens veulent peser sur les discussions, de peur qu'un accord négocié surtout entre Washington et Moscou se fasse aux dépens de l'Ukraine [1][2].",
+   "La lettre des élus montre que, même aux États-Unis, la méthode de Donald Trump divise sur ce dossier [2]."
+  ],
+  "forMe": "Une paix en Ukraine changerait beaucoup de choses pour l'Europe : prix de l'énergie, dépenses militaires, sanctions. Mais à ce stade, il ne s'agit que de préparer de nouvelles rencontres.",
+  "figures": [
+   {
+    "value": "38",
+    "label": "élus américains qui demandent le retrait de Steve Witkoff des négociations",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia » (4 décembre 2026)",
+    "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « 38 US lawmakers tell Trump to remove Steve Witkoff from Ukraine peace talks » (décembre 2026)",
+    "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Witkoff calls Putin a 'humanitarian' at Russia peace talks without Ukraine » (21 octobre 2026)",
+    "url": "https://www.cnbc.com/2026/10/21/witkoff-russia-putin-ukraine-zelenskyy.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-canada-etats-unis-accord-g20",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -75.6972,
+     45.4215
+    ],
+    "name": "Ottawa, Canada",
+    "label": "Canada"
+   }
+  ],
+  "title": "Canada-États-Unis : Carney voit une « zone d'atterrissage » pour un accord avec Trump, peut-être au G20 de Miami",
+  "summary": "Jeudi 3 décembre, Mark Carney a dit entrevoir une « zone d'atterrissage potentielle » pour un accord commercial avec Donald Trump, qui pourrait alléger les droits de douane. « Nous n'y sommes pas encore », a prévenu le Premier ministre canadien [1].",
+  "points": [
+   "Ottawa espère annoncer un accord au sommet du G20 à Miami, plus tard en décembre, où Carney et Trump seront présents [1].",
+   "Le Canada exige d'abord la levée des droits de douane de 50 % dits « section 338 », que Washington applique même aux produits couverts par l'accord nord-américain ACEUM [2][3].",
+   "La négociatrice Janice Charette prend « au sérieux » la menace de Trump de porter à 50 % les droits sur les voitures et pièces canadiennes au 1er janvier 2027 ; aucun décret n'est signé [4].",
+   "Elle vise « le taux le plus bas sur la gamme de produits la plus étroite », et reconnaît qu'un retour complet au libre-échange n'est peut-être pas possible [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Ottawa cherche un accord provisoire pour limiter la casse, quitte à accepter certains droits de douane sur l'acier, l'aluminium et l'automobile [4][5].",
+   "L'ancien négociateur en chef Steve Verheul met en garde : accepter ces taxes reviendrait, pour la première fois, à admettre des droits de douane dans un accord de libre-échange [5]."
+  ],
+  "forMe": "Un accord ou une hausse à 50 % au 1er janvier dira si la guerre commerciale nord-américaine se calme ou repart, avec des effets sur les prix et les usines automobiles.",
+  "figures": [
+   {
+    "value": "50 %",
+    "label": "droits de douane « section 338 » que le Canada veut voir levés",
+    "src": 3
+   }
+  ],
+  "next": [
+   {
+    "when": "Mi-décembre 2026",
+    "what": "Sommet du G20 à Miami, où un accord Canada-États-Unis pourrait être annoncé [1]."
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "CBC",
+    "name": "CBC News, « Carney says he sees a potential 'landing zone' for a trade deal with Trump » (3 décembre 2026)",
+    "url": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297"
+   },
+   {
+    "short": "ABC News",
+    "name": "ABC News, « Trump slaps additional 50% tariff on certain Canadian goods » (2026)",
+    "url": "https://abcnews.com/Politics/trump-slaps-additional-50-tariff-canadian-goods/story?id=134929955"
+   },
+   {
+    "short": "Global News",
+    "name": "Global News, « Canada wants 50% tariffs lifted in any trade deal with U.S., Carney says » (1er décembre 2026)",
+    "url": "https://globalnews.ca/news/12173347/carney-338-tariffs/"
+   },
+   {
+    "short": "Reuters / CTV",
+    "name": "CTV News (Reuters), « Canada taking Trump's threat of new tariffs seriously, negotiator says » (décembre 2026)",
+    "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/canada-taking-trumps-threat-of-new-tariffs-seriously-negotiator-says/"
+   },
+   {
+    "short": "CBC",
+    "name": "CBC News, « Former chief trade negotiator warns of 'danger spots' in Canada's U.S. strategy » (décembre 2026)",
+    "url": "https://www.cbc.ca/news/politics/steve-verheul-chat-9.7444091"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-colombie-reforme-fiscale-premier-vote",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -74.0721,
+     4.711
+    ],
+    "name": "Bogotá, Colombie",
+    "label": "Colombie"
+   }
+  ],
+  "title": "Colombie : après 18 heures de débat, la réforme fiscale du président De la Espriella passe un premier vote, sans TVA sur le panier de base",
+  "summary": "Le 4 décembre au petit matin, les commissions économiques du Sénat et de la Chambre ont approuvé en premier débat la « loi de sauvetage fiscal » du président Abelardo de la Espriella, après environ 18 heures de discussion [3].",
+  "points": [
+   "132 des 152 articles ont été adoptés [1]. Le gouvernement a renoncé à taxer le panier alimentaire de base [2].",
+   "Les vins et alcools passent de 5 % à 19 % de TVA, ainsi que les ordinateurs et téléphones sous certains plafonds de prix ; l'impôt sur la fortune disparaît à partir de 2027 [1].",
+   "La taxe de 3 % sur les envois d'argent des émigrés a été rejetée [3].",
+   "Le ministre des Finances, Miguel Gómez, maintient l'objectif de 95 000 milliards de pesos de recettes, dont 15 000 milliards restent à négocier avec le Congrès, et défend une coupe « historique » de 24 000 milliards dans les dépenses [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Colombie doit combler un trou dans ses comptes publics, et la réforme répartit l'effort entre consommateurs, entreprises et dépenses de l'État [2][4].",
+   "L'OCDE prévoit 2 % de croissance cette année et 1,8 % en 2027, loin des 6 % visés par le gouvernement [5]. Le texte doit maintenant passer devant les deux assemblées réunies en séance plénière [6]."
+  ],
+  "forMe": "Ton café colombien n'est pas visé, mais une Colombie aux comptes fragiles paie plus cher sa dette, ce qui pèse sur sa monnaie et ses prix à l'export.",
+  "figures": [
+   {
+    "value": "132 sur 152",
+    "label": "articles de la réforme approuvés en premier débat",
+    "src": 1
+   },
+   {
+    "value": "95 000 milliards",
+    "label": "de pesos de recettes visées par le gouvernement",
+    "src": 4
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Vanguardia",
+    "name": "Vanguardia, « Congreso aprueba en primer debate la reforma tributaria: así le afectaría su bolsillo » (4 décembre 2026)",
+    "url": "https://www.vanguardia.com/colombia/2026/12/04/congreso-aprueba-en-primer-debate-la-reforma-tributaria-de-abelardo-de-la-espriella/"
+   },
+   {
+    "short": "El Colombiano",
+    "name": "El Colombiano, « Recorte de $24 billones y alivios tributarios marcaron el primer debate de la reforma fiscal » (4 décembre 2026)",
+    "url": "https://www.elcolombiano.com/negocios/eforma-fiscal-avanza-entre-criticas-y-dudas-sobre-recaudo-CH44436523"
+   },
+   {
+    "short": "El Espectador",
+    "name": "El Espectador, « La reforma tributaria fue aprobada en primer debate: así quedó tras 18 horas de discusión » (4 décembre 2026)",
+    "url": "https://www.elespectador.com/economia/primer-debate-de-la-reforma-tributaria-en-vivo-asi-va-la-discusion-en-comisiones-economicas/"
+   },
+   {
+    "short": "El Colombiano",
+    "name": "El Colombiano, « Gobierno desmiente recorte en la meta de recaudo de la Ley de Rescate: se mantiene en $95 billones » (décembre 2026)",
+    "url": "https://www.elcolombiano.com/negocios/gobierno-mantiene-meta-recaudo-95-billones-ley-rescate-fiscal-FK44288728"
+   },
+   {
+    "short": "EFE / Infobae",
+    "name": "Infobae (EFE), « Colombia crecerá un 2 % este año y un 1,8 % en 2027, según las Perspectivas de la OCDE » (4 décembre 2026)",
+    "url": "https://infobae.com/america/agencias/2026/12/04/colombia-crecera-un-2-este-ano-y-un-18-en-2027-segun-las-perspectivas-de-la-ocde"
+   },
+   {
+    "short": "Periódico Virtual",
+    "name": "Periódico Virtual, « Reforma tributaria: aprueban en primer debate nuevos impuestos que afectarían el bolsillo de los colombianos » (4 décembre 2026)",
+    "url": "https://periodicovirtual.com/reforma-tributaria-aprueban-en-primer-debate-nuevos-impuestos-que-afectarian-el-bolsillo-de-los-colombianos/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-chili-kast-limoge-poduje",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Amériques",
+  "theme": "geo",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -70.6693,
+     -33.4489
+    ],
+    "name": "Santiago, Chili",
+    "label": "Chili"
+   }
+  ],
+  "title": "Chili : Kast limoge son ministre du Logement, le mieux noté du gouvernement, après une dispute publique sur le budget",
+  "summary": "Vendredi 4 décembre, le président chilien José Antonio Kast a renvoyé Iván Poduje, ministre du Logement et de l'Urbanisme, qui avait contesté en public les chiffres de la Direction du budget. C'est le quatrième ministre à quitter le gouvernement en neuf mois [1][2].",
+  "points": [
+   "Le directeur du budget, José Pablo Gómez, affirmait que le ministère n'avait dépensé qu'environ 47,5 % de ses crédits à fin octobre ; Poduje assurait que le taux atteignait 67 % et que les données publiées étaient fausses [3].",
+   "Après une réunion d'environ 25 minutes au palais de La Moneda, le porte-parole a annoncé que le président lui demandait sa démission [3].",
+   "La vice-ministre Natalia Aguilar assure l'intérim en attendant un successeur [3].",
+   "L'opposition réclame une « explication » au président [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Kast, au pouvoir depuis mars, perd son ministre le mieux noté au moment où son gouvernement traverse l'une de ses pires crises, liée à des réductions de peine accordées à des condamnés pour abus sexuels sur mineurs [1].",
+   "Le limogeage montre aussi la priorité donnée à la rigueur budgétaire : contredire la Direction du budget, gardienne des dépenses publiques, a coûté son poste au ministre [2][3]."
+  ],
+  "forMe": "Le Chili est un géant du cuivre : sa stabilité politique compte pour les métaux de ta voiture électrique ou de ton téléphone.",
+  "figures": [
+   {
+    "value": "4e",
+    "label": "ministre à quitter le gouvernement Kast en neuf mois",
+    "src": 1
+   },
+   {
+    "value": "47,5 %",
+    "label": "crédits dépensés à fin octobre selon le budget, contre 67 % selon le ministre",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "EFE / Yahoo Noticias",
+    "name": "Yahoo Noticias (EFE), « Kast destituye al ministro de Vivienda, el cuarto que sale del gabinete en nueve meses » (4 décembre 2026)",
+    "url": "https://es-us.noticias.yahoo.com/kast-destituye-ministro-vivienda-cuarto-235811141.html"
+   },
+   {
+    "short": "BioBioChile",
+    "name": "BioBioChile, « Presidente Kast remueve a Iván Poduje del Minvu tras nueva polémica con la Dipres » (4 décembre 2026)",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/04/presidente-kast-remueve-a-ivan-poduje-del-minvu-tras-nueva-polemica-con-la-dipres.shtml"
+   },
+   {
+    "short": "Radio Universidad de Chile",
+    "name": "Radio Universidad de Chile, « Kast remueve a Iván Poduje del Ministerio de Vivienda tras polémica por críticas a la Dipres » (4 décembre 2026)",
+    "url": "https://radio.uchile.cl/2026/12/04/kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-polemica-por-criticas-a-la-dipres"
+   },
+   {
+    "short": "Chilevisión",
+    "name": "Chilevisión, « Iván Poduje deja el Ministerio de Vivienda tras sus críticas a la Dipres » (4 décembre 2026)",
+    "url": "https://www.chilevision.cl/noticias/nacional/ahora-pdte-kast-destituye-a-ivan-poduje-del-ministerio-de-vivienda-tras-sus-criticas-a-la-dipres"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-coree-yoon-peine-reduite-drones",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     126.978,
+     37.5665
+    ],
+    "name": "Séoul, Corée du Sud",
+    "label": "Corée du Sud"
+   }
+  ],
+  "title": "Corée du Sud : la peine de l'ex-président Yoon réduite de 30 à 23 ans pour les drones envoyés au Nord",
+  "summary": "Vendredi 4 décembre, la Haute Cour de Séoul a ramené de 30 à 23 ans de prison la peine de l'ancien président Yoon Suk Yeol, condamné pour des survols de drones militaires au-dessus de la Corée du Nord en 2024 [1][2].",
+  "points": [
+   "La cour estime que Yoon a approuvé l'opération dès le départ ; elle a eu lieu en octobre et novembre 2024, malgré les réserves de l'état-major interarmées [1].",
+   "Elle a regroupé en une seule infraction l'abus de pouvoir et l'aide à l'ennemi, retenus en juin [2]. Selon elle, les preuves d'un tort réel aux intérêts militaires sud-coréens étaient insuffisantes [4].",
+   "L'ex-ministre de la Défense Kim Yong-hyun voit aussi sa peine passer de 30 à 23 ans, et l'ex-chef du contre-espionnage militaire Yeo In-hyung de 15 à 10 ans [1].",
+   "Yoon nie avoir été au courant ; sa défense présente l'opération comme une réponse aux ballons d'ordures envoyés par le Nord [1]. Le parquet demandait 30 ans [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : même allégée, la peine reste très lourde, et Yoon fait aussi appel d'une condamnation à la prison à vie pour insurrection, liée à sa tentative de loi martiale ; il reste détenu [4].",
+   "La cour a lu plus étroitement le crime d'« aide à l'ennemi », qui ne s'applique selon elle que si les intérêts militaires ont vraiment été atteints [3]."
+  ],
+  "forMe": "En Corée du Sud, un ex-président peut être jugé comme n'importe quel citoyen. Entre les deux Corées, quelques drones suffisent à faire monter la tension.",
+  "figures": [
+   {
+    "value": "30 → 23 ans",
+    "label": "la peine de Yoon Suk Yeol dans l'affaire des drones, en appel",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "UPI",
+    "name": "UPI, « South Korean court cuts Yoon's sentence to 23 years in drone case » (4 décembre 2026)",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/04/korea-Yoon-Suk-Yeol-appeal-North-Korea-drone-case-23-years/5631796373643"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « South Korean court lowers ex-President Yoon’s sentence for drone incursions » (4 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions"
+   },
+   {
+    "short": "Korea Times",
+    "name": "The Korea Times, « Ex-President Yoon gets reduced 23-year term over NK drone incursion charges » (4 décembre 2026)",
+    "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges"
+   },
+   {
+    "short": "SCMP",
+    "name": "South China Morning Post, « South Korea cuts ex-president Yoon’s jail term for drone flights to North » (4 décembre 2026)",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3376877/south-korea-cuts-ex-president-yoons-jail-term-drone-flights-north"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-japon-cool-japan-fund-dissolution",
+  "date": "2026-12-05",
+  "level": 2,
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     139.75,
+     35.672
+    ],
+    "name": "Tokyo, Japon",
+    "label": "Japon"
+   }
+  ],
+  "title": "Japon : Tokyo va fermer le fonds « Cool Japan », censé exporter mangas et culture, après 54 milliards de yens de pertes",
+  "summary": "Le Japon va dissoudre en avance le Cool Japan Fund, un fonds public créé pour aider la culture et les produits japonais à l'étranger. Il a accumulé environ 54 milliards de yens de pertes, selon le ministre de l'Industrie, Ryosei Akazawa [1][2].",
+  "points": [
+   "Le 3 décembre, un comité d'experts du ministère a recommandé de supprimer le fonds tout de suite, au lieu d'attendre sa fin prévue en mars 2034 [2]. Ryosei Akazawa vise une fermeture fin 2028 [2].",
+   "Le comité demande d'arrêter tout nouvel investissement et de vendre les participations, d'un coup ou sur environ deux ans [2]. Il juge le ministère responsable de l'ampleur des pertes [2].",
+   "La plus grosse perte, environ 14 milliards de yens, vient de Spiber, une jeune pousse de biomatériaux devenue insolvable [2]. Le fonds a investi 191,48 milliards de yens dans 78 projets [2].",
+   "« Nous voulons réduire le plus possible la charge pour les contribuables », a dit Ryosei Akazawa ; une partie de l'argent public pourrait ne jamais être récupérée [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'État japonais reconnaît l'échec d'un outil phare de sa diplomatie culturelle, soutenu en son temps par Shinzo Abe [3].",
+   "Selon le comité, le fonds n'a pas pu recruter assez de spécialistes pour repérer les bons projets, et très peu ont rapporté de l'argent [2]."
+  ],
+  "forMe": "Les mangas et les animés japonais que tu lis ou regardes ne sont pas menacés : ils se vendent très bien sans ce fonds. Un État n'est pas toujours un bon investisseur.",
+  "figures": [
+   {
+    "value": "54 Md ¥",
+    "label": "pertes accumulées par le Cool Japan Fund",
+    "src": 2
+   },
+   {
+    "value": "78",
+    "label": "projets financés, pour 191,48 milliards de yens",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Japan Times",
+    "name": "The Japan Times, « Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund » (4 décembre 2026)",
+    "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/"
+   },
+   {
+    "short": "Seoul Economic Daily",
+    "name": "Seoul Economic Daily, « Japan's Cool Japan Fund Faces Early Shutdown After 54 Billion Yen in Losses » (3 décembre 2026)",
+    "url": "https://en.sedaily.com/world/2026/12/03/japans-cool-japan-fund-faces-early-shutdown-after-54"
+   },
+   {
+    "short": "TokyoReporter",
+    "name": "TokyoReporter, « Government scraps Abe-backed ‘Cool Japan Fund’ after bleeding ¥54 billion in public money » (décembre 2026)",
+    "url": "https://tokyoreporter.com/japan-news/government-scraps-abe-backed-%C2%A554-billion-in-public-money"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-burkina-quitte-itie-mines",
+  "level": 2,
+  "date": "2026-12-05",
+  "region": "Afrique",
+  "theme": "mix",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     -1.5197,
+     12.3714
+    ],
+    "name": "Ouagadougou, Burkina Faso",
+    "label": "Burkina Faso"
+   }
+  ],
+  "title": "Burkina Faso : la junte claque la porte de l'initiative mondiale pour la transparence des mines, au nom de la « souveraineté »",
+  "summary": "Jeudi 3 décembre, le gouvernement du Burkina Faso a annoncé qu'il quittait l'Initiative pour la transparence dans les industries extractives (ITIE), qui publie l'argent versé aux États par les compagnies minières et pétrolières. Il crée à la place son propre organe de contrôle [1][2][3].",
+  "points": [
+   "La décision a été prise en Conseil des ministres. Le ministre de l'Économie, Aboubakar Nacanabo, reproche à l'ITIE d'avoir dévié de sa mission depuis 2023, notamment dans sa façon de juger les libertés de la société civile et les restrictions visant certains médias [1][3].",
+   "« Le Burkina fait de la transparence un instrument de souveraineté plutôt qu'un instrument d'asservissement », a-t-il déclaré [3].",
+   "Le pays était membre depuis le 15 mai 2009. Selon le rapport ITIE 2024, les mines et autres industries extractives pesaient 15,3 % des recettes publiques et 69,6 % des exportations [3].",
+   "Un Secrétariat permanent pour la transparence dans le secteur extractif contrôlera les compagnies et rendra ses conclusions au chef de l'État et au Premier ministre [2][4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'or finance une grande partie du budget burkinabè, et sortir de l'ITIE réduit le regard extérieur sur l'usage de cet argent [2].",
+   "La portée exacte du retrait reste à préciser, et certains y voient un recul du contrôle citoyen sur les revenus miniers [2]."
+  ],
+  "forMe": "Une partie de l'or des bijoux et des réserves des banques centrales vient du Sahel. Moins de transparence, c'est plus de mal à savoir si cet argent profite aux habitants.",
+  "figures": [
+   {
+    "value": "69,6 %",
+    "label": "des exportations venaient des industries extractives en 2024",
+    "src": 3
+   },
+   {
+    "value": "2009",
+    "label": "année d'adhésion du Burkina Faso à l'ITIE",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Journal du Faso",
+    "name": "Journal du Faso, « Burkina Faso : le gouvernement annonce son retrait de l’ITIE » (décembre 2026)",
+    "url": "https://journaldufaso.com/retrait-burkina-faso-itie-secretariat-transparence-miniere/"
+   },
+   {
+    "short": "Africa Radio",
+    "name": "Africa Radio, « Burkina Faso : le gouvernement annonce son retrait de l'ITIE » (décembre 2026)",
+    "url": "https://www.africaradio.com/actualite-117715-burkina-faso-le-gouvernement-annonce-son-retrait-de-l-itie"
+   },
+   {
+    "short": "Madar",
+    "name": "Madar, « Le Burkina Faso se retire de l'ITIE et crée un Secrétariat permanent pour la transparence extractive » (3 décembre 2026)",
+    "url": "https://fr.madar.mr/actualites/sahel/burkina-faso-withdraws-from-eiti-extractive-transparency-secretariat-budget-execution-september-2026-20261203"
+   },
+   {
+    "short": "Bénin Web TV",
+    "name": "Bénin Web TV, « Burkina Faso : le gouvernement annonce son retrait de l’ITIE et crée un contrôle minier national » (décembre 2026)",
+    "url": "https://beninwebtv.com/burkina-faso-retrait-itie-controle-national-mines/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-syrie-egyptair-damas-14-ans",
+  "level": 2,
+  "date": "2026-12-05",
+  "region": "Moyen-Orient",
+  "theme": "eco",
+  "zones": [
+   "Moyen-Orient",
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "coords": [
+     36.2765,
+     33.5138
+    ],
+    "name": "Damas, Syrie",
+    "label": "Syrie"
+   },
+   {
+    "coords": [
+     31.2357,
+     30.0444
+    ],
+    "name": "Le Caire, Égypte",
+    "label": "Égypte"
+   }
+  ],
+  "title": "Syrie : premier vol d'EgyptAir à Damas depuis près de 14 ans, Le Caire et Damas renouent leurs liaisons aériennes",
+  "summary": "Vendredi 4 décembre, un avion d'EgyptAir s'est posé à Damas, une première depuis près de 14 ans. La veille, la compagnie Air Cairo avait rouvert la route. Les liaisons directes entre l'Égypte et la Syrie, coupées depuis décembre 2012, reprennent [1][2][3].",
+  "points": [
+   "Le vol est parti de l'aéroport international du Caire ; EgyptAir assurera un vol par jour vers Damas [2].",
+   "Jeudi, le vol SM241 d'Air Cairo avait atterri à Damas à 10 h 47, heure locale [4]. La compagnie nationale Syrian Airlines devait suivre le 5 décembre [3].",
+   "EgyptAir avait suspendu ses vols vers Damas et Alep en décembre 2012 ; elle assurait alors deux vols par jour vers Damas et un vers Alep [2]. La ligne vers Alep doit reprendre le dimanche 6 décembre, avec quatre vols par semaine [3].",
+   "Les deux pays ont signé un protocole sur les vols le 17 novembre, à Montréal, en marge de l'Organisation de l'aviation civile internationale (OACI) [1][5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Égypte, pays arabe le plus peuplé, rétablit un lien concret avec la Syrie, longtemps isolée par sa guerre civile.",
+   "La reprise a été rendue possible par la décision de l'OACI, le 26 octobre, de retirer un avertissement de sécurité sur l'espace aérien de Damas, en vigueur depuis mars 2013 [3]."
+  ],
+  "forMe": "Pour les familles syriennes installées en Égypte, et elles sont nombreuses, rentrer voir leurs proches devient bien plus simple : plus besoin de passer par un pays tiers.",
+  "figures": [
+   {
+    "value": "14 ans",
+    "label": "sans vol d'EgyptAir vers Damas, depuis décembre 2012",
+    "src": 1
+   },
+   {
+    "value": "1 par jour",
+    "label": "vol EgyptAir Le Caire-Damas",
+    "src": 2
+   }
+  ],
+  "next": [
+   {
+    "when": "6 décembre 2026",
+    "what": "Reprise des vols EgyptAir vers Alep, quatre par semaine [3]"
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Egypt Today",
+    "name": "Egypt Today, « First EgyptAir flight to Damascus in 14 years lands as direct air links with Syria resume » (4 décembre 2026)",
+    "url": "https://www.egypttoday.com/Article/1/150945/First-EgyptAir-flight-to-Damascus-in-14-years-lands-as"
+   },
+   {
+    "short": "Ahram Online",
+    "name": "Ahram Online, « EgyptAir resumes daily direct flights to Damascus after 14-year-hiatus » (4 décembre 2026)",
+    "url": "https://english.ahram.org.eg/NewsContentP/1/585109/Egypt/EgyptAir-resumes-daily-direct-flights-to-Damascus-.aspx"
+   },
+   {
+    "short": "Arab News",
+    "name": "Arab News, « EgyptAir resumes flights to Syria after nearly 14-year suspension » (4 décembre 2026)",
+    "url": "https://www.arabnews.com/middle-east/egyptair-resumes-flights-to-syria-after-nearly-14-year-suspension-3015259"
+   },
+   {
+    "short": "Egypt Today",
+    "name": "Egypt Today, « Air Cairo flight lands in Damascus as Egypt restores direct air links with Syria after 14 years » (3 décembre 2026)",
+    "url": "https://www.egypttoday.com/Article/1/150920/Air-Cairo-flight-lands-in-Damascus-as-Egypt-restores-direct"
+   },
+   {
+    "short": "SANA",
+    "name": "SANA, « EgyptAir to resume flights to Syria in December with Damascus, Aleppo routes » (novembre 2026)",
+    "url": "https://sana.sy/en/syria/2360155/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-04-etats-unis-emploi-novembre-recul",
   "image": {
    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chair_of_the_Federal_Reserve_Kevin_Warsh_at_the_White_House_on_May_22%2C_2026_%28cropped%29.jpg",
@@ -47267,3514 +50502,6 @@ window.GEOCO.news = [
     "short": "elDiario.es",
     "name": "elDiario.es, « Ecuador rechaza en un referéndum la reforma constitucional de Noboa y la vuelta de bases militares extranjeras » (novembre 2025)",
     "url": "https://www.eldiario.es/internacional/ecuador-rechaza-referendum-reforma-constitucional-noboa-vuelta-bases-militares-extranjeras_1_12772857.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-pologne-missiles-russes-kh101",
-  "date": "2026-11-20",
-  "breaking": "18:50",
-  "region": "Europe",
-  "theme": "geo",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     22.85,
-     50.55
-    ],
-    "name": "Nowy Lipowiec, Pologne",
-    "label": "Pologne"
-   }
-  ],
-  "title": "Pologne : deux missiles russes et un drone tombent sur son sol pendant une attaque massive contre l'Ukraine, Tusk dénonce une « provocation intentionnelle »",
-  "summary": "Dans la nuit du jeudi 19 au vendredi 20 novembre, deux missiles et un drone à réaction russes sont entrés dans l'espace aérien polonais et se sont écrasés dans le sud-est du pays. L'un est un missile de croisière Kh-101, tombé à Nowy Lipowiec, à 60 km de l'Ukraine. Personne n'a été blessé [1][3].",
-  "points": [
-   "Selon le ministre polonais de la Défense, Władysław Kosiniak-Kamysz, trois objets russes, probablement deux missiles et un drone à réaction, ont violé l'espace aérien polonais pendant une attaque russe de grande ampleur contre l'Ukraine [1][3][6].",
-   "« À Nowy Lipowiec, nous pouvons déjà confirmer qu'il s'agissait d'un missile Kh-101 », a déclaré le ministre [2]. Le missile est tombé dans un champ en lisière de forêt, dans la province de Lublin, à environ 60 km de la frontière ukrainienne, et a pris feu à quelques centaines de mètres des premières maisons du village [1][2].",
-   "Un deuxième projectile, probablement un missile de croisière, est tombé près de Rudnik nad Sanem, et un drone présumé s'est écrasé à Mołodycz [1][4]. Il n'y a eu ni blessé ni dégât sur des infrastructures essentielles [1][3].",
-   "Les premiers signaux d'alerte sont arrivés au commandement polonais à 1 h 40 ; des F-16 polonais et des Gripen suédois patrouillaient toute la nuit, et des pilotes suédois ont tenté d'intercepter l'objet pris pour le Kh-101, mais le mauvais temps a empêché de l'identifier à vue [7].",
-   "Cette nuit-là, la Russie a tiré sur l'Ukraine 26 missiles Kalibr, 72 missiles Kh-101 et 503 drones, selon l'armée polonaise [1]. Le Premier ministre ukrainien a fait état de huit morts, dont six à Kyiv [8].",
-   "Le Premier ministre Donald Tusk a parlé d'une « provocation intentionnelle » et réuni ses ministres, des représentants de l'armée et les chefs des services de sécurité [3][4]. Il a relié l'incident aux exercices militaires de la « coalition des volontaires », les alliés de Kyiv, qui se déroulaient au même moment en Pologne [1][4].",
-   "Kosiniak-Kamysz a dénoncé « une nouvelle provocation de la Fédération de Russie » et annoncé qu'il demanderait au secrétaire général de l'OTAN, Mark Rutte, davantage de forces pour l'opération Eastern Sentry, ainsi qu'un avion radar AWACS supplémentaire [5]. Moscou n'avait pas réagi dans l'immédiat, selon AP [3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : des missiles de croisière russes sont tombés sur le territoire d'un pays de l'OTAN, protégé par la défense collective de l'Alliance, ce qui fait monter d'un cran la tension entre Moscou et l'Europe [1][3].",
-   "Mark Rutte a assuré que l'OTAN « se tient aux côtés de la Pologne » et jugé l'incident « clairement dangereux, une conséquence de la guerre que la Russie continue de mener contre l'Ukraine » [3]. Le Royaume-Uni et l'Ukraine ont aussi condamné l'incident [2].",
-   "Ce n'est pas une première : un Kh-101 s'était déjà écrasé le 30 juillet à Tarnawa-Kolonia, dans l'est de la Pologne [1]. En novembre 2022, à Przewodów, un missile de la défense antiaérienne ukrainienne avait tué deux Polonais [10]. Eastern Sentry, la mission de défense aérienne de l'OTAN sur son flanc est, a été lancée après les intrusions de drones russes de septembre 2025 [9]."
-  ],
-  "forMe": "Pour toi, cela montre que la guerre en Ukraine peut déborder chez les voisins de l'Union européenne. La France participe à la défense aérienne du flanc est de l'OTAN : si l'Alliance renforce Eastern Sentry, elle pourrait être appelée à envoyer plus d'avions ou de soldats.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "60 km",
-    "label": "distance entre le point de chute du Kh-101 et la frontière ukrainienne"
-   },
-   {
-    "src": 1,
-    "value": "72",
-    "label": "missiles Kh-101 tirés cette nuit-là sur l'Ukraine, avec 26 Kalibr et 503 drones"
-   },
-   {
-    "src": 3,
-    "value": "0",
-    "label": "blessé en Pologne"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Tusk denounces Russian 'provocation' after Warsaw says missiles crash in Poland » (20 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine"
-   },
-   {
-    "short": "France 24",
-    "name": "France 24 (avec AFP et Reuters), « Deux missiles russes chutent en Pologne, le Premier ministre Tusk dénonce \"une provocation\" » (20 novembre 2026)",
-    "url": "https://www.france24.com/fr/europe/20261120-deux-missiles-chutent-pologne-premier-ministre-donald-tusk-d%C3%A9nonce-provocation-russie"
-   },
-   {
-    "short": "AP",
-    "name": "AP (via 2News), « Russian missiles land in Poland, as Europe held military drills nearby. NATO calls it a violation » (20 novembre 2026)",
-    "url": "https://www.2news.com/news/world/warsaw-says-a-russian-missile-crash-in-poland-is-a-provocation-as-ukraine-allies-hold/article_d0674640-8222-50bf-8218-66d84382bc57.html"
-   },
-   {
-    "short": "Notes from Poland",
-    "name": "Notes from Poland, « Two Russian missiles and a drone hit Poland » (20 novembre 2026)",
-    "url": "https://notesfrompoland.com/2026/11/20/unidentified-object-hits-poland-amid-russian-attacks-on-western-ukraine/"
-   },
-   {
-    "short": "Kyiv Independent",
-    "name": "The Kyiv Independent, « 2 Russian Kh-101 missiles, drone, fall in Poland during Russian attack on Ukraine » (20 novembre 2026)",
-    "url": "https://kyivindependent.com/poland-reports-airspace-violation-during-russian-attack-on-ukraine-investigates-debris-crash/"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Poland Says Two Russian Missiles, Drone Crashed on Its Soil » (20 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-20/poland-says-two-russian-missiles-drone-crashed-on-its-soil"
-   },
-   {
-    "short": "AeroTime",
-    "name": "AeroTime, « Russian Kh-101 crashes in Poland as Swedish Gripens attempt interception » (20 novembre 2026)",
-    "url": "https://www.aerotime.aero/articles/russian-kh-101-poland-swedish-gripens-interception"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « L'info du jour, 20 novembre 2026, soir » (20 novembre 2026)",
-    "url": "https://fr.euronews.com/video/2026/11/20/linfo-du-jour-20-novembre-2026-soir"
-   },
-   {
-    "short": "Wikipédia",
-    "name": "Wikipedia, « Operation Eastern Sentry »",
-    "url": "https://en.wikipedia.org/wiki/Operation_Eastern_Sentry"
-   },
-   {
-    "short": "Wikipédia",
-    "name": "Wikipedia, « 2022 missile explosion in Poland »",
-    "url": "https://en.wikipedia.org/wiki/2022_missile_explosion_in_Poland"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-shenzhen-declaration-de-paix",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "geo",
-  "impact": "monde",
-  "zones": [
-   "Asie",
-   "Amérique du Nord",
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     114.06,
-     22.54
-    ],
-    "name": "Shenzhen, Chine",
-    "label": "Chine"
-   }
-  ],
-  "title": "Sommet Xi-Trump-Poutine : une « déclaration de paix » de 250 mots sur le nucléaire, le pétrole et l'ONU, mais rien sur l'Ukraine",
-  "summary": "Jeudi 19 novembre à Shenzhen, Xi Jinping, Donald Trump et Vladimir Poutine ont tenu leur premier sommet à trois, environ 90 minutes en marge de l'APEC. Ils ont signé une courte déclaration en quatre points : réforme de l'ONU, hausse de la production de pétrole, critique de la Cour pénale internationale et refus de la guerre nucléaire [1][2][3].",
-  "points": [
-   "Le texte s'intitule « Déclaration des chefs d'État de Chine, de Russie et des États-Unis pour la paix » [4]. Il compte environ 250 mots [3][10].",
-   "Sur le nucléaire, les trois puissances « réaffirment qu'une guerre nucléaire ne peut pas être gagnée et ne doit jamais être menée » et promettent un dialogue sur la réduction des risques et la non-prolifération, sans calendrier [1]. Le texte ne parle ni d'inspections ni de réduction des stocks d'armes [10].",
-   "Sur l'énergie, les trois pays disent vouloir travailler ensemble pour augmenter la production et l'offre de pétrole et de produits raffinés, un engagement resté général [3].",
-   "Le passage le plus commenté vise la Cour pénale internationale (CPI) : il surprend, car Vladimir Poutine est lui-même visé par un mandat d'arrêt de cette cour [2][5]. Sur l'ONU, le texte reste vague : ni contenu précis des réformes, ni calendrier [5].",
-   "La guerre avec l'Iran n'a presque pas été abordée : Donald Trump a seulement répété que Téhéran ne pouvait pas avoir l'arme nucléaire [2]. Il a aussi demandé à Xi Jinping d'aider à mettre fin à la guerre en Ukraine [2].",
-   "Les dirigeants ont multiplié les superlatifs : « Nous sommes vraiment en train d'écrire l'histoire », a dit Donald Trump ; Vladimir Poutine a parlé de discussions « ouvertes », « libres » et « utiles » [10]. Xi Jinping a jugé la rencontre « révolutionnaire », selon la télévision chinoise CCTV [3].",
-   "Le même jour, les 21 économies de l'APEC ont adopté par consensus leur déclaration finale, et Xi Jinping a annoncé 20 millions de dollars pour la coopération de l'APEC et un centre d'études sur la communauté Asie-Pacifique à Shenzhen [8][9]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le sommet est historique par sa forme, mais mince sur le fond. La seule promesse concrète, un dialogue sur les risques nucléaires, n'a pas de date, et la déclaration ne contient aucun projet de traité de désarmement, que Donald Trump réclamait depuis longtemps [1][6].",
-   "Pour l'Ukraine, rien n'est réglé. Le ministre ukrainien des Affaires étrangères, Andriï Sybiha, s'est félicité que Shenzhen n'ait pas tourné au « Yalta dont rêve Poutine », allusion à la conférence de 1945 où les grandes puissances s'étaient partagé l'Europe [6]. Depuis Shenzhen, Vladimir Poutine a dit avoir invité les Européens à Moscou pour fixer ensuite le format des négociations [7].",
-   "Chacun repart avec quelque chose : Vladimir Poutine sort de son isolement, Xi Jinping se pose en hôte des grandes puissances, et Donald Trump, qui a perdu le contrôle du Congrès aux élections de mi-mandat de novembre, peut vanter un succès diplomatique [10][6]."
-  ],
-  "forMe": "Ce sommet ne change rien tout de suite à ton quotidien. Mais la promesse de pomper plus de pétrole, si elle se concrétise, pourrait peser sur les prix à la pompe. Et l'absence de l'Europe à cette table montre que les grandes décisions sur l'Ukraine, qui touchent la sécurité et l'énergie en France, se prennent aussi sans elle.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "≈ 90 min",
-    "label": "durée du premier sommet à trois Chine-États-Unis-Russie"
-   },
-   {
-    "src": 3,
-    "value": "4 points",
-    "label": "dans la déclaration commune d'environ 250 mots"
-   },
-   {
-    "src": 8,
-    "value": "21",
-    "label": "économies de l'APEC qui ont adopté la déclaration de Shenzhen"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "France 24",
-    "name": "France 24, « Trump, Xi and Putin agree a nuclear war 'must never be fought' at landmark meeting » (19 novembre 2026)",
-    "url": "https://www.france24.com/en/asia-pacific/20261119-xi-trump-putin-talks-live-china-us-russia-leaders-hold-landmark-three-way-meeting"
-   },
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « 'Groundbreaking' Trump-Xi-Putin summit: Five key takeaways » (19 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways"
-   },
-   {
-    "short": "CNBC",
-    "name": "CNBC, « Trump, Xi, Putin said they plan to boost oil production, revamp UN after trilateral talks » (19 novembre 2026)",
-    "url": "https://www.cnbc.com/2026/11/19/trump-xi-putin-trilateral-meeting-china.html"
-   },
-   {
-    "short": "Radio-Canada",
-    "name": "Radio-Canada, « Trump, Poutine, Xi adoptent une « déclaration de paix » après leur sommet inédit » (19 novembre 2026)",
-    "url": "https://ici.radio-canada.ca/article/info/2301744/trump-poutine-xi-declaration-paix-rencontre-chine"
-   },
-   {
-    "short": "RTS",
-    "name": "RTS, « Shenzhen : Xi, Trump et Poutine ont terminé un sommet inédit, adoptant une \"déclaration de paix\" » (19 novembre 2026)",
-    "url": "https://www.rts.ch/info/monde/2026/minute-par-minute/29420465.html"
-   },
-   {
-    "short": "Reuters (Korea Times)",
-    "name": "Reuters (via The Korea Times), « Trump, Xi and Putin release 'peace declaration' from unprecedented summit » (20 novembre 2026)",
-    "url": "https://www.koreatimes.co.kr/world/20261120/trump-xi-and-putin-release-peace-declaration-from-unprecedented-summit"
-   },
-   {
-    "short": "France 24",
-    "name": "France 24, « Après leur sommet inédit, Trump, Poutine et Xi promettent de \"préserver la stabilité\" internationale » (19 novembre 2026)",
-    "url": "https://www.france24.com/fr/asie-pacifique/20261119-sommet-apec-en-direct-rencontres-diplomatiques-attendues-shenzhen-trump-poutine-xi-jinping"
-   },
-   {
-    "short": "Macau Daily Times",
-    "name": "Macau Daily Times, « APEC leaders back Shenzhen trade agenda as Xi meets Trump and Putin » (19 novembre 2026)",
-    "url": "https://macaudailytimes.com.mo/apec-leaders-back-shenzhen-trade-agenda-as-xi-meets-trump-and-putin.html"
-   },
-   {
-    "short": "CGTN",
-    "name": "CGTN, « Full text: 2026 APEC Leaders' Shenzhen Outlook » (19 novembre 2026)",
-    "url": "https://news.cgtn.com/news/2026-11-19/Full-text-2026-APEC-Leaders-Shenzhen-Outlook-1ScNEirhiKI/p.html"
-   },
-   {
-    "short": "Gulf News",
-    "name": "Gulf News, « 'No winners in nuclear war': Trump, Xi, Putin pledge dialogue after Shenzhen summit » (19 novembre 2026)",
-    "url": "https://gulfnews.com/world/no-winners-in-nuclear-war-trump-xi-putin-pledge-dialogue-after-shenzhen-summit-1.500754333"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-iran-trump-decision-2027-ormuz",
-  "date": "2026-11-20",
-  "region": "Moyen-Orient",
-  "theme": "mix",
-  "impact": "monde",
-  "zones": [
-   "Moyen-Orient",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     56.25,
-     26.57
-    ],
-    "name": "Détroit d'Ormuz, Iran",
-    "label": "Iran"
-   }
-  ],
-  "title": "Iran : Trump repousse à 2027 toute décision sur de nouvelles frappes, pendant que Téhéran dit avoir fait sauter deux superpétroliers à Ormuz",
-  "summary": "Dans l'avion qui le ramenait de Chine, jeudi 19 novembre, Donald Trump a dit à Reuters qu'il ne déciderait pas de nouvelles frappes contre l'Iran avant le début de 2027. Le même jour, les Gardiens de la révolution ont affirmé que deux superpétroliers avaient sauté sur des mines à Ormuz. Le Brent, lui, n'a presque pas bougé, à 91,98 dollars [1][4][6].",
-  "points": [
-   "Interrogé par Reuters sur de nouvelles frappes, Donald Trump a répondu : « Je vous en parlerai après le début de l'année », ajoutant « nous avons le temps » [1][3]. À Fox News, il a dit : « On verra ce qui se passe après le 1er janvier » ; à Axios et à la chaîne israélienne News 12 : « Je ne me précipite sur aucune décision concernant l'Iran » [3].",
-   "C'est un changement de ton : avant les élections du 3 novembre au Congrès, il laissait entendre que l'Iran serait plus enclin à un accord après le vote [1]. Il répète toutefois qu'il agira pour empêcher Téhéran d'avoir l'arme nucléaire [1].",
-   "Le Premier ministre israélien Benjamin Netanyahou pousse à reprendre la guerre au plus vite, selon Axios ; d'après Reuters, il a envoyé un émissaire plaider pour de nouvelles frappes [3]. Un responsable américain estime au contraire que la pression économique sur l'Iran suffit pour l'instant [2].",
-   "Jeudi, la marine des Gardiens de la révolution a affirmé que deux superpétroliers transportant plus de 4 millions de barils avaient heurté une mine en empruntant une route « non autorisée » et brûlaient près de la côte sud du détroit [6]. Aucune source indépendante ne l'a confirmé, et de forts doutes entourent ces annonces à répétition [7].",
-   "Sur les marchés, le baril de Brent a clôturé jeudi en hausse de 3 cents, à 91,98 dollars, et le pétrole américain WTI à 83,21 dollars, au plus bas depuis le 26 août [4]. Vendredi matin, le Brent montait à 92,22 dollars mais restait parti pour une baisse d'environ 3,5 % sur la semaine, la troisième d'affilée [4][5]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : en renvoyant sa décision à janvier, Donald Trump écarte, au moins pour quelques semaines, une reprise des bombardements massifs contre l'Iran, ce qui retire un risque de flambée du pétrole [1][3].",
-   "Le marché pétrolier ne réagit presque plus aux annonces iraniennes de navires touchés. La raison : l'Agence internationale de l'énergie (AIE) estime que l'offre mondiale de pétrole est repassée au-dessus de la demande en octobre, et cette crainte d'un surplus pèse plus lourd que les incidents à Ormuz [4][5].",
-   "Le détroit d'Ormuz reste pourtant un point de blocage : les flux qui sortent du golfe Persique sont toujours inférieurs à leur niveau d'avant-guerre, selon le suivi des pétroliers [5]. L'Iran se sert des mines et des menaces pour faire pression sur les États-Unis et leur blocus [7].",
-   "Le bras de fer se joue aussi à Washington : Benjamin Netanyahou veut des frappes rapides, et Donald Trump garde toutes les options ouvertes [2][3]."
-  ],
-  "forMe": "Un Brent autour de 92 dollars, en baisse depuis trois semaines, c'est plutôt une bonne nouvelle pour tes pleins d'essence et ta facture de chauffage au fioul, avec quelques semaines de décalage. Mais la décision de Trump en janvier peut tout relancer : si les frappes reprennent, le pétrole pourrait remonter vite.",
-  "figures": [
-   {
-    "src": 4,
-    "value": "91,98 $",
-    "label": "clôture du baril de Brent jeudi 19 novembre (+3 cents)"
-   },
-   {
-    "src": 4,
-    "value": "≈ -3,5 %",
-    "label": "baisse du Brent attendue sur la semaine, la troisième d'affilée"
-   },
-   {
-    "src": 6,
-    "value": "4 millions",
-    "label": "de barils à bord des deux superpétroliers que l'Iran dit avoir touchés"
-   }
-  ],
-  "next": [
-   {
-    "when": "Janvier 2027",
-    "what": "Donald Trump dit qu'il parlera d'éventuelles nouvelles frappes contre l'Iran « après le début de l'année » [1]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "routes-maritimes",
-   "sanctions"
-  ],
-  "sources": [
-   {
-    "short": "Reuters (Korea Times)",
-    "name": "Reuters (via The Korea Times), « Trump says no rush on Iran decision, looks to next year » (20 novembre 2026)",
-    "url": "https://www.koreatimes.co.kr/world/20261120/trump-says-no-rush-on-iran-decision-looks-to-next-year"
-   },
-   {
-    "short": "Al-Monitor",
-    "name": "Al-Monitor, « Trump says no rush on Iran decision, looks to next year » (19 novembre 2026)",
-    "url": "https://www.al-monitor.com/originals/2026/11/trump-says-no-rush-iran-decision-looks-next-year"
-   },
-   {
-    "short": "Jerusalem Post",
-    "name": "The Jerusalem Post, « Donald Trump pushes Iran strikes decision to new year, downplays Iran dirty bomb threat » (20 novembre 2026)",
-    "url": "https://www.jpost.com/american-politics/article-915546"
-   },
-   {
-    "short": "Reuters (AsiaOne)",
-    "name": "Reuters (via AsiaOne), « Oil settles flat as Hormuz disruptions offset global surplus fears » (20 novembre 2026)",
-    "url": "https://www.asiaone.com/money/oil-settles-flat-hormuz-disruptions-offset-global-surplus-fears"
-   },
-   {
-    "short": "Reuters (Globe and Mail)",
-    "name": "Reuters (via The Globe and Mail), « Oil settles flat as Hormuz disruptions offset global surplus fears » (19-20 novembre 2026)",
-    "url": "https://www.theglobeandmail.com/investing/article-oil-prices-rise-as-middle-east-shipping-attacks-counter-supply-surplus/"
-   },
-   {
-    "short": "WANA",
-    "name": "WANA, « IRGC: Two Oil Tankers Explode in Strait of Hormuz » (19 novembre 2026)",
-    "url": "https://wanaen.com/irgc-two-oil-tankers-explode-in-strait-of-hormuz/"
-   },
-   {
-    "short": "Ynet",
-    "name": "Ynetnews, « Iran claims two tankers hit mines in Hormuz, releases unverified video » (19 novembre 2026)",
-    "url": "https://www.ynetnews.com/article/h1h6grd0gl"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-wall-street-anthropic-debut",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "eco",
-  "zones": [
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -74.01,
-     40.71
-    ],
-    "name": "New York, États-Unis",
-    "label": "États-Unis"
-   }
-  ],
-  "title": "Wall Street perd plus de 2 % et le Dow passe sous 50 000 points, le jour où Anthropic fait +17 % pour ses débuts au Nasdaq",
-  "summary": "Jeudi 19 novembre, les trois grands indices de Wall Street ont chuté d'au moins 2 % : le Dow Jones a perdu environ 1 100 points et le Nasdaq 2,3 %. Le même jour, Anthropic, créateur de l'IA Claude, a fini sa première séance à 97,17 dollars, 17 % au-dessus de son prix d'introduction de 83 dollars [1][2][6].",
-  "points": [
-   "L'action Anthropic a ouvert à 111,50 dollars, 34 % au-dessus du prix d'introduction, est montée jusqu'à 115 dollars (+38,6 %), puis a reculé pour finir à +17,1 % [1][5][7]. Elle se négocie sous le symbole ANT [5].",
-   "Le prix de 83 dollars avait été fixé mercredi soir, au-dessus de la fourchette de 70 à 78 dollars proposée aux investisseurs [1]. L'entreprise a levé 81,3 milliards de dollars, la plus grosse introduction en Bourse de l'histoire [5].",
-   "Sa valeur a brièvement dépassé 2 000 milliards de dollars en séance [1]. À la clôture, CNN l'estime à 1 760 milliards en comptant toutes les actions qui pourront être créées (options, actions gratuites des salariés) [4].",
-   "Le reste du marché a plongé : le S&P 500, l'indice des 500 plus grandes entreprises américaines, a perdu environ 2 % pour sa sixième baisse d'affilée, sa plus longue série depuis 2024, et se retrouve 8,2 % sous son record du mois dernier [2][1].",
-   "Le Dow Jones a reculé de 2,19 %, à 49 097,06 points, sa première clôture sous 50 000 depuis juin ; le Nasdaq composite a perdu 550,69 points (2,3 %), à 23 879,20 [3][2].",
-   "Nvidia a enchaîné une sixième séance de baisse, et les fabricants de puces Micron et Broadcom ont aussi reculé [1]. Alphabet, maison mère de Google et actionnaire d'Anthropic, a baissé lui aussi [3].",
-   "Le VIX, l'« indice de la peur » qui mesure la nervosité attendue des marchés, a bondi de 15,8 %, à 28,44 [2][8]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : la plus grosse introduction en Bourse de l'histoire a réussi pour Anthropic, mais n'a pas suffi à rallumer l'enthousiasme pour l'IA, qui s'essouffle depuis des semaines à Wall Street [1].",
-   "Comment ça marche : pour acheter des actions Anthropic, beaucoup de fonds ont vendu d'autres valeurs technologiques. « Cet argent vient bien de quelque part », résume Jed Ellerbroek, gérant chez Argent Capital, qui invite à ne pas tirer trop de conclusions de la séance, tout en reconnaissant que son propre enthousiasme pour l'IA a faibli [1].",
-   "Les doutes portent sur le coût des investissements dans l'IA et sur leur financement : même les très bons résultats de Nvidia publiés mercredi n'ont pas relancé son action [1][8].",
-   "Une baisse de 2 % en une séance sur les trois indices à la fois reste rare : elle signale que la correction ne touche plus seulement les géants de la tech mais l'ensemble du marché américain [2][3]."
-  ],
-  "forMe": "Si tu as un ETF « monde » ou « S&P 500 » dans ton PEA ou ton assurance-vie, il a sans doute reculé jeudi, car les actions américaines y pèsent lourd. Quant à Anthropic, l'action ne s'achète pas sur un PEA, et une introduction en Bourse très médiatisée n'est jamais une garantie de gain.",
-  "figures": [
-   {
-    "src": 6,
-    "value": "97,17 $",
-    "label": "clôture d'Anthropic, contre 83 $ au prix d'introduction (+17 %)"
-   },
-   {
-    "src": 3,
-    "value": "49 097",
-    "label": "points pour le Dow Jones, première clôture sous 50 000 depuis juin"
-   },
-   {
-    "src": 2,
-    "value": "6",
-    "label": "baisses d'affilée pour le S&P 500, du jamais-vu depuis 2024"
-   }
-  ],
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Anthropic",
-     "ticker": "ANT",
-     "move": "+17,1 %",
-     "why": "Introduite à 83 dollars, l'action a ouvert à 111,50 dollars puis clôturé 17,1 % au-dessus de son prix d'introduction, à 97,17 dollars [1][6]."
-    },
-    {
-     "name": "Nvidia",
-     "ticker": "NVDA",
-     "why": "Sixième séance de baisse d'affilée, malgré des résultats record publiés mercredi [1]."
-    },
-    {
-     "name": "Alphabet",
-     "ticker": "GOOGL",
-     "why": "Actionnaire d'Anthropic, la maison mère de Google a pourtant reculé jeudi [3]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "morale-marches"
-  ],
-  "sources": [
-   {
-    "short": "Reuters (NST)",
-    "name": "Reuters (via New Straits Times), « Wall Street ends sharply lower as Anthropic's debut fails to revive AI fervor » (20 novembre 2026)",
-    "url": "https://www.nst.com.my/business/corporate/2026/11/1581687/wall-street-ends-sharply-lower-anthropics-debut-fails-revive-ai"
-   },
-   {
-    "short": "AP (KVUE)",
-    "name": "AP (via KVUE), « How major US stock indexes fared Thursday 11/19/2026 » (19 novembre 2026)",
-    "url": "https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-thursday-11192026/616-9516aad2-d85f-45fb-9000-71719e3311ce"
-   },
-   {
-    "short": "Motley Fool",
-    "name": "The Motley Fool, « Stock Market Today, Nov. 19: Alphabet Shares Fall as Anthropic Nasdaq Debut Puts Fresh Value on Google's Stake » (19 novembre 2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/19/stock-market-today-nov-19-stock-market-today-nov-19-alphabet-shares-fall-as-anthropic-nasdaq-debut-puts-fresh-value-on-google-s-stake/"
-   },
-   {
-    "short": "CNN",
-    "name": "CNN, « Anthropic valued at $1.76 trillion after historic first day of trading » (19 novembre 2026)",
-    "url": "https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
-   },
-   {
-    "short": "TechRepublic",
-    "name": "TechRepublic, « Anthropic IPO: Claude Maker Opens at $111.50 in Record Nasdaq Debut » (19 novembre 2026)",
-    "url": "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/"
-   },
-   {
-    "short": "Forbes",
-    "name": "Forbes, « Anthropic IPO Live Updates: Shares Close Up 17% » (19 novembre 2026)",
-    "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-stock-closes-day-at-97-up-more-than-17/"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Anthropic IPO Full Coverage: Shares Close First Trading Day Up 17% » (19 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-11-19/anthropic-trading-debut-live-updates"
-   },
-   {
-    "short": "Yahoo Finance",
-    "name": "Yahoo Finance, « Stock market today: Dow sinks 1,100 points, S&P 500 and Nasdaq tank 2% as Anthropic IPO grabs spotlight » (19 novembre 2026)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-budget-2027-senat-debut",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "eco",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     2.337,
-     48.848
-    ],
-    "name": "Paris, France",
-    "label": "France"
-   }
-  ],
-  "title": "Budget 2027 : rejeté par les députés, le texte arrive au Sénat ce vendredi, et le gouvernement jure que les 5 % de déficit ne sont « pas négociables »",
-  "summary": "Vendredi 20 novembre, le Sénat commence l'examen du budget de l'État pour 2027, rejeté par l'Assemblée nationale le 4 novembre. Les sénateurs repartent donc du texte initial du gouvernement. Celui-ci vise un déficit public de 5 % de la richesse produite en 2027, et prépare déjà un compromis avec les partis [1][2][4].",
-  "points": [
-   "L'Assemblée nationale a rejeté le projet de loi de finances (PLF, le budget de l'État) pour 2027 le 4 novembre : le Sénat est donc saisi de la version initiale du gouvernement, sans les changements votés par les députés [2][7].",
-   "Le calendrier : la première partie, celle des recettes (impôts et taxes), est débattue du vendredi 20 novembre au samedi 28 ou dimanche 29 novembre [1]. L'ensemble de la discussion doit durer jusqu'au 9 décembre [5].",
-   "La rapporteure générale, Christine Lavarde (Les Républicains), a fait adopter en commission une soixantaine d'amendements sur la partie recettes [5]. Elle propose notamment de supprimer l'abattement de 10 % dont bénéficient les retraités sur leurs pensions imposables [9].",
-   "La commission des finances juge sévèrement la stratégie du gouvernement : selon elle, le redressement des comptes publics est « à l'arrêt » [3].",
-   "Le gouvernement vise un déficit de 5 % du produit intérieur brut (PIB) en 2027, contre 5,4 % visés pour 2026 [4]. Le ministre de l'Économie Roland Lescure juge « à risque » la prévision de croissance de 1 %, et qualifie les 5 % de « pas négociable » [4].",
-   "Devant les sénateurs, David Amiel, ministre de l'Action et des Comptes publics, a annoncé que le Premier ministre Sébastien Lecornu listera « dans les prochains jours » les « thèmes prioritaires de discussion » en vue d'un compromis, en « tenant un cadre, celui des 5 % de déficit public » [4].",
-   "D'autres pistes du Sénat touchent les fonctionnaires, avec un coup de rabot sur le supplément familial de traitement et le temps partiel thérapeutique [6], et l'audiovisuel : maintien de la TVA réduite de Canal+ et taxe plus lourde sur la publicité des plateformes vidéo [7]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : sans majorité à l'Assemblée, le gouvernement mise sur le Sénat, dominé par la droite et le centre, pour avancer, puis sur un compromis négocié avec les partis [1][4].",
-   "Le déficit public, c'est l'écart entre ce que l'État, la Sécurité sociale et les collectivités dépensent et ce qu'ils encaissent. On l'exprime en % du PIB, la richesse produite en un an dans le pays. Viser 5 % en 2027 veut dire réduire l'écart de 0,4 point en un an [4].",
-   "Le risque vient de la croissance : si l'économie progresse moins que le 1 % prévu, les impôts rentrent moins bien et il faut trouver d'autres économies pour tenir l'objectif, d'où l'avertissement de Roland Lescure [4].",
-   "Le budget de la Sécurité sociale, examiné juste avant, montre la difficulté : le Sénat l'a adopté le 18 novembre avec un déficit de 14 milliards d'euros, au-dessus des 12,7 milliards visés par le gouvernement [8]."
-  ],
-  "forMe": "Si tu es retraité, surveille l'abattement de 10 % : le supprimer ferait monter ton revenu imposable, donc potentiellement ton impôt [9]. Si tu es fonctionnaire avec enfants, le supplément familial est aussi sur la table [6]. Rien n'est encore voté : le texte doit ensuite trouver un accord avec les députés.",
-  "figures": [
-   {
-    "src": 4,
-    "value": "5 %",
-    "label": "déficit public visé en 2027, contre 5,4 % visés en 2026"
-   },
-   {
-    "src": 5,
-    "value": "20 nov. - 9 déc.",
-    "label": "durée de l'examen du budget au Sénat"
-   },
-   {
-    "src": 5,
-    "value": "≈ 60",
-    "label": "amendements de la commission sur les recettes"
-   }
-  ],
-  "next": [
-   {
-    "when": "28-29 novembre",
-    "what": "Fin de l'examen de la partie recettes au Sénat [1]."
-   },
-   {
-    "when": "9 décembre",
-    "what": "Fin de la discussion du budget de l'État au Sénat [5]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "role-etat",
-   "inflation-taux"
-  ],
-  "sources": [
-   {
-    "short": "Public Sénat",
-    "name": "Public Sénat, « Dossier Budget 2027 » (novembre 2026)",
-    "url": "https://www.publicsenat.fr/dossier/budget-2027"
-   },
-   {
-    "short": "Sénat",
-    "name": "Sénat, « Projet de loi de finances pour 2027 », la loi en clair (novembre 2026)",
-    "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
-   },
-   {
-    "short": "Sénat",
-    "name": "Sénat, commission des finances, « PLF pour 2027 - Examen des principaux éléments de l'équilibre » (novembre 2026)",
-    "url": "https://www.senat.fr/travaux-parlementaires/commissions/commission-des-finances/detail-actualite/plf-pour-2027-examen-des-principaux-elements-de-lequilibre-sur-le-projet-de-loi-de-finances-pour-2027-tome-i-du-rapport-general-8594.html"
-   },
-   {
-    "short": "AFP",
-    "name": "AFP via Bourse Direct, « Budget : Lecornu listera \"dans les prochains jours\" les priorités pour un compromis, dit Amiel » (novembre 2026)",
-    "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/budget-lecornu-listera-dans-les-prochains-jours-les-priorites-pour-un-compromis-dit-amiel-afp-4e57eb9086365172c49ecbc7bbee703fb2129793"
-   },
-   {
-    "short": "MoneyVox",
-    "name": "MoneyVox, « Collectivités épargnées, déficit maîtrisé : le Sénat fait ses propositions sur le budget 2027 » (novembre 2026)",
-    "url": "https://www.moneyvox.fr/votre-argent/actualites/111216/collectivites-epargnees-deficit-maitrise-le-senat-fait-ses-propositions-sur-le-budget-2027"
-   },
-   {
-    "short": "Acteurs publics",
-    "name": "Acteurs publics, « Budget 2027 : le Sénat rabote le supplément familial de traitement et le temps partiel thérapeutique des fonctionnaires » (novembre 2026)",
-    "url": "https://acteurspublics.fr/articles/budget-2027-le-senat-rabote-le-supplement-familial-de-traitement-et-le-temps-partiel-therapeutique-des-fonctionnaires/"
-   },
-   {
-    "short": "CB News",
-    "name": "CB News, « PLF 2027 : le Sénat veut préserver la TVA réduite de Canal+ et taxer davantage la publicité des plateformes vidéo » (novembre 2026)",
-    "url": "https://www.cbnews.fr/medias/plf-2027-senat-veut-preserver-tva-reduite-canal-taxer-davantage-publicite-plateformes-video"
-   },
-   {
-    "short": "Ouest-France",
-    "name": "Ouest-France, « Le Sénat adopte le budget de la Sécurité sociale 2027, avec plusieurs modifications de la copie du gouvernement » (18 novembre 2026)",
-    "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/le-senat-adopte-le-budget-de-la-securite-sociale-2027-avec-plusieurs-modifications-de-la-copie-du-gouvernement-ade90de0-e34e-11f1-a3b1-0c6de532ce7d"
-   },
-   {
-    "short": "Légifiscal",
-    "name": "Légifiscal, « PLF 2027 : les principaux articles adoptés par la commission des finances du Sénat » (novembre 2026)",
-    "url": "https://www.legifiscal.fr/actualites-fiscales/4735-plf-2027-principaux-articles-adoptes-commission-finances-senat.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-ukraine-berlin-coalition-kushner",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "geo",
-  "zones": [
-   "Europe",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     13.4,
-     52.52
-    ],
-    "name": "Berlin, Allemagne",
-    "label": "Allemagne"
-   }
-  ],
-  "title": "Ukraine : à Berlin, les émissaires de Trump voient une Europe « très unie », mais le Kremlin dément lui avoir promis une place à la table",
-  "summary": "Jeudi 19 novembre, une trentaine de pays de la « coalition des volontaires » se sont réunis à la chancellerie de Berlin avec Volodymyr Zelensky et, pour la première fois, les émissaires américains Steve Witkoff et Jared Kushner. Au menu : les garanties de sécurité pour l'Ukraine après un cessez-le-feu et sa reconstruction [1][4][8].",
-  "points": [
-   "La coalition des volontaires, lancée par Emmanuel Macron et Keir Starmer, a réuni une trentaine de pays selon France 24 ; les décomptes varient de 34 à environ 40 délégations selon les médias [1][5]. L'équipe de négociation européenne, les institutions de l'UE et l'OTAN se sont assises pour la première fois avec les négociateurs ukrainiens et américains [2].",
-   "Le chancelier allemand Friedrich Merz a répété que la guerre ne finirait que par la diplomatie, et que l'Ukraine devait garder son intégrité territoriale, obtenir de solides garanties de sécurité et être ancrée dans la sécurité européenne [6]. Il veut négocier « en équipe » avec Kiev et Washington, sans « surprises » de la part de Washington [7].",
-   "Volodymyr Zelensky a dit douter que l'Ukraine et ses partenaires comprennent de la même façon des garanties inspirées de l'article 5 de l'OTAN, la clause de défense mutuelle [5].",
-   "Jared Kushner a décrit une Europe « très unie, et très, très forte dans son soutien à l'Ukraine », un message transmis à Donald Trump [2]. Donald Trump, resté dans son avion de retour de Chine, s'est joint à la réunion à distance pour raconter ses échanges avec Vladimir Poutine et Xi Jinping [2][7].",
-   "Jared Kushner et Steve Witkoff affirment que la Russie a accepté que l'Europe ait une place aux prochaines négociations ; Iouri Ouchakov, conseiller diplomatique du Kremlin, dément tout accord de ce type et dit qu'aucune date n'est fixée pour le prochain round [2][3].",
-   "Depuis Shenzhen, Vladimir Poutine a dit avoir proposé aux Européens de venir à Moscou, voulant d'abord savoir ce qu'ils apporteraient avant de décider du format des discussions [9]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : pour la première fois, Washington, Kiev et l'Europe ont discuté ensemble de l'après-guerre, mais Moscou refuse toujours de reconnaître aux Européens une place dans la négociation [2][3].",
-   "Le cœur du sujet, ce sont les garanties de sécurité : ce qui empêcherait la Russie d'attaquer à nouveau après un cessez-le-feu. Les États-Unis proposent des garanties proches des articles 4 et 5 de l'OTAN, mais bilatérales et sans soldats américains au sol, ce qui laisse Kiev sceptique [5].",
-   "La réunion s'est tenue le même jour que le sommet de Shenzhen, et beaucoup craignaient que Donald Trump, Vladimir Poutine et Xi Jinping règlent le sort de l'Ukraine sans elle [4]. La déclaration de Shenzhen n'a finalement rien tranché sur la guerre [1].",
-   "La suite dépend d'un format encore flou : Volodymyr Zelensky doit discuter séparément avec Steve Witkoff et Jared Kushner du calendrier et du format du prochain round, que Kiev veut élargir à l'Europe aux côtés des États-Unis et de la Russie [3]."
-  ],
-  "forMe": "La France est en première ligne de la coalition des volontaires : des garanties de sécurité pourraient un jour passer par des militaires français ou des dépenses de défense supplémentaires, donc par le budget de l'État. Et une paix durable en Ukraine pèserait sur les prix de l'énergie et du blé que tu paies.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "≈ 30 pays",
-    "label": "réunis à Berlin par la coalition des volontaires, avec Zelensky"
-   },
-   {
-    "src": 2,
-    "value": "1re fois",
-    "label": "que l'Europe, l'UE et l'OTAN négocient à la même table que Kiev et Washington"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "France 24",
-    "name": "France 24, « La Coalition des volontaires pour l'Ukraine à Berlin concurrencée par le sommet tripartite en Chine » (19 novembre 2026)",
-    "url": "https://www.france24.com/fr/europe/20261119-coalition-volontaires-ukraine-berlin-sommet-tripartite-chine-poutine-jinping-trump-zelensky"
-   },
-   {
-    "short": "Kyiv Post",
-    "name": "Kyiv Post, « Kushner Briefs Trump on European Unity as Ukraine Peace Positions Converge » (20 novembre 2026)",
-    "url": "https://www.kyivpost.com/post/90651"
-   },
-   {
-    "short": "Kyiv Post",
-    "name": "Kyiv Post, « Russia Agrees to Multilateral Talks With Europe, Kushner Says After Berlin Summit » (20 novembre 2026)",
-    "url": "https://kyivpost.com/post/90635"
-   },
-   {
-    "short": "RTÉ",
-    "name": "RTÉ, « Zelensky arrives in Berlin for summit of Ukraine allies » (19 novembre 2026)",
-    "url": "https://www.rte.ie/news/world/2026/1119/1599769-coalition-of-willing-berlin-meeting/"
-   },
-   {
-    "short": "NV",
-    "name": "The New Voice of Ukraine, « Zelenskyy: Ukraine and allies may interpret security guarantees differently » (19 novembre 2026)",
-    "url": "https://english.nv.ua/nation/zelenskyy-ukraine-and-allies-may-interpret-security-guarantees-differently-50660838.html"
-   },
-   {
-    "short": "Yahoo News",
-    "name": "Yahoo News, « Diplomacy the only way forward, Merz tells Coalition of the Willing » (19 novembre 2026)",
-    "url": "https://www.yahoo.com/news/politics/articles/diplomacy-only-way-forward-merz-213339088.html"
-   },
-   {
-    "short": "Blick",
-    "name": "Blick, « USA: Le trio Trump, Poutine et Xi va-t-il écarter les Européens? » (19 novembre 2026)",
-    "url": "https://www.blick.ch/fr/monde/usa-le-trio-trump-poutine-et-xi-va-t-il-ecarter-les-europeens/9sxfqes"
-   },
-   {
-    "short": "Axios",
-    "name": "Axios, « Top Trump aides to meet with Europeans, Ukrainians on peace plan » (17 novembre 2026)",
-    "url": "https://www.axios.com/2026/11/17/witkoff-kushner-ukraine-europe-russia-berlin-meeting"
-   },
-   {
-    "short": "France 24",
-    "name": "France 24, « Après leur sommet inédit, Trump, Poutine et Xi promettent de \"préserver la stabilité\" internationale » (19 novembre 2026)",
-    "url": "https://www.france24.com/fr/asie-pacifique/20261119-sommet-apec-en-direct-rencontres-diplomatiques-attendues-shenzhen-trump-poutine-xi-jinping"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-sommet-ue-royaume-uni-bruxelles",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "eco",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     4.35,
-     50.85
-    ],
-    "name": "Bruxelles, Belgique",
-    "label": "Belgique"
-   },
-   {
-    "coords": [
-     -0.13,
-     51.51
-    ],
-    "name": "Londres, Royaume-Uni",
-    "label": "Royaume-Uni"
-   }
-  ],
-  "title": "Sommet UE–Royaume-Uni : les Vingt-Sept donnent leur feu vert dans la nuit, mais Andy Burnham menace encore de partir sans accord",
-  "summary": "Vendredi 20 novembre, le Premier ministre britannique Andy Burnham retrouve à Bruxelles António Costa et Ursula von der Leyen pour le deuxième sommet UE–Royaume-Uni. Les pays de l'UE ont approuvé jeudi soir un paquet d'accords sur l'alimentation, le carbone et la mobilité des jeunes, mais Londres n'a pas encore dit oui [1][2][3].",
-  "points": [
-   "Le sommet réunit António Costa, président du Conseil européen, Ursula von der Leyen, présidente de la Commission, et Andy Burnham. C'est le deuxième du genre, après celui de Londres en mai 2025 [1].",
-   "Trois accords sont attendus : moins de paperasse pour exporter de la nourriture, un lien entre les marchés du carbone des deux côtés, et un programme pour les jeunes [2].",
-   "Les États membres ont donné leur feu vert au paquet tard jeudi soir, selon plusieurs diplomates, mais il manquait encore la signature finale du côté britannique [2].",
-   "Downing Street parle de discussions qui vont « jusqu'au bout », et Andy Burnham se dit prêt à partir sans accord si celui-ci n'est pas dans l'intérêt du Royaume-Uni [3].",
-   "Le principal point de blocage : les frais d'université des étudiants européens au Royaume-Uni [2]. Le projet de déclaration propose deux options : l'égalité de traitement avec les Britanniques ou des frais « nettement réduits » en licence [4].",
-   "Le texte prévoit aussi de finir en 2027 les négociations sur l'entrée du Royaume-Uni dans le marché européen de l'électricité [4]. Le lien entre les marchés du carbone n'a, lui, pas de date d'application [4].",
-   "Sur les règles alimentaires, les deux camps divergeaient encore la veille sur le rôle de Londres dans l'écriture des futures normes européennes [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Londres et Bruxelles se rapprochent par petits pas concrets, sans retour dans le marché unique [2][4].",
-   "Le marché du carbone (ETS) oblige les industriels à acheter des « droits à polluer » pour chaque tonne de CO2. Relier les deux systèmes éviterait des taxes carbone aux frontières sur les échanges entre l'UE et le Royaume-Uni [4].",
-   "Les règles sanitaires sur l'alimentation (SPS) sont au cœur des contrôles qui freinent les camions depuis le Brexit. S'aligner sur les normes européennes allège ces contrôles, mais Londres veut avoir son mot à dire sur les futures règles, ce que l'UE accorde difficilement [2].",
-   "Pour le programme jeunesse, le gouvernement britannique promet un dispositif limité dans le temps et plafonné, sans accès aux aides sociales ni droit de faire venir sa famille [5]."
-  ],
-  "forMe": "Si tu as entre 18 et 30 ans, c'est le dossier à suivre : un accord rouvrirait la porte à des séjours pour étudier ou travailler au Royaume-Uni, et pourrait baisser les frais d'université payés par les étudiants européens. Pour les entreprises françaises qui vendent au Royaume-Uni, moins de contrôles sur l'alimentation, c'est moins de coûts.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "2e",
-    "label": "sommet UE–Royaume-Uni, après Londres en mai 2025"
-   },
-   {
-    "src": 2,
-    "value": "3",
-    "label": "accords attendus : alimentation, carbone, jeunes"
-   },
-   {
-    "src": 4,
-    "value": "2027",
-    "label": "fin visée des négociations sur le marché de l'électricité"
-   }
-  ],
-  "next": [
-   {
-    "when": "2027",
-    "what": "Fin visée des négociations sur l'entrée du Royaume-Uni dans le marché européen de l'électricité [4]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "droits-de-douane"
-  ],
-  "sources": [
-   {
-    "short": "Conseil de l'UE",
-    "name": "Conseil de l'UE, « EU-United Kingdom summit, 20 November 2026 »",
-    "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/11/20/"
-   },
-   {
-    "short": "France 24",
-    "name": "France 24 (AFP), « EU and UK eye 'reset' deal at Burnham's Brussels summit » (20 novembre 2026)",
-    "url": "https://www.france24.com/en/live-news/20261120-eu-and-uk-eye-reset-deal-at-burnham-s-brussels-summit"
-   },
-   {
-    "short": "RTÉ",
-    "name": "RTÉ, « Burnham warns he could walk away from EU Brexit deal » (20 novembre 2026)",
-    "url": "https://www.rte.ie/news/uk/2026/1120/1599941-uk-eu-summit/"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « EU-UK summit: Leaked draft reveals ambition and limits of Brexit reset » (18 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/18/eu-uk-summit-leaked-draft-reveals-ambition-and-limits-of-brexit-reset"
-   },
-   {
-    "short": "House of Commons Library",
-    "name": "House of Commons Library, « UK-EU reset negotiations: Youth mobility and opportunities » (novembre 2026)",
-    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12281/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-puces-ia-chine-879000-licences",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "mix",
-  "zones": [
-   "Amérique du Nord",
-   "Asie"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -77.04,
-     38.9
-    ],
-    "name": "Washington, États-Unis",
-    "label": "États-Unis"
-   },
-   {
-    "coords": [
-     116.4,
-     39.9
-    ],
-    "name": "Pékin, Chine",
-    "label": "Chine"
-   }
-  ],
-  "title": "Puces d'IA : Washington a autorisé près de 880 000 puces Nvidia et AMD vers la Chine en six mois, dont plus de 30 % pour des groupes liés à l'armée, révèle le Congrès",
-  "summary": "Jeudi 19 novembre, la commission des affaires étrangères de la Chambre des représentants a publié les licences d'exportation accordées par le département du Commerce : 879 868 puces d'IA de Nvidia et AMD approuvées pour des acheteurs chinois entre décembre 2025 et mai 2026, dont plus de 30 % pour des entreprises que le Pentagone relie à l'armée chinoise [1][2][3].",
-  "points": [
-   "Les documents viennent du Bureau de l'industrie et de la sécurité (BIS), le service du département du Commerce qui délivre les autorisations d'exporter des technologies sensibles [1][3].",
-   "Les demandes portaient sur environ 3,4 millions de puces ; un peu plus de 879 000 ont été autorisées, notamment pour les géants chinois de l'internet Alibaba et Tencent [3][4].",
-   "Il s'agit surtout des puces H200 de Nvidia et de leurs équivalents chez AMD, comme la MI325X : des accélérateurs, ces composants qui font tourner l'entraînement et l'utilisation des modèles d'intelligence artificielle [2][3].",
-   "Plus de 30 % des puces approuvées étaient destinées à des entreprises que le Pentagone relie à l'armée chinoise [2]. Le président de la commission, Brian Mast, affirme aussi que des demandes de Nvidia citaient deux sociétés qu'il soupçonne de servir de façade à de la contrebande [1].",
-   "Gregory Meeks, le principal élu démocrate de la commission, a critiqué la gestion des contrôles à l'exportation par l'administration Trump [3].",
-   "Nvidia répond avoir respecté les règles du département du Commerce en vigueur à l'époque ; AMD assure que ses sociétés se conforment aux lois américaines sur les exportations [1][3].",
-   "Les documents ne disent pas combien de ces puces sont réellement arrivées en Chine [2]. Pour Stacy Rasgon, analyste chez Bernstein, 879 000 puces, ce n'est « pas tant que ça », et la nouvelle n'a rien de surprenant [1]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : pour la première fois, on voit noir sur blanc combien de puces d'IA américaines ont été autorisées vers la Chine, au cœur de la rivalité technologique entre les deux pays, et qu'une part importante est allée à des groupes liés à l'armée chinoise [1][2].",
-   "Comment ça marche : pour vendre ses puces d'IA les plus puissantes en Chine, une entreprise américaine doit obtenir une licence du BIS, qui examine chaque demande et peut dire oui ou non [1][3]. Ici, environ un quart des puces demandées ont été autorisées [3][4]. La publication de ces licences permet au Congrès de juger la façon dont l'administration applique ses propres règles.",
-   "Le contexte politique pèse : la commission publie ces chiffres alors que le Congrès pousse pour durcir les restrictions sur les puces d'IA vendues à la Chine [3]. Les accusations de sociétés écrans servant à la contrebande alimentent ce débat [1].",
-   "Pour Nvidia et AMD, l'enjeu est double : la Chine reste un débouché, mais chaque nouvelle restriction peut le réduire. Les analystes, comme ceux de Bernstein, relativisent toutefois les volumes en jeu [1]."
-  ],
-  "forMe": "Les puces d'IA sont devenues un enjeu de sécurité autant que de commerce. Si le Congrès obtient un tour de vis, Nvidia et AMD pourraient perdre une partie du marché chinois : un sujet qui compte si ton épargne (assurance-vie, plan d'épargne en actions) est investie dans des fonds d'actions américaines ou technologiques.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "879 868",
-    "label": "puces d'IA autorisées vers la Chine entre décembre 2025 et mai 2026"
-   },
-   {
-    "src": 3,
-    "value": "3,4 millions",
-    "label": "puces demandées au total"
-   },
-   {
-    "src": 2,
-    "value": "+ de 30 %",
-    "label": "des puces autorisées destinées à des groupes liés à l'armée chinoise"
-   }
-  ],
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Nvidia",
-     "ticker": "NVDA",
-     "why": "Ses puces H200 sont au cœur des licences publiées ; le groupe dit avoir respecté les règles en vigueur [1][3]."
-    },
-    {
-     "name": "AMD",
-     "ticker": "AMD",
-     "why": "Ses puces équivalentes, comme la MI325X, figurent aussi dans les licences ; AMD assure respecter les lois sur les exportations [2][3]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "semi-conducteurs"
-  ],
-  "sources": [
-   {
-    "short": "CNBC",
-    "name": "CNBC, « Commerce approved sales of more than 879,000 AI chips to China: Mast » (19 novembre 2026)",
-    "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
-   },
-   {
-    "short": "Quartz",
-    "name": "Quartz, « The U.S. has let Nvidia and AMD sell hundreds of thousands of AI chips to China » (19 novembre 2026)",
-    "url": "https://qz.com/us-nvidia-amd-ai-chips-china-license-records-111926"
-   },
-   {
-    "short": "Reuters (Yahoo)",
-    "name": "Reuters via Yahoo, « License information for AI chips sent to China released by US House committee » (19 novembre 2026)",
-    "url": "https://www.yahoo.com/news/politics/articles/license-information-ai-chips-sent-201033356.html"
-   },
-   {
-    "short": "MLQ",
-    "name": "MLQ, « Commerce approved more than 879,000 AI chips for Chinese buyers out of 3.4 million requested, House committee says » (19 novembre 2026)",
-    "url": "https://mlq.ai/news/commerce-approved-more-than-879000-ai-chips-for-chinese-buyers-out-of-34-million-requested-house-committee-says/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-cij-birmanie-genocide-rohingyas",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "geo",
-  "zones": [
-   "Asie",
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     4.3,
-     52.08
-    ],
-    "name": "La Haye, Pays-Bas",
-    "label": "Pays-Bas"
-   },
-   {
-    "coords": [
-     96.13,
-     19.76
-    ],
-    "name": "Naypyidaw, Birmanie",
-    "label": "Birmanie"
-   }
-  ],
-  "title": "Rohingyas : pour la première fois, la plus haute cour de l'ONU juge un État coupable de génocide, la Birmanie",
-  "summary": "Jeudi 19 novembre, à La Haye, la Cour internationale de justice (CIJ), le tribunal de l'ONU qui juge les différends entre États, a conclu que la Birmanie avait commis un génocide contre les Rohingyas, une minorité musulmane, en 2017. C'est la première fois qu'un État est tenu responsable de génocide devant cette cour [1][2].",
-  "points": [
-   "L'affaire avait été lancée par la Gambie, petit pays d'Afrique de l'Ouest, au nom de la Convention de 1948 sur le génocide [2][5]. Les juges ont retenu trois types d'actes commis par les forces de sécurité birmanes : des meurtres, des atteintes graves à l'intégrité physique ou mentale et des mesures visant à empêcher les naissances [5].",
-   "La cour s'est dite « pleinement convaincue » que la Birmanie avait agi avec l'intention de détruire une partie importante du groupe rohingya, condition indispensable pour parler de génocide [5].",
-   "Le juge président, le Japonais Iwasawa Yuji, a expliqué que « l'ampleur et la nature des atrocités » étaient caractéristiques d'une intention de détruire une partie substantielle du groupe [1][3].",
-   "La Birmanie affirmait que ses opérations visaient des insurgés rohingyas ; la cour a rejeté cette défense, estimant que l'armée ne faisait pas la différence entre combattants et civils [3].",
-   "Sur un point, la Gambie n'a pas convaincu : les juges n'ont pas retenu l'incitation publique au génocide par des acteurs privés [5].",
-   "La cour ordonne à la Birmanie de cesser toute violence, d'enquêter sur les responsables et de verser une réparation « adéquate, effective et rapide » aux Rohingyas, en tant que groupe et individuellement [4][5].",
-   "Au moment des premiers articles, le gouvernement soutenu par l'armée birmane n'avait pas réagi [3]. Un responsable américain a dit à Al Jazeera que Washington étudiait les conséquences de la décision [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : c'est une décision historique, la première où la plus haute juridiction de l'ONU déclare un État pleinement responsable d'un génocide au sens de la convention de 1948 [1][6].",
-   "Mais la CIJ n'a pas de police pour faire appliquer ses arrêts [4]. La Gambie peut porter l'affaire devant le Conseil de sécurité de l'ONU et lui demander d'agir [4]. Le jugement ordonne aussi des réparations aux victimes, ce qui ouvre un long chantier juridique [4][5].",
-   "Le jugement pèse sur la junte birmane au moment où elle cherche à sortir de son isolement : son chef, Min Aung Hlaing, devenu président, était encore tenu à l'écart du sommet de l'Asie du Sud-Est (ASEAN) à Manille la semaine dernière. Avant le verdict, la Birmanie niait tout génocide [3].",
-   "Les violences de 2017 ont été commises par l'armée, la même qui a pris le pouvoir et dirige aujourd'hui le pays : c'est elle qui devra, en théorie, enquêter sur ses propres crimes [3][4]."
-  ],
-  "forMe": "Et moi ? Ce jugement de la plus haute cour de l'ONU crée un précédent : c'est la première fois qu'un État est reconnu responsable de génocide [1]. Il pourra servir d'appui aux pays européens, dont la France, quand ils discutent de sanctions contre la junte birmane ou de l'accueil des réfugiés rohingyas.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "1re",
-    "label": "fois qu'un État est jugé responsable de génocide par la CIJ"
-   },
-   {
-    "src": 1,
-    "value": "2017",
-    "label": "année des violences contre les Rohingyas jugées"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "sanctions"
-  ],
-  "sources": [
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « What the ICJ genocide ruling means for the Rohingya people » (19 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/19/what-the-icj-ruling-means-for-the-rohingya"
-   },
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « World reacts to ICJ finding Myanmar guilty of genocide against Rohingya » (19 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/19/world-reacts-to-icj-finding-myanmar-guilty-of-genocide-against-rohingya"
-   },
-   {
-    "short": "NPR",
-    "name": "NPR, « The U.N.'s top court rules Myanmar committed genocide against the Rohingya » (19 novembre 2026)",
-    "url": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya"
-   },
-   {
-    "short": "Middle East Eye",
-    "name": "Middle East Eye, « In historic judgment, ICJ concludes that Myanmar committed genocide against Rohingya Muslims » (19 novembre 2026)",
-    "url": "https://www.middleeasteye.net/news/icj-historic-judgment-myanmar-genocide-rohingya-muslims"
-   },
-   {
-    "short": "Just Security",
-    "name": "Just Security, « On the ICJ's Judgment in the Myanmar Genocide Case » (novembre 2026)",
-    "url": "https://www.justsecurity.org/165228/icj-judgment-gambia-myanmar-genocide/"
-   },
-   {
-    "short": "CNN",
-    "name": "CNN, « Myanmar guilty of committing genocide against Rohingya minority, top UN court finds » (19 novembre 2026)",
-    "url": "https://www.cnn.com/2026/11/19/asia/icj-myanmar-genocide-rohingya-ruling-intl-hnk"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-macron-berlin-otan-ukraine",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "geo",
-  "zones": [
-   "Europe",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     13.405,
-     52.52
-    ],
-    "name": "Berlin, Allemagne",
-    "label": "Allemagne"
-   },
-   {
-    "coords": [
-     2.35,
-     48.86
-    ],
-    "name": "Paris, France",
-    "label": "France"
-   }
-  ],
-  "title": "Ukraine : à Berlin, Macron veut « rouvrir la question » de l'OTAN, pendant que Trump appelle depuis son avion pour demander pourquoi l'Europe paie des milliards",
-  "summary": "Jeudi 19 novembre à Berlin, au sommet de la « coalition des volontaires » qui soutient l'Ukraine, Emmanuel Macron a appelé à « rouvrir la question » de l'entrée de Kiev dans l'OTAN. Au même moment, Donald Trump, de retour de son sommet avec Xi Jinping et Vladimir Poutine, s'est invité par téléphone et a questionné l'aide européenne [1][2][3].",
-  "points": [
-   "Volodymyr Zelensky est arrivé à Berlin pour retrouver plus de 40 pays partenaires, ainsi que les émissaires américains Steve Witkoff et Jared Kushner [5]. Le chancelier allemand Friedrich Merz les a reçus à la chancellerie, avec Emmanuel Macron et le Premier ministre britannique Andy Burnham [5].",
-   "« Face au caractère maximaliste de la position russe, je crois qu'il faut rouvrir la question de l'adhésion de l'Ukraine à l'OTAN », a dit Emmanuel Macron, pour qui cette adhésion « a du sens » pour la sécurité à long terme de l'Europe [1][4].",
-   "Le président français a aussi demandé aux alliés de faire le « maximum » pour livrer à Kiev les systèmes de défense antiaérienne dont il a besoin [1]. Zelensky a cité ses priorités : défense aérienne, énergie, soutien financier et voie diplomatique [5].",
-   "Donald Trump s'est joint à la réunion par téléphone depuis Air Force One, sur le chemin du retour de Shenzhen, selon Jared Kushner [1]. D'après Politico, cité par Euronews, il a demandé pourquoi les Européens continuent de dépenser des milliards pour l'aide militaire à Kiev [3].",
-   "Jared Kushner a affirmé que Moscou était « à l'aise » avec des garanties de sécurité pour l'Ukraine inspirées de l'article 5 de l'OTAN, la clause selon laquelle une attaque contre un membre est une attaque contre tous [6].",
-   "Les dirigeants européens se disent prêts à négocier avec la Russie : « Ces discussions doivent commencer, et nous les accepterons si les conditions sont acceptables pour l'Europe et l'Ukraine », a déclaré Friedrich Merz [6]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : la Russie exige que l'Ukraine renonce à l'OTAN. En remettant le sujet sur la table, Macron veut répondre aux exigences russes jugées « maximalistes » et peser avant de futures négociations [1][4].",
-   "Le contexte : la veille, Trump, Poutine et Xi ont adopté à Shenzhen une déclaration sur la paix. Selon Macron, elle « ne débouche pas sur une réorganisation du monde » [1]. Euronews résume la ligne européenne : un refus d'un « Yalta 2.0 », en référence au partage de l'Europe entre grandes puissances en 1945 [2].",
-   "Le coup de téléphone de Trump montre la fragilité du front occidental : Washington ne ferme pas la porte à une garantie de type OTAN pour Kiev, selon Kushner [1], mais le président américain doute ouvertement de l'intérêt des milliards européens [3].",
-   "Pour l'Europe, l'enjeu est d'être assise à la table quand la fin de la guerre se négociera, au lieu de se voir imposer un accord conclu entre Washington, Moscou et Pékin [2][6]."
-  ],
-  "forMe": "Ce qui se décide sur l'Ukraine pèse sur ton portefeuille : les dépenses de défense pèsent sur le budget de la France, donc sur les impôts et les économies demandées. Et une vraie perspective de paix ferait baisser le risque sur l'énergie en Europe.",
-  "figures": [
-   {
-    "src": 5,
-    "value": "+ de 40",
-    "label": "pays partenaires réunis à Berlin autour de l'Ukraine"
-   },
-   {
-    "src": 6,
-    "value": "article 5",
-    "label": "la clause de défense de l'OTAN qui inspire les garanties envisagées"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "sanctions"
-  ],
-  "sources": [
-   {
-    "short": "France 24",
-    "name": "France 24, « Macron urges Ukraine's allies to 'reopen the question' of NATO membership » (19 novembre 2026)",
-    "url": "https://www.france24.com/en/europe/20261119-macron-urges-ukraine-allies-reopen-question-nato-membership"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Europe Tonight: Trump, Putin and Xi hold talks as Ukraine allies meet in Berlin » (19 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/19/europe-tonight-trump-putin-and-xi-hold-talks-as-ukraine-allies-meet-in-berlin"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Trump questions Europe's billions in Ukraine aid during surprise call » (19 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/19/trump-questions-europes-billions-in-ukraine-aid-during-surprise-call"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Macron backs reopening 'the question' of Ukraine's NATO accession » (19 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/19/macron-backs-reopening-the-question-of-ukraines-nato-accession"
-   },
-   {
-    "short": "Ukrainska Pravda",
-    "name": "Ukrainska Pravda, « Zelenskyy arrives in Berlin for Coalition of the Willing summit with over 40 partners and US envoys » (19 novembre 2026)",
-    "url": "https://www.pravda.com.ua/eng/news/2026/11/19/8063612/"
-   },
-   {
-    "short": "Yahoo News",
-    "name": "Yahoo News (dépêche), « Europe ready for talks with Russia on ending war in Ukraine, leaders say » (19 novembre 2026)",
-    "url": "https://www.yahoo.com/news/world/articles/europe-ready-talks-russia-ending-191627077.html"
-   },
-   {
-    "short": "RTÉ",
-    "name": "RTÉ, « Zelensky arrives in Berlin for summit of Ukraine allies » (19 novembre 2026)",
-    "url": "https://www.rte.ie/news/world/2026/1119/1599769-coalition-of-willing-berlin-meeting/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-canada-accord-provisoire-droits-douane",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "eco",
-  "zones": [
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -75.7,
-     45.42
-    ],
-    "name": "Ottawa, Canada",
-    "label": "Canada"
-   },
-   {
-    "coords": [
-     -77.04,
-     38.9
-    ],
-    "name": "Washington, États-Unis",
-    "label": "États-Unis"
-   }
-  ],
-  "title": "Canada : Ottawa vise un accord « provisoire » avec Trump d'ici fin décembre, pendant que son conseiller Navarro compare les négociateurs canadiens à une équipe de lycée",
-  "summary": "Le Canada veut conclure d'ici fin décembre un accord provisoire avec les États-Unis pour alléger les droits de douane sur l'acier, l'aluminium, l'automobile et le bois, selon CBC. Jeudi 19 novembre, le conseiller de Trump Peter Navarro a accusé Ottawa d'« arrogance » ; Mark Carney répond que, sans accord, le Canada est « occupé » ailleurs [1][3][5].",
-  "points": [
-   "Selon des membres du comité consultatif fédéral sur les relations Canada-États-Unis, réuni jeudi avec le ministre Dominic LeBlanc, Ottawa vise d'abord un arrangement « intérimaire », c'est-à-dire provisoire, d'ici la fin de l'année [1][2].",
-   "Il porterait sur les droits « 232 » (un article de loi américain sur la sécurité nationale) qui frappent l'acier, l'aluminium, l'automobile et le bois d'œuvre, et sur les droits « 338 » imposés en août, après la rupture des discussions [1].",
-   "Dominic LeBlanc prévient qu'une partie des droits « 232 » resterait, à des taux plus bas : le Canada n'arrivera pas à zéro droit de douane américain [1][7]. L'accord servirait surtout à lancer la révision officielle de l'ACEUM, l'accord de libre-échange nord-américain [1].",
-   "À Shenzhen, en marge du sommet de l'APEC, Mark Carney a jugé possible un « très bon arrangement commercial » après avoir vu Donald Trump et son équipe, dont Jamieson Greer et Marco Rubio [4].",
-   "« Ça aurait dû être fait il y a six mois, mais nous n'allons pas signer quelque chose qui n'a pas de sens pour le Canada », a dit le Premier ministre, qui exige « un secteur automobile canadien viable » [4]. Il a ajouté : « Si les États-Unis ne veulent pas d'accord, nous sommes occupés » [3].",
-   "Le même jeudi, Peter Navarro, conseiller commercial de Trump, a accusé Ottawa d'« arrogance et de malhonnêteté » : les négociateurs canadiens sont « comme une équipe de lycée face aux New York Knicks. Ça ne finit pas bien pour le Canada » [5].",
-   "Mardi, Navarro avait déjà interpellé Carney, qui évoquait une place plus grande pour la Chine dans l'automobile canadienne [5][6]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Ottawa revoit ses ambitions à la baisse. Plutôt qu'un grand accord, il cherche un premier pas d'ici fin décembre pour soulager l'acier, l'aluminium, l'automobile et le bois, quitte à garder des droits de douane réduits [1][7].",
-   "Le contexte : en juillet, Washington a refusé de prolonger l'accord nord-américain. Un mois plus tard, Carney a rejeté un projet jugé menaçant pour la souveraineté du Canada et répliqué par des droits de douane sur des produits américains [5].",
-   "Comment ça marche : un droit de douane est une taxe payée à l'importation. Les droits « 232 » visent des secteurs entiers au nom de la sécurité nationale. Un accord provisoire peut les abaisser vite, sans attendre la renégociation complète de l'ACEUM, qui ne démarrerait qu'ensuite [1].",
-   "Les signaux sont opposés : Carney rappelle que le Canada diversifie ses partenaires, Navarro met la pression en public [3][5]. Pour Ottawa, l'enjeu est de signer sans paraître céder, l'automobile restant le point de blocage [4]."
-  ],
-  "forMe": "Pour toi, c'est un bon indicateur de la façon dont Washington traite ses alliés en matière de commerce. Un accord qui réduit les taxes américaines sans les supprimer montrerait qu'elles sont là pour durer sur l'acier, l'aluminium et l'automobile, des secteurs où l'Europe exporte aussi vers les États-Unis.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "4 secteurs",
-    "label": "acier, aluminium, automobile et bois visés par l'accord provisoire"
-   },
-   {
-    "src": 4,
-    "value": "6 mois",
-    "label": "de retard sur l'accord, selon Mark Carney"
-   }
-  ],
-  "next": [
-   {
-    "when": "Fin décembre 2026",
-    "what": "Échéance visée par Ottawa pour un accord provisoire sur les droits de douane avec Washington [1]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "droits-de-douane"
-  ],
-  "sources": [
-   {
-    "short": "CBC",
-    "name": "CBC, « Reaching interim U.S. trade agreement would kickstart new CUSMA talks, minister says » (novembre 2026)",
-    "url": "https://www.cbc.ca/news/politics/canada-seeking-interim-trade-arrangment-9.7428540"
-   },
-   {
-    "short": "Radio-Canada International",
-    "name": "Radio-Canada International, « Canada seeking interim trade arrangement with U.S. by end of year: sources » (novembre 2026)",
-    "url": "https://ici.radio-canada.ca/rci/en/news/2301890/canada-seeking-interim-trade-arrangement-with-u-s-by-end-of-year-sources"
-   },
-   {
-    "short": "CBC",
-    "name": "CBC, « 'If the U.S. doesn't want to do a deal, we're busy,' Carney says of ongoing trade talks » (novembre 2026)",
-    "url": "https://www.cbc.ca/news/politics/carney-trump-trade-canada-busy-9.7426568"
-   },
-   {
-    "short": "La Presse canadienne (National Observer)",
-    "name": "La Presse canadienne via National Observer, « Carney says deal with U.S. possible but not there yet, after meeting Trump in China » (19 novembre 2026)",
-    "url": "https://www.nationalobserver.com/2026/11/19/news/carney-says-deal-us-possible-not-there-yet-after-meeting-trump-china"
-   },
-   {
-    "short": "CP24",
-    "name": "CP24, « 'Doesn't end well for Canada': U.S. trade adviser accuses Carney government of 'arrogance and dishonesty' on trade » (19 novembre 2026)",
-    "url": "https://www.cp24.com/politics/2026/11/19/doesnt-end-well-for-canada-us-trade-adviser-accuses-carney-government-of-arrogance-and-dishonesty-on-trade/"
-   },
-   {
-    "short": "BNN Bloomberg",
-    "name": "BNN Bloomberg, « 'Are u really threatening to play China off the U.S.?' Trump trade adviser asks PM Carney » (17 novembre 2026)",
-    "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/17/are-u-really-threatening-to-play-china-off-the-us-trump-trade-adviser-asks-pm-carney/"
-   },
-   {
-    "short": "CBC",
-    "name": "CBC (vidéo), « Minister LeBlanc says Canada won't get to zero U.S. tariffs » (novembre 2026)",
-    "url": "https://www.cbc.ca/player/play/video/9.7428997"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-bresil-real-intervention-banque-centrale",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "eco",
-  "zones": [
-   "Amérique latine"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -47.88,
-     -15.79
-    ],
-    "name": "Brasília, Brésil",
-    "label": "Brésil"
-   }
-  ],
-  "title": "Brésil : la banque centrale vend 1 milliard de dollars pour soutenir le real, une première depuis 2024, et Lula accuse les marchés de « spéculation »",
-  "summary": "Jeudi 19 novembre, la Banque centrale du Brésil a vendu 1 milliard de dollars au comptant pour freiner la chute du real, sa première intervention de ce type depuis décembre 2024. Le dollar a pourtant fini à 5,93 reais, au plus haut depuis avril 2025, le jour où Lula s'en prenait aux « spéculateurs » [1][2][4].",
-  "points": [
-   "L'opération a duré cinq minutes, de 12 h 03 à 12 h 08 à Brasília, après que le dollar a grimpé jusqu'à 5,9287 reais [2]. La banque centrale a accepté cinq offres, au taux de 5,86 reais pour un dollar [3].",
-   "Le dollar a d'abord reculé, puis il est reparti à la hausse et a clôturé en progression d'environ 1,1 %, à 5,93 reais, son plus haut niveau depuis avril 2025 [2][3].",
-   "Selon Bloomberg, la banque centrale cherche à enrayer une chute d'environ 15 % du real depuis la réélection de Lula en octobre [1]. Au lendemain du scrutin, le real avait perdu plus de 11 % face au dollar en cours de séance et la Bourse de São Paulo (indice Bovespa) avait fini en baisse de 13,9 % [5].",
-   "Le même jour, à Brasília, Lula a accusé des acteurs du marché de tirer profit de la « spéculation » et des rumeurs sur la composition de son futur gouvernement [4]. Il dit ne pas en avoir discuté et n'être pas pressé : « Je nommerai chaque ministre quand je le voudrai » [4].",
-   "Réélu en octobre pour un quatrième mandat non consécutif face au sénateur de droite Flávio Bolsonaro, Lula entame son nouveau mandat en janvier ; mercredi, le Sénat a approuvé son plan d'économies, que les investisseurs voient comme un simple premier pas face à une dette qui se dégrade [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : malgré une intervention de 1 milliard de dollars, la banque centrale n'a pas réussi à faire remonter le real, qui a fini la journée au plus bas depuis avril 2025 [1][2]. Les marchés attendent des gages sur les finances publiques, pas seulement une intervention ponctuelle [4].",
-   "Comment ça marche : lors d'une vente « au comptant », la banque centrale puise dans ses réserves et vend des dollars aux banques, livrables tout de suite. Plus de dollars disponibles sur le marché, c'est en principe un dollar moins cher et un real soutenu [1][3]. Mais si les investisseurs continuent de vendre des reais, l'effet s'évapore vite, comme jeudi [2].",
-   "Le nœud, c'est la confiance budgétaire. Dès octobre, Graham Stock, du gestionnaire RBC BlueBay, jugeait que le signal clé pour les marchés serait l'engagement du prochain gouvernement Lula pour la discipline budgétaire, à commencer par le choix d'un nouveau ministre des Finances [5]. En refusant de dévoiler ses choix, Lula entretient l'attente [4].",
-   "Un real faible renchérit les produits importés, donc les prix payés par les Brésiliens, et alourdit les dettes en dollars : la banque centrale ne peut pas le laisser glisser sans réagir."
-  ],
-  "forMe": "Si tu voyages au Brésil, ton euro va plus loin qu'il y a quelques mois. Si tu as des fonds « marchés émergents » dans ton assurance-vie, le Brésil y pèse souvent lourd : la chute du real et de la Bourse de São Paulo depuis octobre peut se voir dans leur performance.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "1 Md$",
-    "label": "vendu par la banque centrale, première intervention de ce type depuis décembre 2024"
-   },
-   {
-    "src": 2,
-    "value": "5,93 reais",
-    "label": "pour un dollar à la clôture, au plus haut depuis avril 2025"
-   },
-   {
-    "src": 1,
-    "value": "-15 %",
-    "label": "environ, chute du real depuis la réélection de Lula"
-   }
-  ],
-  "next": [
-   {
-    "when": "Janvier 2027",
-    "what": "Début du nouveau mandat de Lula, qui n'a pas encore nommé son gouvernement [4]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "dollar"
-  ],
-  "sources": [
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Brazil Central Bank Sells $1 Billion to Support Real After Currency Slide » (19 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-19/brazil-central-bank-steps-into-markets-as-fiscal-woes-hit-real"
-   },
-   {
-    "short": "InfoMoney",
-    "name": "InfoMoney, « Dólar hoje sobe 1,1% e fecha a R$ 5,93 em meio a temor fiscal, apesar de leilão do BC » (19 novembre 2026)",
-    "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-19112026/"
-   },
-   {
-    "short": "Money Times",
-    "name": "Money Times, « Dólar nas alturas: Banco Central intervém em leilão de US$ 1 bilhão » (19 novembre 2026)",
-    "url": "https://www.moneytimes.com.br/dolar-nas-alturas-banco-central-intervem-em-leilao-de-us-1-bilhao/"
-   },
-   {
-    "short": "Reuters (KFGO)",
-    "name": "Reuters via KFGO, « Brazil's Lula criticizes markets for profiting from 'speculation' » (19 novembre 2026)",
-    "url": "https://kfgo.com/2026/11/19/brazils-lula-in-no-hurry-to-announce-next-cabinet/"
-   },
-   {
-    "short": "Reuters (MarketScreener)",
-    "name": "Reuters via MarketScreener, « Brazil stocks, real tumble as Lula win shifts investor focus » (octobre 2026)",
-    "url": "https://www.marketscreener.com/news/brazil-s-markets-set-for-sharp-selloff-after-lula-s-reelection-ce785cdfd08cf42c"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-senegal-budget-decret-faye-sonko",
-  "date": "2026-11-20",
-  "region": "Afrique",
-  "theme": "mix",
-  "zones": [
-   "Afrique"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -17.45,
-     14.69
-    ],
-    "name": "Dakar, Sénégal",
-    "label": "Sénégal"
-   }
-  ],
-  "title": "Sénégal : les députés de Sonko enterrent le budget 2027, le président Faye passe en force par décret et le prêt du FMI vacille",
-  "summary": "Mercredi 18 novembre, l'Assemblée nationale du Sénégal, dominée par le parti Pastef d'Ousmane Sonko, a rejeté le budget 2027. Jeudi 19, le président Bassirou Diomaye Faye a répliqué en mettant en vigueur par décret le budget rectificatif 2026, que les députés avaient déjà refusé. Un programme du FMI de 2,2 milliards de dollars est en jeu [1][2][3].",
-  "points": [
-   "Les députés ont rejeté par 126 voix contre 18 la première partie du budget 2027, celle qui fixe les recettes, les dépenses autorisées et les emprunts [4][5]. Sans elle, la seconde partie ne peut même pas être discutée [5].",
-   "Le projet prévoyait 5 653,9 milliards de francs CFA de recettes et 7 005,6 milliards de dépenses, soit un déficit de 1 351,7 milliards [5].",
-   "Le 19 novembre, par le décret n° 2026-2416, le président a mis en vigueur la loi de finances rectificative 2026, rejetée par l'Assemblée le 3 novembre [5]. Sa présidence dit qu'il agit en « gardien de la Constitution » et garant du « fonctionnement régulier de l'État » [2]. Le député Amadou Ba conteste ce droit [5].",
-   "Les élus de Pastef jugent les prévisions « pas crédibles », car elles reposent sur le budget 2026 qu'ils avaient refusé [4]. Le ministre des Finances, Cheikh Diba, prévient que des programmes sociaux et des investissements pourraient être retardés [1].",
-   "Le conflit oppose deux anciens alliés : Faye a limogé Sonko de son poste de Premier ministre en mai, et Sonko est devenu président de l'Assemblée quelques jours plus tard [1][6]. Le 17 novembre, Pastef a exclu le président Faye et 31 autres membres [7].",
-   "Le FMI et le Sénégal se sont entendus sur un programme d'environ 2,2 milliards de dollars sur 36 mois, mais le conseil d'administration du Fonds ne l'a pas encore approuvé [3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le Sénégal est englué dans une crise de la dette, et le programme du FMI est la clé de sa stratégie pour la restructurer. Or ce programme a besoin de budgets votés : le bras de fer entre Faye et Sonko le bloque [1][3].",
-   "Gouverner par décret permet de payer les fonctionnaires et de continuer à dépenser, mais cela fragilise la légitimité des comptes publics aux yeux des créanciers, qui veulent des engagements solides [3][5].",
-   "La suite pourrait être une dissolution de l'Assemblée : selon un analyste, la Constitution permet au président de la prononcer à partir du 2 décembre, ce qui ouvrirait des législatives anticipées au premier trimestre 2027 [3]. Pastef pourrait de son côté tenter de renverser le gouvernement par une motion de censure [8].",
-   "Le différend a débordé du budget pour devenir une lutte ouverte entre la présidence et le Parlement, selon Reuters [1]. Tant que les deux têtes de l'exécutif et du législatif s'affrontent, aucune réforme exigée par le FMI ne peut passer par la loi [3]."
-  ],
-  "forMe": "Et moi ? La France est l'un des premiers partenaires du Sénégal, et de nombreuses entreprises françaises y travaillent (banques, énergie, BTP). Une crise politique qui retarde l'aide du FMI peut freiner les chantiers et les paiements de l'État, avec des effets sur ces entreprises et sur la diaspora sénégalaise en France [1][3].",
-  "figures": [
-   {
-    "src": 4,
-    "value": "126 contre 18",
-    "label": "vote des députés contre le budget 2027"
-   },
-   {
-    "src": 3,
-    "value": "2,2 Md$",
-    "label": "programme du FMI en suspens"
-   },
-   {
-    "src": 5,
-    "value": "1 351,7 Md FCFA",
-    "label": "déficit prévu en 2027"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "role-etat"
-  ],
-  "next": [
-   {
-    "when": "2 décembre",
-    "what": "Date à partir de laquelle le président Faye pourrait dissoudre l'Assemblée, selon un analyste [3]."
-   }
-  ],
-  "sources": [
-   {
-    "short": "MarketScreener",
-    "name": "MarketScreener (Reuters), « Senegal's president to push through 2026 budget changes as parliament impasse drags » (19 novembre 2026)",
-    "url": "https://www.marketscreener.com/news/senegal-s-president-to-push-through-2026-budget-changes-as-parliament-impasse-drags-ce785ed2d98af52d"
-   },
-   {
-    "short": "Sowetan",
-    "name": "Sowetan (Reuters), « Senegal's Faye implements budget changes by decree amid impasse with parliament » (19 novembre 2026)",
-    "url": "https://www.sowetan.co.za/news/africa/2026-11-19-senegals-faye-implements-budget-changes-by-decree-amid-impasse-with-parliament/"
-   },
-   {
-    "short": "bne IntelliNews",
-    "name": "bne IntelliNews, « Senegal president imposes rejected budget revision by decree, clouding $2.2bn IMF deal » (19 novembre 2026)",
-    "url": "https://www.intellinews.com/senegal-president-imposes-rejected-budget-revision-by-decree-clouding-2-2bn-imf-deal-486754"
-   },
-   {
-    "short": "Daily News Egypt",
-    "name": "Daily News Egypt Africa, « Senegal budget rejected 126-18, IMF deal at risk » (novembre 2026)",
-    "url": "https://africa.dailynewsegypt.com/senegal-budget-2027-rejected/"
-   },
-   {
-    "short": "Bénin Web TV",
-    "name": "Bénin Web TV, « Sénégal : Diomaye Faye met en vigueur par décret le budget rectificatif rejeté par 126 voix » (19 novembre 2026)",
-    "url": "https://beninwebtv.com/senegal-diomaye-faye-met-en-vigueur-par-decret-le-budget-rectificatif-rejete-par-126-voix/"
-   },
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « Senegal's President Faye sacks PM Sonko and dissolves government » (23 mai 2026)",
-    "url": "https://www.aljazeera.com/news/2026/5/23/senegals-president-faye-sacks-pm-sonko-and-dissolves-government"
-   },
-   {
-    "short": "France 24",
-    "name": "France 24, « Senegal: Pastef removes President Faye from its ranks » (novembre 2026)",
-    "url": "https://www.france24.com/en/senegal-pastef-removes-president-faye-from-its-ranks"
-   },
-   {
-    "short": "Briefs",
-    "name": "Briefs, « Senegal's 2027 budget hits a wall, turning up the heat on Faye » (novembre 2026)",
-    "url": "https://www.briefs.co/news/senegal-s-2027-budget-hits-a-wall-turning-up-the-heat-on-fay/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-soudan-nil-bleu-fsr-bau",
-  "date": "2026-11-20",
-  "region": "Afrique",
-  "theme": "geo",
-  "zones": [
-   "Afrique"
-  ],
-  "geo": [
-   {
-    "coords": [
-     34.36,
-     11.79
-    ],
-    "name": "Ed Damazin, Soudan",
-    "label": "Soudan"
-   }
-  ],
-  "title": "Soudan : les paramilitaires s'emparent de Bau et se rapprochent d'Ed Damazin, capitale du Nil Bleu près de l'Éthiopie",
-  "summary": "Les Forces de soutien rapide (FSR), paramilitaires en guerre contre l'armée soudanaise depuis 2023, affirment avoir pris jeudi 19 novembre la localité de Bau, dans la région du Nil Bleu, au sud-est du pays. Elles contrôleraient ainsi trois des sept localités de la région. Des milliers d'habitants fuient vers Ed Damazin [1][2].",
-  "points": [
-   "Selon des sources militaires citées par Sudan Tribune, les FSR sont entrées dans Bau sans combat, après le repli d'une importante force de l'armée vers Ed Damazin, la capitale régionale [1]. Un commandant des FSR cité par Radio Tamazuj parle au contraire d'une entrée après des affrontements [2].",
-   "Les deux camps revendiquent la ville voisine de Derang, au sud-ouest d'Ed Damazin, près des frontières avec l'Éthiopie et le Soudan du Sud [3]. L'armée dit y avoir détruit 28 véhicules de combat des FSR ; ces dernières affirment avoir pris Derang et le village d'Al-Madina 12 et poursuivi les soldats jusqu'aux abords d'Ed Damazin [3].",
-   "Les FSR combattent ici avec leurs alliés du SPLM-N, un mouvement rebelle local, au sein de l'alliance Tasis [2][3]. Le 3 novembre, cette alliance avait déjà pris la base militaire de Sali, au sud d'Ed Damazin [4].",
-   "Plus de 1 400 familles ont fui Geissan, Wad al-Mahi et Bau à cause des combats [5]. Entre janvier et août, l'Organisation internationale pour les migrations (OIM) comptait déjà environ 100 000 déplacés dans le Nil Bleu [6].",
-   "L'armée avait annoncé le 16 novembre l'envoi de cinq unités de combat au quartier général de sa 4e division d'infanterie à Ed Damazin [7]. Ses avions ont aussi frappé le quartier général des FSR à Nyala, capitale du Darfour-Sud [5].",
-   "Le même jour, un tribunal de Port-Soudan a condamné à mort par contumace le chef des FSR, Mohamed Hamdan Dagalo, dit « Hemetti », et 13 autres commandants, pour le pillage du fonds national des fournitures médicales, une affaire estimée à 396 millions de dollars. C'est sa deuxième condamnation à mort cette année [8][9]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : la guerre du Soudan s'étend vers le sud-est, à la frontière de l'Éthiopie, alors que la Corne de l'Afrique est déjà sous tension [1][7].",
-   "Les FSR se rapprochent d'Ed Damazin, où l'armée a regroupé ses renforts [1][7]. Elles contrôlent déjà de vastes parties du Darfour, à l'ouest [9] ; une percée dans le Nil Bleu leur donnerait une nouvelle région frontalière.",
-   "Le gouvernement soudanais, installé à Port-Soudan, accuse l'Éthiopie d'aider les FSR et le SPLM-N ; l'armée dit avoir abattu un drone venu d'Éthiopie dans la zone de Dandro [10]. Une telle implication élargirait le conflit à toute la région.",
-   "Les condamnations d'Hemetti ont surtout une portée symbolique : le tribunal a demandé de passer par Interpol pour obtenir son extradition, mais on ignore où il se trouve et il contrôle de vastes territoires [9]. Les deux camps revendiquent des victoires sans vérification indépendante [1][3]."
-  ],
-  "forMe": "Et moi ? Le Soudan est l'une des pires crises humanitaires du monde : l'aide européenne, dont celle de la France, y est en jeu. Une guerre qui déborde vers l'Éthiopie fragiliserait encore la Corne de l'Afrique, proche de la mer Rouge, route d'une partie du commerce entre l'Asie et l'Europe.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "3 sur 7",
-    "label": "localités du Nil Bleu tenues par les FSR, selon elles"
-   },
-   {
-    "src": 5,
-    "value": "1 400",
-    "label": "familles déplacées par les derniers combats"
-   },
-   {
-    "src": 8,
-    "value": "396 M$",
-    "label": "pillage reproché à Hemetti"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Sudan Tribune",
-    "name": "Sudan Tribune, « Sudan's RSF says it seized Bau locality in Blue Nile region » (19 novembre 2026)",
-    "url": "https://sudantribune.com/article/321454"
-   },
-   {
-    "short": "Radio Tamazuj",
-    "name": "Radio Tamazuj, « RSF-SPLM-N alliance claims capture of Bau as Blue Nile fighting escalates » (19 novembre 2026)",
-    "url": "https://www.radiotamazuj.org/en/news/article/rsf-splm-n-alliance-claims-capture-of-bau-as-fighting-escalates"
-   },
-   {
-    "short": "Sudan Tribune",
-    "name": "Sudan Tribune, « Sudan's army and RSF trade claims over strategic Blue Nile town » (19 novembre 2026)",
-    "url": "https://sudantribune.com/article/321460"
-   },
-   {
-    "short": "Sudans Post",
-    "name": "Sudans Post, « Territorial Control Map: Sudan conflict as of November 17, 2026 » (17 novembre 2026)",
-    "url": "https://www.sudanspost.com/territorial-control-map-sudan-conflict-as-of-november-17-2026/"
-   },
-   {
-    "short": "Sudan Tribune",
-    "name": "Sudan Tribune, « Escalating clashes drive fresh displacement in Sudan's Blue Nile region » (19 novembre 2026)",
-    "url": "https://sudantribune.com/article/321457"
-   },
-   {
-    "short": "QNA",
-    "name": "Qatar News Agency, « 100,000 displaced from Blue Nile State between January and August, IOM says » (14 septembre 2026)",
-    "url": "https://qna.org.qa/en/News-Area/News/2026-9/14/100000-displaced-from-blue-nile-state-southeastern-sudan-between-january-and-august-iom-says"
-   },
-   {
-    "short": "Addis Standard",
-    "name": "Addis Standard, « Sudanese army deploys five combat units to Blue Nile region bordering Ethiopia » (novembre 2026)",
-    "url": "https://addisstandard.com/brief/n-61286/"
-   },
-   {
-    "short": "Africanews",
-    "name": "Africanews, « Sudan court hands RSF leader Hemedti second death sentence over $396 million scandal » (19 novembre 2026)",
-    "url": "https://www.africanews.com/2026/11/19/sudan-court-hands-rsf-leader-hemedti-second-death-sentence-over-396-million-scandal/"
-   },
-   {
-    "short": "Ahram Online",
-    "name": "Ahram Online, « Sudan court sentences RSF leader Hemedti, 13 others to death in absentia » (novembre 2026)",
-    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=582818"
-   },
-   {
-    "short": "Anadolu",
-    "name": "Anadolu, « Sudanese army advances in West Kordofan, says it downed drone from Ethiopia » (novembre 2026)",
-    "url": "https://aa.com.tr/en/middle-east/sudanese-army-advances-in-west-kordofan-says-it-downed-drone-from-ethiopia/4124681"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-guyana-essequibo-venezuela-washington",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "geo",
-  "zones": [
-   "Amérique latine",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -58.16,
-     6.8
-    ],
-    "name": "Georgetown, Guyana",
-    "label": "Guyana"
-   },
-   {
-    "coords": [
-     -66.9,
-     10.48
-    ],
-    "name": "Caracas, Venezuela",
-    "label": "Venezuela"
-   }
-  ],
-  "title": "Guyana : un ex-responsable américain a suggéré de laisser au Venezuela une partie de l'Essequibo, les deux tiers du pays, révèle Reuters",
-  "summary": "Selon une enquête de Reuters publiée jeudi 19 novembre, Jeremy Lewin, ancien responsable des politiques au département d'État américain, a évoqué l'idée que le Venezuela prenne en partie le contrôle de l'Essequibo, région qui couvre les deux tiers ouest du Guyana. Washington assure que sa position sur la frontière n'a pas changé [1][2][3].",
-  "points": [
-   "Trois personnes au courant ont décrit l'affaire à Reuters ; deux d'entre elles précisent que Jeremy Lewin a évoqué un contrôle partiel du Venezuela sur l'Essequibo [1]. L'idée a alarmé les responsables guyaniens, et Washington a dû les rassurer sur sa position [1].",
-   "Jeremy Lewin affirme avoir mené des discussions « préliminaires » avec les Guyaniens et les Vénézuéliens, des échanges « entièrement dirigés et autorisés par la Maison Blanche », selon lui [1].",
-   "Tout serait parti d'une lettre : en mai, la présidente par intérim du Venezuela, Delcy Rodríguez, aurait écrit à Donald Trump pour demander une médiation américaine en vue de discussions directes avec le Guyana [1]. Reuters n'a pas pu vérifier l'authenticité de ce courrier [1]. Lewin dit qu'elle a soulevé le sujet lors de leur rencontre à Caracas en juillet [1].",
-   "Un responsable du département d'État répond que l'administration reçoit « chaque jour » des idées et des options venues de l'extérieur, mais que sa position sur la frontière entre le Venezuela et le Guyana n'a pas changé [1][2].",
-   "Après la publication, le ministère guyanien des Affaires étrangères a indiqué que le différend frontalier avait été abordé avec le département d'État lors d'une réunion en septembre, l'accent étant mis sur la procédure devant la Cour internationale de justice (CIJ) [1][3].",
-   "Les gouvernements du Guyana et du Venezuela n'avaient pas répondu aux nombreuses demandes de Reuters avant la publication [1].",
-   "La révélation tombe au lendemain d'une visite inédite : mercredi 18 novembre, le secrétaire à la Défense Pete Hegseth a rencontré Delcy Rodríguez à Caracas et signé un accord de coopération militaire, première visite d'un chef du Pentagone au Venezuela depuis le début du siècle [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : même si Washington dément tout changement, le simple fait qu'un responsable américain ait évoqué un partage de l'Essequibo inquiète le Guyana, qui mise sur la justice internationale pour défendre sa frontière [1][3].",
-   "Le contexte : Delcy Rodríguez dirige le Venezuela depuis que des forces spéciales américaines ont capturé Nicolás Maduro début janvier [4]. Depuis, Caracas et Washington se rapprochent, jusqu'à l'accord militaire signé cette semaine contre les cartels [4]. Le Guyana craint de faire les frais de ce rapprochement.",
-   "Comment ça marche : la Cour internationale de justice, installée à La Haye, est le tribunal de l'ONU qui tranche les différends entre États. Le Guyana veut que la frontière soit fixée par elle [3]. Une discussion directe avec Caracas sous l'égide des États-Unis contournerait ce cadre, ce qui explique l'inquiétude de Georgetown, la capitale guyanienne [1].",
-   "Pour l'administration Trump, l'équilibre est délicat : rassurer le Guyana tout en travaillant désormais avec Caracas sur la défense et la lutte contre les cartels [1][4]."
-  ],
-  "forMe": "C'est loin de chez toi, mais c'est un rappel que les frontières peuvent redevenir négociables quand une grande puissance s'en mêle. Le Venezuela est un pays pétrolier : toute tension dans la région est surveillée de près par les marchés de l'énergie, qui font le prix de ton plein.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "2/3",
-    "label": "du territoire du Guyana couverts par l'Essequibo"
-   },
-   {
-    "src": 1,
-    "value": "3 sources",
-    "label": "ont décrit la proposition à Reuters"
-   },
-   {
-    "src": 4,
-    "value": "1re",
-    "label": "visite d'un secrétaire américain à la Défense au Venezuela ce siècle"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Reuters (Investing.com)",
-    "name": "Reuters via Investing.com, « Exclusive-Trump official floated ceding Guyanese territory to Venezuela, sources say » (19 novembre 2026)",
-    "url": "https://www.investing.com/news/commodities-news/exclusivetrump-official-floated-ceding-guyanese-territory-to-venezuela-sources-say-5038474"
-   },
-   {
-    "short": "Reuters (Internazionale)",
-    "name": "Reuters via Internazionale, « Exclusive-Trump official floated ceding Guyanese territory to Venezuela, sources say » (19 novembre 2026)",
-    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/exclusive-trump-official-floated-ceding-guyanese-territory-to-venezuela-sources-say"
-   },
-   {
-    "short": "Descifrado",
-    "name": "Descifrado, « Reuters revela que exfuncionario del gobierno de Trump planteó a Guyana ceder parte del Esequibo a Venezuela » (19 novembre 2026)",
-    "url": "https://www.descifrado.com/2026/11/19/reuters-revela-que-exfuncionario-del-gobierno-de-trump-planteo-a-guyana-ceder-parte-del-esequibo-a-venezuela/"
-   },
-   {
-    "short": "The Hill",
-    "name": "The Hill, « Hegseth meets with Delcy Rodríguez in Venezuela to deepen military partnership » (novembre 2026)",
-    "url": "https://thehill.com/policy/defense/6228102-hegseth-meets-venezuela-rodriquez/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-riyad-tour-pif-houthis",
-  "date": "2026-11-20",
-  "region": "Moyen-Orient",
-  "theme": "mix",
-  "zones": [
-   "Moyen-Orient"
-  ],
-  "geo": [
-   {
-    "coords": [
-     46.64,
-     24.76
-    ],
-    "name": "Riyad, Arabie saoudite",
-    "label": "Arabie saoudite"
-   },
-   {
-    "coords": [
-     44.21,
-     15.35
-    ],
-    "name": "Sanaa, Yémen",
-    "label": "Yémen"
-   }
-  ],
-  "title": "Arabie saoudite : un missile houthi frappe la plus haute tour de Riyad, siège du fonds souverain, au cœur du quartier financier",
-  "summary": "Jeudi 19 novembre, la tour du Fonds public d'investissement (PIF), plus haut gratte-ciel de Riyad et siège du fonds souverain saoudien, a été endommagée par une frappe attribuée aux rebelles houthis du Yémen. Pas de blessé, mais des vitres soufflées sur sept à huit étages. Riyad se réserve le droit de prendre « toutes les mesures nécessaires » [1][2][3].",
-  "points": [
-   "La défense civile saoudienne a fait état de dégâts matériels sur plusieurs étages de l'immeuble et sur des bâtiments voisins, sans blessé [2]. Selon Reuters, la frappe a détruit des vitres sur sept à huit étages et tordu une partie de la façade métallique [2].",
-   "Les communiqués officiels ne nomment pas le bâtiment, mais les photos montrent bien la tour du PIF ; trois sources au fait du dossier ont dit à Reuters qu'un missile houthi l'avait touchée directement [2][3].",
-   "Le ministère saoudien des Affaires étrangères a condamné des « attaques terroristes continues contre des installations civiles et économiques » à Riyad, et s'est réservé le droit de prendre « toutes les mesures nécessaires » pour défendre sa souveraineté, ses citoyens et ses biens nationaux [2][1].",
-   "Le Qatar, le Koweït et le Conseil de coopération du Golfe (CCG), qui regroupe six monarchies de la région, ont aussi condamné l'attaque [4].",
-   "Plus tard dans la journée, les Houthis ont revendiqué l'attaque : leur porte-parole militaire, Yahya Saree, dit avoir visé avec des missiles de croisière l'aéroport international King Khalid et le centre financier de Riyad [4].",
-   "Ce n'est pas une première : le 8 novembre, les Houthis avaient déjà dit avoir touché un bâtiment d'Aramco, le géant pétrolier saoudien, dans ce même quartier, et ils revendiquent des attaques contre l'aéroport de Riyad huit jours en octobre et six en novembre [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : en touchant la tour du fonds souverain, les Houthis frappent le symbole même du projet économique saoudien, au cœur du quartier financier de Riyad [3][5].",
-   "Les défenses aériennes saoudiennes ne suffisent plus : au moins 26 personnes ont été tuées par des drones et missiles attribués aux Houthis en Arabie saoudite depuis le 23 septembre, selon les autorités du royaume [6].",
-   "Cette campagne s'inscrit dans la guerre régionale autour de l'Iran, allié des Houthis : depuis l'été, ils visent aussi les installations pétrolières saoudiennes, dont l'oléoduc Est-Ouest qui permet au royaume d'exporter sans passer par le détroit d'Ormuz [7].",
-   "La réponse saoudienne est la grande inconnue : en se réservant « toutes les mesures nécessaires », Riyad laisse planer la menace d'une riposte au Yémen, qui élargirait encore le conflit [2]."
-  ],
-  "forMe": "Le fonds souverain saoudien est un investisseur de premier plan dans le monde, y compris en Europe. Et chaque attaque contre l'Arabie saoudite, géant du pétrole, rappelle que le prix de ton plein dépend aussi de la sécurité du Golfe.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "7 à 8",
-    "label": "étages aux vitres soufflées dans la tour du PIF, selon Reuters"
-   },
-   {
-    "src": 6,
-    "value": "26 morts",
-    "label": "au moins, en Arabie saoudite, dans les attaques attribuées aux Houthis depuis le 23 septembre"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « Saudi Arabia says Houthi attack damaged Riyadh tower » (19 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south"
-   },
-   {
-    "short": "The National",
-    "name": "The National, « Saudi Arabia says Houthi attack hit wealth fund PIF tower in Riyadh » (19 novembre 2026)",
-    "url": "https://www.thenationalnews.com/news/gulf/2026/11/19/saudi-sovereign-wealth-fund-tower-in-riyadh-damaged-in-houthi-strike/"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Houthi Attack Damaged Buildings in Riyadh Financial District » (19 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-19/saudi-public-investment-fund-s-riyadh-headquarters-damaged"
-   },
-   {
-    "short": "Reuters (US News)",
-    "name": "Reuters (via US News), « Factbox-Houthi Attacks on Saudi Arabia » (19 novembre 2026)",
-    "url": "https://www.usnews.com/news/world/articles/2026-11-19/factbox-houthi-attacks-on-saudi-arabia"
-   },
-   {
-    "short": "The New Arab",
-    "name": "The New Arab, « Houthis escalate war as missile hits Riyadh's tallest building » (19 novembre 2026)",
-    "url": "https://www.newarab.com/news/houthi-attack-damages-riyadhs-tallest-building"
-   },
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « Saudi-led coalition intercepts suspected Houthi missiles and drones » (15 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/15/saudi-led-coalition-intercepts-two-missiles-two-drones-in-riyadh"
-   },
-   {
-    "short": "BNN Bloomberg",
-    "name": "BNN Bloomberg, « Oil prices climb as attacks, pipeline outage deepen Saudi supply concerns » (15 septembre 2026)",
-    "url": "https://www.bnnbloomberg.ca/markets/oil/2026/09/15/oil-prices-climb-as-attacks-pipeline-outage-deepen-saudi-supply-concerns/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-salvador-bukele-troisieme-mandat",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "geo",
-  "zones": [
-   "Amérique latine"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -89.19,
-     13.69
-    ],
-    "name": "San Salvador, Salvador",
-    "label": "Salvador"
-   },
-   {
-    "coords": [
-     -72.34,
-     18.54
-    ],
-    "name": "Port-au-Prince, Haïti",
-    "label": "Haïti"
-   }
-  ],
-  "title": "Salvador : Nayib Bukele se lance pour un troisième mandat consécutif, une première, après avoir envoyé ses soldats combattre les gangs en Haïti",
-  "summary": "Jeudi 19 novembre, le président du Salvador, Nayib Bukele, a enregistré sa candidature à l'élection présidentielle de février 2027 pour briguer un troisième mandat consécutif, du jamais-vu dans le pays. Grand favori, il fait équipe avec son vice-président Félix Ulloa ; l'opposition et des observateurs internationaux jugent cette candidature illégale [2][3][4].",
-  "points": [
-   "Nayib Bukele a déposé sa candidature jeudi en vue du scrutin de février 2027, avec à nouveau le vice-président Félix Ulloa à ses côtés [2]. Il part largement favori [2].",
-   "Face à lui : Maytee Iraheta, de l'Alliance républicaine nationaliste (ARENA, droite), et Rafael Aguirre, du Front Farabundo Martí de libération nationale (FMLN, gauche) [2].",
-   "Le chemin juridique est contesté : en 2021, la Cour suprême a annulé la règle qui empêchait un président de se représenter, ce qui a permis à Bukele de briguer un deuxième mandat en 2024 [2][4].",
-   "En 2025, l'Assemblée législative a adopté une réforme de la Constitution qui l'autorise à se présenter une troisième fois et allonge le mandat présidentiel de cinq à six ans [2][4].",
-   "Des opposants et des observateurs internationaux jugent cette candidature illégale, mais ne peuvent nier la popularité du président ; le gouvernement rejette l'idée que ces changements affaiblissent les contre-pouvoirs [2].",
-   "Bukele exporte aussi sa lutte contre les gangs : il a déployé environ 2 500 soldats en Haïti, selon l'agence AP, après la disparition de quatre techniciens aéronautiques salvadoriens lors d'une attaque de gang en octobre [3]. Reuters parle de plus de 2 000 militaires [1]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Nayib Bukele s'apprête à rester au pouvoir bien au-delà de ce que prévoyait la Constitution d'origine, grâce à une décision de justice puis à une réforme votée par l'Assemblée [2][4]. Avec des mandats de six ans, une victoire en 2027 l'installerait durablement à la tête du pays [2].",
-   "Comment ça marche : la limitation du nombre de mandats sert à empêcher qu'un dirigeant concentre le pouvoir trop longtemps. Les « contre-pouvoirs », ce sont les institutions qui peuvent freiner le président : les juges, le Parlement, la presse. L'opposition estime qu'ils ont été affaiblis ; le gouvernement le conteste [2].",
-   "Sa popularité repose sur la guerre contre les gangs, qu'il mène désormais jusqu'en Haïti, après la disparition de quatre techniciens salvadoriens [3]. En envoyant entre 2 000 et 2 500 soldats selon les sources, il fait de sa méthode sécuritaire un argument de politique étrangère [1][3].",
-   "Le scrutin de février 2027 dira si l'opposition, représentée par l'ARENA et le FMLN, peut encore peser face à un président qui part largement favori [2]."
-  ],
-  "forMe": "Pour toi, c'est un cas d'école d'un débat qui traverse beaucoup de démocraties : jusqu'où un dirigeant populaire peut-il changer les règles pour rester au pouvoir ? La réponse des électeurs salvadoriens, en février 2027, sera suivie dans toute la région.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "3e",
-    "label": "mandat consécutif brigué par Nayib Bukele, une première au Salvador"
-   },
-   {
-    "src": 2,
-    "value": "6 ans",
-    "label": "durée du mandat présidentiel depuis la réforme de 2025, contre 5"
-   },
-   {
-    "src": 3,
-    "value": "2 500",
-    "label": "soldats salvadoriens environ déployés en Haïti, selon AP"
-   }
-  ],
-  "next": [
-   {
-    "when": "Février 2027",
-    "what": "Élection présidentielle au Salvador [2]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Reuters (US News)",
-    "name": "Reuters via US News, « El Salvador's Bukele Expected to Seek Unprecedented Third Term as Leader » (19 novembre 2026)",
-    "url": "https://www.usnews.com/news/world/articles/2026-11-19/el-salvadors-bukele-expected-to-seek-unprecedented-third-term-as-leader"
-   },
-   {
-    "short": "Reuters (ThePrint)",
-    "name": "Reuters via ThePrint, « El Salvador's Bukele seeks unprecedented third term as leader » (19 novembre 2026)",
-    "url": "https://theprint.in/world/el-salvadors-bukele-seeks-unprecedented-third-term-as-leader/3103793/"
-   },
-   {
-    "short": "AP (ABC News)",
-    "name": "AP via ABC News, « El Salvador President Nayib Bukele seeks third term while attacking gangs at home and in Haiti » (20 novembre 2026)",
-    "url": "https://abcnews.com/International/wireStory/el-salvador-president-nayib-bukele-seeks-term-attacking-138309430"
-   },
-   {
-    "short": "Al Jazeera",
-    "name": "Al Jazeera, « El Salvador's Bukele expected to formalise bid for third presidential term » (20 novembre 2026)",
-    "url": "https://www.aljazeera.com/news/2026/11/20/el-salvadors-bukele-expected-to-formalise-bid-for-third-presidential-term"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-fidji-secheresse-etat-de-catastrophe",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "mix",
-  "zones": [
-   "Océanie"
-  ],
-  "geo": [
-   {
-    "coords": [
-     178.44,
-     -18.14
-    ],
-    "name": "Suva, Fidji",
-    "label": "Fidji"
-   }
-  ],
-  "title": "Fidji : El Niño assèche l'archipel, le gouvernement décrète l'état de catastrophe nationale et rationne l'eau de la capitale chaque nuit",
-  "summary": "Les Fidji, archipel du Pacifique Sud, ont déclaré un état de catastrophe nationale face à une sécheresse liée au phénomène climatique El Niño, qui atteint un niveau de « crise ». L'eau est coupée chaque nuit dans la région de la capitale, Suva. Les Tonga voisines ont pris une mesure semblable [1][2][3].",
-  "points": [
-   "Le gouvernement a approuvé la déclaration sur l'avis du Conseil national de gestion des risques de catastrophe ; elle vaut pour un mois et peut être prolongée ou levée [1][4].",
-   "Elle donne des pouvoirs exceptionnels : rationner l'eau, évacuer des habitants et réaffecter des fonds publics [2]. Le contrôleur national des catastrophes peut organiser les déplacements de population par terre, par mer ou par air [4].",
-   "Le Premier ministre Sitiveni Rabuka a annoncé 20 millions de dollars fidjiens (environ 8,5 millions de dollars américains), pris sur des fonds existants, pour assurer l'approvisionnement en eau des familles et des agriculteurs [2].",
-   "L'Autorité de l'eau des Fidji coupe l'eau tous les jours de 21 h à 4 h dans le grand Suva, pour laisser les réservoirs se remplir la nuit : l'usine de traitement de Tamavua a perdu plus de 15 % de l'eau brute qui l'alimente [1][4].",
-   "Le service météo des Fidji prévoit des pluies sous la normale de novembre à avril, et des températures au-dessus de la normale jusqu'en janvier [4]. Le Centre américain de prévision climatique donne plus de 79 % de chances à un El Niño fort à très fort entre janvier et mars [2].",
-   "Début novembre, Rabuka avait été critiqué pour avoir minimisé les effets d'El Niño [2]. Aux Tonga, la sécheresse avait déjà été déclarée en octobre sur toutes les grandes îles [5]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : les petites îles du Pacifique sont en première ligne face aux dérèglements du climat. Une sécheresse de plusieurs mois menace l'eau potable des familles et les récoltes des agriculteurs [1][2].",
-   "El Niño est un réchauffement naturel d'une partie de l'océan Pacifique, qui revient tous les quelques années et déplace les pluies : sécheresse dans le Pacifique Sud et en Asie du Sud-Est, inondations ailleurs. Le service météo des Fidji s'attend aussi à des chaleurs supérieures à la normale [4].",
-   "Le dossier est aussi politique : à la conférence climat de l'ONU (COP31) à Antalya, en Turquie, la ministre fidjienne du Changement climatique, Tabuya, a rejeté le projet de texte final : « Nous ne pouvons pas l'accepter » [6].",
-   "Avec des pluies attendues sous la normale jusqu'en avril, la crise pourrait durer tout l'été austral, et la déclaration d'un mois devra sans doute être prolongée [4]."
-  ],
-  "forMe": "Et moi ? La France est aussi une puissance du Pacifique, avec la Nouvelle-Calédonie, la Polynésie et Wallis-et-Futuna, voisins des Fidji et exposés au même El Niño. Un El Niño fort, que les prévisionnistes américains jugent très probable, touche aussi les grandes régions agricoles du monde, avec des effets possibles sur les prix [2].",
-  "figures": [
-   {
-    "src": 2,
-    "value": "20 M FJD",
-    "label": "fonds d'urgence débloqués (8,5 M$)"
-   },
-   {
-    "src": 1,
-    "value": "21 h-4 h",
-    "label": "coupures d'eau quotidiennes dans le grand Suva"
-   },
-   {
-    "src": 2,
-    "value": "79 %",
-    "label": "chances d'un El Niño fort cet hiver"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "RNZ",
-    "name": "RNZ, « Fiji declares state of national disaster over El Niño drought » (18 novembre 2026)",
-    "url": "https://www.rnz.co.nz/news/pacific/2660183/fiji-declares-state-of-national-disaster-over-el-nino-drought"
-   },
-   {
-    "short": "US News (Reuters)",
-    "name": "US News (Reuters), « Fiji Declares State of Disaster Amid El Nino-Driven Drought » (18 novembre 2026)",
-    "url": "https://www.usnews.com/news/world/articles/2026-11-18/fiji-declares-state-of-disaster-amid-el-nino-driven-drought"
-   },
-   {
-    "short": "Malay Mail",
-    "name": "Malay Mail, « Parched Pacific: Fiji and Tonga declare emergencies over worsening drought » (19 novembre 2026)",
-    "url": "https://malaymail.com/news/world/2026/11/19/parched-pacific-fiji-and-tonga-declare-emergencies-over-worsening-drought/243920"
-   },
-   {
-    "short": "1News",
-    "name": "1News, « Fiji declares nationwide state of disaster as El Niño drought worsens » (18 novembre 2026)",
-    "url": "https://www.1news.co.nz/2026/11/18/fiji-declares-nationwide-state-of-disaster-as-el-nino-drought-worsens/"
-   },
-   {
-    "short": "PINA",
-    "name": "PINA, « Drought declared in parts of Tonga as El Niño intensifies » (12 octobre 2026)",
-    "url": "https://pina.com.fj/2026/10/12/drought-declared-in-parts-of-tonga-as-el-nino-intensifies/"
-   },
-   {
-    "short": "Islands Business",
-    "name": "Islands Business, « PACNEWS TWO, 20 November 2026 » (20 novembre 2026)",
-    "url": "https://islandsbusiness.com/pacnews/pacnews-two-20-november-2026/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-asie-krach-ia-softbank",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "fin",
-  "zones": [
-   "Asie",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     139.69,
-     35.69
-    ],
-    "name": "Tokyo, Japon",
-    "label": "Japon"
-   },
-   {
-    "coords": [
-     121.56,
-     25.04
-    ],
-    "name": "Taipei, Taïwan",
-    "label": "Taïwan"
-   }
-  ],
-  "title": "SoftBank s'effondre de 16 %, Taïwan vit sa pire semaine depuis 1991 : les Bourses d'Asie paient le doute sur l'IA au lendemain d'Anthropic",
-  "summary": "Vendredi 20 novembre, les Bourses d'Asie ont plongé dans le sillage de Wall Street. L'action du japonais SoftBank, gros actionnaire d'OpenAI, a chuté de plus de 16 %, le Nikkei de Tokyo a perdu plus de 4 % et le Kospi de Séoul près de 5 %. Taïwan file vers sa pire semaine depuis 1991 [1][2][4].",
-  "points": [
-   "À Tokyo, SoftBank Group a dégringolé de 16,16 % vendredi, selon CNBC [1], à son plus bas depuis sept mois selon Investing.com [7]. Le groupe a investi au total 64,6 milliards de dollars dans OpenAI, le créateur de ChatGPT et grand rival d'Anthropic, et les investisseurs s'inquiètent de ces paris très lourds sur l'IA [1].",
-   "Le Nikkei 225 a perdu environ 4,5 % dans la matinée, tiré vers le bas par SoftBank, Advantest (tests de puces) et Kioxia (mémoires) [8][9]. Selon Reuters, l'indice reculait de 4,1 % et se dirigeait vers une chute de 6,8 % sur la semaine [3].",
-   "À Séoul, le Kospi a ouvert en baisse de 4,08 %, à 4 928,51 points [4], puis reculait de 4,78 % à 9 h 56, sous la barre des 4 900 points [5]. La veille, il avait encore gagné 1,39 %, en attendant les débuts d'Anthropic [4]. Les géants des puces SK Hynix et Samsung Electronics perdaient environ 6 % et 4 % en début de séance [8].",
-   "Taïwan, île des puces électroniques, est la plus touchée : −5 % vendredi et −16 % sur la semaine, sa plus forte baisse hebdomadaire depuis 1991, selon Reuters [2].",
-   "L'indice MSCI des actions d'Asie-Pacifique hors Japon a perdu 3,2 % dans la journée et 8,3 % sur la semaine : la pire semaine depuis 2020 [2]. Il est tombé à son plus bas depuis début avril, selon Investing.com [6].",
-   "Tout part de Wall Street : jeudi, le Dow Jones a perdu 1 101 points (−2,19 %) et fini sous 49 100 points, le Nasdaq a cédé 2,25 % et le S&P 500 a reculé pour la sixième séance d'affilée [12]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le succès d'Anthropic en Bourse n'a pas rassuré, au contraire. Son action a pris plus de 30 % à ses débuts, mais cela n'a pas porté le reste du secteur de l'IA, selon Reuters [2]. Les investisseurs vendent ce qu'ils ont acheté pendant des mois.",
-   "Reuters cite plusieurs inquiétudes : le départ de Jensen Huang de la tête de Nvidia, les dettes accumulées par le secteur de l'IA pour construire ses centres de données, et la perspective de hausses de taux de la Fed, la banque centrale américaine [2]. Quand les taux montent, l'argent placé sans risque rapporte plus, et les actions chères attirent moins.",
-   "L'Asie est en première ligne parce que ses Bourses sont pleines de fabricants de puces et de mémoires qui vendent aux géants américains de l'IA. Quand Wall Street doute de ces dépenses, Taïwan, Séoul et Tokyo encaissent le choc en premier [2][8]."
-  ],
-  "forMe": "Si tu as un fonds monde, un fonds technologie ou une assurance-vie investie en actions, tu as forcément un peu de puces asiatiques et de géants de l'IA. Une semaine comme celle-ci fait baisser la valeur affichée. Ce n'est une perte réelle que si tu vends au plus bas.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "−16,16 %",
-    "label": "chute de SoftBank vendredi à Tokyo"
-   },
-   {
-    "src": 2,
-    "value": "−16 %",
-    "label": "baisse de la Bourse de Taïwan sur la semaine, la pire depuis 1991"
-   },
-   {
-    "src": 2,
-    "value": "−8,3 %",
-    "label": "actions d'Asie-Pacifique hors Japon sur la semaine, pire semaine depuis 2020"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : pourquoi une chute à New York se propage en Asie le lendemain",
-    "text": "Les Bourses d'Asie ouvrent quand celles de New York viennent de fermer. Les investisseurs asiatiques se réveillent donc avec le résultat de Wall Street et ajustent leurs prix tout de suite. Jeudi soir, le Nasdaq avait perdu 2,25 % [12] : vendredi matin, le Kospi a ouvert en baisse de plus de 4 % [4]. Le mouvement est plus fort en Asie parce que ces marchés concentrent les fournisseurs de l'IA : si les géants américains risquent de dépenser moins en puces et en serveurs, ce sont Taïwan et la Corée qui perdent le plus de clients. Enfin, beaucoup de fonds internationaux vendent d'un coup toutes leurs actions liées à un même thème, ici l'IA, ce qui amplifie la baisse partout [2]."
-   }
-  },
-  "past": {
-   "title": "Les précédents : un automne de secousses pour l'IA en Bourse",
-   "items": [
-    {
-     "when": "5 novembre 2026",
-     "what": "Le Nasdaq 100 plonge jusqu'à 6,4 % en séance et le néerlandais ASML, fabricant des machines qui gravent les puces, perd 6,5 %, selon Bloomberg [10].",
-     "lesson": "Le doute sur la rentabilité de l'IA ne date pas d'Anthropic : il revient par vagues depuis le début du mois."
-    },
-    {
-     "when": "17 novembre 2026",
-     "what": "Après de nouvelles restrictions américaines sur les puces, l'indice européen STOXX 600 recule de 1,8 % et ASML de 5,3 %, selon Bloomberg [11].",
-     "lesson": "La géopolitique, ici la rivalité technologique entre Washington et Pékin, s'ajoute aux doutes économiques et frappe les mêmes valeurs."
-    },
-    {
-     "when": "2020 et 1991",
-     "what": "Selon Reuters, il faut remonter à 2020 pour trouver une semaine aussi mauvaise pour les actions d'Asie-Pacifique, et à 1991 pour une chute hebdomadaire aussi forte à Taïwan [2].",
-     "lesson": "Ces comparaisons montrent l'ampleur du choc, mais une semaine noire ne dit pas à elle seule où iront les marchés ensuite."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "SoftBank Group",
-     "ticker": "9984",
-     "move": "−16 %",
-     "why": "Gros investisseur d'OpenAI (64,6 milliards de dollars), il a chuté de 16,16 % vendredi à Tokyo [1]."
-    },
-    {
-     "name": "Advantest",
-     "ticker": "6857",
-     "move": "−9 %",
-     "why": "Le spécialiste japonais des tests de puces a perdu environ 9 à 10 % en début de séance [8]."
-    },
-    {
-     "name": "SK Hynix",
-     "ticker": "000660",
-     "move": "−6 %",
-     "why": "Le fabricant coréen de mémoires pour l'IA reculait d'environ 6 % en début de séance à Séoul [8]."
-    },
-    {
-     "name": "Samsung Electronics",
-     "ticker": "005930",
-     "move": "−4 %",
-     "why": "Le géant coréen perdait environ 4 % en début de séance [8]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "semi-conducteurs",
-   "morale-marches"
-  ],
-  "sources": [
-   {
-    "short": "CNBC",
-    "name": "CNBC, « SoftBank plunges over 16% as AI sell-off hits Asian tech stocks following Anthropic debut » (20 novembre 2026)",
-    "url": "https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html"
-   },
-   {
-    "short": "The Star (Reuters)",
-    "name": "The Star (Reuters), « Asian shares head for worst week since 2020 as AI rout deepens » (20 novembre 2026)",
-    "url": "https://www.thestar.com.my/business/business-news/2026/11/20/asian-shares-head-for-worst-week-since-2020-as-ai-rout-deepens"
-   },
-   {
-    "short": "MarketScreener (Reuters)",
-    "name": "MarketScreener (Reuters), « Asian shares head for worst week since 2020 as AI rout deepens » (20 novembre 2026)",
-    "url": "https://www.marketscreener.com/news/asian-shares-head-for-worst-week-since-2020-as-ai-trade-gloom-fails-to-abate-ce785ed2de8ef627"
-   },
-   {
-    "short": "Korea JoongAng Daily",
-    "name": "Korea JoongAng Daily (Yonhap), « Kospi plunges over 4% at open as Wall Street losses rattle Seoul stocks » (20 novembre 2026)",
-    "url": "https://www.koreajoongangdaily.com/business/kospi-opens-sharply-lower-tracking-us-losses-after-anthropic-debut/12982434"
-   },
-   {
-    "short": "Seoul Economic Daily",
-    "name": "Seoul Economic Daily, « KOSPI Falls Below 4,900 Intraday, Down Nearly 5% » (20 novembre 2026)",
-    "url": "https://en.sedaily.com/market/2026/11/20/kospi-falls-below-4900-intraday-down-nearly-5-percent"
-   },
-   {
-    "short": "Investing.com",
-    "name": "Investing.com, « Les actions asiatiques chutent à un plus bas de 7 mois, Corée du Sud et Taïwan en tête des pertes » (20 novembre 2026)",
-    "url": "https://fr.investing.com/news/stock-market-news/les-actions-asiatiques-chutent-a-un-plus-bas-de-7-mois-coree-du-sud-et-taiwan-en-tete-des-pertes-3705945"
-   },
-   {
-    "short": "Investing.com",
-    "name": "Investing.com, « Pourquoi l'action SoftBank Group Corp. s'effondre-t-elle aujourd'hui ? » (20 novembre 2026)",
-    "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-softbank-group-corp-seffondretelle-aujourdhui--93CH-3705964"
-   },
-   {
-    "short": "investingLive",
-    "name": "investingLive, « Nikkei slides 4.5% and KOSPI tumbles as Wall Street's AI reversal hits Asian chipmakers » (20 novembre 2026)",
-    "url": "https://investinglive.com/stock-market-update/nikkei-slides-4-5-and-kospi-tumbles-as-wall-street-s-ai-reversal-hits-asian-chipmakers/"
-   },
-   {
-    "short": "24/7 Wall St.",
-    "name": "24/7 Wall St., « Nikkei 225 Falls 4.5% and SoftBank Plunges 15% as Wall Street's AI Selloff Puts Asian Stocks on Track for Their Worst Week Since 2020 » (19 novembre 2026, heure de New York)",
-    "url": "https://247wallst.com/investing/2026/11/19/nikkei-225-falls-4-5-and-softbank-plunges-15-as-wall-streets-ai-selloff-puts-asian-stocks-on-track-for-their-worst-week-since-2020/"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « European Stocks Reverse Gains as Tech Rout Builds, Defense Drops » (5 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-05/european-stocks-hit-fresh-record-as-ai-unwind-boosts-region"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « European Stocks Extend Fall as Tech Drags; Deutsche Bank Slides » (17 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-17/european-stocks-fall-as-us-chip-curbs-ignite-fresh-ai-selloff"
-   },
-   {
-    "short": "Motley Fool",
-    "name": "The Motley Fool, « Stock Market Today, Nov. 19: Dow Plunges 1,100 Points as the S&P 500 Suffers Its 6th Straight Day of Losses » (19 novembre 2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/19/stock-market-today-nov-19-dow-plunges-1-100-points-as-the-s-and-p-500-suffers-its-6th-straight-day-of-losses/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-sanofi-insmed-rachat",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "fin",
-  "zones": [
-   "Europe",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     2.35,
-     48.86
-    ],
-    "name": "Paris, France",
-    "label": "France"
-   },
-   {
-    "coords": [
-     -74.01,
-     40.71
-    ],
-    "name": "New York, États-Unis",
-    "label": "États-Unis"
-   }
-  ],
-  "title": "Sanofi envisage de racheter l'américain Insmed, valorisé plus de 26 milliards de dollars : l'action de la cible bondit de 17 % à Wall Street",
-  "summary": "Jeudi 19 novembre, l'agence Bloomberg a révélé que le français Sanofi étudie le rachat d'Insmed, un laboratoire américain spécialisé dans les maladies respiratoires. L'action d'Insmed a bondi d'environ 17 % à New York, sa valeur dépassant 26 milliards de dollars. Sanofi cherche un relais à Dupixent, son médicament vedette [1][2][5].",
-  "points": [
-   "Selon Bloomberg, cité par Reuters, Sanofi travaille avec des conseillers sur une éventuelle offre pour Insmed. Les discussions sont en cours et un accord pourrait encore prendre plusieurs semaines ; rien ne garantit qu'il aboutisse, et d'autres candidats pourraient se manifester [1][3][5].",
-   "Sanofi a répondu qu'il ne commente pas les rumeurs de marché ; Insmed n'a pas non plus fait de commentaire [1][3].",
-   "L'action Insmed a gagné 17 %, à 140,25 dollars, et sa cotation a été brièvement suspendue par un coupe-circuit, un mécanisme automatique qui stoppe les échanges quand un cours bouge trop vite. Sa valeur en Bourse atteignait environ 26,28 milliards de dollars, selon les données LSEG [2]. D'autres relevés font état d'une hausse de plus de 18 % [6].",
-   "Les 25 analystes qui suivent Insmed visent en moyenne (médiane) 195 dollars par action, bien au-dessus du cours actuel [2].",
-   "L'action de Sanofi cotée à New York reculait de 2,05 %, à 46,15 dollars, selon Benzinga [5].",
-   "Si l'opération se fait, ce pourrait être le plus gros rachat de la pharmacie mondiale depuis celui de Seagen par Pfizer pour 43 milliards de dollars fin 2023, selon Bloomberg cité par Benzinga [5].",
-   "Insmed détient Brinsupri, un traitement que le site spécialisé Fierce Pharma présente comme un futur « blockbuster », c'est-à-dire un médicament qui rapporte plus d'un milliard de dollars par an [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Sanofi dépend énormément de Dupixent, son médicament vedette, qu'il a développé avec l'américain Regeneron. Ses brevets expirent au début des années 2030 [5]. Après, des copies moins chères arriveront et ses ventes baisseront. Sanofi doit donc trouver dès maintenant de nouveaux médicaments à succès.",
-   "Racheter un laboratoire qui a déjà un produit prometteur, c'est plus rapide que de le découvrir soi-même, dans ses propres laboratoires. C'est la piste qu'explore cherche Belén Garijo, la nouvelle directrice générale de Sanofi [5].",
-   "La réaction de la Bourse est classique : l'action de la cible monte, car l'acheteur devra payer une « prime », un prix supérieur au cours, pour convaincre les actionnaires de vendre. L'action de l'acheteur baisse un peu, car les investisseurs craignent qu'il paie trop cher [2][5].",
-   "Pour la France, c'est aussi un signe : un des plus gros groupes du CAC 40 regarde vers les États-Unis pour sa croissance, là où se trouvent beaucoup de laboratoires innovants."
-  ],
-  "forMe": "Sanofi est l'une des plus grosses valeurs de la Bourse de Paris : si tu as un PEA, une assurance-vie en actions ou de l'épargne salariale, tu en détiens sans doute un peu. Un rachat de cette taille pourrait peser sur son action à court terme, mais le but est d'assurer ses revenus après Dupixent.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "+17 %",
-    "label": "hausse de l'action Insmed jeudi à New York"
-   },
-   {
-    "src": 2,
-    "value": "26,3 Md$",
-    "label": "valeur en Bourse d'Insmed après la hausse"
-   },
-   {
-    "src": 5,
-    "value": "43 Md$",
-    "label": "prix de Seagen par Pfizer fin 2023, le record à battre"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : pourquoi l'action d'une cible bondit dès la rumeur",
-    "text": "Quand une entreprise en rachète une autre cotée en Bourse, elle doit en général proposer plus que le cours du moment : c'est la prime de contrôle. Dès qu'une rumeur sérieuse sort, des investisseurs achètent l'action de la cible en pariant sur cette prime : le cours monte avant même toute offre officielle. C'est ce qui arrive à Insmed, en hausse de 17 % jeudi [2]. Le risque, c'est que l'opération ne se fasse pas : le cours peut alors retomber. Pour l'acheteur, c'est l'inverse : son action baisse souvent un peu, comme celle de Sanofi à New York (−2 %) [5], car payer cher fait craindre une baisse de ses bénéfices futurs ou une hausse de sa dette."
-   }
-  },
-  "past": {
-   "title": "Les précédents : la course des géants de la pharmacie aux relais de croissance",
-   "items": [
-    {
-     "when": "Fin 2023",
-     "what": "Pfizer rachète le laboratoire américain Seagen pour 43 milliards de dollars, la dernière opération de cette taille dans la pharmacie mondiale, selon Bloomberg cité par Benzinga [5].",
-     "lesson": "Les grands laboratoires paient très cher pour remplacer les médicaments dont les brevets vont expirer."
-    },
-    {
-     "when": "30 juillet 2026",
-     "what": "Sanofi relève sa prévision de ventes grâce à Dupixent, mais son action chute de 8 %, les investisseurs s'inquiétant de projets de recherche abandonnés et de gains exceptionnels, selon Reuters [7].",
-     "lesson": "La Bourse reproche à Sanofi sa dépendance à un seul produit : un rachat comme Insmed est une réponse à cette critique."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Insmed",
-     "ticker": "INSM",
-     "move": "+17 %",
-     "why": "Bond à 140,25 dollars jeudi après les informations de Bloomberg sur l'intérêt de Sanofi [2]."
-    },
-    {
-     "name": "Sanofi (action cotée à New York)",
-     "ticker": "SNY",
-     "move": "−2 %",
-     "why": "Recul de 2,05 % à 46,15 dollars, l'acheteur potentiel étant souvent pénalisé [5]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Boursorama (Reuters)",
-    "name": "Boursorama (Reuters), « Sanofi envisagerait le rachat du laboratoire pharmaceutique américain Insmed, selon Bloomberg News » (19 novembre 2026)",
-    "url": "https://www.boursorama.com/bourse/actualites/sanofi-envisagerait-le-rachat-du-laboratoire-pharmaceutique-americain-insmed-selon-bloomberg-news-84aaf71ddf281733770e823614be819d"
-   },
-   {
-    "short": "Boursorama (Reuters)",
-    "name": "Boursorama (Reuters), « Le titre Insmed s'envole après que Bloomberg a fait état de l'intérêt de Sanofi pour son rachat » (19 novembre 2026)",
-    "url": "https://www.boursorama.com/bourse/actualites/le-titre-insmed-s-envole-apres-que-bloomberg-a-fait-etat-de-l-interet-de-sanofi-pour-son-rachat-b97b5d86c644d567d7a6bf18de956a30"
-   },
-   {
-    "short": "MarketScreener (Reuters)",
-    "name": "MarketScreener (Reuters), « Sanofi weighs takeover of US drugmaker Insmed, Bloomberg News reports » (19 novembre 2026)",
-    "url": "https://www.marketscreener.com/news/sanofi-weighs-takeover-of-us-drugmaker-insmed-bloomberg-news-reports-ce785ed2dc81f622"
-   },
-   {
-    "short": "Fierce Pharma",
-    "name": "Fierce Pharma, « Facing down Dupixent cliff, Sanofi mulls buyout of Insmed and its blockbuster-to-be Brinsupri: Bloomberg » (19 novembre 2026)",
-    "url": "https://www.fiercepharma.com/pharma/facing-down-dupixent-cliff-sanofi-mulls-buyout-insmed-and-its-blockbuster-be-brinsupri"
-   },
-   {
-    "short": "Benzinga",
-    "name": "Benzinga, « With Dupixent's Patent Clock Ticking, Sanofi Circles Insmed » (19 novembre 2026)",
-    "url": "https://www.benzinga.com/m-a/26/11/63450896/with-dupixents-patent-clock-ticking-sanofi-circles-insmed"
-   },
-   {
-    "short": "Investing.com",
-    "name": "Investing.com, « Les actions d'Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi » (19 novembre 2026)",
-    "url": "https://fr.investing.com/news/stock-market-news/les-actions-dinsmed-bondissent-de-plus-de-6-sur-des-rumeurs-de-rachat-par-sanofi-3705303"
-   },
-   {
-    "short": "WIMZ (Reuters)",
-    "name": "WIMZ (Reuters), « Sanofi raises sales outlook on Dupixent strength in boost for new CEO » (30 juillet 2026)",
-    "url": "https://wimz.com/2026/07/30/sanofi-raises-sales-outlook-on-dupixent-strength-in-boost-for-new-ceo/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-or-plus-bas-14-mois",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "fin",
-  "impact": "monde",
-  "zones": [
-   "Amérique du Nord",
-   "Asie",
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -77.04,
-     38.9
-    ],
-    "name": "Washington, États-Unis",
-    "label": "États-Unis"
-   },
-   {
-    "coords": [
-     72.88,
-     19.08
-    ],
-    "name": "Bombay, Inde",
-    "label": "Inde"
-   }
-  ],
-  "title": "L'or tombe à son plus bas depuis 14 mois, en pleine guerre avec l'Iran : la Fed et le dollar font plus peur que les missiles",
-  "summary": "L'or, valeur refuge par excellence, a touché jeudi 19 novembre son plus bas niveau depuis septembre 2025, à 3 667 dollars l'once, et reste sous pression vendredi. En cause : la hausse des taux que prépare la Réserve fédérale américaine et un dollar au plus haut. Le métal a perdu plus de 30 % depuis son record de janvier [1][2][6].",
-  "points": [
-   "Jeudi, l'once d'or (31,1 grammes) est descendue jusqu'à 3 667,19 dollars au comptant, son plus bas depuis septembre 2025, avant de s'échanger à 3 674,13 dollars à 20 h 05, heure de Paris, selon Reuters [2]. Le contrat à terme de décembre avait ouvert jeudi à 3 730,30 dollars, en baisse de 3,2 % par rapport à l'ouverture de mercredi [5].",
-   "Mercredi déjà, le contrat de décembre perdait 2 %, à 3 789 dollars, et passait sous le seuil des 3 800 dollars pour la première fois depuis septembre 2025 [3].",
-   "Vendredi, Reuters confirme que l'or reste à son plus bas depuis 14 mois, plombé par la force du dollar et les paris sur les taux [1].",
-   "Les marchés voient 94 % de chances d'une hausse d'un quart de point des taux de la Fed en décembre, et 6 % de chances d'un demi-point [2]. Le gouverneur de la Fed Christopher Waller a plaidé pour un demi-point en décembre ou des hausses plus rapides en 2027 [2]. La réunion de la Fed est prévue les 8 et 9 décembre [2].",
-   "Le dollar a atteint mercredi un nouveau plus haut depuis 19 mois [2]. Et le taux d'intérêt de la dette américaine à 10 ans s'approche de sa plus longue période au-dessus de 5 % depuis près de 20 ans [7].",
-   "En Inde, grand acheteur d'or, les contrats à terme sur l'or de la Bourse MCX perdaient 3,84 % vendredi, à 122 561 roupies les 10 grammes [8]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : l'or ne rapporte aucun intérêt. Quand les taux montent, un placement sans risque comme un bon du Trésor américain, qui rapporte plus de 5 % par an [7], devient bien plus attirant qu'un lingot qui dort dans un coffre. Les investisseurs vendent donc leur or.",
-   "Le dollar joue aussi : l'or s'achète en dollars dans le monde entier. Quand le dollar grimpe, l'or devient plus cher pour un Européen, un Indien ou un Chinois, qui en achètent moins, et son prix baisse [2][4].",
-   "C'est paradoxal : la guerre avec l'Iran et les attaques autour du détroit d'Ormuz devraient pousser vers les valeurs refuges. Mais en ce moment, la peur d'une Fed très dure pèse plus lourd que la peur géopolitique [2][3].",
-   "La chute est d'autant plus forte que l'or avait beaucoup monté avant : il a perdu plus de 30 % depuis son record de janvier 2026 [6][9]. Beaucoup d'investisseurs entrés tard vendent pour limiter leurs pertes."
-  ],
-  "forMe": "Si tu possèdes des pièces, des lingots ou un fonds en or, leur valeur a nettement baissé cette année. À l'inverse, si tu veux en acheter, c'est moins cher qu'en janvier. L'or reste une assurance contre les crises sur le long terme, pas un placement qui monte toujours.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "3 667 $",
-    "label": "plus bas de l'once d'or jeudi, du jamais-vu depuis septembre 2025"
-   },
-   {
-    "src": 2,
-    "value": "94 %",
-    "label": "probabilité d'une hausse des taux de la Fed en décembre selon les marchés"
-   },
-   {
-    "src": 6,
-    "value": "> 30 %",
-    "label": "recul de l'or depuis son record de janvier 2026"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : pourquoi l'or baisse quand les taux montent",
-    "text": "Détenir de l'or a un coût caché : l'argent placé dans un lingot ne rapporte rien, alors qu'il pourrait rapporter des intérêts ailleurs. Les économistes appellent ça le coût d'opportunité. Quand la Fed monte ses taux, ce coût augmente : avec un bon du Trésor à 10 ans au-dessus de 5 % [7], garder de l'or revient à renoncer à 5 % par an. Une hausse des taux attire aussi les capitaux vers les États-Unis, ce qui fait monter le dollar [2] ; or l'or est coté en dollars, donc il devient plus cher pour le reste du monde et la demande baisse. Ces deux effets expliquent pourquoi les annonces de la Fed comptent parfois plus que les guerres pour le prix de l'or [3]."
-   }
-  },
-  "past": {
-   "title": "Les précédents : l'or face aux hausses de taux",
-   "items": [
-    {
-     "when": "Décembre 2016",
-     "what": "Quand la Fed annonce d'autres hausses de taux, l'or tombe à son plus bas depuis plus de dix mois, selon Reuters [10].",
-     "lesson": "Même scénario qu'aujourd'hui : une Fed qui durcit le ton fait reculer le métal jaune."
-    },
-    {
-     "when": "Septembre 2025",
-     "what": "C'est la dernière fois que l'or était aussi bas, sous 3 800 puis vers 3 667 dollars l'once, selon Reuters et ABC Bourse [2][3].",
-     "lesson": "L'or a effacé en quelques semaines toute la flambée de plus d'un an."
-    },
-    {
-     "when": "Janvier 2026",
-     "what": "L'or atteint son record historique ; il a depuis perdu plus de 30 % [6][9].",
-     "lesson": "Une valeur refuge peut aussi chuter très fort quand trop d'investisseurs l'ont achetée en même temps."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Or (once, au comptant)",
-     "ticker": "XAU",
-     "move": "plus bas depuis 14 mois",
-     "why": "Descendu à 3 667,19 dollars jeudi, sous la pression du dollar et des paris sur une hausse des taux de la Fed [2]."
-    },
-    {
-     "name": "Or (contrat MCX, Inde)",
-     "ticker": "MCX GOLD",
-     "move": "−3,84 %",
-     "why": "Recul vendredi à 122 561 roupies les 10 grammes [8]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "inflation-taux",
-   "dollar"
-  ],
-  "sources": [
-   {
-    "short": "Korea Times (Reuters)",
-    "name": "The Korea Times (Reuters), « Gold hits 14-month low as strong dollar, rate bets weigh » (20 novembre 2026)",
-    "url": "https://www.koreatimes.co.kr/world/20261120/gold-hits-14-month-low-as-strong-dollar-rate-bets-weigh"
-   },
-   {
-    "short": "Mining.com (Reuters)",
-    "name": "Mining.com (Reuters), « Gold price drops to 14-month low as dollar, yields rise on hawkish Fed rhetoric » (19 novembre 2026)",
-    "url": "https://www.mining.com/web/gold-price-drops-to-14-month-low-as-dollar-yields-rise-on-hawkish-fed-rhetoric/"
-   },
-   {
-    "short": "ABC Bourse",
-    "name": "ABC Bourse, « L'or enfonce les 3.800 dollars l'once et touche un plus bas de 14 mois » (18 novembre 2026)",
-    "url": "https://www.abcbourse.com/marches/l-or-enfonce-les-3800-dollars-l-once-et-touche-un-plus-bas-de-14-mois_706316"
-   },
-   {
-    "short": "ABC Bourse",
-    "name": "ABC Bourse, « L'or se replie près d'un plus bas de 14 mois, pénalisé par les taux et le dollar » (19 novembre 2026)",
-    "url": "https://www.abcbourse.com/marches/l-or-se-replie-pres-d-un-plus-bas-de-14-mois-penalise-par-les-taux-et-le-dollar_706385"
-   },
-   {
-    "short": "Yahoo Finance",
-    "name": "Yahoo Finance, « Gold prices today, Thursday, November 19, 2026: Gold price opened at the lowest level in 14 months » (19 novembre 2026)",
-    "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-november-19-2026-gold-price-opened-at-the-lowest-level-in-14-months-122258391.html"
-   },
-   {
-    "short": "World Today Journal",
-    "name": "World Today Journal, « Gold Falls to 14-Month Low, Down Over 30% From Peak on Fed Rate Hike Expectations » (novembre 2026)",
-    "url": "https://world-today-journal.com/gold-falls-to-14-month-low-down-over-30-from-peak-on-fed-rate-hike-expectations/"
-   },
-   {
-    "short": "Quartz",
-    "name": "Quartz, « L'or atteint son plus bas niveau depuis 14 mois alors que des responsables de la Fed annoncent de nouvelles hausses de taux » (18 novembre 2026)",
-    "url": "https://fr.qz.com/or-14-mois-bas-hausses-taux-fed-musalem-111826"
-   },
-   {
-    "short": "Business Today",
-    "name": "Business Today, « Gold, silver prices on November 20: Check latest rates in Delhi, Mumbai, Kolkata, other cities » (20 novembre 2026)",
-    "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-november-20-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-568656-2026-11-20"
-   },
-   {
-    "short": "Investing News",
-    "name": "Investing News Network, « Gold Price Hits 14 Month Low as Fed Rate Hike Fears Strengthen US Dollar » (novembre 2026)",
-    "url": "https://investingnews.com/gold-falls-14-month-low/"
-   },
-   {
-    "short": "Business Standard (Reuters)",
-    "name": "Business Standard (Reuters), « Gold falls to over 10-month low as Fed signals more rate hikes » (15 décembre 2016)",
-    "url": "https://www.business-standard.com/article/reuters/gold-falls-to-over-10-month-low-as-fed-signals-more-rate-hikes-116121500146_1.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-taiwan-bourse-ventes-a-decouvert",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "fin",
-  "zones": [
-   "Asie",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     121.56,
-     25.04
-    ],
-    "name": "Taipei, Taïwan",
-    "label": "Taïwan"
-   }
-  ],
-  "title": "Taïwan : la Bourse de TSMC dévisse de 4,4 % et file vers son pire mois depuis 2008, le gendarme des marchés bride les vendeurs",
-  "summary": "Jeudi 19 novembre, l'indice Taiex de la Bourse de Taipei a chuté de 1 768 points (-4,4 %), à 38 426,89, sa septième plus forte baisse en points de l'histoire. Le soir même, le régulateur financier a durci les règles de vente à découvert, qui s'appliquent dès ce vendredi 20 novembre [1][2][3].",
-  "points": [
-   "La Commission de supervision financière (FSC) interdit désormais de vendre à découvert sous le cours de clôture de la veille toute action qui a perdu 3,5 % ou plus à la séance précédente ; l'interdiction est prolongée d'une séance si l'action rechute encore de 3,5 % [2].",
-   "Elle abaisse aussi le plafond quotidien des ventes d'actions empruntées de 3 % à 1 % du volume moyen échangé sur 30 jours [2]. La FSC n'a pas fixé de date de fin [2].",
-   "C'est le deuxième tour de vis en deux semaines : le 9 novembre, ce plafond était déjà tombé de 30 % à 3 %, et la garantie exigée des vendeurs à découvert était passée de 90 % à 130 % [4][5].",
-   "Jeudi, les investisseurs étrangers ont vendu pour 24,31 milliards de dollars taïwanais d'actions de plus qu'ils n'en ont acheté, selon la Bourse de Taiwan [1]. 1 095 valeurs ont baissé, contre 71 en hausse, et 128 ont touché leur limite de baisse journalière [1].",
-   "TSMC, premier fabricant mondial de puces sur commande, a perdu 3,45 %, à 2 100 dollars taïwanais [1]. Il pèse plus de 40 % de la valeur totale de la Bourse [1].",
-   "La baisse vient de Wall Street : les investisseurs doutent de la rentabilité des énormes dépenses dans l'intelligence artificielle, malgré les bons résultats de Nvidia cette semaine [1]. Le 16 novembre déjà, le Taiex avait chuté de 6,03 % [6].",
-   "Selon Bloomberg, la Bourse taïwanaise se dirige vers sa plus forte baisse mensuelle depuis la crise financière de 2008 [3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Taïwan est le cœur de la fabrication mondiale de puces pour l'IA, et sa Bourse sert de thermomètre au moral des investisseurs sur cette révolution. Quand elle plonge à ce rythme, c'est que le doute sur l'IA s'installe [1][3].",
-   "Vendre à découvert, c'est parier sur la baisse : on emprunte une action, on la vend, puis on espère la racheter moins cher plus tard. En limitant ces ventes, le régulateur veut empêcher que les paris à la baisse accélèrent la chute [2].",
-   "La méthode a un précédent tout récent : après les premières mesures du 9 novembre, le Taiex avait rebondi de 4,94 % le jour même, sa meilleure séance en trois mois [5]. Mais l'effet n'a pas duré : l'indice a ensuite perdu plus de 5 000 points en trois séances [7].",
-   "Les mesures ne bannissent pas la vente à découvert : elles la freinent les jours de forte baisse. Elles ne changent rien à la cause, les craintes sur l'IA venues des États-Unis [2][1]."
-  ],
-  "forMe": "Et moi ? Si tu as un fonds monde, un fonds « tech » ou un fonds marchés émergents, TSMC en fait souvent partie, et cette chute pèse sur sa valeur. Les puces taïwanaises sont aussi dans ton téléphone et ton ordinateur : la santé de ce secteur compte pour toute l'économie numérique [1].",
-  "figures": [
-   {
-    "src": 1,
-    "value": "-4,4 %",
-    "label": "chute du Taiex le 19 novembre"
-   },
-   {
-    "src": 2,
-    "value": "3 % à 1 %",
-    "label": "plafond des ventes d'actions empruntées"
-   },
-   {
-    "src": 1,
-    "value": "+40 %",
-    "label": "poids de TSMC dans la Bourse de Taipei"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "semi-conducteurs",
-   "morale-marches"
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : la vente à découvert",
-    "text": "Un investisseur qui pense qu'une action va baisser peut l'emprunter (contre une petite commission) à un autre investisseur, la vendre tout de suite, puis la racheter plus tard pour la rendre. Si le prix a baissé entre-temps, il empoche la différence ; s'il a monté, il perd. Ces ventes amplifient les baisses quand la panique s'installe, parce qu'elles ajoutent des vendeurs. C'est pourquoi les régulateurs les limitent dans les krachs : à Taïwan, on interdit de vendre à découvert à un prix plus bas que la clôture de la veille pour les actions qui viennent de chuter de 3,5 % [2]. Les critiques répondent que ces vendeurs aident aussi à fixer un prix juste, et que les bloquer ne supprime pas la cause de la baisse."
-   }
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "TSMC",
-     "ticker": "2330.TW",
-     "move": "-3,45 %",
-     "why": "Premier fabricant mondial de puces sur commande, plus de 40 % de la Bourse de Taipei ; l'action a perdu 3,45 % le 19 novembre, à 2 100 dollars taïwanais [1]."
-    }
-   ]
-  },
-  "sources": [
-   {
-    "short": "Focus Taiwan",
-    "name": "Focus Taiwan (CNA), « Taiwan stocks plunge 1,768 points, 7th-largest closing drop » (19 novembre 2026)",
-    "url": "https://focustaiwan.tw/business/202611190016"
-   },
-   {
-    "short": "Focus Taiwan",
-    "name": "Focus Taiwan (CNA), « FSC announces short-selling curbs amid market volatility » (19 novembre 2026)",
-    "url": "https://focustaiwan.tw/business/202611190022"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Taiwan Tightens Short Selling Curbs to Help Support Stock Market » (19 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-19/taiwan-tightens-short-selling-curbs-to-help-support-stock-market"
-   },
-   {
-    "short": "The Edge Malaysia",
-    "name": "The Edge Malaysia, « Taiwan rolls out fresh curbs on short selling » (6 novembre 2026)",
-    "url": "https://theedgemalaysia.com/node/824904"
-   },
-   {
-    "short": "Seoul Economic Daily",
-    "name": "Seoul Economic Daily, « Taiwan Tightens Short-Selling Rules as AI Stocks Slide, Stocks Post Biggest Gain in 3 Months » (10 novembre 2026)",
-    "url": "https://en.sedaily.com/international/2026/11/10/taiwan-tightens-short-selling-rules-as-ai-stocks-slide"
-   },
-   {
-    "short": "Tech Times",
-    "name": "Tech Times, « Taiwan Stock Market Plunges 6%: TSMC Alone Costs Taiex About 1,000 Points » (17 novembre 2026)",
-    "url": "https://www.techtimes.com/articles/330880/20261117/taiwan-stock-market-plunges-6-tsmc-alone-costs-taiex-about-1000-points-before-nvidia-earnings.htm"
-   },
-   {
-    "short": "BigGo Finance",
-    "name": "BigGo Finance, « Taiwan Stocks Plunge 5,248 Points in Three Days; FSC Rushes Out Short-Selling Curbs 2.0 » (20 novembre 2026)",
-    "url": "https://finance.biggo.com/news/0c032d6a-ac6d-4c11-9500-87e6f3c4dfa6"
-   },
-   {
-    "short": "Library of Congress",
-    "name": "Library of Congress, Global Legal Monitor, « Taiwan: Two-Week Ban Was Imposed on Short Selling » (15 octobre 2008)",
-    "url": "https://www.loc.gov/item/global-legal-monitor/2008-10-15/taiwan-two-week-ban-was-imposed-on-short-selling/"
-   },
-   {
-    "short": "Taipei Times",
-    "name": "Taipei Times, « Financial regulator announces ban on short-selling » (22 octobre 2022)",
-    "url": "https://www.taipeitimes.com/News/biz/archives/2022/10/22/2003787491"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « Taiwan Removes Short Selling Restrictions as Stock Markets Stabilize » (23 février 2023)",
-    "url": "https://www.bloomberg.com/news/articles/2023-02-23/taiwan-removes-short-selling-curbs-as-markets-stabilize"
-   }
-  ],
-  "past": {
-   "title": "Taïwan a souvent freiné les vendeurs à découvert dans les tempêtes",
-   "items": [
-    {
-     "when": "Octobre 2008",
-     "what": "En pleine crise financière, la FSC durcit d'abord les règles, puis, faute de résultat, interdit totalement la vente à découvert pendant deux semaines [8].",
-     "lesson": "Une première série de mesures n'avait pas suffi à arrêter la chute, d'où l'interdiction totale [8]."
-    },
-    {
-     "when": "Octobre 2022",
-     "what": "La FSC interdit de vendre à découvert sous la clôture de la veille les actions tombées de plus de 3,5 % : la règle touche 152 valeurs le premier jour [9].",
-     "lesson": "La mesure est levée le 23 février 2023, le régulateur jugeant les marchés stabilisés [10]."
-    },
-    {
-     "when": "9 novembre 2026",
-     "what": "Premier tour de vis de la crise actuelle : le plafond des ventes empruntées passe de 30 % à 3 % ; le Taiex bondit de 4,94 % à 41 661,70 points [5].",
-     "lesson": "Le rebond n'a duré que quelques jours, puisque le régulateur a dû resserrer encore les règles le 19 novembre [2][7]."
-    }
-   ]
-  }
- },
- {
-  "id": "2026-11-20-intuit-chute-ross-gap",
-  "date": "2026-11-20",
-  "region": "Amériques",
-  "theme": "fin",
-  "zones": [
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -74.01,
-     40.71
-    ],
-    "name": "New York, États-Unis",
-    "label": "États-Unis"
-   }
-  ],
-  "title": "Wall Street : l'éditeur de logiciels Intuit chute de 10 % après sa prévision et la vente de Mailchimp, les magasins Ross déçoivent avant les fêtes",
-  "summary": "Jeudi 19 novembre au soir, après la clôture d'une séance déjà noire à Wall Street, l'action de l'éditeur de logiciels Intuit a perdu environ 10 % : sa prévision de ventes est restée loin des attentes. La chaîne de magasins Ross Stores a aussi reculé, tandis que Gap a monté grâce à un bénéfice meilleur que prévu [1][2][3].",
-  "points": [
-   "Intuit prévoit pour son deuxième trimestre un chiffre d'affaires de 4,93 à 4,95 milliards de dollars, alors que les analystes attendaient 5,11 milliards [3].",
-   "Le groupe a annoncé en même temps un accord pour vendre sa filiale Mailchimp [3][4].",
-   "Après la clôture, l'action Intuit est tombée à 279,88 dollars, soit −9,7 % par rapport à sa clôture de 310,02 dollars, selon les données du Nasdaq ; CNBC a relevé jusqu'à −13 % dans les échanges hors séance [1][3].",
-   "Ross Stores prévoit un bénéfice de 2,16 à 2,25 dollars par action pour son quatrième trimestre, celui des fêtes, quand les analystes interrogés par LSEG en attendaient 2,28. Son action perdait entre 5 et 9 % hors séance selon les sources [3].",
-   "Le groupe de prêt-à-porter Gap a gagné 82 cents par action en données ajustées, contre 78 attendus. Son action montait d'environ 3 % hors séance, malgré une prévision de ventes annuelles abaissée et un début de saison des fêtes freiné par la douceur du temps [3][4].",
-   "Le contexte est lourd : jeudi, le Dow Jones a perdu 1 101 points (−2,19 %), à 49 097 points, le Nasdaq 2,25 % et le S&P 500 2,02 %, sa sixième baisse d'affilée. Les 11 secteurs du S&P 500 ont fini dans le rouge [5]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : en Bourse, une entreprise est jugée sur ce qu'elle promet. Intuit a sans doute bien travaillé ce trimestre, mais il annonce pour la suite 160 à 180 millions de dollars de ventes de moins que prévu par les analystes [3], et c'est ce qui fait chuter l'action.",
-   "Les éditeurs de logiciels sont sous pression depuis des semaines : les investisseurs craignent que l'intelligence artificielle permette de faire soi-même, gratuitement, ce que ces logiciels vendent par abonnement. Le Nasdaq, riche en valeurs technologiques, est d'ailleurs entré en correction, soit une baisse de plus de 10 % depuis son record [6].",
-   "Ross et Gap donnent un autre signal, sur la consommation : les Américains restent à l'affût des prix bas, mais les enseignes se montrent prudentes pour les fêtes, la période la plus importante de l'année pour elles [3][4].",
-   "Le tout se passe au moment où la Fed, la banque centrale américaine, se prépare à remonter ses taux, ce qui renchérit le crédit pour les ménages comme pour les entreprises [5]."
-  ],
-  "forMe": "Ces entreprises sont peu connues en France, mais elles pèsent dans les grands indices américains, et donc dans les fonds « monde » ou « S&P 500 » très répandus dans les PEA et les assurances-vie. Une séance noire à New York finit presque toujours par se voir sur ton relevé.",
-  "figures": [
-   {
-    "src": 3,
-    "value": "−9,7 %",
-    "label": "chute de l'action Intuit après la clôture jeudi"
-   },
-   {
-    "src": 3,
-    "value": "4,95 Md$",
-    "label": "au mieux, ventes prévues par Intuit, contre 5,11 Md$ attendus"
-   },
-   {
-    "src": 5,
-    "value": "6e",
-    "label": "baisse d'affilée pour le S&P 500 jeudi"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : le marché « hors séance », après la clôture",
-    "text": "La Bourse de New York ferme à 16 heures, heure locale (22 heures à Paris), mais on peut continuer à acheter et vendre des actions pendant quelques heures sur des plateformes électroniques : c'est le marché hors séance (« after hours »). Beaucoup d'entreprises publient leurs résultats juste après la clôture, pour laisser le temps aux investisseurs de les lire. Les premiers mouvements de prix se font donc hors séance, avec peu d'acheteurs et de vendeurs, ce qui peut les exagérer : pour Intuit, les relevés vont de −9,7 % à −13 % selon l'heure [1][3]. Le vrai verdict tombe le lendemain, à l'ouverture de la séance normale."
-   }
-  },
-  "past": {
-   "title": "Les précédents : un mois de novembre difficile pour la tech américaine",
-   "items": [
-    {
-     "when": "5 novembre 2026",
-     "what": "Le Nasdaq 100, l'indice des grandes valeurs technologiques américaines, plonge jusqu'à 6,4 % en une séance, selon Bloomberg [7].",
-     "lesson": "Le doute sur la rentabilité de l'IA secoue régulièrement les valeurs technologiques depuis le début du mois."
-    },
-    {
-     "when": "Juin 2026",
-     "what": "C'est la dernière fois que le Dow Jones avait terminé une séance sous 50 000 points, avant de repasser dessous ce jeudi 19 novembre, selon CNBC [2].",
-     "lesson": "Wall Street a effacé en une journée des mois de gains : les publications d'entreprises tombent dans un marché très nerveux, qui sanctionne la moindre déception."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Intuit",
-     "ticker": "INTU",
-     "move": "−9,7 %",
-     "why": "Prévision de ventes trimestrielles sous les attentes et vente de Mailchimp ; −9,7 % après la clôture selon les données du Nasdaq, jusqu'à −13 % selon CNBC [1][3]."
-    },
-    {
-     "name": "Ross Stores",
-     "ticker": "ROST",
-     "move": "−5 %",
-     "why": "Prévision de bénéfice pour les fêtes sous les attentes ; recul de 5 à 9 % hors séance selon les sources [3]."
-    },
-    {
-     "name": "Gap",
-     "ticker": "GAP",
-     "move": "+3 %",
-     "why": "Bénéfice ajusté de 82 cents par action contre 78 attendus ; hausse d'environ 3 % hors séance [3]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "inflation-taux"
-  ],
-  "sources": [
-   {
-    "short": "CNBC",
-    "name": "CNBC, « Stocks making the biggest moves Thursday: Intuit, Gap, Anthropic, Ross Stores & more » (19 novembre 2026)",
-    "url": "https://www.cnbc.com/2026/11/19/stocks-moving-the-most-today-live-updates.html"
-   },
-   {
-    "short": "CNBC",
-    "name": "CNBC, « Dow closes below 50,000; Nasdaq falls 2% as Anthropic IPO fails to resuscitate AI trade » (19 novembre 2026)",
-    "url": "https://www.cnbc.com/2026/11/18/stock-market-today-live-updates.html"
-   },
-   {
-    "short": "Investing.com",
-    "name": "Investing.com, « After-Hours Movers: BSP, INTU, ESTC, GAP, ROST » (19 novembre 2026)",
-    "url": "https://za.investing.com/news/stock-market-news/afterhours-movers-bsp-intu-estc-gap-rost-432SI-4587301"
-   },
-   {
-    "short": "MarketScreener",
-    "name": "MarketScreener, « Stocks to Watch : Intuit, Bending Spoons, Gap, Ross Stores » (20 novembre 2026)",
-    "url": "https://www.marketscreener.com/news/stocks-to-watch-intuit-bending-spoons-gap-ross-stores-ce785ed2df80f524"
-   },
-   {
-    "short": "Motley Fool",
-    "name": "The Motley Fool, « Stock Market Today, Nov. 19: Dow Plunges 1,100 Points as the S&P 500 Suffers Its 6th Straight Day of Losses » (19 novembre 2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/19/stock-market-today-nov-19-dow-plunges-1-100-points-as-the-s-and-p-500-suffers-its-6th-straight-day-of-losses/"
-   },
-   {
-    "short": "Nacionale",
-    "name": "Nacionale, « Is the stock market in a correction? The Nasdaq is, the Dow is a step away and the S&P 500 is 8% off » (19 novembre 2026)",
-    "url": "https://www.nacionale.com/en/articles/is-stock-market-in-correction-dow-sp-500-nasdaq-how-far-from-record-november-19"
-   },
-   {
-    "short": "Bloomberg",
-    "name": "Bloomberg, « European Stocks Reverse Gains as Tech Rout Builds, Defense Drops » (5 novembre 2026)",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-05/european-stocks-hit-fresh-record-as-ai-unwind-boosts-region"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-ubisoft-perte-semestre",
-  "date": "2026-11-20",
-  "region": "Europe",
-  "theme": "fin",
-  "zones": [
-   "Europe",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     2.35,
-     48.86
-    ],
-    "name": "Paris, France",
-    "label": "France"
-   }
-  ],
-  "title": "Ubisoft perd 254 millions d'euros en six mois et supprime 1 100 postes, le jour même où GTA VI, le jeu le plus attendu de l'histoire, sort chez son rival américain",
-  "summary": "Jeudi 19 novembre, le français Ubisoft (Assassin's Creed) a annoncé une perte nette de 254,5 millions d'euros au premier semestre et des ventes en recul de 16,5 %. Le groupe confirme ses objectifs, mais son action a encore perdu 2 % à Paris, et plus de 35 % depuis janvier. Le même jour sortait GTA VI de l'américain Take-Two [1][2][3][7].",
-  "points": [
-   "D'avril à septembre 2026, les réservations nettes d'Ubisoft, l'indicateur de ventes du secteur, ont atteint 644,7 millions d'euros, contre 772,4 millions un an plus tôt, soit −16,5 % [1].",
-   "Le deuxième trimestre seul atteint 388,9 millions d'euros (−20,8 %), au-dessus de l'objectif d'environ 370 millions, grâce surtout à Assassin's Creed Black Flag Resynced, une nouvelle version d'un ancien épisode [1].",
-   "Les ventes des anciens jeux (le « catalogue ») chutent de 40,8 %, à 438,8 millions d'euros. Les ventes numériques, téléchargements et achats dans les jeux, pèsent 548,2 millions [1].",
-   "La perte nette atteint 254,5 millions d'euros [3][4]. La perte opérationnelle s'élargit à 189,2 millions, contre 120,2 millions un an plus tôt, et le groupe a consommé 338,1 millions d'euros de trésorerie, contre 250,7 millions [3].",
-   "Ubisoft a réduit ses coûts fixes de 6 %, à 660 millions d'euros, et supprimé environ 1 100 postes sur le semestre [2].",
-   "Pour le troisième trimestre, il vise environ 250 millions d'euros de réservations et confirme pour l'exercice une baisse « d'un pourcentage à un chiffre élevé », soit un peu moins de 10 % [1].",
-   "L'action a fini jeudi à 4,169 euros, en baisse de 2,07 %, et recule de 35,28 % depuis le début de l'année [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Ubisoft, longtemps fierté française du jeu vidéo, vend de moins en moins et perd beaucoup d'argent. Il réduit ses effectifs pour survivre, en misant sur ses grandes séries comme Assassin's Creed [1][2].",
-   "Le calendrier est cruel : le même 19 novembre sortait GTA VI de l'américain Take-Two, sur PS5 et Xbox [5]. Selon le cabinet Sensor Tower, cité par Reuters, environ 17,1 millions d'exemplaires étaient déjà vendus la veille à midi, heure de New York [6]. Un tel succès capte l'argent et le temps des joueurs pendant des semaines.",
-   "Pourtant, même Take-Two ne s'envole pas : après une hausse d'environ 6 % le 18 novembre grâce aux critiques élogieuses, son action a reculé le jour de la sortie [6][8]. Les investisseurs avaient déjà parié sur le succès du jeu."
-  ],
-  "forMe": "Si tu joues, attends-toi à voir Ubisoft sortir surtout des suites et des remakes de ses séries connues, moins risqués. Si tu as des actions Ubisoft, sache que le titre a perdu plus d'un tiers de sa valeur cette année : le redressement promis n'a pas encore convaincu la Bourse.",
-  "figures": [
-   {
-    "src": 3,
-    "value": "254,5 M€",
-    "label": "perte nette d'Ubisoft au premier semestre"
-   },
-   {
-    "src": 1,
-    "value": "−16,5 %",
-    "label": "baisse des réservations nettes sur six mois"
-   },
-   {
-    "src": 2,
-    "value": "−35 %",
-    "label": "chute de l'action Ubisoft depuis janvier"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : les « réservations nettes », la boussole du jeu vidéo",
-    "text": "Dans le jeu vidéo, l'argent n'arrive pas en une fois : un joueur achète un jeu, puis des extensions ou des objets pendant des mois. Les règles comptables étalent donc une partie du chiffre d'affaires dans le temps. Pour voir ce qui est vraiment vendu sur une période, les éditeurs comme Ubisoft publient les « réservations nettes » (net bookings) : tout ce que les joueurs ont payé, jeux et achats dans les jeux, sur la période [1]. C'est le chiffre que la Bourse regarde en premier. Ici, il baisse de 16,5 % sur six mois, même si le deuxième trimestre fait un peu mieux que l'objectif d'environ 370 millions d'euros [1]."
-   }
-  },
-  "past": {
-   "title": "Les précédents : la longue descente d'Ubisoft",
-   "items": [
-    {
-     "when": "21 mai 2026",
-     "what": "Lors de ses résultats annuels, Ubisoft prévient que d'autres pertes vont suivre, et son action chute, selon CNBC [9].",
-     "lesson": "La perte du semestre était annoncée : la Bourse la sanctionne moins fort que l'avertissement de mai."
-    },
-    {
-     "when": "Janvier-novembre 2026",
-     "what": "L'action perd 35,28 % depuis le 1er janvier, jusqu'à 4,169 euros le 19 novembre, selon Zonebourse [2].",
-     "lesson": "Un plan d'économies ne suffit pas à rassurer tant que les ventes reculent."
-    },
-    {
-     "when": "18-19 novembre 2026",
-     "what": "Take-Two gagne environ 6 % la veille de la sortie de GTA VI grâce aux critiques, puis recule le jour du lancement [6][8].",
-     "lesson": "En Bourse, on achète la rumeur et on vend la nouvelle : même un succès attendu ne fait pas toujours monter l'action."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Ubisoft",
-     "ticker": "UBI",
-     "move": "−2,07 %",
-     "why": "Perte nette de 254,5 millions d'euros et ventes en baisse de 16,5 % au semestre ; clôture jeudi à 4,169 euros [2][3]."
-    },
-    {
-     "name": "Take-Two Interactive",
-     "ticker": "TTWO",
-     "move": "+6 % puis repli",
-     "why": "Environ +6 % le 18 novembre grâce aux critiques de GTA VI, puis recul le jour de la sortie [6][8]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "Ubisoft (GlobeNewswire)",
-    "name": "Ubisoft via GlobeNewswire, « Ubisoft annonce ses résultats pour le premier semestre 2026-27 » (19 novembre 2026)",
-    "url": "https://www.globenewswire.com/news-release/2026/11/19/3406965/0/fr/ubisoft-annonce-ses-r%C3%A9sultats-pour-le-premier-semestre-2026-27.html"
-   },
-   {
-    "short": "Zonebourse",
-    "name": "Zonebourse, « Ubisoft confirme ses perspectives » (19 novembre 2026)",
-    "url": "https://www.zonebourse.com/actualite-bourse/ubisoft-confirme-ses-perspectives-ce785ed2dd8ff121"
-   },
-   {
-    "short": "Insider Gaming",
-    "name": "Insider Gaming, « Ubisoft Reports €254.5 Million Loss as Net Bookings Fall 16.5% » (19 novembre 2026)",
-    "url": "https://insider-gaming.com/ubisoft-reports-254-million-loss-net-bookings-fall/"
-   },
-   {
-    "short": "Techtroduce",
-    "name": "Techtroduce, « Ubisoft Reports €254.5 Million Loss as Net Bookings Fall 16.5% » (19 novembre 2026)",
-    "url": "https://www.techtroduce.com/ubisoft-254-million-loss-net-bookings-decline"
-   },
-   {
-    "short": "Stocktitan",
-    "name": "Stocktitan, « GTA 6 Comes Out Thursday, November 19, on PS5 and Xbox Series X|S, Take-Two (TTWO) Confirms » (novembre 2026)",
-    "url": "https://www.stocktitan.net/articles/gta-6-release-date-take-two-holiday-sales-2026"
-   },
-   {
-    "short": "FinanceFeeds",
-    "name": "FinanceFeeds, « Take-Two Stock Falls on GTA VI Launch » (19 novembre 2026)",
-    "url": "https://financefeeds.com/take-two-stock-gta-vi-launch-day-polymarket/"
-   },
-   {
-    "short": "Manila Times (GlobeNewswire)",
-    "name": "The Manila Times (GlobeNewswire), « Ubisoft reports first-half 2026-27 earnings figures » (20 novembre 2026)",
-    "url": "https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/ubisoft-reports-first-half-2026-27-earnings-figures/2474446"
-   },
-   {
-    "short": "Yahoo Finance",
-    "name": "Yahoo Finance UK, « Take-Two shares jump over 6% as GTA VI launch drives investor optimism » (18 novembre 2026)",
-    "url": "https://uk.finance.yahoo.com/news/two-shares-jump-over-6-153100303.html"
-   },
-   {
-    "short": "CNBC",
-    "name": "CNBC, « Ubisoft shares fall after Assassin's Creed maker warns of further losses to come » (21 mai 2026)",
-    "url": "https://www.cnbc.com/2026/05/21/ubisoft-fy-earnings-profit-loss-assassins-creed.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-cuivre-plus-bas-7-mois",
-  "date": "2026-11-20",
-  "region": "Asie",
-  "theme": "fin",
-  "zones": [
-   "Asie",
-   "Europe",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -0.09,
-     51.51
-    ],
-    "name": "Londres, Royaume-Uni",
-    "label": "Royaume-Uni"
-   },
-   {
-    "coords": [
-     121.47,
-     31.23
-    ],
-    "name": "Shanghai, Chine",
-    "label": "Chine"
-   }
-  ],
-  "title": "Le cuivre vit sa pire journée depuis 19 mois et tombe au plus bas depuis sept mois, alors que la Chine manque de métal",
-  "summary": "Le cuivre, métal clé de l'électricité et des centres de données, est tombé cette semaine à son plus bas niveau depuis sept mois, après sa pire séance depuis 19 mois. Les fonds spéculatifs vendent, inquiets pour la demande liée à l'IA. Paradoxe : à Shanghai, les stocks n'ont jamais été aussi bas depuis 2023 [1][2][3][4].",
-  "points": [
-   "Le prix du cuivre à trois mois à la Bourse des métaux de Londres (LME), la référence mondiale, est tombé autour de 12 400 à 12 800 dollars la tonne selon les heures, son plus bas depuis sept mois [1][2].",
-   "Pour le quotidien canadien The Globe and Mail, c'est la pire journée du cuivre depuis 19 mois. « On dirait que les gens jettent l'éponge », y résume un intervenant du marché [3].",
-   "La baisse vient surtout des ventes des fonds spéculatifs, qui parient sur les prix à court terme, plutôt que d'un effondrement de la demande réelle [2][4].",
-   "Les vendeurs s'inquiètent de la demande des centres de données de l'IA, gros consommateurs de câbles en cuivre, d'un dollar plus fort et de chiffres économiques chinois décevants [1].",
-   "En Chine pourtant, le métal manque : les stocks de la Bourse de Shanghai ont chuté de 18 %, au plus bas depuis décembre 2023, au point que la Bourse a dû intervenir. La prime payée pour importer du cuivre au port de Yangshan a atteint un record de 360 dollars la tonne [4].",
-   "Jeudi, le cuivre a rebondi de 0,7 %, à 12 558 dollars la tonne, des acheteurs profitant de prix plus bas [5]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le prix du cuivre sert souvent de thermomètre de l'économie mondiale. Il est partout : réseaux électriques, voitures électriques, éoliennes et, de plus en plus, centres de données. Quand il chute, c'est que les investisseurs voient la croissance ralentir.",
-   "Cette fois, la chute reflète surtout la même peur que celle qui frappe les Bourses : que les géants de l'IA dépensent moins pour leurs centres de données [1]. Elle vient aussi de la Fed : un dollar fort rend le cuivre, coté en dollars, plus cher pour les acheteurs étrangers [1].",
-   "Mais le marché réel raconte une autre histoire : en Chine, les stocks fondent et les importateurs paient un prix record pour obtenir du métal [4]. L'écart entre les paris des fonds et le besoin physique peut provoquer des rebonds brutaux, comme celui de jeudi [5]."
-  ],
-  "forMe": "Le cuivre moins cher peut, à terme, faire un peu baisser le coût des câbles, des appareils électriques ou des travaux de rénovation énergétique. En Inde, des fabricants de climatiseurs en ont profité en Bourse, mais les fabricants de câbles risquent des pertes sur leurs stocks achetés plus cher [6].",
-  "figures": [
-   {
-    "src": 3,
-    "value": "19 mois",
-    "label": "pas de pire séance pour le cuivre depuis 19 mois"
-   },
-   {
-    "src": 4,
-    "value": "−18 %",
-    "label": "stocks de cuivre de la Bourse de Shanghai, au plus bas depuis décembre 2023"
-   },
-   {
-    "src": 4,
-    "value": "360 $",
-    "label": "prime record par tonne pour importer du cuivre en Chine"
-   }
-  ],
-  "deep": {
-   "explainer": {
-    "title": "Comment ça marche : quand les fonds et les usines ne racontent pas la même histoire",
-    "text": "Le prix du cuivre se forme surtout sur des marchés à terme, à Londres, New York et Shanghai, où l'on achète et vend des contrats de livraison future. Les industriels y protègent leurs achats, mais des fonds spéculatifs y parient aussi sur la hausse ou la baisse, sans jamais toucher le métal. Quand ces fonds vendent en masse, le prix chute, même si les usines continuent d'en avoir besoin [2][4]. L'écart se voit dans d'autres indicateurs : les stocks des entrepôts et la prime payée pour obtenir le métal tout de suite. En Chine, ces deux signaux disent l'inverse du prix : stocks au plus bas depuis 2023, prime record [4]. Si les fonds doivent racheter, le prix peut remonter très vite."
-   }
-  },
-  "past": {
-   "title": "Les précédents : des chutes du cuivre qui ne durent pas toujours",
-   "items": [
-    {
-     "when": "Décembre 2023",
-     "what": "Dernière fois que les stocks de cuivre de la Bourse de Shanghai étaient aussi bas qu'aujourd'hui, selon une chronique reprise par Mining.com.au [4].",
-     "lesson": "Des stocks au plus bas montrent une demande physique solide, même quand le prix baisse."
-    },
-    {
-     "when": "Printemps 2025",
-     "what": "Il faut remonter à 19 mois en arrière pour trouver une séance pire que celle de cette semaine pour le cuivre, selon The Globe and Mail [3].",
-     "lesson": "Les gros chocs sur le cuivre viennent souvent de peurs sur la croissance mondiale ; le prix peut ensuite remonter si l'économie tient."
-    }
-   ]
-  },
-  "markets": {
-   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
-   "items": [
-    {
-     "name": "Cuivre (LME, trois mois)",
-     "ticker": "LME CU",
-     "move": "+0,7 % jeudi",
-     "why": "Remonté à 12 558 dollars la tonne jeudi, après un plus bas de sept mois la veille [5]."
-    }
-   ]
-  },
-  "culture": [],
-  "dossiers": [
-   "dollar"
-  ],
-  "sources": [
-   {
-    "short": "The Edge Singapore",
-    "name": "The Edge Singapore, « Copper hits seven-month low as doubts over demand grow » (novembre 2026)",
-    "url": "https://www.theedgesingapore.com/news/commodities/copper-hits-seven-month-low-doubts-over-demand-grow"
-   },
-   {
-    "short": "Business Recorder",
-    "name": "Business Recorder, « Copper tumbles to seven-month low on speculative selling » (novembre 2026)",
-    "url": "https://www.brecorder.com/news/40449630/copper-tumbles-to-seven-month-low-on-speculative-selling"
-   },
-   {
-    "short": "The Globe and Mail",
-    "name": "The Globe and Mail, « 'It seems like people are throwing in the towel': Copper prices have their worst day in 19 months » (novembre 2026)",
-    "url": "https://www.theglobeandmail.com/investing/article-it-seems-like-people-are-throwing-in-the-towel-why-copper-prices-are/"
-   },
-   {
-    "short": "Mining.com.au",
-    "name": "Mining.com.au, « Column: Funds dump copper but Shanghai has run out of metal » (novembre 2026)",
-    "url": "https://mining.com.au/funds-dump-copper-but-shanghai-has-run-out-of-metal/"
-   },
-   {
-    "short": "Rallies.ai (Reuters)",
-    "name": "Rallies.ai (Reuters), « Copper bounces from 7-month low, eyes on strong China demand » (20 novembre 2026)",
-    "url": "https://rallies.ai/news/copper-bounces-from-7-month-low-eyes-on-strong-china-demand-847c26a07f35dd15"
-   },
-   {
-    "short": "Zee Business",
-    "name": "Zee Business, « Copper Hits 7-Month Low: AC, electrical stocks rally, cable makers face inventory loss risk » (novembre 2026)",
-    "url": "https://www.zeebiz.com/market-news/news-copper-hits-7-month-low-ac-electrical-stocks-rally-cable-makers-face-inventory-loss-risk-405751"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-vie-chere-manifestations-europe",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Europe",
-  "theme": "eco",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     2.35,
-     48.86
-    ],
-    "name": "Paris, France",
-    "label": "France"
-   },
-   {
-    "coords": [
-     -3.7,
-     40.42
-    ],
-    "name": "Madrid, Espagne",
-    "label": "Espagne"
-   }
-  ],
-  "title": "Vie chère : syndicats et associations de sept pays européens appellent à trois jours de manifestations, du 20 au 22 novembre",
-  "summary": "À partir de ce vendredi 20 novembre et jusqu'à dimanche, des syndicats et des associations de sept pays européens appellent à manifester contre la vie chère. L'idée est née en Espagne, chez les syndicats de locataires, et a été décidée lors d'une réunion à Paris le 3 novembre [1][2].",
-  "points": [
-   "Ces journées ont été fixées le 3 novembre à Paris, selon l'AFP. La Confédération des syndicats de locataires espagnols est à l'origine de cette coordination [1].",
-   "En France, la CGT, Solidaires et l'association Droit au logement (DAL) soutiennent l'appel [2].",
-   "Les revendications : une « garantie du droit au logement », le contrôle des prix du logement, de l'alimentation et de l'énergie, des services publics, la taxation des plus riches, et la fin du réarmement et des nouvelles énergies fossiles [1].",
-   "À Nantes, une manifestation antimilitariste est prévue vendredi à 14 heures, près de la gare maritime [3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : la colère contre le coût de la vie dépasse les frontières, et le logement en est devenu le symbole, de Madrid à Paris [1].",
-   "Le mouvement mêle deux sujets : le pouvoir d'achat et le refus de voir l'argent public partir vers la défense, au moment où les États européens réarment [1]."
-  ],
-  "forMe": "Si tu dois te déplacer ce week-end, renseigne-toi sur les rassemblements prévus dans ta ville. Sur le fond, ces revendications (loyers, énergie, alimentation) touchent les dépenses qui pèsent le plus dans ton budget.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "7",
-    "label": "pays européens dont des syndicats et associations appellent à manifester"
-   },
-   {
-    "src": 1,
-    "value": "3 jours",
-    "label": "de mobilisation, du 20 au 22 novembre"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "inflation-taux"
-  ],
-  "sources": [
-   {
-    "short": "Quartz (AFP)",
-    "name": "Quartz FR (AFP), « Des syndicats européens appellent à manifester contre la vie chère » (novembre 2026)",
-    "url": "https://fr.qz.com/syndicats-sept-pays-europeens-appellent-manifester-vie-chere-110426"
-   },
-   {
-    "short": "franceinfo",
-    "name": "franceinfo, « Des associations et syndicats de sept pays européens appellent à manifester contre la vie chère les 20, 21 et 22 novembre » (3 novembre 2026)",
-    "url": "https://www.franceinfo.fr/societe/manifestations/des-associations-et-syndicats-de-sept-pays-europeens-appellent-a-manifester-contre-la-vie-chere-les-20-21-et-22-novembre_8266649.html"
-   },
-   {
-    "short": "Ouest-France",
-    "name": "Ouest-France, « Manifestations des 20 et 21 novembre 2026 : à quoi faut-il s'attendre à Nantes » (novembre 2026)",
-    "url": "https://www.ouest-france.fr/societe/manifestation/manifestations-des-20-et-21-novembre-2026-a-quoi-faut-il-sattendre-a-nantes-3b0ee7b0-e423-11f1-a3b1-0c6de532ce7d"
-   },
-   {
-    "short": "Yahoo Actualités",
-    "name": "Yahoo Actualités, « Vie chère : des syndicats et associations appellent à manifester dans sept pays européens fin novembre » (novembre 2026)",
-    "url": "https://fr.news.yahoo.com/sport/vie-ch%C3%A8re-syndicats-associations-appellent-213736125.html"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-belgique-manifestation-nationale-23-novembre",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Europe",
-  "theme": "eco",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     4.35,
-     50.85
-    ],
-    "name": "Bruxelles, Belgique",
-    "label": "Belgique"
-   }
-  ],
-  "title": "Belgique : les trois grands syndicats appellent à une manifestation nationale lundi à Bruxelles contre les coupes du gouvernement De Wever",
-  "summary": "Les syndicats belges ACV-CSC, FGTB-ABVV et SYNOVA attendent des milliers de personnes lundi 23 novembre à Bruxelles, pour une manifestation nationale contre les coupes dans le budget social fédéral. Des perturbations sont attendues, mais la SNCB promet des trains normaux [1].",
-  "points": [
-   "Les trois syndicats organisent la manifestation contre les économies sociales du gouvernement fédéral [1].",
-   "« Aucun préavis de grève n'a été déposé, notre service fonctionnera donc normalement lundi », assure la SNCB, la compagnie ferroviaire [1].",
-   "Début novembre, le Premier ministre Bart De Wever avait présenté sa démission au roi Philippe, qui l'avait mise en attente, sur fond de bataille budgétaire [2].",
-   "Le gouvernement cherche environ 10 milliards d'euros d'économies [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : la Belgique vit une contestation sociale presque continue contre l'austérité, avec environ une grève générale par mois depuis un an [2].",
-   "Le gouvernement De Wever veut faire des économies, mais chaque coupe dans le budget social relance la mobilisation, et le budget a déjà failli faire tomber la coalition début novembre [1][2]."
-  ],
-  "forMe": "Si tu vas à Bruxelles lundi, attends-toi à des perturbations dans les transports en ville, même si les trains nationaux doivent rouler. Le débat belge ressemble beaucoup au débat français : comment réduire le déficit sans casser le modèle social.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "≈ 10 Md€",
-    "label": "d'économies cherchées par le gouvernement belge"
-   },
-   {
-    "src": 1,
-    "value": "3",
-    "label": "syndicats à l'appel de la manifestation du 23 novembre"
-   }
-  ],
-  "next": [
-   {
-    "when": "23 novembre",
-    "what": "Manifestation nationale à Bruxelles [1]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "role-etat"
-  ],
-  "sources": [
-   {
-    "short": "Brussels Times",
-    "name": "The Brussels Times, « National strike on Monday: What disruptions are expected in Brussels? » (19 novembre 2026)",
-    "url": "https://www.brusselstimes.com/2412909/national-strike-on-monday-what-disruptions-are-expected-in-brussels"
-   },
-   {
-    "short": "Eunews",
-    "name": "Eunews, « Belgian government in turmoil over budget: King puts Prime Minister De Wever's resignation on hold » (2 novembre 2026)",
-    "url": "https://www.eunews.it/en/2026/11/02/belgian-government-in-turmoil-over-budget-king-puts-prime-minister-de-wevers-resignation-on-hold/"
-   },
-   {
-    "short": "Shortnews.be",
-    "name": "Shortnews.be, « National demonstration in Brussels (Monday 23 November) » (novembre 2026)",
-    "url": "https://shortnews.be/strike/19-national-demonstration-in-brussels-2026-11-23"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-hongrie-etat-de-droit-ue",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Europe",
-  "theme": "geo",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     19.04,
-     47.5
-    ],
-    "name": "Budapest, Hongrie",
-    "label": "Hongrie"
-   }
-  ],
-  "title": "Hongrie : les ministres européens passent au crible l'État de droit sous Péter Magyar, mais la procédure de l'article 7 reste ouverte",
-  "summary": "Jeudi 19 novembre, les ministres européens des Affaires européennes ont examiné la Hongrie, avec Chypre, la Lituanie et le Luxembourg, lors du dialogue annuel sur l'État de droit. Le gouvernement de Péter Magyar a lancé des réformes, mais la procédure de sanction de 2018 n'est pas close [1][2].",
-  "points": [
-   "Il s'agit d'un examen régulier, pas d'une audition spéciale contre Budapest ni d'un vote de sanctions, souligne Euronews [1].",
-   "Les ministres s'appuient sur les rapports de la Commission publiés en juillet [2].",
-   "Le gouvernement Magyar a adopté de nouvelles réformes contre la corruption et sur la justice, et mis fin au gouvernement par décrets d'urgence [1]. Le Conseil avait salué des réformes ouvrant la voie à la levée du gel de certains fonds européens [2].",
-   "La procédure de l'article 7, lancée par le Parlement européen en septembre 2018, reste ouverte et séparée de ce dialogue [2][3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le gouvernement de Péter Magyar est revenu vite sur des politiques qui avaient brouillé la Hongrie avec l'UE, mais les Vingt-Sept et la Commission continuent d'évaluer ses mesures [1][2].",
-   "L'article 7 du traité européen est la procédure prévue quand un pays est soupçonné de menacer les valeurs de l'UE. Tant qu'il reste ouvert, la Hongrie reste sous surveillance, même si les rapports deviennent plus positifs [2][3]."
-  ],
-  "forMe": "Le retour de la Hongrie dans le rang compte pour toi : c'est un veto de moins sur des décisions européennes comme l'aide à l'Ukraine ou les sanctions contre la Russie.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "2018",
-    "label": "année du lancement de la procédure de l'article 7"
-   },
-   {
-    "src": 2,
-    "value": "4",
-    "label": "pays examinés jeudi : Hongrie, Chypre, Lituanie, Luxembourg"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "sanctions"
-  ],
-  "sources": [
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Euronews Verify: Is Hungary turning the page on its rule of law problems? » (19 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/19/euronews-verify-is-hungary-turning-the-page-on-its-rule-of-law-problems"
-   },
-   {
-    "short": "Agence Europe",
-    "name": "Agence Europe, « 'General Affairs' Council to examine 2027 work programme, rule of law in EU, and crisis preparedness on 19 November » (novembre 2026)",
-    "url": "https://agenceurope.eu/en/bulletin/article/13984/7/general-affairs-council-to-examine-2027-work-programme-rule-of-law-in-eu-and-crisis-preparedness-on-19-november"
-   },
-   {
-    "short": "Conseil de l'UE",
-    "name": "Conseil de l'UE, « General Affairs Council, 13 October 2026 »",
-    "url": "https://www.consilium.europa.eu/en/meetings/gac/2026/10/13/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-portugal-budget-montenegro-blocage",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Europe",
-  "theme": "eco",
-  "zones": [
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -9.14,
-     38.72
-    ],
-    "name": "Lisbonne, Portugal",
-    "label": "Portugal"
-   }
-  ],
-  "title": "Portugal : sans majorité, le Premier ministre Luís Montenegro redoute un « blocage institutionnel » sur le budget 2027",
-  "summary": "Le Premier ministre portugais Luís Montenegro a averti, devant les députés de sa coalition PSD-CDS, que la bataille sur le budget 2027 pourrait mener à un « blocage institutionnel ». À l'opposition, il lance : « Si vous voulez gouverner, entendez-vous » [1].",
-  "points": [
-   "Montenegro s'exprimait à huis clos devant les groupes parlementaires du PSD et du CDS, selon l'agence Lusa [1].",
-   "Il dénonce des « ingérences dans la sphère du gouvernement » pendant l'examen du budget et juge les propositions de l'opposition incohérentes [1].",
-   "Son gouvernement est minoritaire et estime que les changements réclamés coûteraient trop cher [2].",
-   "Quelques jours plus tôt, il avait jugé que les manifestations de rue, notamment sur le logement, pouvaient donner une « mauvaise image » du Portugal [2][3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : comme en France, un gouvernement sans majorité doit faire passer un budget face à une opposition qui le modifie à sa guise [1][2].",
-   "Montenegro défend le bilan économique de son gouvernement, mais la colère sur le logement descend dans la rue et complique les choix budgétaires [2][3]."
-  ],
-  "forMe": "Si tu as un projet d'installation ou d'achat au Portugal, la crise du logement et l'incertitude budgétaire sont deux points à surveiller.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "2027",
-    "label": "budget au cœur de l'affrontement"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "role-etat"
-  ],
-  "sources": [
-   {
-    "short": "Diário de Notícias",
-    "name": "Diário de Notícias (Lusa), « OE2027. Montenegro teme \"bloqueio institucional\" e avisa oposição: \"Se querem governar, entendam-se\" » (19 novembre 2026)",
-    "url": "https://dn.pt/pol%C3%ADtica/oe2027-montenegro-teme-bloqueio-institucional-e-avisa-oposio-se-querem-governar-entendam-se"
-   },
-   {
-    "short": "The Portugal News",
-    "name": "The Portugal News, « Portuguese prime minister warns that protests could give a \"wrong impression\" of the country » (16 novembre 2026)",
-    "url": "https://www.theportugalnews.com/news/2026-11-16/portuguese-prime-minister-warns-that-protests-could-give-a-wrong-impression-of-the-country/1117152"
-   },
-   {
-    "short": "Portugal Resident",
-    "name": "Portugal Resident, « Montenegro warns protests can give \"wrong idea\" of Portugal » (novembre 2026)",
-    "url": "https://www.portugalresident.com/montenegro-warns-protests-can-give-wrong-idea-of-portugal/"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-mexique-sheinbaum-accord-trump-g20",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Amériques",
-  "theme": "eco",
-  "zones": [
-   "Amérique latine",
-   "Amérique du Nord"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -99.13,
-     19.43
-    ],
-    "name": "Mexico, Mexique",
-    "label": "Mexique"
-   }
-  ],
-  "title": "Mexique : Sheinbaum espère sceller un accord commercial avec Trump au G20 de Miami, en décembre",
-  "summary": "Jeudi 19 novembre, à Shenzhen, la présidente mexicaine Claudia Sheinbaum a dit espérer conclure un nouvel accord commercial avec Donald Trump lors de leur prochaine rencontre, prévue au G20 de Miami en décembre. Elle vise un allègement des droits de douane américains sur les véhicules, l'acier et l'aluminium [1].",
-  "points": [
-   "Les deux dirigeants se sont vus en début de semaine en marge du sommet de l'APEC à Shenzhen et sont convenus de se retrouver au G20 de Miami en décembre [1].",
-   "Les deux pays veulent « déterminer si un accord est possible », a dit Claudia Sheinbaum, sans plus de détails [1].",
-   "En juillet, Washington a refusé de prolonger pour seize ans l'accord de libre-échange nord-américain (ACEUM) [1]. Le 17 novembre, Mexico et Ottawa ont réaffirmé leur engagement à le renouveler [3].",
-   "Sheinbaum veut aussi des liens plus forts avec la Chine, sans nuire, selon elle, aux relations avec Washington [1]. Elle a quitté Shenzhen jeudi soir après une visite de quatre jours « très productive » [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : le Mexique veut régler par un accord direct avec Trump les droits de douane sur ses voitures, son acier et son aluminium, sans attendre la révision complète de l'accord nord-américain [1].",
-   "Le Mexique joue sur deux tableaux : se rapprocher de la Chine tout en négociant avec Washington [1]."
-  ],
-  "forMe": "Le Mexique est un grand atelier automobile pour le marché américain : un accord sur les droits de douane changerait les coûts des constructeurs qui y produisent, et donc le prix des voitures.",
-  "figures": [
-   {
-    "src": 1,
-    "value": "3 secteurs",
-    "label": "véhicules, acier et aluminium visés par l'accord espéré"
-   },
-   {
-    "src": 2,
-    "value": "4 jours",
-    "label": "de visite de Claudia Sheinbaum en Chine"
-   }
-  ],
-  "next": [
-   {
-    "when": "Décembre 2026",
-    "what": "Nouvelle rencontre Sheinbaum-Trump prévue au G20 de Miami [1]."
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "droits-de-douane"
-  ],
-  "sources": [
-   {
-    "short": "Reuters (Investing.com)",
-    "name": "Reuters via Investing.com, « Mexico's Sheinbaum hopes to seal trade deal in next meeting with Trump » (19 novembre 2026)",
-    "url": "https://www.investing.com/news/economy-news/mexicos-sheinbaum-hopes-to-seal-trade-deal-in-next-meeting-with-trump-5039560"
-   },
-   {
-    "short": "Mexico News Daily",
-    "name": "Mexico News Daily, « Sheinbaum leaves Shenzhen after a blitz of bilateral meetings at APEC » (20 novembre 2026)",
-    "url": "https://mexiconewsdaily.com/politics/sheinbaum-leaves-china-apec-bilateral-meetings/"
-   },
-   {
-    "short": "Premier ministre du Canada",
-    "name": "Cabinet du Premier ministre du Canada, « Prime Minister Carney meets with President of Mexico Claudia Sheinbaum » (17 novembre 2026)",
-    "url": "https://www.pm.gc.ca/en/news/readouts/2026/11/17/prime-minister-carney-meets-president-mexico-claudia-sheinbaum"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-canada-ndrangheta-sanctions-washington",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Amériques",
-  "theme": "geo",
-  "zones": [
-   "Amérique du Nord",
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     -79.38,
-     43.65
-    ],
-    "name": "Toronto, Canada",
-    "label": "Canada"
-   }
-  ],
-  "title": "Canada : Washington sanctionne la branche torontoise de la mafia calabraise, accusée d'aider les cartels mexicains",
-  "summary": "Jeudi 19 novembre, le Trésor américain a sanctionné la 'Ndrangheta, la mafia calabraise, et sa branche de la région de Toronto, ainsi que le gang de motards Comancheros, venu d'Australie. Washington les accuse d'aider des cartels classés « organisations terroristes », comme celui de Sinaloa [1][2][4].",
-  "points": [
-   "Les sanctions visent six figures clés de la 'Ndrangheta dans la région de Toronto, ainsi que la femme et les enfants de l'un des chefs, Luigi Vescio Sr., 55 ans [2][3]. Trois entreprises de pompes funèbres de la région, à Woodbridge, Toronto et Maple, sont aussi visées [3].",
-   "Le Trésor désigne Angelo Figliomeni, dit « Don Angelino », comme chef de la faction torontoise [1].",
-   "La branche de Toronto est accusée de blanchir de l'argent via les systèmes financiers canadien et américain et de peser jusque sur des événements en Italie [1][2].",
-   "Selon le département d'État, les deux groupes fournissent une aide logistique au cartel de Sinaloa, au Cartel Jalisco Nouvelle Génération (CJNG) et au Clan del Golfo colombien [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Washington étend sa guerre contre les cartels aux réseaux criminels installés chez ses alliés, en visant leur argent [1][2].",
-   "Comment ça marche : une sanction du Trésor (via son bureau OFAC) gèle les avoirs des personnes visées aux États-Unis et interdit aux Américains de faire affaire avec elles, ce qui les coupe en pratique du dollar [1]."
-  ],
-  "forMe": "La 'Ndrangheta est d'abord une mafia italienne : quand Washington cible ses circuits financiers, les banques européennes doivent aussi redoubler de vigilance.",
-  "figures": [
-   {
-    "src": 2,
-    "value": "6",
-    "label": "figures clés de la mafia torontoise sanctionnées"
-   },
-   {
-    "src": 3,
-    "value": "3",
-    "label": "entreprises de pompes funèbres visées en Ontario"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "sanctions"
-  ],
-  "sources": [
-   {
-    "short": "Trésor américain",
-    "name": "Département du Trésor des États-Unis, « Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels » (19 novembre 2026)",
-    "url": "https://home.treasury.gov/news/press-releases/sb0696"
-   },
-   {
-    "short": "CP24",
-    "name": "La Presse canadienne via CP24, « Toronto faction of Italy-based global drug trafficking mafia sanctioned by U.S. » (19 novembre 2026)",
-    "url": "https://www.cp24.com/news/canada/2026/11/19/us-sanctions-canadian-branch-of-italian-mafia-australian-biker-gang/"
-   },
-   {
-    "short": "La Presse canadienne (Yahoo)",
-    "name": "La Presse canadienne via Yahoo Canada, « U.S. sanctions Canadian branch of Italian criminal organization, including funeral homes in Toronto area » (19 novembre 2026)",
-    "url": "https://ca.news.yahoo.com/u-sanctions-canadian-branch-italian-234426328.html"
-   },
-   {
-    "short": "Département d'État",
-    "name": "Département d'État des États-Unis, « Sanctioning Major International Drug Trafficking Organizations Linked to Foreign Terrorist Organizations » (19 novembre 2026)",
-    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/sanctioning-major-international-drug-trafficking-organizations-linked-to-foreign-terrorist-organizations"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-afrique-du-sud-taux-pause-divisee",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Afrique",
-  "theme": "eco",
-  "zones": [
-   "Afrique"
-  ],
-  "geo": [
-   {
-    "coords": [
-     28.19,
-     -25.75
-    ],
-    "name": "Pretoria, Afrique du Sud",
-    "label": "Afrique du Sud"
-   }
-  ],
-  "title": "Afrique du Sud : la banque centrale garde son taux à 7,25 %, mais trois membres sur sept voulaient déjà le monter",
-  "summary": "Jeudi 19 novembre, la Banque de réserve sud-africaine a laissé son taux directeur à 7,25 %. La décision a été très serrée : quatre membres du comité ont voté pour le statu quo, trois pour une hausse. L'inflation remonte, et le gouverneur parle d'une simple « pause » [1][2].",
-  "points": [
-   "Le taux préférentiel des banques, celui qui sert de base aux crédits des particuliers, reste à 10,75 % [3].",
-   "L'inflation est montée à 5,2 % en octobre, contre 4,5 % en septembre, poussée par l'alimentation et le carburant [3][4].",
-   "Le gouverneur Lesetja Kganyago a prévenu que la banque n'hésiterait pas à relever ses taux si nécessaire [3]. La banque redoute aussi qu'El Niño fasse grimper les prix alimentaires [5].",
-   "La banque RMB s'attend à une hausse de 0,25 point en janvier 2027 [3]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : l'Afrique du Sud est prise entre une inflation qui repart et une croissance faible : monter les taux freinerait encore l'activité [4].",
-   "Un vote à quatre contre trois montre que la hausse est proche : le prochain comité, en janvier, sera décisif pour les ménages endettés [2][3]."
-  ],
-  "forMe": "Et moi ? Le rand sud-africain réagit à ces décisions : pour un voyage en Afrique du Sud ou un placement dans les pays émergents, une hausse des taux à venir peut soutenir la monnaie [3].",
-  "figures": [
-   {
-    "src": 2,
-    "value": "4 contre 3",
-    "label": "vote pour garder le taux à 7,25 %"
-   },
-   {
-    "src": 3,
-    "value": "5,2 %",
-    "label": "inflation en octobre, contre 4,5 % en septembre"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "inflation-taux"
-  ],
-  "sources": [
-   {
-    "short": "EWN",
-    "name": "EWN, « Reserve Bank keeps rates on hold, but warns it's 'a pause for now' » (19 novembre 2026)",
-    "url": "https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now"
-   },
-   {
-    "short": "Mail & Guardian",
-    "name": "Mail & Guardian, « Reserve Bank holds rates at 7.25% as MPC split over possible hike » (19 novembre 2026)",
-    "url": "https://mg.co.za/news/south-africa/2026-11-19-reserve-bank-holds-rates-at-7-25-as-mpc-split-over-possible-hike/"
-   },
-   {
-    "short": "Daily Maverick",
-    "name": "Daily Maverick, « SA Reserve Bank ends the year with interest rate hold, but inflation spectre lingers » (19 novembre 2026)",
-    "url": "https://www.dailymaverick.co.za/article/2026-11-19-sa-reserve-bank-holds-rates-steady-at-year-end-but-inflation-spectre-lingers/"
-   },
-   {
-    "short": "Voice of the Cape",
-    "name": "Voice of the Cape, « Reserve Bank holds repo rate at 7.25% as inflation and weak growth weigh on economy » (19 novembre 2026)",
-    "url": "https://vocfm.co.za/reserve-bank-holds-repo-rate-at-7-25-as-inflation-and-weak-growth-weigh-on-economy/"
-   },
-   {
-    "short": "eNCA",
-    "name": "eNCA, « SA Reserve Bank keeps repo rate unchanged » (19 novembre 2026)",
-    "url": "https://www.enca.com/business-news-top-stories/sa-reserve-bank-keeps-repo-rate-unchanged"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-egypte-libye-neuf-accords",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Afrique",
-  "theme": "mix",
-  "zones": [
-   "Afrique",
-   "Europe"
-  ],
-  "geo": [
-   {
-    "coords": [
-     31.24,
-     30.04
-    ],
-    "name": "Le Caire, Égypte",
-    "label": "Égypte"
-   },
-   {
-    "coords": [
-     13.19,
-     32.89
-    ],
-    "name": "Tripoli, Libye",
-    "label": "Libye"
-   }
-  ],
-  "title": "Égypte-Libye : neuf accords sur le gaz et le pétrole signés au Caire, malgré la dispute sur les frontières maritimes avec la Turquie",
-  "summary": "Jeudi 19 novembre, au Caire, le président égyptien Abdel Fattah al-Sissi a reçu le Premier ministre libyen Abdel Hamid Dbeibah. Les deux pays ont signé neuf accords et protocoles, de l'énergie à la pêche, alors qu'ils s'opposent sur un accord maritime entre Tripoli et Ankara [1][2].",
-  "points": [
-   "Deux accords-cadres portent sur les infrastructures gazières et le raffinage du pétrole ; ils ont été signés par les ministres du Pétrole des deux pays [2][3].",
-   "Les autres textes portent sur l'éducation, la pêche et la communication [2][3].",
-   "L'Égypte juge « nul » l'accord maritime signé en 2019 entre la Libye et la Turquie, qui empiète selon elle sur ses droits en Méditerranée ; elle l'a écrit à l'ONU dans une note du 5 novembre [1].",
-   "Le Parlement de l'est libyen a ratifié cet accord le 20 octobre ; l'Union européenne a répondu dès le lendemain qu'il ne pouvait avoir aucun effet juridique sur les autres pays [4]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : l'Égypte se rapproche du gouvernement de Tripoli, après avoir longtemps soutenu son rival de l'est, Khalifa Haftar. Elle a rouvert le 7 novembre son ambassade à Tripoli, fermée depuis 2014 [4].",
-   "L'enjeu, ce sont les gisements de gaz de Méditerranée orientale : qui possède quelle zone maritime décide qui peut forer. La Grèce, Chypre et l'Égypte contestent l'accord turco-libyen [4]."
-  ],
-  "forMe": "Et moi ? La Libye et l'Égypte sont des fournisseurs de gaz et de pétrole proches de l'Europe. Leur entente compte pour l'approvisionnement énergétique européen, dont celui de la France [3][4].",
-  "figures": [
-   {
-    "src": 1,
-    "value": "9",
-    "label": "accords signés au Caire"
-   },
-   {
-    "src": 4,
-    "value": "12 ans",
-    "label": "de fermeture de l'ambassade d'Égypte à Tripoli"
-   }
-  ],
-  "culture": [],
-  "dossiers": [],
-  "sources": [
-   {
-    "short": "The National",
-    "name": "The National, « Egypt and Libya sign nine deals as El Sisi hosts Dbeibah in Cairo » (19 novembre 2026)",
-    "url": "https://www.thenationalnews.com/news/mena/2026/11/19/libyan-prime-minister-arrives-in-cairo-for-talks-amid-maritime-dispute/"
-   },
-   {
-    "short": "Egypt Daily News",
-    "name": "Egypt Daily News, « Egypt and Libya Sign Nine Agreements as President Sisi Meets Dbeibah in Cairo » (19 novembre 2026)",
-    "url": "https://egyptdailynews.com/egypt-and-libya-sign-nine-agreements-as/"
-   },
-   {
-    "short": "See News",
-    "name": "See News, « Egypt, Libya Sign 9 Cooperation Agreements, MoUs » (19 novembre 2026)",
-    "url": "https://see.news/egypt-libya-sign-9-cooperation-agreements-mous"
-   },
-   {
-    "short": "Euronews",
-    "name": "Euronews, « Egypt reopens Tripoli embassy after 12 years and raises concerns over Turkey-Libya maritime deal » (8 novembre 2026)",
-    "url": "https://www.euronews.com/2026/11/08/egypt-reopens-tripoli-embassy-after-12-years-and-raises-concerns-over-turkey-libya-maritim"
-   }
-  ]
- },
- {
-  "id": "2026-11-20-chine-taux-inchanges-18e-mois",
-  "date": "2026-11-20",
-  "level": 2,
-  "region": "Asie",
-  "theme": "eco",
-  "zones": [
-   "Asie"
-  ],
-  "geo": [
-   {
-    "coords": [
-     116.4,
-     39.9
-    ],
-    "name": "Pékin, Chine",
-    "label": "Chine"
-   }
-  ],
-  "title": "Chine : malgré une économie qui cale, Pékin laisse ses taux de crédit inchangés pour le 18e mois d'affilée",
-  "summary": "Vendredi 20 novembre, la Chine a maintenu ses taux de référence pour les crédits, les « taux préférentiels de prêt » : 3 % à un an et 3,5 % à cinq ans. C'est la 18e fois de suite qu'ils ne bougent pas [1][2][3].",
-  "points": [
-   "Le taux à un an sert de base aux prêts aux entreprises et aux ménages, celui à cinq ans aux crédits immobiliers [1][2].",
-   "La banque centrale (Banque populaire de Chine) a changé d'outil principal : ses prêts au jour le jour aux banques, à 1,25 %, sont devenus son opération quotidienne de référence [2].",
-   "Selon des analystes, ce changement revient à abaisser de 0,15 point le plancher des taux chinois, sans toucher aux taux affichés [2].",
-   "Citi, cité par Reuters, prévoit deux baisses de 0,1 point en 2027 [2]."
-  ],
-  "why": [
-   "Ce qu'il faut retenir : Pékin préfère des coups de pouce discrets, en changeant d'outil, à une baisse franche et visible de ses taux [2].",
-   "Les taux sont annoncés chaque mois par le Centre national de financement interbancaire [3]. Leur stabilité depuis un an et demi montre que la banque centrale garde ses munitions, alors que les analystes n'attendent pas de baisse avant 2027 [2]."
-  ],
-  "forMe": "Et moi ? La Chine est un grand client des entreprises européennes, du luxe à l'automobile. Si sa banque centrale tarde à relancer le crédit, leurs ventes là-bas restent sous pression [2].",
-  "figures": [
-   {
-    "src": 1,
-    "value": "3 %",
-    "label": "taux de crédit à un an"
-   },
-   {
-    "src": 2,
-    "value": "18e",
-    "label": "mois de suite sans changement"
-   }
-  ],
-  "culture": [],
-  "dossiers": [
-   "inflation-taux"
-  ],
-  "sources": [
-   {
-    "short": "FXStreet",
-    "name": "FXStreet, « Confirmed: PBOC leaves Loan Prime Rates unchanged in November » (20 novembre 2026)",
-    "url": "https://www.fxstreet.com/news/confirmed-pboc-leaves-loan-prime-rates-unchanged-in-november-202611200103"
-   },
-   {
-    "short": "investingLive",
-    "name": "investingLive, « China holds loan prime rates for an 18th month as the overnight rate takes over » (20 novembre 2026)",
-    "url": "https://investinglive.com/central-banks/china-holds-loan-prime-rates-for-an-18th-month-as-the-overnight-rate-takes-over/"
-   },
-   {
-    "short": "Dimsum Daily",
-    "name": "Dimsum Daily, « China keeps benchmark loan prime rates unchanged for November » (20 novembre 2026)",
-    "url": "https://www.dimsumdaily.hk/china-keeps-benchmark-loan-prime-rates-unchanged-for-november/"
    }
   ]
  },

@@ -2,12 +2,22 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-05",
+    "file": "lettres/2026-12-05.pdf",
+    "titles": [
+      "Le doute sur l'IA fait plonger les Bourses : Nvidia perd 7,8 %, le Nasdaq 2,4 % et Séoul 5 %",
+      "Ormuz : Téhéran exige ses sept conditions « sans exception », Trump juge que de nouvelles frappes israéliennes « auraient du sens », mais le pétrole recule",
+      "Christine Lagarde quittera la BCE en février pour prendre la tête du Forum de Davos, neuf mois avant la fin de son mandat"
+    ],
+    "fileDark": "lettres/2026-12-05-sombre.pdf"
+  },
+  {
     "date": "2026-12-04",
     "file": "lettres/2026-12-04.pdf",
     "titles": [
+      "États-Unis : l'économie perd 6 000 emplois en novembre, contre 86 000 créations attendues, mais la Fed devrait quand même monter ses taux mercredi",
       "Ormuz : à l'ONU, Guterres prévient que la crise des navires peut allumer de nouvelles guerres, pendant que les combats sont au plus fort depuis l'été",
-      "Trump raconte un coup de fil du patron de la Fed et réclame des baisses de taux, à cinq jours d'une hausse que tout le monde attend",
-      "Flotte fantôme russe : Paris et Londres réunissent 40 pays pour serrer l'étau sur les pétroliers de Moscou"
+      "Trump raconte un coup de fil du patron de la Fed et réclame des baisses de taux, à cinq jours d'une hausse que tout le monde attend"
     ],
     "fileDark": "lettres/2026-12-04-sombre.pdf"
   },

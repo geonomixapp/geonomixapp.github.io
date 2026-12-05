@@ -104,6 +104,23 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-07-lecornu-annonces-jeunesse",
+    "date": "2026-12-07",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Paris, France",
+    "title": "France : Sébastien Lecornu fait ses annonces pour les lycéens et les étudiants",
+    "why": "Le Premier ministre tient lundi 7 décembre une conférence de presse avec des « annonces importantes » pour la jeunesse, après plus de deux mois de blocages, et ces mesures doivent entrer dans le budget 2027 [1]. Leur coût pèsera sur un budget que le gouvernement veut faire adopter avant Noël.",
+    "news": "2026-12-05-lycees-etudiants-lecornu-annonces",
+    "sources": [
+      {
+        "short": "franceinfo",
+        "name": "franceinfo, « Le Premier ministre fera des annonces importantes concernant les lycéens et les étudiants lors d'une conférence de presse lundi 7 décembre » (4 décembre 2026)",
+        "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-unicredit-commerzbank-reglement",
     "date": "2026-12-07",
     "theme": "fin",
