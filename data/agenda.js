@@ -8,108 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-04-etats-unis-emploi-novembre",
-    "date": "2026-12-04",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Washington",
-    "title": "États-Unis : les chiffres de l'emploi de novembre",
-    "why": "Le Bureau des statistiques du travail publie le vendredi 4 décembre à 8 h 30 (heure de Washington) les créations d'emplois et le taux de chômage de novembre [1]. En octobre, l'économie avait créé 165 000 emplois et le chômage était descendu à 4,1 % [2] ; c'est le dernier rapport avant la réunion de la Fed des 8 et 9 décembre.",
-    "sources": [
-      {
-        "short": "BLS",
-        "name": "Bureau of Labor Statistics, calendrier des publications de décembre 2026",
-        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-      },
-      {
-        "short": "CNBC",
-        "name": "CNBC, « U.S. economy added 165,000 jobs in October… unemployment rate slips to 4.1% » (6 nov. 2026)",
-        "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-04-inde-rbi-taux",
-    "date": "2026-12-04",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Bombay, Inde",
-    "title": "Inde : la banque centrale décide de son taux",
-    "why": "Le comité de politique monétaire de la Banque centrale indienne (RBI) se réunit du 2 au 4 décembre, selon son calendrier officiel [1]. Avec une inflation remontée à 6,09 % en octobre, au-dessus du plafond de 6 % que vise la RBI, une nouvelle hausse du taux renchérirait le crédit pour 1,4 milliard d’habitants et pourrait soutenir la roupie.",
-    "sources": [
-      {
-        "short": "RBI",
-        "name": "Reserve Bank of India, « Meeting Schedule of the Monetary Policy Committee for 2026-2027 » (23 mars 2026)",
-        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62422"
-      },
-      {
-        "short": "Hello Banker",
-        "name": "Hello Banker, « RBI releases schedule of meeting of Monetary Policy Committee 2026-27 »",
-        "url": "https://hellobanker.in/rbi-releases-schedule-of-meeting-of-monetary-policy-committee-2026-27"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-04-canada-emploi-novembre",
-    "date": "2026-12-04",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Ottawa, Canada",
-    "title": "Canada : les chiffres de l'emploi de novembre",
-    "why": "Statistique Canada publie le vendredi 4 décembre à 8 h 30 (heure d'Ottawa) son enquête sur la population active de novembre [1][2]. En octobre, le pays avait perdu 4 700 emplois et le chômage était monté à 6,7 % [2] : c'est le dernier grand chiffre avant la décision de la Banque du Canada le 9 décembre.",
-    "sources": [
-      {
-        "short": "Statistique Canada",
-        "name": "Statistique Canada, calendrier des diffusions",
-        "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm"
-      },
-      {
-        "short": "Statistique Canada",
-        "name": "Statistique Canada, Le Quotidien, « Labour Force Survey, October 2026 » (6 nov. 2026)",
-        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-04-espagne-decompte-officiel-legislatives",
-    "date": "2026-12-04",
-    "theme": "geo",
-    "region": "Europe",
-    "place": "Espagne",
-    "title": "Espagne : décompte officiel des voix des législatives",
-    "why": "Les commissions électorales provinciales procèdent au décompte officiel du scrutin du 29 novembre [1]. Il doit confirmer les 132 sièges du PP et les 52 de Vox, soit 184 sièges sur 350 [1], une majorité qui ouvre la voie à l'investiture d'Alberto Núñez Feijóo.",
-    "news": "2026-11-30-espagne-feijoo-gagne-legislatives",
-    "sources": [
-      {
-        "short": "CNBC",
-        "name": "CNBC, « Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election » (30 novembre 2026)",
-        "url": "https://cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-04-italie-greve-generale",
-    "date": "2026-12-04",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Italie",
-    "title": "Italie : grève générale de 24 heures",
-    "why": "Plusieurs syndicats de base appellent à une grève générale dans tous les secteurs, sans la CGIL [2]. Les trains seront perturbés de 21 heures jeudi à 21 heures vendredi [1] : un test de la colère sociale en Italie avant la trêve de Noël du 18 décembre [2].",
-    "news": "2026-11-30-italie-greve-generale-4-decembre",
-    "sources": [
-      {
-        "short": "NonRev Travel News",
-        "name": "NonRev Travel News, « Italy: Nationwide General Strike on Dec. 4 to Hit Trains From Evening of Dec. 3 » (26 novembre 2026)",
-        "url": "https://nonrevtravelnews.com/2026/11/26/italy-nationwide-general-strike-on-dec-4-to-hit-trains-from-evening-of-dec-3/"
-      },
-      {
-        "short": "Vivere in Italien",
-        "name": "Vivere in Italien, « Italy: a strike-filled December kicks off with a general strike on 4 December » (novembre 2026)",
-        "url": "https://vivereinitalien.de/en/italy-a-strike-filled-december-kicks-off-with-a-general-strike-on-4-december"
-      }
-    ]
-  },
-  {
     "id": "2026-12-05-gambie-presidentielle",
     "date": "2026-12-05",
     "theme": "geo",
@@ -301,6 +199,27 @@ window.GEOCO.agenda = [
         "short": "Caixin",
         "name": "Caixin Global, « Vanke Seeks Second Extension on 1.2 Billion Yuan Bond » (27 novembre 2026)",
         "url": "https://www.caixinglobal.com/2026-11-27/vanke-seeks-second-extension-on-12-billion-yuan-bond-102509069.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-lululemon-resultats",
+    "date": "2026-12-08",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Vancouver, Canada",
+    "title": "Lululemon publie ses résultats du troisième trimestre",
+    "why": "La marque de vêtements de sport publie ses comptes du troisième trimestre le mardi 8 décembre, avec une conférence à 16 h 30 (heure de New York) [1]. Elle vise 2,29 à 2,32 milliards de dollars de ventes, et les analystes attendent un chiffre d'affaires en recul d'environ 10 % sur un an, selon Zacks [2] : un test pour la consommation américaine avant les fêtes.",
+    "sources": [
+      {
+        "short": "Lululemon (Yahoo Finance)",
+        "name": "lululemon athletica inc., « lululemon athletica inc. announces third quarter fiscal 2026 earnings conference call » (communiqué, 24 nov. 2026), via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-inc-announces-third-113000424.html"
+      },
+      {
+        "short": "TradingView (Zacks)",
+        "name": "TradingView (Zacks), « lululemon Q3 Earnings Preview: Can Product Innovation Aid Results? »",
+        "url": "https://www.tradingview.com/news/zacks:5fd643651094b:0-lululemon-q3-earnings-preview-can-product-innovation-aid-results/"
       }
     ]
   },
@@ -554,6 +473,27 @@ window.GEOCO.agenda = [
         "short": "G20 Research Group",
         "name": "G20 Research Group, université de Toronto",
         "url": "https://g20.utoronto.ca/summits/2026miami.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-oracle-resultats",
+    "date": "2026-12-14",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Austin, États-Unis",
+    "title": "Oracle publie ses résultats trimestriels",
+    "why": "Oracle doit publier le lundi 14 décembre ses résultats du deuxième trimestre de son exercice 2027 (septembre-novembre 2026) [1][2]. Les analystes attendent environ 21,75 milliards de dollars de chiffre d'affaires [2] : ses commandes dans le cloud et ses dépenses en centres de données sont scrutées comme un baromètre de l'investissement dans l'intelligence artificielle.",
+    "sources": [
+      {
+        "short": "Yahoo Finance",
+        "name": "Yahoo Finance, « Dear Oracle Stock Fans, Mark Your Calendars for December 14 » (déc. 2026)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/dear-oracle-stock-fans-mark-152946203.html"
+      },
+      {
+        "short": "El Fondo",
+        "name": "El Fondo, « Oracle reports second-quarter results on Monday » (aperçu des résultats du T2 2027)",
+        "url": "https://www.el-fondo.com/en/news/oracle-reports-second-quarter-results-on-monday"
       }
     ]
   },
@@ -835,6 +775,27 @@ window.GEOCO.agenda = [
         "short": "SEC",
         "name": "Micron Technology, formulaire 8-K, communiqué des résultats du quatrième trimestre de l'exercice 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-nike-resultats",
+    "date": "2026-12-17",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Beaverton, États-Unis",
+    "title": "Nike publie ses résultats du deuxième trimestre",
+    "why": "Nike publie le jeudi 17 décembre, vers 13 h 15 (heure du Pacifique), après la clôture de Wall Street, ses comptes du deuxième trimestre de son exercice 2027 (septembre-novembre) [1][2]. Ils couvrent le début de la saison des fêtes et diront si la demande de chaussures et de vêtements de sport résiste aux droits de douane et à l'inflation.",
+    "sources": [
+      {
+        "short": "Nike",
+        "name": "NIKE, Inc., « NIKE, Inc. Announces Second Quarter Fiscal 2027 Earnings and Conference Call » (communiqué, 20 nov. 2026)",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "short": "Stockhouse",
+        "name": "Stockhouse, reprise du communiqué de Nike (20 nov. 2026)",
+        "url": "https://stockhouse.com/news/press-releases/2026/11/20/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
       }
     ]
   },

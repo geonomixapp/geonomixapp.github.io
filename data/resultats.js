@@ -1662,6 +1662,102 @@ window.GEOCO.resultats = [
     }
   },
   {
+    "id": "bmo-t4-2026",
+    "company": "BMO Groupe financier (Banque de Montréal)",
+    "ticker": "BMO",
+    "country": "CA",
+    "sector": "Banque",
+    "date": "2026-12-02",
+    "time": "open",
+    "period": "T4 de l'exercice 2026 (août-octobre 2026)",
+    "lines": [
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$ CA",
+        "exp": 3.74,
+        "act": 3.74,
+        "prev": 3.28,
+        "src": 7
+      },
+      {
+        "label": "Revenus",
+        "unit": "Md$ CA",
+        "exp": 9.93,
+        "act": 9.68,
+        "src": 7
+      }
+    ],
+    "guidance": {
+      "dir": "maintenu",
+      "text": "BMO ne donne pas d'objectif chiffré trimestriel ; elle relève son dividende trimestriel de 6 cents, à 1,77 dollar canadien (+4 % sur le trimestre, +6 % sur un an) [6]."
+    },
+    "summary": "La Banque de Montréal publie un bénéfice ajusté en hausse de 14 % par action, conforme aux attentes, rate les revenus attendus mais relève son dividende ; son action grimpe [6][7][9].",
+    "points": [
+      "Bénéfice net de 2,520 milliards de dollars canadiens au quatrième trimestre (2,295 milliards un an plus tôt) ; bénéfice ajusté de 2,760 milliards, en hausse de 10 % [6].",
+      "Bénéfice par action ajusté de 3,74 dollars, en hausse de 14 % sur un an [6], conforme au consensus d'environ 3,73 à 3,74 dollars cité par Investing.com [7] ; Chartmill attendait 3,78 dollars [3].",
+      "Revenus de 9,68 milliards de dollars, sous les 9,93 milliards attendus [7][8].",
+      "Sur l'exercice 2026, bénéfice par action ajusté de 14,85 dollars (+22 %) et bénéfice ajusté de 10,903 milliards [6].",
+      "Dividende trimestriel porté à 1,77 dollar, en hausse de 6 % sur un an [6]."
+    ],
+    "sources": [
+      {
+        "short": "BMO",
+        "name": "BMO Groupe financier, « Media Advisory - BMO Financial Group to Announce its Fourth Quarter and Fiscal 2026 Results » (via Placera), 5 nov. 2026",
+        "url": "https://www.placera.se/pressmeddelanden/bank-of-montreal-media-advisory-bmo-financial-group-to-announce-its-fourth-quarter-and-fiscal-2026-results-20261105"
+      },
+      {
+        "short": "BMO",
+        "name": "BMO, « Q4|26 Investor Community Conference Call » (invitation)",
+        "url": "https://www.bmo.com/ir/qtrinfo/1/2026-q4/Q4_26_Invite.pdf"
+      },
+      {
+        "short": "Chartmill",
+        "name": "Chartmill, « Bank of Montreal (BMO.CA) Earnings & Revenue Estimates »",
+        "url": "https://www.chartmill.com/stock/quote/BMO.CA/estimates"
+      },
+      {
+        "short": "BMO (SEC)",
+        "name": "Banque de Montréal, communiqué du troisième trimestre 2026 (formulaire 6-K, sec.gov), août 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000927971/000092797126000106/q32026earningsrelease.htm"
+      },
+      {
+        "short": "BMO",
+        "name": "BMO, « BMO Financial Group Reports Fourth Quarter and Fiscal 2025 Results », 4 déc. 2025",
+        "url": "https://newsroom.bmo.com/2025-12-04-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2025-Results"
+      },
+      {
+        "short": "BMO",
+        "name": "BMO Groupe financier, « BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results » (communiqué), 2 déc. 2026",
+        "url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com Canada, « BMO, Scotiabank earnings show diverging performance as investors weigh results », 2 déc. 2026",
+        "url": "https://ca.investing.com/news/stock-market-news/bmo-scotiabank-earnings-show-diverging-performance-as-investors-weigh-results-93CH-4991663"
+      },
+      {
+        "short": "Investing.com",
+        "name": "Investing.com, « BMO Q4 2026 slides: record profit, revenue miss as ROE hits 13.3% », 2 déc. 2026",
+        "url": "https://www.investing.com/news/company-news/bmo-q4-2026-slides-record-profit-revenue-miss-as-roe-hits-133-93CH-5061867"
+      },
+      {
+        "short": "Kalkine",
+        "name": "Kalkine, « Why TSX:BMO jumped on the S&P/TSX Composite: higher fourth-quarter profit, lower loan-loss provisions and a dividend hike », déc. 2026",
+        "url": "https://kalkine.ca/news/premium/why-tsxbmo-jumped-on-the-sptsx-composite-higher-fourth-quarter-profit-lower-loan-loss-provisions-and-a-dividend-hike"
+      },
+      {
+        "short": "MarketScreener",
+        "name": "MarketScreener, « Transcript : Bank of Montreal, Q4 2026 Earnings Call, Dec 02, 2026 »",
+        "url": "https://www.marketscreener.com/news/transcript-bank-of-montreal-q4-2026-earnings-call-dec-02-2026-ce7851dcdf81f421"
+      }
+    ],
+    "verdict": "mitige",
+    "move": {
+      "value": "+3,5 à 4 %",
+      "text": "à la clôture à Toronto mercredi : +3,5 % à 230,73 dollars canadiens selon Kalkine [9], environ +4 % à 231,91 dollars selon Investing.com [7] et MarketScreener [10]"
+    }
+  },
+  {
     "id": "rbc-t4-2026",
     "company": "Banque Royale du Canada (RBC)",
     "ticker": "RY",
@@ -1843,102 +1939,6 @@ window.GEOCO.resultats = [
     }
   },
   {
-    "id": "bmo-t4-2026",
-    "company": "BMO Groupe financier (Banque de Montréal)",
-    "ticker": "BMO",
-    "country": "CA",
-    "sector": "Banque",
-    "date": "2026-12-02",
-    "time": "open",
-    "period": "T4 de l'exercice 2026 (août-octobre 2026)",
-    "lines": [
-      {
-        "label": "Bénéfice par action ajusté",
-        "unit": "$ CA",
-        "exp": 3.74,
-        "act": 3.74,
-        "prev": 3.28,
-        "src": 7
-      },
-      {
-        "label": "Revenus",
-        "unit": "Md$ CA",
-        "exp": 9.93,
-        "act": 9.68,
-        "src": 7
-      }
-    ],
-    "guidance": {
-      "dir": "maintenu",
-      "text": "BMO ne donne pas d'objectif chiffré trimestriel ; elle relève son dividende trimestriel de 6 cents, à 1,77 dollar canadien (+4 % sur le trimestre, +6 % sur un an) [6]."
-    },
-    "summary": "La Banque de Montréal publie un bénéfice ajusté en hausse de 14 % par action, conforme aux attentes, rate les revenus attendus mais relève son dividende ; son action grimpe [6][7][9].",
-    "points": [
-      "Bénéfice net de 2,520 milliards de dollars canadiens au quatrième trimestre (2,295 milliards un an plus tôt) ; bénéfice ajusté de 2,760 milliards, en hausse de 10 % [6].",
-      "Bénéfice par action ajusté de 3,74 dollars, en hausse de 14 % sur un an [6], conforme au consensus d'environ 3,73 à 3,74 dollars cité par Investing.com [7] ; Chartmill attendait 3,78 dollars [3].",
-      "Revenus de 9,68 milliards de dollars, sous les 9,93 milliards attendus [7][8].",
-      "Sur l'exercice 2026, bénéfice par action ajusté de 14,85 dollars (+22 %) et bénéfice ajusté de 10,903 milliards [6].",
-      "Dividende trimestriel porté à 1,77 dollar, en hausse de 6 % sur un an [6]."
-    ],
-    "sources": [
-      {
-        "short": "BMO",
-        "name": "BMO Groupe financier, « Media Advisory - BMO Financial Group to Announce its Fourth Quarter and Fiscal 2026 Results » (via Placera), 5 nov. 2026",
-        "url": "https://www.placera.se/pressmeddelanden/bank-of-montreal-media-advisory-bmo-financial-group-to-announce-its-fourth-quarter-and-fiscal-2026-results-20261105"
-      },
-      {
-        "short": "BMO",
-        "name": "BMO, « Q4|26 Investor Community Conference Call » (invitation)",
-        "url": "https://www.bmo.com/ir/qtrinfo/1/2026-q4/Q4_26_Invite.pdf"
-      },
-      {
-        "short": "Chartmill",
-        "name": "Chartmill, « Bank of Montreal (BMO.CA) Earnings & Revenue Estimates »",
-        "url": "https://www.chartmill.com/stock/quote/BMO.CA/estimates"
-      },
-      {
-        "short": "BMO (SEC)",
-        "name": "Banque de Montréal, communiqué du troisième trimestre 2026 (formulaire 6-K, sec.gov), août 2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000927971/000092797126000106/q32026earningsrelease.htm"
-      },
-      {
-        "short": "BMO",
-        "name": "BMO, « BMO Financial Group Reports Fourth Quarter and Fiscal 2025 Results », 4 déc. 2025",
-        "url": "https://newsroom.bmo.com/2025-12-04-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2025-Results"
-      },
-      {
-        "short": "BMO",
-        "name": "BMO Groupe financier, « BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results » (communiqué), 2 déc. 2026",
-        "url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results"
-      },
-      {
-        "short": "Investing.com",
-        "name": "Investing.com Canada, « BMO, Scotiabank earnings show diverging performance as investors weigh results », 2 déc. 2026",
-        "url": "https://ca.investing.com/news/stock-market-news/bmo-scotiabank-earnings-show-diverging-performance-as-investors-weigh-results-93CH-4991663"
-      },
-      {
-        "short": "Investing.com",
-        "name": "Investing.com, « BMO Q4 2026 slides: record profit, revenue miss as ROE hits 13.3% », 2 déc. 2026",
-        "url": "https://www.investing.com/news/company-news/bmo-q4-2026-slides-record-profit-revenue-miss-as-roe-hits-133-93CH-5061867"
-      },
-      {
-        "short": "Kalkine",
-        "name": "Kalkine, « Why TSX:BMO jumped on the S&P/TSX Composite: higher fourth-quarter profit, lower loan-loss provisions and a dividend hike », déc. 2026",
-        "url": "https://kalkine.ca/news/premium/why-tsxbmo-jumped-on-the-sptsx-composite-higher-fourth-quarter-profit-lower-loan-loss-provisions-and-a-dividend-hike"
-      },
-      {
-        "short": "MarketScreener",
-        "name": "MarketScreener, « Transcript : Bank of Montreal, Q4 2026 Earnings Call, Dec 02, 2026 »",
-        "url": "https://www.marketscreener.com/news/transcript-bank-of-montreal-q4-2026-earnings-call-dec-02-2026-ce7851dcdf81f421"
-      }
-    ],
-    "verdict": "mitige",
-    "move": {
-      "value": "+3,5 à 4 %",
-      "text": "à la clôture à Toronto mercredi : +3,5 % à 230,73 dollars canadiens selon Kalkine [9], environ +4 % à 231,91 dollars selon Investing.com [7] et MarketScreener [10]"
-    }
-  },
-  {
     "id": "td-t4-2026",
     "company": "Banque TD (Groupe Banque TD)",
     "ticker": "TD",
@@ -2046,38 +2046,149 @@ window.GEOCO.resultats = [
     "date": "2026-12-04",
     "time": "open",
     "period": "T4 de l'exercice 2026 (août-octobre 2026)",
-    "lines": [],
-    "guidance": {
-      "dir": "attendu",
-      "text": "La banque présentera le même jour un plan stratégique pour faire grandir sa plateforme canadienne, après le rachat de la Banque canadienne de l'Ouest [1][3]."
-    },
-    "summary": "La Banque Nationale publie ses comptes annuels et dévoile en même temps sa stratégie pour les prochaines années [1].",
-    "points": [
-      "Documents publiés vers 5 h 30, heure de Montréal, le vendredi 4 décembre, puis conférence prolongée de 90 minutes à 8 h [1].",
-      "La banque a déjà retraité ses informations financières complémentaires depuis début 2024, sans effet sur ses résultats consolidés [1].",
-      "Il y a un an, la Banque Nationale avait dégagé 1,06 milliard de dollars canadiens de bénéfice au quatrième trimestre et relevé son dividende [4].",
-      "On regardera l'intégration de la Banque canadienne de l'Ouest et les objectifs du plan stratégique [1][3]."
+    "lines": [
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$ CA",
+        "exp": 3.26,
+        "act": 3.29,
+        "prev": 2.82,
+        "src": 2
+      },
+      {
+        "label": "Résultat net",
+        "unit": "Md$ CA",
+        "act": 1.256,
+        "prev": 1.059,
+        "src": 1
+      },
+      {
+        "label": "Provisions pour pertes sur créances",
+        "unit": "M$ CA",
+        "exp": 241,
+        "act": 240,
+        "src": 7
+      }
     ],
+    "summary": "La Banque Nationale bat de peu les attentes au quatrième trimestre, relève son dividende et se fixe des objectifs plus ambitieux pour 2029 ; l'action grimpe à Toronto [1][2][3][6].",
+    "points": [
+      "Résultat net de 1,256 milliard de dollars canadiens au quatrième trimestre, en hausse de 19 % sur un an (1,059 milliard), soit 3,13 dollars par action dilué [1][9].",
+      "Bénéfice par action ajusté de 3,29 dollars, contre 2,82 un an plus tôt : LSEG attendait 3,26 dollars [2], le consensus cité par Investing.com 3,27 dollars [4] ; en revanche, le résultat net reste sous la moyenne des analystes (1,28 milliard), selon CMT News [7].",
+      "Provisions pour pertes sur créances de 240 millions de dollars, pour 241 millions attendus [7] ; le ratio de fonds propres CET1 recule à 13,2 %, contre 13,8 % un an plus tôt [9].",
+      "Sur l'exercice 2026, bénéfice par action ajusté de 13,17 dollars (+17 %) et rendement des capitaux propres de 16,5 % [10] ; le dividende trimestriel est relevé de 11 cents, à 1,43 dollar (+8 %) [1].",
+      "Le plan stratégique prévoit la fermeture de 30 % des succursales d'ici deux ans, après l'intégration de la Banque canadienne de l'Ouest [8]."
+    ],
+    "verdict": "mieux",
+    "guidance": {
+      "dir": "releve",
+      "text": "Nouveaux objectifs pour l'exercice 2029 : une croissance du bénéfice par action d'environ 12 % par an, contre 5 à 10 % auparavant, et un rendement des capitaux propres de 18,5 % [6] ; pour 2027, la banque vise environ 10 % de croissance du bénéfice par action et un rendement supérieur à 17 % [10]."
+    },
+    "move": {
+      "value": "+4,5 %",
+      "text": "à la Bourse de Toronto le jour des résultats, selon Boursorama (Reuters) [3] ; le titre gagnait 3,1 % en matinée, à 208,37 dollars, selon Les Affaires [5]"
+    },
     "sources": [
       {
         "short": "Banque Nationale",
-        "name": "Banque Nationale du Canada, « National Bank of Canada to Report Fourth Quarter and Fiscal 2026 Results and Provide Strategic Update on December 4, 2026 » (via Cantech Letter), 29 oct. 2026",
-        "url": "https://www.cantechletter.com/newswires/national-bank-of-canada-to-report-fourth-quarter-and-fiscal-2026-results-and-provide-strategic-update-on-december-4-2026-releases-changes-to-supplementary-financial-information-ahead-of-year-end-rep/"
+        "name": "Banque Nationale du Canada, « La Banque Nationale du Canada divulgue ses résultats du quatrième trimestre et de l'exercice 2026 et hausse son dividende trimestriel de 11 cents, à 1,43 $ par action » (communiqué, Newswire), 4 déc. 2026",
+        "url": "https://www.newswire.ca/fr/news-releases/la-banque-nationale-du-canada-divulgue-ses-resultats-du-quatrieme-trimestre-et-de-l-exercice-2026-et-hausse-son-dividende-trimestriel-de-11-cents-a-1-43-par-action-839407348.html"
       },
       {
-        "short": "Banque Nationale",
-        "name": "Banque Nationale du Canada, « Relations investisseurs »",
-        "url": "https://www.nbc.ca/about-us/investors.html"
+        "short": "Boursorama (Reuters)",
+        "name": "Boursorama (Reuters), « Le bénéfice trimestriel de la Banque Nationale du Canada bondit grâce à la bonne santé de ses activités bancaires nationales », 4 déc. 2026",
+        "url": "https://www.boursorama.com/bourse/actualites/le-benefice-trimestriel-de-la-banque-nationale-du-canada-bondit-grace-a-la-bonne-sante-de-ses-activites-bancaires-nationales-e655ec284c29d89e836c4a26b3b701a8"
       },
       {
-        "short": "Investment Executive",
-        "name": "Investment Executive, « National Bank profits up as it works to integrate Canadian Western Bank »",
-        "url": "https://www.investmentexecutive.com/?p=300"
+        "short": "Boursorama (Reuters)",
+        "name": "Boursorama (Reuters), « La Banque Nationale du Canada dépasse les prévisions de bénéfices », 4 déc. 2026",
+        "url": "https://www.boursorama.com/bourse/actualites/la-banque-nationale-du-canada-depasse-les-previsions-de-benefices-e655ec284c29d89e836c4a26b3b701a8"
       },
       {
-        "short": "Barchart",
-        "name": "Barchart, « National Bank reports $1.06B fourth-quarter profit, raises dividend », déc. 2025",
-        "url": "https://www.barchart.com/story/news/36428672/national-bank-reports-1-06b-fourth-quarter-profit-raises-dividend"
+        "short": "Investing.com",
+        "name": "Investing.com, « Earnings call transcript: National Bank of Canada tops Q4 2026 EPS forecast », déc. 2026",
+        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-national-bank-of-canada-tops-q4-2026-eps-forecast-93CH-5067590"
+      },
+      {
+        "short": "Les Affaires",
+        "name": "Les Affaires, « “On peut faire mieux” : Banque Nationale veut augmenter ses profits de 12 % par année », 4 déc. 2026",
+        "url": "https://www.lesaffaires.com/bourse/actualites-boursieres/la-banque-nationale-augmente-son-dividende-apres-une-hausse-de-son-benefice/"
+      },
+      {
+        "short": "Morningstar",
+        "name": "Morningstar, « National Bank of Canada Earnings: Strong Results and Medium-Term Targets Raised », déc. 2026",
+        "url": "https://global.morningstar.com/en-ca/stocks/national-bank-canada-earnings-strong-results-medium-term-targets-raised"
+      },
+      {
+        "short": "CMT News",
+        "name": "Canadian Mortgage Trends, « National Bank profit beats, eyeing 18.5% return target », déc. 2026",
+        "url": "https://www.canadianmortgagetrends.com/2026/12/national-bank-profit-beats-eyeing-18-5-return-target/"
+      },
+      {
+        "short": "La Presse",
+        "name": "La Presse, « Banque Nationale : fermeture de 30 % des succursales d'ici deux ans », 4 déc. 2026",
+        "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-04/banque-nationale/fermeture-de-30-des-succursales-d-ici-deux-ans.php"
+      },
+      {
+        "short": "TradingView",
+        "name": "TradingView News, « National Bank of Canada (NA) Q4 Net Income Rises 19%; Dividend Up 8% », 4 déc. 2026",
+        "url": "https://www.tradingview.com/news/tradingview:48d1360e4c7ba:0-national-bank-of-canada-na-q4-net-income-rises-19-dividend-up-8/"
+      },
+      {
+        "short": "Yahoo Finance",
+        "name": "Yahoo Finance, « National Bank of Canada Q4 Earnings Call Highlights », 4 déc. 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/national-bank-canada-q4-earnings-171309051.html"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-t3-2026",
+    "company": "Lululemon",
+    "ticker": "LULU",
+    "country": "CA",
+    "sector": "Vêtements de sport",
+    "date": "2026-12-08",
+    "time": "close",
+    "period": "T3 de l'exercice 2026 (août-octobre 2026)",
+    "lines": [
+      {
+        "label": "Chiffre d'affaires",
+        "unit": "Md$",
+        "exp": 2.31,
+        "src": 2
+      },
+      {
+        "label": "Bénéfice par action",
+        "unit": "$",
+        "exp": 0.98,
+        "src": 2
+      }
+    ],
+    "guidance": {
+      "dir": "attendu",
+      "text": "La direction avait annoncé 2,29 à 2,32 milliards de dollars de ventes et 0,93 à 0,98 dollar de bénéfice par action pour le trimestre [2]."
+    },
+    "summary": "La marque canadienne de vêtements de sport publie ses comptes d'automne, les premiers sous sa nouvelle directrice générale [1][3].",
+    "points": [
+      "Résultats le mardi 8 décembre après la clôture de Wall Street, conférence à 16 h 30, heure de New York [1].",
+      "Zacks attend environ 2,31 milliards de dollars de chiffre d'affaires, en recul de 10,1 % sur un an, et 0,98 dollar de bénéfice par action [2].",
+      "Première conférence de résultats pour Heidi O'Neill, directrice générale depuis le 8 septembre [3].",
+      "On regardera les ventes en Amérique du Nord et les prévisions pour la saison des fêtes."
+    ],
+    "sources": [
+      {
+        "short": "Lululemon (Yahoo Finance)",
+        "name": "lululemon athletica inc., « lululemon athletica inc. announces third quarter fiscal 2026 earnings conference call » (communiqué, 24 nov. 2026), via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-inc-announces-third-113000424.html"
+      },
+      {
+        "short": "TradingView (Zacks)",
+        "name": "TradingView (Zacks), « lululemon Q3 Earnings Preview: Can Product Innovation Aid Results? »",
+        "url": "https://www.tradingview.com/news/zacks:5fd643651094b:0-lululemon-q3-earnings-preview-can-product-innovation-aid-results/"
+      },
+      {
+        "short": "The Motley Fool",
+        "name": "The Motley Fool, « Lululemon's Turnaround Checklist: What Needs to Go Right » (4 déc. 2026)",
+        "url": "https://www.fool.com/investing/2026/12/04/lululemon-s-turnaround-checklist-what-needs-to-go-right/"
       }
     ]
   },
@@ -2219,6 +2330,57 @@ window.GEOCO.resultats = [
     ]
   },
   {
+    "id": "oracle-t2-2027",
+    "company": "Oracle",
+    "ticker": "ORCL",
+    "country": "US",
+    "sector": "Logiciels et cloud",
+    "date": "2026-12-14",
+    "time": "close",
+    "period": "T2 de l'exercice 2027 (septembre-novembre 2026)",
+    "lines": [
+      {
+        "label": "Chiffre d'affaires",
+        "unit": "Md$",
+        "exp": 21.75,
+        "src": 2
+      },
+      {
+        "label": "Bénéfice par action ajusté",
+        "unit": "$",
+        "exp": 1.93,
+        "src": 2
+      }
+    ],
+    "guidance": {
+      "dir": "attendu",
+      "text": "En septembre, Oracle avait annoncé pour ce trimestre un bénéfice par action ajusté de 1,85 à 1,93 dollar, selon MarketBeat [3]."
+    },
+    "summary": "Oracle, devenu un baromètre des dépenses dans l'intelligence artificielle, publie ses comptes du deuxième trimestre de son exercice [1][2].",
+    "points": [
+      "Résultats attendus le lundi 14 décembre après la clôture de Wall Street [1][2].",
+      "Les analystes attendent environ 21,75 milliards de dollars de chiffre d'affaires et 1,93 dollar de bénéfice par action ajusté, selon El Fondo [2].",
+      "On regardera le carnet de commandes du cloud, les dépenses d'investissement dans les centres de données et la dette."
+    ],
+    "sources": [
+      {
+        "short": "Yahoo Finance",
+        "name": "Yahoo Finance, « Dear Oracle Stock Fans, Mark Your Calendars for December 14 » (déc. 2026)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/dear-oracle-stock-fans-mark-152946203.html"
+      },
+      {
+        "short": "El Fondo",
+        "name": "El Fondo, « Oracle reports second-quarter results on Monday » (aperçu du T2 2027)",
+        "url": "https://www.el-fondo.com/en/news/oracle-reports-second-quarter-results-on-monday"
+      },
+      {
+        "short": "MarketBeat",
+        "name": "MarketBeat, « Oracle (NYSE:ORCL) Updates Q2 2027 Earnings Guidance » (10 sept. 2026)",
+        "url": "https://www.marketbeat.com/instant-alerts/guidance-oracle-nyse-orcl-updates-q2-2027-earnings-guidance-2026-09-10/"
+      }
+    ]
+  },
+  {
     "id": "micron-t1-2027",
     "company": "Micron",
     "ticker": "MU",
@@ -2256,6 +2418,78 @@ window.GEOCO.resultats = [
         "short": "SEC",
         "name": "Micron Technology, formulaire 8-K, communiqué des résultats du quatrième trimestre de l'exercice 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+      }
+    ]
+  },
+  {
+    "id": "accenture-t1-2027",
+    "company": "Accenture",
+    "ticker": "ACN",
+    "country": "IE",
+    "sector": "Conseil et services informatiques",
+    "date": "2026-12-17",
+    "time": "open",
+    "period": "T1 de l'exercice 2027 (septembre-novembre 2026)",
+    "lines": [
+      {
+        "label": "Chiffre d'affaires",
+        "unit": "Md$",
+        "exp": 19.4,
+        "src": 2
+      }
+    ],
+    "guidance": {
+      "dir": "attendu",
+      "text": "Accenture avait annoncé le 1er octobre un chiffre d'affaires de 19,0 à 19,6 milliards de dollars pour ce trimestre, selon MarketBeat [2]."
+    },
+    "summary": "Le géant du conseil publie ses comptes d'automne, un baromètre des dépenses des entreprises en informatique et en intelligence artificielle [1][2].",
+    "points": [
+      "Communiqué avant l'ouverture de Wall Street, puis conférence le jeudi 17 décembre à 8 h, heure de New York [1].",
+      "Le consensus cité par MarketBeat attend environ 19,4 milliards de dollars de chiffre d'affaires [2].",
+      "On regardera les nouvelles commandes, en particulier dans l'IA générative."
+    ],
+    "sources": [
+      {
+        "short": "Accenture",
+        "name": "Accenture, « Accenture to Announce First-Quarter Fiscal 2027 Results » (communiqué, 1er déc. 2026)",
+        "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+      },
+      {
+        "short": "MarketBeat",
+        "name": "MarketBeat, « Accenture (ACN) Earnings Date and Reports »",
+        "url": "https://www.marketbeat.com/stocks/NYSE/ACN/earnings/"
+      }
+    ]
+  },
+  {
+    "id": "nike-t2-2027",
+    "company": "Nike",
+    "ticker": "NKE",
+    "country": "US",
+    "sector": "Vêtements de sport",
+    "date": "2026-12-17",
+    "time": "close",
+    "period": "T2 de l'exercice 2027 (septembre-novembre 2026)",
+    "lines": [],
+    "guidance": {
+      "dir": "attendu",
+      "text": "Nike donnera ses perspectives pour la suite de l'exercice lors de sa conférence de 14 h, heure du Pacifique [1]."
+    },
+    "summary": "Nike publie ses comptes du deuxième trimestre, qui couvrent le début de la saison des fêtes [1].",
+    "points": [
+      "Résultats vers 13 h 15, heure du Pacifique, le jeudi 17 décembre, après la clôture de Wall Street, puis conférence à 14 h [1].",
+      "On regardera les ventes en Chine et en Amérique du Nord, les stocks et l'effet des droits de douane sur les marges."
+    ],
+    "sources": [
+      {
+        "short": "Nike",
+        "name": "NIKE, Inc., « NIKE, Inc. Announces Second Quarter Fiscal 2027 Earnings and Conference Call » (communiqué, 20 nov. 2026)",
+        "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+      },
+      {
+        "short": "Stockhouse",
+        "name": "Stockhouse, reprise du communiqué de Nike (20 nov. 2026)",
+        "url": "https://stockhouse.com/news/press-releases/2026/11/20/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
       }
     ]
   }

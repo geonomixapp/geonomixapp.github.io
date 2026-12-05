@@ -7,7 +7,7 @@
 
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.indicators = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "latest": [
     {
       "group": "Économie",
@@ -670,6 +670,31 @@ window.GEOCO.indicators = {
           "short": "LaPresse (Istat)",
           "name": "LaPresse, « Istat: Inflation stable at 5.5 per cent in November » (30 nov. 2026, estimation provisoire de l’Istat) ; voir aussi IndexBox, « Italy CPI November 2026: Annual Inflation Steady at 5.5% »",
           "url": "https://uk.lapresse.it/economy-en/2026/11/30/istat-inflation-stable-at-5-5-per-cent-in-november-the-so-called-shopping-basket-rises/"
+        },
+        {
+          "short": "AA (TurkStat)",
+          "name": "Anadolu Agency, « Türkiye's annual inflation ticks up to 30.08% in November » (3 déc. 2026, chiffres de TurkStat) ; voir aussi Turkish Minute",
+          "url": "https://www.aa.com.tr/en/economy/turkiye-s-annual-inflation-ticks-up-to-3008-in-november/4146214"
+        },
+        {
+          "short": "OFS",
+          "name": "Office fédéral de la statistique, « Consumer prices fell by 0.3% in November » (2 déc. 2026 : +1,4 % sur un an)",
+          "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+        },
+        {
+          "short": "Diario Correo (INEI)",
+          "name": "Diario Correo, « Inflación anual se disparó y alcanzó 6.27% en noviembre en Lima Metropolitana » (1er déc. 2026, chiffres de l'INEI) ; voir aussi Canal N, « La inflación anual en Lima supera el 6%, según informó el INEI »",
+          "url": "https://diariocorreo.pe/economia/inflacion-anual-se-disparo-y-alcanzo-627-en-noviembre-en-lima-metropolitana-noticia/"
+        },
+        {
+          "short": "Philstar (PSA)",
+          "name": "The Philippine Star, « Inflation slows to 7.4 percent in November » (5 déc. 2026, chiffres de la Philippine Statistics Authority) ; voir aussi The Manila Times",
+          "url": "https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november"
+        },
+        {
+          "short": "Bangkok Post",
+          "name": "Bangkok Post, « Thailand's headline inflation up 3.13% in November, below forecast » (4 déc. 2026, ministère du Commerce) ; voir aussi Xinhua",
+          "url": "https://www.bangkokpost.com/business/general/3366419/thailands-headline-inflation-up-313-in-november-below-forecast"
         }
       ],
       "values": {
@@ -1219,14 +1244,14 @@ window.GEOCO.indicators = {
           "s": 19
         },
         "604": {
-          "v": 5.25,
-          "d": "oct. 2026",
-          "s": 64
+          "v": 6.27,
+          "d": "nov. 2026",
+          "s": 77
         },
         "608": {
-          "v": 7.8,
-          "d": "oct. 2026",
-          "s": 38
+          "v": 7.4,
+          "d": "nov. 2026",
+          "s": 78
         },
         "616": {
           "v": 3.5,
@@ -1374,9 +1399,9 @@ window.GEOCO.indicators = {
           "s": 45
         },
         "756": {
-          "v": 1.5,
-          "d": "oct. 2026",
-          "s": 59
+          "v": 1.4,
+          "d": "nov. 2026",
+          "s": 76
         },
         "760": {
           "v": 24.8,
@@ -1389,9 +1414,9 @@ window.GEOCO.indicators = {
           "s": 1
         },
         "764": {
-          "v": 3.9,
-          "d": "oct. 2026",
-          "s": 61
+          "v": 3.13,
+          "d": "nov. 2026",
+          "s": 79
         },
         "768": {
           "v": 0.7,
@@ -1414,9 +1439,9 @@ window.GEOCO.indicators = {
           "s": 1
         },
         "792": {
-          "v": 29.8,
-          "d": "oct. 2026",
-          "s": 34
+          "v": 30.1,
+          "d": "nov. 2026",
+          "s": 75
         },
         "800": {
           "v": 4.6,
@@ -1825,6 +1850,21 @@ window.GEOCO.indicators = {
           "short": "INE Chile",
           "name": "INE Chile, « La tasa de desocupación nacional fue 10,0% en el trimestre agosto-octubre de 2026 » (27 nov. 2026)",
           "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026"
+        },
+        {
+          "short": "Fox Business (BLS)",
+          "name": "Fox Business, « November jobs report: US economy shed 6,000 jobs last month » (4 déc. 2026, chiffres du BLS : chômage à 4,0 %) ; voir aussi le communiqué du BLS « Employment Situation – November 2026 »",
+          "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+        },
+        {
+          "short": "The Hub (Statistique Canada)",
+          "name": "The Hub, « Jobless rate falls to 6.4% in November as fewer Canadians look for work » (4 déc. 2026, Enquête sur la population active de Statistique Canada)",
+          "url": "https://thehub.ca/2026/12/04/jobless-rate-falls-to-6-4-in-november-as-fewer-canadians-look-for-work/"
+        },
+        {
+          "short": "Milano Finanza (Istat)",
+          "name": "Milano Finanza, « Istat: il tasso di disoccupazione sale a ottobre al 6,5% » (2 déc. 2026, données provisoires de l'Istat) ; voir aussi ANSA",
+          "url": "https://www.milanofinanza.it/news/lavoro-istat-occupazione-in-crescita-a-ottobre-ma-sale-il-tasso-di-disoccupazione-202612021612116028"
         }
       ],
       "values": {
@@ -1859,9 +1899,9 @@ window.GEOCO.indicators = {
           "s": 1
         },
         "124": {
-          "v": 6.7,
-          "d": "oct. 2026",
-          "s": 26
+          "v": 6.4,
+          "d": "nov. 2026",
+          "s": 41
         },
         "132": {
           "v": 11.9,
@@ -2109,9 +2149,9 @@ window.GEOCO.indicators = {
           "s": 1
         },
         "380": {
-          "v": 6.3,
-          "d": "sept. 2026",
-          "s": 36
+          "v": 6.5,
+          "d": "oct. 2026",
+          "s": 42
         },
         "384": {
           "v": 2.3,
@@ -2539,9 +2579,9 @@ window.GEOCO.indicators = {
           "s": 32
         },
         "840": {
-          "v": 4.1,
-          "d": "oct. 2026",
-          "s": 25
+          "v": 4,
+          "d": "nov. 2026",
+          "s": 40
         },
         "854": {
           "v": 3.5,
