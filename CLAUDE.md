@@ -155,6 +155,8 @@ Contact de l'auteur (donné le 21 oct. 2026) : celestinnoury0@gmail.com, dans `d
 
 ## En attente de l'auteur
 
+- **Les 3 tâches planifiées sont EN PAUSE depuis le 5 déc. 2026** (demande de l'auteur : « pour pas manger trop de crédits, je te dis quand les remettre ») : actu du jour, dernière minute et mises à jour, complément de l'après-midi (`enabled: false`, consignes intactes). Les relancer seulement quand l'auteur le demande (update_trigger `enabled: true` sur les 3 triggers).
+
 - **Idée mise de côté (26 oct. 2026), à ressortir dès que l'auteur en reparle** : pour le classement du Duel, des **avatars qui font une course sur un échiquier** (chaque joueur a son avatar, il avance sur les cases selon ses points). Rien n'est fait ; l'auteur donnera les détails.
 
 - Vérifier que la routine publie bien sur le nouveau dépôt (consigne corrigée le 28 oct. 2026).
