@@ -604,7 +604,10 @@
         Math.max(0, 14 - (today - Date.parse(n.date + "T00:00:00")) / 864e5) * 3 + (n.impact === "monde" ? 8 : 0)));
       const ranked = [...placesFar].sort((a, b) => weight(b) - weight(a));
       // [altitude au-dessus de laquelle on montre ce palier, nombre de lieux]
-      const TIERS = [[2.55, 12], [2.15, 20], [1.85, 30], [1.6, 55], [1.4, Infinity]];
+      // Seulement sur téléphone (l'auteur, 8 déc. 2026 : « juste pour le téléphone, pas en tablette et ordi ») ;
+      // ailleurs, comme avant : toutes les actus principales de loin, les brèves en plus sous 1,55.
+      const PHONE = Math.min(screen.width, screen.height) < 600;
+      const TIERS = PHONE ? [[2.55, 12], [2.15, 20], [1.85, 30], [1.6, 55], [1.4, Infinity]] : [[1.55, Infinity]];
       const rawTier = (alt) => { for (let i = 0; i < TIERS.length; i++) if (alt >= TIERS[i][0]) return i; return TIERS.length; };
       // Un peu de marge au passage d'un palier : les points ne vont pas et viennent quand on s'arrête pile à la limite.
       const tierOf = (alt, cur) => {
@@ -716,7 +719,7 @@
 
             // Sur un écran étroit (téléphone), on recule pour voir toute la Terre.
       // Au départ, on voit la Terre entière, plus petite (demande de l'auteur, 8 déc. 2026) ; on zoome pour voir plus de points.
-      const homeAlt = () => (container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.6 : container.clientWidth < 600 ? 2.75 : 2.85);
+      const homeAlt = () => (PHONE ? 2.75 : container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.4 : 2.3);
       // Le globe s'ouvre sur la région du lecteur.
       const VIEWS = { "Europe": [38, 15], "Amériques": [12, -72], "Moyen-Orient": [27, 42], "Afrique": [6, 18], "Asie": [24, 100] };
       const [homeLat, homeLng] = VIEWS[region] || [28, 20];
