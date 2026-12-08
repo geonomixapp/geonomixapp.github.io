@@ -669,7 +669,7 @@
         <div class="globe-overlay">
           <p class="eyebrow">${today ? formatDate(today) : "Geonomix"}</p>
           <h1 class="headline">Le monde, <span class="grad mix">aujourd'hui.</span></h1>
-          <p class="globe-hint">${onGlobe.length} actus des deux dernières semaines. Touche un point lumineux pour comprendre ce qui s'y passe.</p>
+          <p class="globe-hint"><span class="hint-long">${onGlobe.length} actus des deux dernières semaines. Touche un point lumineux pour comprendre ce qui s'y passe.</span><span class="hint-short">${onGlobe.length} actus · touche un point lumineux</span></p>
           <form class="globe-search" role="search" autocomplete="off">
             <svg class="gs-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
             <input type="search" class="gs-input" enterkeyhint="search" aria-label="${I18N.t("Chercher un pays ou un événement")}" placeholder="${I18N.t("Un pays ou un événement (ex. Canada, pétrole)")}">
@@ -1014,6 +1014,14 @@
     if (!el || !window.GeocoGlobe) return hero && hero.classList.add("no-webgl");
 
     const { openSheet } = globeSheet(hero, sheet, () => currentGlobe && currentGlobe.reset());
+    // Téléphone : le globe commence sous la barre de recherche, avec un peu d'air (avant, il passait dessous).
+    const ov = hero.querySelector(".globe-overlay");
+    if (ov && hero.clientWidth < 600) {
+      const top = Math.round(ov.offsetTop + ov.offsetHeight + 12);
+      el.style.top = top + "px";
+      const rail = hero.querySelector(".scroll-rail");
+      if (rail) rail.style.top = top + "px";
+    }
 
     try {
       currentGlobe = await window.GeocoGlobe.mount(el, items, { onOpen: openSheet, region: I18N.region });

@@ -635,7 +635,7 @@
         .polygonsTransitionDuration(1100);
 
             // Sur un écran étroit (téléphone), on recule pour voir toute la Terre.
-      const homeAlt = () => (container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.4 : 2.3);
+      const homeAlt = () => (container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.4 : container.clientWidth < 600 ? 1.95 : 2.3);
       // Le globe s'ouvre sur la région du lecteur.
       const VIEWS = { "Europe": [38, 15], "Amériques": [12, -72], "Moyen-Orient": [27, 42], "Afrique": [6, 18], "Asie": [24, 100] };
       const [homeLat, homeLng] = VIEWS[region] || [28, 20];
@@ -661,15 +661,25 @@
         if (document.hidden) return;
         // Toutes les lectures d'abord, puis toutes les écritures : lire une position juste après avoir changé
         // une classe oblige le navigateur à tout recalculer, étiquette par étiquette (saccades sur iPad).
-        const labels = [...container.querySelectorAll(".globe-pin")]
-          .map((pin) => ({ pin, label: pin.querySelector(".globe-label"), n: Number(pin.dataset.n) || 1 }))
-          .filter((x) => x.label && x.pin.style.opacity !== "0")
+        const box = container.getBoundingClientRect();
+        // Téléphone (demande de l'auteur, 8 déc. 2026 : « plus d'espace, plus fluide, plus esthétique ») : moins d'étiquettes,
+        // jamais coupées au bord de l'écran, jamais posées sur le point lumineux d'un autre lieu.
+        const phone = box.width < 600;
+        const pins = [...container.querySelectorAll(".globe-pin")]
+          .filter((pin) => pin.style.opacity !== "0")
+          .map((pin) => ({ pin, label: pin.querySelector(".globe-label"), dot: pin.querySelector(".globe-dot"), n: Number(pin.dataset.n) || 1 }));
+        const dots = pins.map((x) => ({ pin: x.pin, r: x.dot ? x.dot.getBoundingClientRect() : null })).filter((d) => d.r && d.r.width);
+        const labels = pins
+          .filter((x) => x.label)
           .map((x) => ({ ...x, r: x.label.getBoundingClientRect() }))
           .filter((x) => x.r.width)
           .sort((a, b) => b.n - a.n);
-        const placed = [], hide = new Set();
-        labels.forEach(({ label, r }) => {
-          const hit = placed.some((q) => r.left < q.right + 4 && r.right + 4 > q.left && r.top < q.bottom + 2 && r.bottom + 2 > q.top);
+        const placed = [], hide = new Set(), max = phone ? 7 : Infinity, m = phone ? 8 : 4;
+        const over = (r, q, pad) => r.left < q.right + pad && r.right + pad > q.left && r.top < q.bottom + pad / 2 && r.bottom + pad / 2 > q.top;
+        labels.forEach(({ pin, label, r }) => {
+          const out = r.left < box.left + 6 || r.right > box.right - (phone ? 50 : 6) || r.top < box.top + 4 || r.bottom > box.bottom - 4;
+          const hit = out || placed.length >= max || placed.some((q) => over(r, q, m))
+            || (phone && dots.some((d) => d.pin !== pin && over(r, d.r, 2)));
           if (hit) hide.add(label); else placed.push(r);
         });
         labels.forEach(({ label }) => { const h = hide.has(label); if (label.classList.contains("muted-label") !== h) label.classList.toggle("muted-label", h); });

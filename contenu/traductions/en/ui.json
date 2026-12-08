@@ -280,6 +280,7 @@
   "{x} : {n} actus": "{x}: {n} news items",
   "{x} +{n}": "{x} +{n}",
   "{n} actus des deux dernières semaines. Touche un point lumineux pour comprendre ce qui s'y passe.": "{n} news items from the last two weeks. Tap a glowing dot to understand what's happening there.",
+  "{n} actus · touche un point lumineux": "{n} stories · tap a glowing dot",
   "{n} actus": "{n} news items",
   "{n} questions sur tout ce qu'il faut savoir.": "{n} questions on everything you need to know.",
   "{n} mots de l'actu, expliqués": "{n} words from the news, explained",

@@ -280,6 +280,7 @@
   "{x} : {n} actus": "{x}: {n} News",
   "{x} +{n}": "{x} +{n}",
   "{n} actus des deux dernières semaines. Touche un point lumineux pour comprendre ce qui s'y passe.": "{n} News der letzten zwei Wochen. Tippe auf einen leuchtenden Punkt, um zu verstehen, was dort passiert.",
+  "{n} actus · touche un point lumineux": "{n} Meldungen · tippe auf einen Punkt",
   "{n} actus": "{n} News",
   "{n} questions sur tout ce qu'il faut savoir.": "{n} Fragen zu allem, was du wissen musst.",
   "{n} mots de l'actu, expliqués": "{n} Begriffe aus den News, erklärt",

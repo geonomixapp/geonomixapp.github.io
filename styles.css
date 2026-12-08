@@ -1886,3 +1886,45 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 }
 /* Légende sous la photo d'une actu, comme dans la presse : en italique, petite, alignée à droite. */
 .hero-img figcaption { font: italic 13px/1.5 var(--serif); color: var(--muted); text-align: right; margin-top: 10px; }
+
+/* ---------- Téléphone : accueil aéré (demande de l'auteur, 8 déc. 2026 : « plus d'espace, plus fluide, plus esthétique ») ---------- */
+.hint-short { display: none; }
+@media (max-width: 560px) {
+  /* Menu : plus d'air entre les lignes ; les onglets défilent doucement au doigt au lieu d'être coupés au bord. */
+  .navbar { padding: calc(8px + env(safe-area-inset-top)) 10px 0; }
+  .navbar-inner { padding: 8px 10px 10px 10px; row-gap: 10px; border-radius: 22px; }
+  .navbar-inner .brand { padding: 4px 10px; }
+  .navbar-inner .brand.active { border-color: rgba(255,255,255,.28); background: rgba(255,255,255,.05); }
+  .brand .brand-logo { height: 28px; }
+  .navbar-inner .nav-actions {
+    justify-content: flex-start; gap: 6px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent);
+    padding-right: 28px;
+  }
+  .navbar-inner .nav-actions::-webkit-scrollbar { display: none; }
+  .navbar-inner .nav-actions .pill-btn { padding: 7px 13px; font-size: 14px; scroll-snap-align: start; }
+  .navbar-inner .nav-duel-m { padding: 7px 13px; font-size: 14px; }
+  .navbar-inner .nav-search { width: 38px; height: 38px; }
+
+  /* Titre, phrase et recherche : espacés, une phrase courte au lieu de trois lignes. */
+  .globe-overlay { top: calc(134px + env(safe-area-inset-top)); padding: 0 18px; }
+  .globe-overlay .eyebrow { font-size: 13px; letter-spacing: .02em; margin-bottom: 6px; }
+  .globe-overlay .headline { font-size: clamp(26px, 8vw, 32px); letter-spacing: -.02em; white-space: nowrap; }
+  .globe-hint { margin-top: 8px; font-size: 14px; color: rgba(245,245,247,.62); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hint-long { display: none; }
+  .hint-short { display: inline; }
+  .globe-search { margin-top: 18px; height: 46px; }
+
+  /* Globe : points plus fins, étiquettes plus légères. */
+  .globe-dot { left: -5px; top: -5px; width: 10px; height: 10px; box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 8px 2px rgba(245,200,107,.5); }
+  .globe-label { left: 11px; top: -12px; font-size: 12px; padding: 4px 9px; background: rgba(16,18,24,.82); border-color: rgba(255,255,255,.12); }
+  .globe-pin.left .globe-label { right: 11px; }
+  .globe-label.muted-label { transform: scale(.92); }
+
+  /* Curseur de défilement plus discret, boutons de zoom un peu plus petits. */
+  .globe-hero .scroll-rail { width: 40px; }
+  .globe-hero .scroll-rail::before { opacity: .6; }
+  .globe-hero .globe-zoom button { width: 44px; height: 44px; }
+  .globe-hero .globe-zoom { bottom: 14px; }
+}
+@media (max-width: 560px) { main { padding-top: 128px; } .globe-hero { margin-top: -128px; } }
