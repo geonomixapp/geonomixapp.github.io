@@ -1928,3 +1928,33 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
   .globe-hero .globe-zoom { bottom: 14px; }
 }
 @media (max-width: 560px) { main { padding-top: 128px; } .globe-hero { margin-top: -128px; } }
+
+/* ---------- Téléphone : menu en onglets texte (demande de l'auteur, 8 déc. 2026 : « trop serré, un système plus esthétique ») ----------
+   Plus de pilules bordées : des mots, l'onglet actif en blanc souligné, un fin filet au-dessus. */
+@media (max-width: 560px) {
+  .navbar-inner { row-gap: 6px; padding-bottom: 2px; }
+  .navbar-inner .nav-actions {
+    position: relative; gap: 0; padding: 2px 28px 0 2px; margin-top: 2px;
+    border-top: 1px solid rgba(255,255,255,.08);
+  }
+  .navbar-inner .nav-actions .pill-btn,
+  .navbar-inner .nav-actions .pill-btn.outline,
+  .navbar-inner .nav-actions .pill-btn.blue {
+    position: relative; border: 0; background: none; box-shadow: none; border-radius: 0;
+    padding: 10px 11px 11px; font-size: 15px; font-weight: 500; color: rgba(245,245,247,.6);
+  }
+  .navbar-inner .nav-actions .pill-btn.blue { color: #6cb4ff; }
+  .navbar-inner .nav-actions .pill-btn.active { color: #fff; font-weight: 600; }
+  .navbar-inner .nav-actions .pill-btn::after {
+    content: ""; position: absolute; left: 11px; right: 11px; bottom: 3px; height: 2.5px; border-radius: 2px;
+    background: linear-gradient(90deg, #4fd1c5, #5a7dff); transform: scaleX(0); transition: transform .25s var(--ease);
+  }
+  .navbar-inner .nav-actions .pill-btn.active::after { transform: scaleX(1); }
+  .navbar-inner .nav-actions .pill-btn:active { transform: none; opacity: .7; }
+  main { padding-top: 116px; }
+  .globe-hero { margin-top: -116px; }
+  .globe-overlay { top: calc(124px + env(safe-area-inset-top)); }
+}
+/* Globe de l'accueil réduit au carré de la Terre sur téléphone : pas de bandes de défilement, toute la marge défile. */
+.globe-hero.phone-globe .swipe-band { display: none; }
+.globe-hero.phone-globe .globe-zoom { bottom: 6px; }

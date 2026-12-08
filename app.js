@@ -1021,6 +1021,15 @@
       el.style.top = top + "px";
       const rail = hero.querySelector(".scroll-rail");
       if (rail) rail.style.top = top + "px";
+      // Globe plus petit sur téléphone (demande de l'auteur, 8 déc. 2026 : « qu'il ne gêne pas pour descendre ») :
+      // la page d'accueil ne fait plus tout l'écran ; on voit la suite dessous et on descend en touchant ailleurs.
+      // Le globe n'occupe plus que le carré de la Terre : tout autour (côtés, dessous), le doigt fait défiler la page.
+      const g = Math.round(Math.min(hero.clientWidth * 0.8, 340));
+      Object.assign(el.style, { width: g + "px", height: g + "px", left: "50%", right: "auto", bottom: "auto", marginLeft: -g / 2 + "px" });
+      hero.classList.add("phone-globe");
+      hero.style.height = (top + g + 70) + "px";
+      hero.style.minHeight = "0";
+      if (rail) rail.style.bottom = "auto", rail.style.height = g + "px";
     }
 
     try {
