@@ -564,7 +564,24 @@
       // « Dernière minute » : point rouge qui pulse (même durée que dans app.js).
       const brk = (x) => !!x.breaking && Date.now() - Date.parse(x.date + "T00:00:00") < 60 * 3600 * 1000;
       [...placesFar, ...placesNear].forEach((p) => { p.breaking = p.items.some((it) => brk(it.news)); });
-      let places = placesFar;
+      // Plus on zoome, plus il y a de points (demande de l'auteur, 8 déc. 2026 : « le globe d'abord plus petit, moins de
+      // points lumineux ; plus on zoome, plus on en a ») : de loin, seulement les lieux les plus importants
+      // (Dernière minute, actus récentes, effet mondial, plusieurs actus), puis de plus en plus en se rapprochant.
+      const today = Date.parse(new Date().toISOString().slice(0, 10) + "T00:00:00");
+      const weight = (p) => (p.breaking ? 100 : 0) + p.items.length * 2 + Math.max(...p.items.map(({ news: n }) =>
+        Math.max(0, 14 - (today - Date.parse(n.date + "T00:00:00")) / 864e5) * 3 + (n.impact === "monde" ? 8 : 0)));
+      const ranked = [...placesFar].sort((a, b) => weight(b) - weight(a));
+      // [altitude au-dessus de laquelle on montre ce palier, nombre de lieux]
+      const TIERS = [[2.55, 10], [2.15, 18], [1.85, 30], [1.6, 55], [1.4, Infinity]];
+      const rawTier = (alt) => { for (let i = 0; i < TIERS.length; i++) if (alt >= TIERS[i][0]) return i; return TIERS.length; };
+      // Un peu de marge au passage d'un palier : les points ne vont pas et viennent quand on s'arrête pile à la limite.
+      const tierOf = (alt, cur) => {
+        const t = rawTier(alt);
+        return t === cur || rawTier(alt + (t > cur ? 0.06 : -0.06)) === t ? t : cur;
+      };
+      const placesAt = (t) => (t >= TIERS.length ? placesNear : t === TIERS.length - 1 ? placesFar : ranked.slice(0, TIERS[t][1]));
+      let tier = 0;
+      let places = placesAt(0);
       let countryMode = null;
       const arcs = [];
       news.forEach((n) => (n.routes || []).forEach((r) => {
@@ -615,17 +632,17 @@
       // Téléphone : écran ×3 sur iPhone = 9 fois plus de pixels à dessiner ; ×2 suffit, on ne voit pas la différence.
       if (LIGHT) try { world.renderer().setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); } catch (e) {}
       const controls = world.controls();
-      // Zoom : sous une certaine altitude, les brèves apparaissent ; en reculant, elles s'effacent.
-      let near = false;
-      const ZOOM_IN = 1.55;
+      // Zoom : paliers de points (TIERS) ; sous 1,4, les brèves apparaissent aussi ; en reculant, ils s'effacent.
       const lod = () => {
-        if (countryMode || placesNear.length === placesFar.length) return;
-        const z = world.pointOfView().altitude < ZOOM_IN;
-        if (z === near) return;
-        near = z; places = z ? placesNear : placesFar;
+        if (countryMode) return;
+        const t = tierOf(world.pointOfView().altitude, tier);
+        if (t === tier) return;
+        tier = t; places = placesAt(t);
         world.htmlElementsData(places).ringsData(ringsOf(places));
       };
-      controls.addEventListener("change", () => { clearTimeout(lod.t); lod.t = setTimeout(lod, 120); });
+      // « change » arrive à chaque image tant que le globe tourne : on vérifie au plus toutes les 150 ms (avant, une
+      // attente qui repartait à chaque image ne se terminait jamais pendant la rotation).
+      controls.addEventListener("change", () => { if (!lod.t) lod.t = setTimeout(() => { lod.t = 0; lod(); }, 150); });
       controls.autoRotate = true;
       controls.autoRotateSpeed = 0.45;
       addZoom(world, container, controls);
@@ -639,7 +656,8 @@
         .polygonsTransitionDuration(1100);
 
             // Sur un écran étroit (téléphone), on recule pour voir toute la Terre.
-      const homeAlt = () => (container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.4 : container.clientWidth < 600 ? 1.95 : 2.3);
+      // Au départ, on voit la Terre entière, plus petite (demande de l'auteur, 8 déc. 2026) ; on zoome pour voir plus de points.
+      const homeAlt = () => (container.clientWidth / Math.max(1, container.clientHeight) < 0.9 ? 3.6 : container.clientWidth < 600 ? 2.75 : 2.85);
       // Le globe s'ouvre sur la région du lecteur.
       const VIEWS = { "Europe": [38, 15], "Amériques": [12, -72], "Moyen-Orient": [27, 42], "Afrique": [6, 18], "Asie": [24, 100] };
       const [homeLat, homeLng] = VIEWS[region] || [28, 20];
