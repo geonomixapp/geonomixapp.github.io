@@ -603,50 +603,42 @@
       const weight = (p) => (p.breaking ? 100 : 0) + p.items.length * 2 + Math.max(...p.items.map(({ news: n }) =>
         Math.max(0, 14 - (today - Date.parse(n.date + "T00:00:00")) / 864e5) * 3 + (n.impact === "monde" ? 8 : 0)));
       const ranked = [...placesFar].sort((a, b) => weight(b) - weight(a));
-      // Vu de loin, aucune région vide (demande de l'auteur, 8 déc. 2026 : « quand on dézoome, en Afrique il n'y a rien ;
-      // mets un gros titre ») : chaque grande région a au moins son lieu le plus important, et au plus loin,
-      // ce lieu porte le titre de son actu principale (« AFRIQUE · titre »), comme une carte de une de journal.
-      const zoneOf = ({ lat, lng }) => lng < -30 ? (lat >= 24 ? "nam" : "lat")
-        : lat < -10 && lng > 110 ? "oce"
-        : lng >= 35 && lng <= 63 && lat >= 12 && lat <= 42 ? "mo"
-        : lat >= 35 && lng >= -30 && lng <= 45 ? "eu"
-        : lat < 37 && lng >= -20 && lng < 52 ? "af" : "as";
-      const L = (document.documentElement.lang || "fr").slice(0, 2);
-      const ZONE = {
-        fr: { eu: "Europe", af: "Afrique", mo: "Moyen-Orient", as: "Asie", nam: "Amérique du Nord", lat: "Amérique latine", oce: "Océanie" },
-        en: { eu: "Europe", af: "Africa", mo: "Middle East", as: "Asia", nam: "North America", lat: "Latin America", oce: "Oceania" },
-        es: { eu: "Europa", af: "África", mo: "Oriente Medio", as: "Asia", nam: "América del Norte", lat: "América Latina", oce: "Oceanía" },
-        de: { eu: "Europa", af: "Afrika", mo: "Nahost", as: "Asien", nam: "Nordamerika", lat: "Lateinamerika", oce: "Ozeanien" },
-        it: { eu: "Europa", af: "Africa", mo: "Medio Oriente", as: "Asia", nam: "Nord America", lat: "America Latina", oce: "Oceania" },
-        pt: { eu: "Europa", af: "África", mo: "Médio Oriente", as: "Ásia", nam: "América do Norte", lat: "América Latina", oce: "Oceânia" },
-      }[L] || {};
-      const MID = { eu: [50, 14], af: [4, 21], mo: [30, 49], as: [36, 100], nam: [43, -100], lat: [-12, -60], oce: [-25, 134] };
-      const bestOfZone = new Map();
-      ranked.forEach((p) => { const z = zoneOf(p); if (!bestOfZone.has(z)) bestOfZone.set(z, p); });
-      const newsWeight = (n) => (brk(n) ? 100 : 0) + Math.max(0, 14 - (today - Date.parse(n.date + "T00:00:00")) / 864e5) * 3 + (n.impact === "monde" ? 8 : 0);
-      // Copies des lieux de tête (objets à part : globe.gl leur fait leur propre étiquette, plus grande).
-      const heads = [...bestOfZone].map(([z, p]) => {
-        const top = [...p.items].sort((a, b) => newsWeight(b.news) - newsWeight(a.news))[0].news;
-        // Posée au milieu de sa région (pas sur le lieu) : les « unes » se répartissent sur la Terre au lieu de se couvrir.
-        const [lat, lng] = MID[z];
-        return { ...p, lat, lng, left: false, head: { zone: ZONE[z] || "", title: top.title, theme: top.theme || "" } };
-      });
-      const spread = (n, withHeads) => {
-        const out = [...(withHeads ? heads : []), ...bestOfZone.values()];
-        const seen = new Set([...bestOfZone.values()]);
-        const cap = n + (withHeads ? heads.length : 0);
-        for (const p of ranked) { if (out.length >= cap) break; if (!seen.has(p)) { seen.add(p); out.push(p); } }
-        return out;
-      };
       // [altitude au-dessus de laquelle on montre ce palier, nombre de lieux]
-      const TIERS = [[2.55, 10], [2.15, 18], [1.85, 30], [1.6, 55], [1.4, Infinity]];
+      const TIERS = [[2.55, 12], [2.15, 20], [1.85, 30], [1.6, 55], [1.4, Infinity]];
       const rawTier = (alt) => { for (let i = 0; i < TIERS.length; i++) if (alt >= TIERS[i][0]) return i; return TIERS.length; };
       // Un peu de marge au passage d'un palier : les points ne vont pas et viennent quand on s'arrête pile à la limite.
       const tierOf = (alt, cur) => {
         const t = rawTier(alt);
         return t === cur || rawTier(alt + (t > cur ? 0.06 : -0.06)) === t ? t : cur;
       };
-      const placesAt = (t) => (t >= TIERS.length ? placesNear : t === TIERS.length - 1 ? placesFar : spread(TIERS[t][1], t === 0));
+      // Répartis sur toute la Terre (demande de l'auteur, 8 déc. 2026 : « réduire le nombre, mais combler là où il n'y en a pas
+      // beaucoup ») : on prend les lieux les plus importants en sautant ceux trop près d'un lieu déjà pris (écart qui
+      // diminue palier après palier), donc l'Afrique ou l'Amérique latine ont leurs points même si l'Europe en a plus d'actus ;
+      // les points suivants vont là où il y en a le moins.
+      const GAP = [24, 16, 10, 6];
+      const spreadCache = {};
+      const deg = (a, b) => {
+        const r = Math.PI / 180, c = Math.sin(a.lat * r) * Math.sin(b.lat * r) + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.cos((a.lng - b.lng) * r);
+        return Math.acos(Math.max(-1, Math.min(1, c))) / r;
+      };
+      // D'abord un tiers des points pour les lieux les plus importants (un peu espacés), puis chaque point suivant va là où
+      // la Terre est la plus vide : le lieu le plus loin des points déjà pris, un peu favorisé s'il est important.
+      const spread = (n, gap) => {
+        const out = [];
+        for (const p of ranked) { if (out.length >= Math.ceil(n / 3)) break; if (!out.some((q) => deg(p, q) < gap)) out.push(p); }
+        const rest = ranked.filter((p) => !out.includes(p));
+        while (out.length < n && rest.length) {
+          let bi = 0, bs = -1;
+          rest.forEach((p, i) => {
+            const d = Math.min(...out.map((q) => deg(p, q)));
+            const sc = d * Math.sqrt(weight(p) + 10);
+            if (sc > bs) { bs = sc; bi = i; }
+          });
+          out.push(rest.splice(bi, 1)[0]);
+        }
+        return out;
+      };
+      const placesAt = (t) => (t >= TIERS.length ? placesNear : t === TIERS.length - 1 ? placesFar : (spreadCache[t] = spreadCache[t] || spread(TIERS[t][1], GAP[t])));
       let tier = 0;
       let places = placesAt(0);
       let countryMode = null;
@@ -688,15 +680,8 @@
         .htmlLat("lat").htmlLng("lng").htmlAltitude(0.015)
         .htmlElement((p) => {
           const el = document.createElement("button");
-          el.className = (p.left ? "globe-pin left" : "globe-pin") + (p.brief ? " brief" : "") + (p.breaking ? " breaking" : "") + (p.head ? " head " + p.head.theme : "");
-          el.dataset.n = p.head ? 1000 + p.items.length : p.items.length;
-          if (p.head) {
-            const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-            el.setAttribute("aria-label", `${p.head.zone} : ${p.head.title}`);
-            el.innerHTML = `<span class="globe-dot"></span><span class="globe-label"><b>${esc(p.head.zone)}</b><span>${esc(p.head.title)}</span></span>`;
-            el.addEventListener("click", (e) => { e.stopPropagation(); focus(p); });
-            return el;
-          }
+          el.className = (p.left ? "globe-pin left" : "globe-pin") + (p.brief ? " brief" : "") + (p.breaking ? " breaking" : "");
+          el.dataset.n = p.items.length;
           el.setAttribute("aria-label", `${p.title} : ${p.items.length} actu${p.items.length > 1 ? "s" : ""}`);
           el.innerHTML = `<span class="globe-dot"></span><span class="globe-label">${p.name}${p.items.length > 1 ? ` <em>${p.items.length}</em>` : ""}</span>`;
           el.addEventListener("click", (e) => { e.stopPropagation(); focus(p); });
@@ -770,21 +755,16 @@
           .map((x) => ({ ...x, r: x.label.getBoundingClientRect() }))
           .filter((x) => x.r.width)
           // Les noms déjà affichés passent d'abord (puis les lieux aux plus d'actus) : la liste ne change pas à chaque passage.
-          .map((x) => ({ ...x, on: !x.label.classList.contains("muted-label"), head: x.pin.classList.contains("head") }))
-          // « Unes » d'abord, celles du milieu de la Terre avant celles du bord ; puis les noms déjà affichés.
-          .map((x) => ({ ...x, mid: Math.hypot(x.r.left + x.r.width / 2 - box.left - box.width / 2, x.r.top + x.r.height / 2 - box.top - box.height / 2) }))
-          .sort((a, b) => (b.head - a.head) || (a.head && b.head ? a.mid - b.mid : 0) || (b.on - a.on) || (b.n - a.n));
+          .map((x) => ({ ...x, on: !x.label.classList.contains("muted-label") }))
+          .sort((a, b) => (b.on - a.on) || (b.n - a.n));
         const placed = [], hide = new Set(), max = phone ? 7 : Infinity, m = phone ? 8 : 4;
         const over = (r, q, pad) => r.left < q.right + pad && r.right + pad > q.left && r.top < q.bottom + pad / 2 && r.bottom + pad / 2 > q.top;
-        let shown = 0;
-        labels.forEach(({ pin, label, r, on, head }) => {
+        labels.forEach(({ pin, label, r, on }) => {
           // Marge plus large pour faire apparaître un nom que pour le garder (fini le clignotement à la limite).
-          // Les « unes » de région peuvent déborder un peu du cadre du globe et passer sur des points.
-          const k = (on ? 0 : 10) - (head ? 24 : 0);
-          const out = r.left < box.left + 6 + k || r.right > box.right - (phone && !head ? 50 : 6) - k || r.top < box.top + 4 + k || r.bottom > box.bottom - 4 - k;
-          const hit = out || (!head && shown >= max) || placed.some((q) => over(r, q, on ? m : m + 8))
-            || (phone && !head && dots.some((d) => d.pin !== pin && over(r, d.r, on ? 0 : 4)));
-          if (!hit && !head) shown++;
+          const k = on ? 0 : 10;
+          const out = r.left < box.left + 6 + k || r.right > box.right - (phone ? 50 : 6) - k || r.top < box.top + 4 + k || r.bottom > box.bottom - 4 - k;
+          const hit = out || placed.length >= max || placed.some((q) => over(r, q, on ? m : m + 8))
+            || (phone && dots.some((d) => d.pin !== pin && over(r, d.r, on ? 0 : 4)));
           if (hit) hide.add(label); else placed.push(r);
         });
         // Un nom ne change d'état qu'après deux passages de suite d'accord (0,5 s) : pas d'aller-retour.

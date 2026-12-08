@@ -1958,33 +1958,3 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 /* Globe de l'accueil réduit au carré de la Terre sur téléphone : pas de bandes de défilement, toute la marge défile. */
 .globe-hero.phone-globe .swipe-band { display: none; }
 .globe-hero.phone-globe .globe-zoom { bottom: 6px; }
-
-/* Globe vu de loin : une « une » par grande région (titre de l'actu principale), pour qu'aucune région ne paraisse vide. */
-/* Au-dessus des points et des noms (globe.gl range les étiquettes par profondeur en z-index, d'où !important). */
-.globe-pin.head { z-index: 100000 !important; }
-.globe-pin.head .globe-dot { display: none; }
-.globe-pin.head .globe-label, .globe-pin.head.left .globe-label {
-  left: 0; right: auto; top: 0; transform: translate(-50%, -50%); text-align: left;
-  white-space: normal; width: max-content; max-width: 168px; padding: 6px 10px 7px; border-radius: 10px;
-  background: rgba(14,16,22,.9); border: 1px solid rgba(255,255,255,.14); border-left: 3px solid var(--gold);
-  font-family: var(--serif, Georgia, "Times New Roman", serif); font-size: 13px; font-weight: 600; line-height: 1.22; letter-spacing: 0;
-  box-shadow: 0 6px 18px rgba(0,0,0,.45);
-}
-.globe-pin.head .globe-label b {
-  display: block; margin-bottom: 3px; font-family: var(--font); font-size: 9.5px; font-weight: 700;
-  letter-spacing: .12em; text-transform: uppercase; color: var(--gold);
-}
-.globe-pin.head .globe-label span {
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
-}
-.globe-pin.head.eco .globe-label { border-left-color: var(--c-eco); }
-.globe-pin.head.eco .globe-label b { color: var(--c-eco); }
-.globe-pin.head.geo .globe-label { border-left-color: var(--c-geo); }
-.globe-pin.head.geo .globe-label b { color: #a9a7ff; }
-.globe-pin.head.breaking .globe-label { background: rgba(14,16,22,.9); border-left-color: #e5383b; }
-.globe-pin.head.breaking .globe-label b { color: #ff6b6e; }
-@media (max-width: 560px) {
-  .globe-pin.head .globe-label { max-width: 124px; font-size: 11px; padding: 5px 8px 6px; }
-  .globe-pin.head .globe-label span { -webkit-line-clamp: 3; }
-  .globe-pin.head .globe-label b { font-size: 8.5px; }
-}
