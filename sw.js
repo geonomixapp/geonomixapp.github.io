@@ -1,6 +1,6 @@
 // Service worker : met l'application en cache pour qu'elle marche hors connexion.
 // Pense à changer la version quand tu modifies des fichiers, pour forcer la mise à jour.
-const CACHE = "geonomix-v150";
+const CACHE = "geonomix-v151";
 // Images, modèles 3D, polices et bibliothèques (dossier assets/) : cache à part, gardé d'une version à l'autre et
 // servi directement sans repasser par le réseau (le globe s'affiche bien plus vite). Si un fichier de assets/ est
 // remplacé sous le même nom, changer ce numéro pour forcer son retéléchargement.
@@ -55,7 +55,8 @@ const FILES = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(Promise.all([
-    caches.open(CACHE).then((cache) => cache.addAll(FILES)),
+    // cache: "reload" : jamais la copie du navigateur (GitHub Pages la garde 10 min), toujours la version en ligne.
+    caches.open(CACHE).then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))),
     // Le globe de l'accueil, prêt dès la 2e ouverture (et sans réseau).
     caches.open(ASSETS).then((cache) => cache.addAll(["assets/vendor/globe.gl.min.js", "assets/earth/earth-2k.jpg", "assets/earth/earth-blue-marble.jpg"]).catch(() => {})),
   ]));
@@ -83,7 +84,10 @@ self.addEventListener("fetch", (event) => {
     }))));
     return;
   }
-  const net = fetch(event.request).then((res) => {
+  // Fichiers du site : on revérifie toujours auprès du serveur (avant, le navigateur resservait sa copie pendant
+  // 10 min après une mise à jour, et l'appli installée gardait l'ancien menu).
+  const same = url.origin === self.location.origin;
+  const net = fetch(same ? new Request(event.request, { cache: "no-cache" }) : event.request).then((res) => {
     if (res.ok || res.type === "opaque") { const copy = res.clone(); caches.open(CACHE).then((cache) => cache.put(event.request, copy)); }
     return res;
   });

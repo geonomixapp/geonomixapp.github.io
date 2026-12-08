@@ -572,6 +572,7 @@
         if (from) arcs.push({ startLng: from.coords[0], startLat: from.coords[1], endLng: r.to[0], endLat: r.to[1] });
       }));
 
+      const ringsOf = (ps) => (LIGHT ? ps.filter((p) => p.breaking) : ps);
       const world = new window.Globe(container, { animateIn: true })
         .backgroundColor("rgba(0,0,0,0)")
         .globeImageUrl(TEX.earth)
@@ -582,8 +583,9 @@
         .atmosphereAltitude(0.2)
         .width(container.clientWidth)
         .height(container.clientHeight)
-        // Ondes lumineuses sur chaque lieu d'actu
-        .ringsData(places)
+        // Ondes lumineuses sur chaque lieu d'actu (sur téléphone et tablette, seulement la Dernière minute :
+        // 150 ondes recalculées à chaque image faisaient saccader le globe)
+        .ringsData(ringsOf(places))
         .ringLat("lat").ringLng("lng")
         .ringColor(() => (t) => `rgba(245,200,107,${(1 - t) * 0.9})`)
         .ringMaxRadius(5)
@@ -610,6 +612,8 @@
           return el;
         });
 
+      // Téléphone : écran ×3 sur iPhone = 9 fois plus de pixels à dessiner ; ×2 suffit, on ne voit pas la différence.
+      if (LIGHT) try { world.renderer().setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); } catch (e) {}
       const controls = world.controls();
       // Zoom : sous une certaine altitude, les brèves apparaissent ; en reculant, elles s'effacent.
       let near = false;
@@ -619,7 +623,7 @@
         const z = world.pointOfView().altitude < ZOOM_IN;
         if (z === near) return;
         near = z; places = z ? placesNear : placesFar;
-        world.htmlElementsData(places).ringsData(places);
+        world.htmlElementsData(places).ringsData(ringsOf(places));
       };
       controls.addEventListener("change", () => { clearTimeout(lod.t); lod.t = setTimeout(lod, 120); });
       controls.autoRotate = true;
@@ -733,7 +737,7 @@
           const f = countryMode;
           countryMode = null;
           if (f) { f.__alt = 0; world.polygonAltitude((x) => x.__alt || 0); setTimeout(() => { if (!countryMode) world.polygonsData([]); }, 1150); }
-          world.ringMaxRadius(5).htmlAltitude(0.015).htmlElementsData(places).ringsData(places);
+          world.ringMaxRadius(5).htmlAltitude(0.015).htmlElementsData(places).ringsData(ringsOf(places));
           this.reset();
         },
         destroy() {
