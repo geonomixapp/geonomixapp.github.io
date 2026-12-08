@@ -1919,7 +1919,6 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
   .globe-dot { left: -5px; top: -5px; width: 10px; height: 10px; box-shadow: 0 0 0 2px rgba(0,0,0,.5), 0 0 8px 2px rgba(245,200,107,.5); }
   .globe-label { left: 11px; top: -12px; font-size: 12px; padding: 4px 9px; background: rgba(16,18,24,.82); border-color: rgba(255,255,255,.12); }
   .globe-pin.left .globe-label { right: 11px; }
-  .globe-label.muted-label { transform: scale(.92); }
 
   /* Curseur de défilement plus discret, boutons de zoom un peu plus petits. */
   .globe-hero .scroll-rail { width: 40px; }

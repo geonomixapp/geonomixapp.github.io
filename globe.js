@@ -677,16 +677,26 @@
           .filter((x) => x.label)
           .map((x) => ({ ...x, r: x.label.getBoundingClientRect() }))
           .filter((x) => x.r.width)
-          .sort((a, b) => b.n - a.n);
+          // Les noms déjà affichés passent d'abord (puis les lieux aux plus d'actus) : la liste ne change pas à chaque passage.
+          .map((x) => ({ ...x, on: !x.label.classList.contains("muted-label") }))
+          .sort((a, b) => (b.on - a.on) || (b.n - a.n));
         const placed = [], hide = new Set(), max = phone ? 7 : Infinity, m = phone ? 8 : 4;
         const over = (r, q, pad) => r.left < q.right + pad && r.right + pad > q.left && r.top < q.bottom + pad / 2 && r.bottom + pad / 2 > q.top;
-        labels.forEach(({ pin, label, r }) => {
-          const out = r.left < box.left + 6 || r.right > box.right - (phone ? 50 : 6) || r.top < box.top + 4 || r.bottom > box.bottom - 4;
-          const hit = out || placed.length >= max || placed.some((q) => over(r, q, m))
-            || (phone && dots.some((d) => d.pin !== pin && over(r, d.r, 2)));
+        labels.forEach(({ pin, label, r, on }) => {
+          // Marge plus large pour faire apparaître un nom que pour le garder (fini le clignotement à la limite).
+          const k = on ? 0 : 10;
+          const out = r.left < box.left + 6 + k || r.right > box.right - (phone ? 50 : 6) - k || r.top < box.top + 4 + k || r.bottom > box.bottom - 4 - k;
+          const hit = out || placed.length >= max || placed.some((q) => over(r, q, on ? m : m + 8))
+            || (phone && dots.some((d) => d.pin !== pin && over(r, d.r, on ? 0 : 4)));
           if (hit) hide.add(label); else placed.push(r);
         });
-        labels.forEach(({ label }) => { const h = hide.has(label); if (label.classList.contains("muted-label") !== h) label.classList.toggle("muted-label", h); });
+        // Un nom ne change d'état qu'après deux passages de suite d'accord (0,5 s) : pas d'aller-retour.
+        labels.forEach(({ label }) => {
+          const h = hide.has(label);
+          if (label.classList.contains("muted-label") === h) { label._flip = 0; return; }
+          label._flip = (label._flip || 0) + 1;
+          if (label._flip >= 2) { label._flip = 0; label.classList.toggle("muted-label", h); }
+        });
       };
       const timer = setInterval(declutter, 250);
 
