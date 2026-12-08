@@ -1238,7 +1238,8 @@ section.flash { animation: partFlash 1.6s ease-out; }
 .ind-stage .globe-zoom { right: 54px; }
 /* Accueil : les boutons + / − restent à l'écart du curseur de défilement (à droite) et s'en distinguent :
    une pastille bleue, à gauche sur téléphone. Le globe et ses étiquettes gardent les gestes pour eux (pincer). */
-.globe-hero .globe, .globe-hero .globe-pin { touch-action: none; }
+.globe-hero .globe { touch-action: pan-y; }
+.globe-hero .globe-pin { touch-action: none; }
 /* Accueil, pages pays et Focus (demande de l'auteur, 12 nov. 2026 : « réduire la surface tactile pour descendre tranquillement »,
    puis « un entre-deux, on ne peut plus faire bouger le globe ») : le globe et la Supra gardent tous leurs gestes au centre ;
    deux bandes sur les côtés (.swipe-band) laissent défiler la page. */

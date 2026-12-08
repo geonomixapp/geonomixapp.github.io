@@ -77,9 +77,40 @@
     return spots;
   }
 
+  // Toucher seulement l'objet pour le faire tourner (demande de l'auteur, 8 déc. 2026 : « il faut toucher le globe pour
+  // que ça tourne ; si on touche autre part, c'est pour descendre » ; idem pour la voiture du Focus).
+  // hit(x, y) dit si le doigt est sur l'objet (coordonnées dans el). Ailleurs, le geste est laissé à la page :
+  // `touch-action: pan-y` partout dans el, et le pointerdown n'atteint pas les commandes de rotation (écouteur posé
+  // sur window, il passe avant tous ceux de el). Sur l'objet, touchmove est annulé : la page ne bouge pas, l'objet tourne.
+  // Un toucher sans glisser (point lumineux, bouton) reste un clic normal.
+  function grabOnly(el, hit, skip) {
+    let grab = false;
+    const free = () => [el, ...el.querySelectorAll("canvas, canvas *")].forEach((n) => {
+      for (let x = n; x && x !== el.parentNode; x = x.parentNode) if (x.style && x.style.touchAction !== "pan-y") x.style.touchAction = "pan-y";
+    });
+    free(); setTimeout(free, 500); setTimeout(free, 2000);
+    const down = (e) => {
+      if (!document.body.contains(el)) return window.removeEventListener("pointerdown", down, true);
+      if (e.pointerType !== "touch" || !el.contains(e.target) || (skip && e.target.closest(skip))) return;
+      if (grab) return; // deuxième doigt d'un geste déjà sur l'objet (pincer)
+      const r = el.getBoundingClientRect();
+      let ok = false;
+      try { ok = hit(e.clientX - r.left, e.clientY - r.top, e); } catch (err) { ok = true; }
+      if (ok) grab = true; else e.stopImmediatePropagation();
+    };
+    window.addEventListener("pointerdown", down, true);
+    el.addEventListener("touchmove", (e) => { if (grab && e.cancelable) e.preventDefault(); }, { capture: true, passive: false });
+    const end = (e) => { if (!e.touches.length) grab = false; };
+    el.addEventListener("touchend", end, true);
+    el.addEventListener("touchcancel", end, true);
+  }
+  // Sur un globe : la Terre elle-même, ou un point lumineux.
+  const onEarth = (world) => (x, y, e) => !!e.target.closest(".globe-pin") || !!world.toGlobeCoords(x, y);
+
   // Zoom : pincement à deux doigts (même posés sur une étiquette) et double toucher sur mobile, Ctrl + molette (ou pincement du pavé tactile) sur
   // ordinateur, et boutons + / −. La molette seule continue de faire défiler la page.
   function addZoom(world, container, controls) {
+    grabOnly(container, onEarth(world), ".globe-zoom, .scroll-rail, .swipe-band");
     controls.enableZoom = true;
     controls.minDistance = 125;
     controls.maxDistance = 480;
@@ -545,6 +576,7 @@
     return { world, show, destroy() { try { world.pauseAnimation(); world.renderer().dispose(); } catch (e) {} } };
   }
 
+  window.GeocoGrab = grabOnly;
   window.GeocoGlobe = {
     mountIndicators,
     mountFlows,

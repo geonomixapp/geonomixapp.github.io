@@ -124,6 +124,18 @@ export async function mountCar(container, { src, hotspots = [], onHotspot, onPro
     startFlight(home.target.clone(), home.target.clone().addScaledVector(dir, dist));
     layer.querySelectorAll(".car-spot").forEach((s) => s.classList.remove("active"));
   }
+  // Sur téléphone, seul un toucher sur la voiture la fait tourner ; ailleurs, on fait défiler la page (window.GeocoGrab, globe.js).
+  // Petite tolérance autour de la carrosserie : on essaie aussi 4 points à 14 px du doigt.
+  if (window.GeocoGrab) {
+    const ray = new THREE.Raycaster(), v = new THREE.Vector2();
+    const on = (x, y) => {
+      v.set((x / width()) * 2 - 1, -(y / height()) * 2 + 1);
+      ray.setFromCamera(v, camera);
+      return ray.intersectObject(car, true).length > 0;
+    };
+    window.GeocoGrab(container, (x, y, e) => !!e.target.closest(".car-spot")
+      || [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]].some(([dx, dy]) => on(x + dx, y + dy)), ".scroll-rail, .swipe-band, button:not(.car-spot)");
+  }
   // Le premier geste fait disparaître l'indication « Glisse pour faire tourner ».
   renderer.domElement.addEventListener("pointerdown", () => { flight = null; container.classList.add("car-touched"); }, { passive: true });
 
