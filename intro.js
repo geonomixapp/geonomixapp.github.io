@@ -18,8 +18,28 @@
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const t0 = performance.now();
-  const MIN = reduced ? 700 : 2650;
+  const MIN = reduced ? 700 : 3300;
   let ready = document.readyState !== "loading", done = false, skipped = false;
+
+  // La courbe rouge se trace après les rayons, avec une pointe lumineuse qui la dessine.
+  const curve = el.querySelector(".icurve"), tip = el.querySelector(".itip"), flash = el.querySelector(".iflash");
+  const C0 = 1300, CD = 600, len = curve.getTotalLength();
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const end = curve.getPointAtLength(len);
+  flash.setAttribute("cx", end.x); flash.setAttribute("cy", end.y);
+  const drawCurve = () => {
+    const t = performance.now() - t0;
+    const p = reduced || skipped ? 1 : Math.min(1, Math.max(0, (t - C0) / CD));
+    const e = ease(p);
+    curve.style.strokeDashoffset = 1 - e;
+    const pt = curve.getPointAtLength(len * e);
+    tip.setAttribute("cx", pt.x); tip.setAttribute("cy", pt.y);
+    tip.style.opacity = p > 0 && p < 1 ? 1 : 0;
+    const f = (t - C0 - CD) / 500; // éclat au bout de la courbe
+    flash.style.opacity = f > 0 && f < 1 && !reduced ? Math.sin(f * Math.PI) : 0;
+    if (!done && (f < 1 || p < 1)) requestAnimationFrame(drawCurve);
+  };
+  requestAnimationFrame(drawCurve);
 
   const finish = () => {
     if (done) return; done = true;
