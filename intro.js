@@ -18,12 +18,12 @@
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const t0 = performance.now();
-  const MIN = reduced ? 700 : 3300;
+  const MIN = reduced ? 700 : 2800;
   let ready = document.readyState !== "loading", done = false, skipped = false;
 
-  // La courbe rouge se trace après les rayons, avec une pointe lumineuse qui la dessine.
+  // La courbe rouge se trace en même temps que les rayons, avec une pointe lumineuse qui la dessine.
   const curve = el.querySelector(".icurve"), tip = el.querySelector(".itip"), flash = el.querySelector(".iflash");
-  const C0 = 1300, CD = 600, len = curve.getTotalLength();
+  const C0 = 800, CD = 600, len = curve.getTotalLength();
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
   const end = curve.getPointAtLength(len);
   flash.setAttribute("cx", end.x); flash.setAttribute("cy", end.y);
