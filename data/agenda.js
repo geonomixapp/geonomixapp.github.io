@@ -257,6 +257,27 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-10-israel-confiance-eisenkot",
+    "date": "2026-12-10",
+    "theme": "geo",
+    "region": "Moyen-Orient",
+    "place": "Jérusalem",
+    "title": "Israël : la Knesset vote la confiance au gouvernement de Gadi Eisenkot",
+    "why": "Les députés israéliens se prononcent jeudi 10 décembre à 14 h sur le nouveau gouvernement formé par Gadi Eisenkot [1][2]. Minoritaire, il peut se jouer à quelques voix : un échec rouvrirait la crise politique et la perspective de nouvelles élections.",
+    "sources": [
+      {
+        "short": "Al Jazeera",
+        "name": "Al Jazeera, « Israel’s Knesset to hold confidence vote on new Eisenkot government » (9 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+      },
+      {
+        "short": "Times of Israel",
+        "name": "The Times of Israel, « Knesset vote on formation of Eisenkot government set for tomorrow at 2 p.m. » (9 décembre 2026)",
+        "url": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
+      }
+    ]
+  },
+  {
     "id": "2026-12-11-etats-unis-financement-federal",
     "date": "2026-12-11",
     "theme": "eco",
@@ -274,6 +295,44 @@ window.GEOCO.agenda = [
         "short": "Political.org",
         "name": "Political.org, « Trump signs Continuing Appropriations and Extensions Act 2027, averting shutdown through December 11 »",
         "url": "https://political.org/2026/09/02/trump-signs-continuing-appropriations-and-extensions-act-2027-averting-shutdown-through-december-11/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-france-censure-secu",
+    "date": "2026-12-11",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Paris, France",
+    "title": "France : les députés votent sur les motions de censure contre le budget de la Sécurité sociale",
+    "why": "Après le 49.3 du 8 décembre, l'Assemblée examine les motions de censure déposées par la gauche [1]. Si elles échouent, le texte est considéré comme adopté ; si l'une passe, le gouvernement Lecornu tombe et le budget 2027 est de nouveau bloqué.",
+    "news": "2026-12-09-lecornu-49-3-secu-censure-senat-budget",
+    "sources": [
+      {
+        "short": "LCP",
+        "name": "LCP, « Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement » (décembre 2026)",
+        "url": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-fmi-egypte-revue-finale",
+    "date": "2026-12-11",
+    "theme": "eco",
+    "region": "Afrique",
+    "place": "Washington",
+    "title": "Le FMI examine la dernière revue du prêt de 8 milliards de dollars à l'Égypte",
+    "why": "Le conseil d'administration du FMI se réunit le 11 décembre sur la revue finale du programme égyptien [1], qui peut débloquer environ 2,3 milliards de dollars avant la fin du programme le 15 décembre [2]. Sans nouveau programme annoncé, Le Caire devra rassurer seul les marchés sur sa dette.",
+    "sources": [
+      {
+        "short": "Zawya",
+        "name": "Zawya, « IMF board to discuss final review of Egypt's program on December 11 » (décembre 2026)",
+        "url": "https://zawya.com/en/economy/imf-board-to-discuss-final-review-of-egypts-program-on-december-11-2696656"
+      },
+      {
+        "short": "The National",
+        "name": "The National, « IMF reaches final deal with Egypt as loan programme nears end » (19 novembre 2026)",
+        "url": "https://www.thenationalnews.com/business/economy/2026/11/19/imf-reaches-final-deal-with-egypt-as-loan-programme-nears-end/"
       }
     ]
   },

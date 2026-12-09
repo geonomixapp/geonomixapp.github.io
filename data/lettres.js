@@ -2,12 +2,22 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-09",
+    "file": "lettres/2026-12-09.pdf",
+    "titles": [
+      "La Fed de Kevin Warsh remonte ses taux à 4-4,25 %, à l'unanimité, malgré l'e-mail de Trump qui exigeait une baisse",
+      "Iran : Washington promet « un règlement de comptes » économique, Téhéran n'a plus « une goutte » de pétrole en mer et le baril remonte",
+      "Budget 2027 : Lecornu passe en force sur la Sécu avec le 49.3, la gauche dépose deux motions de censure, le RN ne veut pas faire tomber le gouvernement"
+    ],
+    "fileDark": "lettres/2026-12-09-sombre.pdf"
+  },
+  {
     "date": "2026-12-05",
     "file": "lettres/2026-12-05.pdf",
     "titles": [
-      "Le doute sur l'IA fait plonger les Bourses : Nvidia perd 7,8 %, le Nasdaq 2,4 % et Séoul 5 %",
-      "Ormuz : Téhéran exige ses sept conditions « sans exception », Trump juge que de nouvelles frappes israéliennes « auraient du sens », mais le pétrole recule",
-      "Christine Lagarde quittera la BCE en février pour prendre la tête du Forum de Davos, neuf mois avant la fin de son mandat"
+      "Pakistan : des séparatistes baloutches prennent des étrangers en otage dans la mine géante du canadien Barrick, au moins cinq morts",
+      "L'OCDE voit la France presque à l'arrêt, avec 0,2 % de croissance en 2026, alors qu'elle relève sa prévision pour le monde à 3,2 %",
+      "Le doute sur l'IA fait plonger les Bourses : Nvidia perd 7,8 %, le Nasdaq 2,4 % et Séoul 5 %"
     ],
     "fileDark": "lettres/2026-12-05-sombre.pdf"
   },
