@@ -18,12 +18,12 @@
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const t0 = performance.now();
-  const MIN = reduced ? 700 : 2800;
+  const MIN = reduced ? 700 : 1900;
   let ready = document.readyState !== "loading", done = false, skipped = false;
 
   // La courbe rouge se trace en même temps que les rayons, avec une pointe lumineuse qui la dessine.
   const curve = el.querySelector(".icurve"), tip = el.querySelector(".itip"), flash = el.querySelector(".iflash");
-  const C0 = 800, CD = 600, len = curve.getTotalLength();
+  const C0 = 450, CD = 450, len = curve.getTotalLength();
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
   const end = curve.getPointAtLength(len);
   flash.setAttribute("cx", end.x); flash.setAttribute("cy", end.y);
@@ -35,7 +35,7 @@
     const pt = curve.getPointAtLength(len * e);
     tip.setAttribute("cx", pt.x); tip.setAttribute("cy", pt.y);
     tip.style.opacity = p > 0 && p < 1 ? 1 : 0;
-    const f = (t - C0 - CD) / 500; // éclat au bout de la courbe
+    const f = (t - C0 - CD) / 350; // éclat au bout de la courbe
     flash.style.opacity = f > 0 && f < 1 && !reduced ? Math.sin(f * Math.PI) : 0;
     if (!done && (f < 1 || p < 1)) requestAnimationFrame(drawCurve);
   };
@@ -54,13 +54,13 @@
       // celui de l'en-tête pendant le trajet, puis on le remontre à l'arrivée, sans saut.
       const s = b.width / a.width;
       logo.style.visibility = "hidden";
-      wrap.style.transition = "transform .95s cubic-bezier(.6,0,.15,1) .12s";
+      wrap.style.transition = "transform .75s cubic-bezier(.6,0,.15,1) .06s";
       wrap.getBoundingClientRect();
       wrap.style.transform = `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${s})`;
       let landed = false;
       const land = () => { if (landed) return; landed = true; logo.style.visibility = ""; el.remove(); };
       wrap.addEventListener("transitionend", (e) => { if (e.propertyName === "transform") land(); });
-      setTimeout(land, 1300);
+      setTimeout(land, 1100);
     } else {
       wrap.style.transition = "opacity .45s ease, transform .45s ease";
       wrap.style.opacity = "0";
