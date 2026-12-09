@@ -180,6 +180,8 @@
   // Texture plus nette : filtrage anisotrope au maximum de la carte graphique (la Terre reste fine
   // vue en biais, vers les bords du globe) ; appliqué dès que les images sont chargées.
   function crisp(world) {
+    // Pendant l'animation d'ouverture, la Terre en 4K attend : son envoi à la carte graphique figerait l'animation.
+    if (document.getElementById("intro")) return addEventListener("geoco:intro-done", () => setTimeout(() => crisp(world), 1500), { once: true });
     let tries = 0;
     const go = () => {
       try {
@@ -192,7 +194,10 @@
         const map = mat.map;
         if (map && map.image && !map.userData.hd && (map.image.src || "").includes("earth-2k")) {
           map.userData.hd = true;
-          const swap = (src, next) => { const img = new Image(); img.onload = () => { map.image = img; map.needsUpdate = true; if (next) next(); }; img.src = src; };
+          // decode() : l'image est décompressée hors du fil principal avant d'être posée (moins d'à-coup).
+          const swap = (src, next) => { const img = new Image(); img.src = src;
+            const put = () => { map.image = img; map.needsUpdate = true; if (next) next(); };
+            (img.decode ? img.decode() : Promise.reject()).then(put, () => { img.complete && img.naturalWidth ? put() : (img.onload = put); }); };
           const want8k = !LIGHT && r.capabilities.maxTextureSize >= 8192;
           swap(TEX.earth4k, want8k ? () => swap(TEX.earthHD) : null);
         }

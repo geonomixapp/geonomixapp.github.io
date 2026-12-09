@@ -850,9 +850,25 @@
       window.addEventListener("scroll", stick, { passive: true });
       stick();
     }
-    // Pendant l'animation d'ouverture, le globe 3D attend : sa mise en route bloquerait l'animation.
-    if (document.getElementById("intro")) addEventListener("geoco:intro-done", () => mountHomeGlobe(onGlobe), { once: true });
-    else mountHomeGlobe(onGlobe);
+    // Le globe 3D se met en route derrière l'écran d'ouverture, avant que l'animation démarre
+    // (intro.js attend « geoco:home-ready ») : ni l'animation ni l'appli ne saccadent ensuite.
+    // Prêt = la Terre est dessinée une première fois (shaders compilés, image envoyée à la carte graphique).
+    const homeReady = () => dispatchEvent(new Event("geoco:home-ready"));
+    mountHomeGlobe(onGlobe).finally(() => {
+      let n = 0;
+      const wait = () => {
+        let ok = true;
+        try { const m = currentGlobe && currentGlobe.world.globeMaterial().map; ok = !currentGlobe || (m && m.image && m.image.complete); } catch (e) {}
+        if (!ok && n++ < 40) return setTimeout(wait, 100);
+        requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => {
+          // Le globe ne tourne pas sous l'écran d'ouverture (il prendrait des images à l'animation).
+          const w = document.getElementById("intro") && currentGlobe && currentGlobe.world;
+          if (w) { try { w.pauseAnimation(); } catch (e) {} addEventListener("geoco:intro-done", () => { try { w.resumeAnimation(); } catch (e) {} }, { once: true }); }
+          homeReady();
+        }, 80)));
+      };
+      wait();
+    });
   }
 
   // ---------- Recherche sur le globe de l'accueil ----------
@@ -1091,7 +1107,7 @@
     if (homeGlobe && "IntersectionObserver" in window) {
       const io = new IntersectionObserver(([entry]) => {
         if (currentGlobe !== homeGlobe || !document.body.contains(hero)) return io.disconnect();
-        entry.isIntersecting ? homeGlobe.world.resumeAnimation() : homeGlobe.world.pauseAnimation();
+        entry.isIntersecting ? (!document.getElementById("intro") && homeGlobe.world.resumeAnimation()) : homeGlobe.world.pauseAnimation();
       });
       io.observe(hero);
     }

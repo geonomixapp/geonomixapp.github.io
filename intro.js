@@ -92,7 +92,16 @@
 
   el.addEventListener("pointerdown", skip);
   addEventListener("keydown", skip, { once: true });
-  if (ready) start();
-  else document.addEventListener("DOMContentLoaded", () => { ready = true; start(); });
-  setTimeout(() => { ready = true; start(); skip(); }, 7000); // filet de sécurité
+  // On attend la page lue, puis, sur l'accueil, le globe 3D en place (sa mise en route est la plus lourde).
+  // Au plus 2,5 s d'attente pour le globe ; l'animation se joue toujours en entier.
+  let home = false;
+  addEventListener("geoco:home-ready", () => { home = true; if (ready) start(); }, { once: true });
+  const onReady = () => {
+    ready = true;
+    if (home || !document.getElementById("globe")) start();
+    else setTimeout(start, 2500);
+  };
+  if (ready) onReady();
+  else document.addEventListener("DOMContentLoaded", onReady);
+  setTimeout(() => { ready = true; start(); }, 6000); // filet de sécurité
 })();
