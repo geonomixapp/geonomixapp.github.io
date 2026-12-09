@@ -17,7 +17,7 @@
   if (sub && SUB[lang]) sub.textContent = SUB[lang];
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const t0 = performance.now();
+  let t0 = performance.now();
   const MIN = reduced ? 700 : 1900;
   let ready = document.readyState !== "loading", done = false, skipped = false;
 
@@ -39,8 +39,22 @@
     flash.style.opacity = f > 0 && f < 1 && !reduced ? Math.sin(f * Math.PI) : 0;
     if (!done && (f < 1 || p < 1)) requestAnimationFrame(drawCurve);
   };
-  requestAnimationFrame(drawCurve);
+  // Les animations ne démarrent qu'une fois la page lue et l'accueil construit : sinon,
+  // le chargement des actus (3 Mo) et la construction de la page tombent en plein milieu
+  // et l'animation saccade. Le globe 3D de l'accueil attend la fin (geoco:intro-done).
+  let started = false;
+  const start = () => {
+    if (started) return; started = true;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      t0 = performance.now();
+      el.classList.add("go");
+      requestAnimationFrame(drawCurve);
+      setTimeout(tryEnd, MIN);
+      tryEnd();
+    }));
+  };
 
+  const gone = () => { el.remove(); dispatchEvent(new Event("geoco:intro-done")); };
   const finish = () => {
     if (done) return; done = true;
     const wrap = el.querySelector(".iwrap");
@@ -58,7 +72,7 @@
       wrap.getBoundingClientRect();
       wrap.style.transform = `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${s})`;
       let landed = false;
-      const land = () => { if (landed) return; landed = true; logo.style.visibility = ""; el.remove(); };
+      const land = () => { if (landed) return; landed = true; logo.style.visibility = ""; gone(); };
       wrap.addEventListener("transitionend", (e) => { if (e.propertyName === "transform") land(); });
       setTimeout(land, 1100);
     } else {
@@ -66,19 +80,19 @@
       wrap.style.opacity = "0";
       wrap.style.transformOrigin = "50% 50%";
       wrap.style.transform = "scale(1.06)";
-      setTimeout(() => el.remove(), 900);
+      setTimeout(gone, 900);
     }
   };
-  const tryEnd = () => { if (ready && (skipped || performance.now() - t0 >= MIN)) finish(); };
+  const tryEnd = () => { if (started && ready && (skipped || performance.now() - t0 >= MIN)) finish(); };
   const skip = () => {
     if (skipped) return; skipped = true;
-    el.classList.add("skip");
+    el.classList.add("skip", "go");
     setTimeout(tryEnd, 120);
   };
 
   el.addEventListener("pointerdown", skip);
   addEventListener("keydown", skip, { once: true });
-  document.addEventListener("DOMContentLoaded", () => { ready = true; tryEnd(); });
-  setTimeout(tryEnd, MIN);
-  setTimeout(() => { ready = true; tryEnd(); }, 7000); // filet de sécurité
+  if (ready) start();
+  else document.addEventListener("DOMContentLoaded", () => { ready = true; start(); });
+  setTimeout(() => { ready = true; start(); skip(); }, 7000); // filet de sécurité
 })();

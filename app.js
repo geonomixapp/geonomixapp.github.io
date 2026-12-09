@@ -850,7 +850,9 @@
       window.addEventListener("scroll", stick, { passive: true });
       stick();
     }
-    mountHomeGlobe(onGlobe);
+    // Pendant l'animation d'ouverture, le globe 3D attend : sa mise en route bloquerait l'animation.
+    if (document.getElementById("intro")) addEventListener("geoco:intro-done", () => mountHomeGlobe(onGlobe), { once: true });
+    else mountHomeGlobe(onGlobe);
   }
 
   // ---------- Recherche sur le globe de l'accueil ----------
