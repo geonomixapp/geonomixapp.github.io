@@ -50,19 +50,24 @@
     const a = wrap.getBoundingClientRect();
     const b = logo && logo.getBoundingClientRect();
     if (!reduced && b && b.width > 20 && b.top > -10 && b.top < innerHeight) {
-      // Le logo de l'en-tête est la même image : on le rejoint exactement.
+      // Le nom va se poser exactement sur le logo de l'en-tête (même image) : on cache
+      // celui de l'en-tête pendant le trajet, puis on le remontre à l'arrivée, sans saut.
       const s = b.width / a.width;
-      wrap.style.transition = "transform .7s cubic-bezier(.65,0,.25,1), opacity .25s ease .6s";
+      logo.style.visibility = "hidden";
+      wrap.style.transition = "transform .95s cubic-bezier(.6,0,.15,1) .12s";
       wrap.getBoundingClientRect();
       wrap.style.transform = `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${s})`;
-      wrap.style.opacity = "0";
+      let landed = false;
+      const land = () => { if (landed) return; landed = true; logo.style.visibility = ""; el.remove(); };
+      wrap.addEventListener("transitionend", (e) => { if (e.propertyName === "transform") land(); });
+      setTimeout(land, 1300);
     } else {
       wrap.style.transition = "opacity .45s ease, transform .45s ease";
       wrap.style.opacity = "0";
       wrap.style.transformOrigin = "50% 50%";
       wrap.style.transform = "scale(1.06)";
+      setTimeout(() => el.remove(), 900);
     }
-    setTimeout(() => el.remove(), 900);
   };
   const tryEnd = () => { if (ready && (skipped || performance.now() - t0 >= MIN)) finish(); };
   const skip = () => {
