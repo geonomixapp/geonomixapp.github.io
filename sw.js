@@ -1,6 +1,6 @@
 // Service worker : met l'application en cache pour qu'elle marche hors connexion.
 // Pense à changer la version quand tu modifies des fichiers, pour forcer la mise à jour.
-const CACHE = "geonomix-v166";
+const CACHE = "geonomix-v167";
 // Images, modèles 3D, polices et bibliothèques (dossier assets/) : cache à part, gardé d'une version à l'autre et
 // servi directement sans repasser par le réseau (le globe s'affiche bien plus vite). Si un fichier de assets/ est
 // remplacé sous le même nom, changer ce numéro pour forcer son retéléchargement.
@@ -16,6 +16,7 @@ const FILES = [
   "viz.js",
   "islm.js",
   "globe.js",
+  "espace.js",
   "bienvenue.js",
   "illus.js",
   "car3d.js",

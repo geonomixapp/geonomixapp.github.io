@@ -1965,3 +1965,6 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 .agenda-wrap.ag-first .ag-compact .ag-item { padding-top: 8px; padding-bottom: 8px; }
 .agenda-wrap.ag-first .ag-bucket { margin: 6px 0 4px; }
 .agenda-wrap.ag-first + .actu-days { padding-top: 12px; }
+
+/* Fond d'espace derrière le globe de l'accueil (espace.js, iPad et ordinateur) */
+.space-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; display: block; }

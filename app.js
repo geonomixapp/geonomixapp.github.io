@@ -854,6 +854,8 @@
     // (intro.js attend « geoco:home-ready ») : ni l'animation ni l'appli ne saccadent ensuite.
     // Prêt = la Terre est dessinée une première fois (shaders compilés, image envoyée à la carte graphique).
     const homeReady = () => dispatchEvent(new Event("geoco:home-ready"));
+    // Fond d'espace derrière le globe (iPad et ordinateur), si le lecteur en a choisi un (#/fond/…).
+    if (window.GeocoEspace) { try { window.GeocoEspace.mount(app.querySelector(".globe-hero")); } catch (e) {} }
     mountHomeGlobe(onGlobe).finally(() => {
       let n = 0;
       const wait = () => {
@@ -3932,6 +3934,9 @@ function statGrid(figures, sources, theme = "geo") {
       bar.scrollLeft = activeTab.offsetLeft - (bar.clientWidth - activeTab.offsetWidth) / 2;
     }
 
+    if (window.GeocoEspace) window.GeocoEspace.stop();
+    // Démo des fonds d'espace de l'accueil : #/fond/etoiles, #/fond/trounoir, #/fond/aucun.
+    if (section === "fond") { if (window.GeocoEspace) window.GeocoEspace.set(param); location.replace("#/"); return; }
     if (section === "cours" || section === "dossier") param ? renderDossier(param) : renderCoursIndex();
     else if (section === "actu") param ? renderNews(param) : renderActuIndex();
     else if (section === "maquette") renderActuIndex(Math.max(0, Math.min(5, parseInt(param, 10) || 0)));
