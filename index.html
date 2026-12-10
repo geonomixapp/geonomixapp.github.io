@@ -36,9 +36,9 @@
     #intro.out .ibg, #intro.out .isubw, #intro.out .ihalo { opacity: 0; }
     #intro .iwrap { width: min(78vw, 460px); transform-origin: 34.78% 50.8%; transform: translateX(15.2%) scale(1.9); animation: iMove .7s cubic-bezier(.65,0,.25,1) 1.4s forwards; will-change: transform; }
     #intro svg { display: block; width: 100%; height: auto; overflow: visible; }
-    #intro [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; animation: iDraw .5s cubic-bezier(.5,0,.2,1) forwards; }
+    #intro [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; animation: iDraw .5s cubic-bezier(.5,0,.2,1) forwards; }
     #intro .iring { animation-duration: .7s; animation-delay: .08s; }
-    #intro .icurve { animation: none; }
+    #intro .icurve { animation: none; opacity: 0; }
     #intro .idisk { opacity: 0; animation: iFade .45s ease .15s forwards; }
     #intro .iblue { opacity: 0; animation: iFade .8s ease 0s forwards; }
     #intro .iglow { opacity: 0; animation: iGlow 1.4s ease .8s forwards; }
@@ -53,7 +53,7 @@
     @keyframes iWait { 0%, 100% { opacity: .15; transform: scale(.92); } 50% { opacity: .7; transform: scale(1); } }
     #intro.fly .iwrap { animation: none; transform: none; }
     #intro.skip *, #intro.skip .iwrap { animation-duration: .01s !important; animation-delay: 0s !important; }
-    @keyframes iDraw { to { stroke-dashoffset: 0; } }
+    @keyframes iDraw { from { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
     @keyframes iFade { to { opacity: 1; } }
     @keyframes iSpec { to { opacity: .1; } }
     @keyframes iGlow { 35% { opacity: 1; } to { opacity: .45; } }

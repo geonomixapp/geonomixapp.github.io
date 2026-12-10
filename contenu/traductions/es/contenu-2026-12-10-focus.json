@@ -1,0 +1,21 @@
+{
+ "focus.automobile.week": "Semana del 7 de diciembre de 2026",
+ "focus.automobile.weekly.question": "El eléctrico ha conquistado a los compradores: ¿sabrá Europa también fabricarlo?",
+ "focus.automobile.weekly.paragraphs.0": "En noviembre, el 47 % de los coches nuevos vendidos en Francia eran 100 % eléctricos, el doble que un año antes (24 %): por primera vez superan a los híbridos [43]. El Tesla Model Y fue el modelo más vendido del mes, y la china BYD entró en el top 10 de marcas [44].",
+ "focus.automobile.weekly.paragraphs.1": "Toda Europa sigue el movimiento. En octubre, las matriculaciones de coches 100 % eléctricos se dispararon un 61,4 % en la Unión Europea [41]. Representan el 29,8 % del mercado, frente al 18,9 % un año antes, y el 23,4 % en los diez primeros meses de 2026 [42].",
+ "focus.automobile.weekly.paragraphs.2": "Pero las marcas francesas apenas se benefician de este éxito. En noviembre, mientras el mercado francés crecía un 13 %, Renault caía un 6 % y Stellantis solo avanzaba un 7,7 % [45]. Quienes más eléctricos venden en Francia no son necesariamente quienes los fabrican en Francia.",
+ "focus.automobile.weekly.paragraphs.3": "Así que Bruselas cambia de arma. En 2024 gravó los coches eléctricos chinos [52]; las marcas chinas se volcaron entonces en los híbridos, a los que esos aranceles no afectaban. Desde el 1 de diciembre y hasta el 18 de junio de 2027, unas cuotas limitan los híbridos importados: 191.780 para China y 170.889 para Japón [46]. El banco Citi calcula que China perderá así más de 500.000 ventas en 2027 [48].",
+ "focus.automobile.weekly.paragraphs.4": "La trampa es que la cuota cuenta el país donde se ensambla el coche, no la marca. Marruecos, donde Renault (en Tánger) y Stellantis (en Kenitra) fabrican híbridos para Europa, solo tiene derecho a 23.954 coches en el periodo: menos que los 27.135 que la UE le compró solo en el primer trimestre de 2026 [47].",
+ "focus.automobile.weekly.paragraphs.5": "El 9 de diciembre, la Comisión Europea fue más lejos con DiversifyEU, un «botón de emergencia» para imponer rápidamente aranceles o cuotas a los proveedores «de alto riesgo». Los primeros en la mira: los imanes permanentes, clave de los motores eléctricos; las baterías de litio podrían seguir [49]. La UE depende de un solo proveedor para cerca del 92 % de sus imanes [50].",
+ "focus.automobile.weekly.paragraphs.6": "Al mismo tiempo, el objetivo de 2035 se tambalea. El 4 de noviembre, la comisión de Medio Ambiente del Parlamento Europeo votó rebajar del 100 % al 87,5 % la reducción de emisiones de CO2 de los coches nuevos en 2035, lo que permitiría seguir vendiendo coches térmicos e híbridos después de esa fecha [51].",
+ "focus.automobile.weekly.paragraphs.7": "El reto ha cambiado desde octubre. Ya no se trata de convencer a los compradores, que se pasan al eléctrico más rápido de lo previsto, sino de lograr que los coches que compran se fabriquen en Europa, con piezas que no dependan de un solo país.",
+ "focus.automobile.weekly.figures.0.label": "de los coches nuevos vendidos en Francia en noviembre son eléctricos",
+ "focus.automobile.weekly.figures.1.label": "más eléctricos matriculados en la UE en octubre, en un año",
+ "focus.automobile.weekly.figures.2.label": "híbridos marroquíes autorizados en la UE en 200 días",
+ "focus.automobile.weekly.toWatch.0.when": "Próximo paso",
+ "focus.automobile.weekly.toWatch.0.text": "Votación de todos los eurodiputados sobre la flexibilización del objetivo de 2035 y, después, negociación con los Estados miembros [51].",
+ "focus.automobile.weekly.toWatch.1.when": "Próximamente",
+ "focus.automobile.weekly.toWatch.1.text": "DiversifyEU aún debe ser aprobado por el Parlamento Europeo y los Estados miembros [50].",
+ "focus.automobile.weekly.toWatch.2.when": "18 de junio de 2027",
+ "focus.automobile.weekly.toWatch.2.text": "Fin de las cuotas provisionales sobre los coches híbridos importados [46]."
+}

@@ -1,0 +1,21 @@
+{
+ "focus.automobile.week": "Week of December 7, 2026",
+ "focus.automobile.weekly.question": "Electric cars have won over buyers: can Europe also build them?",
+ "focus.automobile.weekly.paragraphs.0": "In November, 47% of new cars sold in France were fully electric, twice as many as a year earlier (24%): for the first time, they overtook hybrids [43]. The Tesla Model Y was the best-selling model of the month, and China's BYD entered the top 10 brands [44].",
+ "focus.automobile.weekly.paragraphs.1": "All of Europe is following suit. In October, registrations of fully electric cars jumped 61.4% in the European Union [41]. They account for 29.8% of the market, up from 18.9% a year earlier, and 23.4% over the first ten months of 2026 [42].",
+ "focus.automobile.weekly.paragraphs.2": "But French brands are getting little out of this success. In November, while the French market grew 13%, Renault fell 6% and Stellantis grew only 7.7% [45]. Those who sell the most electric cars in France are not necessarily those who build them in France.",
+ "focus.automobile.weekly.paragraphs.3": "So Brussels is changing weapons. In 2024, it imposed duties on Chinese electric cars [52]; Chinese brands turned to hybrids, which those duties did not cover. From December 1 until June 18, 2027, quotas cap imported hybrids: 191,780 for China, 170,889 for Japan [46]. The bank Citi estimates this will cost China more than 500,000 sales in 2027 [48].",
+ "focus.automobile.weekly.paragraphs.4": "The catch is that the quota counts the country where the car is assembled, not the brand. Morocco, where Renault (in Tangier) and Stellantis (in Kenitra) build hybrids for Europe, is allowed only 23,954 cars over the period: fewer than the 27,135 the EU bought from it in the first quarter of 2026 alone [47].",
+ "focus.automobile.weekly.paragraphs.5": "On December 9, the European Commission went further with DiversifyEU, an \"emergency button\" to quickly impose tariffs or quotas on \"high-risk\" suppliers. First in line: permanent magnets, at the heart of electric motors; lithium batteries could follow [49]. The EU depends on a single supplier for about 92% of its magnets [50].",
+ "focus.automobile.weekly.paragraphs.6": "At the same time, the 2035 target is wobbling. On November 4, the European Parliament's Environment Committee voted to lower the required cut in CO2 emissions from new cars in 2035 from 100% to 87.5%, which would allow petrol cars and hybrids to still be sold after that date [51].",
+ "focus.automobile.weekly.paragraphs.7": "So the stakes have shifted since October. It is no longer about convincing buyers, who are switching to electric faster than expected, but about making sure the cars they buy are built in Europe, with parts that do not depend on a single country.",
+ "focus.automobile.weekly.figures.0.label": "of new cars sold in France in November are electric",
+ "focus.automobile.weekly.figures.1.label": "more electric cars registered in the EU in October, year on year",
+ "focus.automobile.weekly.figures.2.label": "Moroccan hybrids allowed into the EU over 200 days",
+ "focus.automobile.weekly.toWatch.0.when": "Next step",
+ "focus.automobile.weekly.toWatch.0.text": "Vote by all MEPs on relaxing the 2035 target, followed by negotiations with member states [51].",
+ "focus.automobile.weekly.toWatch.1.when": "Coming up",
+ "focus.automobile.weekly.toWatch.1.text": "DiversifyEU still has to be adopted by the European Parliament and member states [50].",
+ "focus.automobile.weekly.toWatch.2.when": "June 18, 2027",
+ "focus.automobile.weekly.toWatch.2.text": "End of the provisional quotas on imported hybrid cars [46]."
+}

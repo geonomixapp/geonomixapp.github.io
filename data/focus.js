@@ -11,7 +11,7 @@ window.GEOCO = window.GEOCO || {};
 window.GEOCO.focus = [
   {
     id: "automobile",
-    week: "Semaine du 5 octobre 2026",
+    week: "Semaine du 7 décembre 2026",
     industry: "Automobile",
     title: "La voiture électrique, nouvelle bataille mondiale.",
     hook: "Une voiture, c'est des métaux d'Afrique et d'Asie, des puces de Taïwan, des batteries chinoises et des millions d'emplois en Europe. Fais-la tourner, touche ses pièces : chacune raconte un morceau de géopolitique.",
@@ -25,35 +25,65 @@ window.GEOCO.focus = [
     // puis écrire le nouveau ici et mettre à jour `week` plus haut. Les anciens enjeux vont dans « Enjeux passés » (#/enjeux).
     weekly: {
       label: "L'enjeu de la semaine",
-      question: "Trop de clients, pas assez de batteries : l'Europe peut-elle rattraper la Chine ?",
+      question: "L'électrique a gagné les acheteurs : l'Europe saura-t-elle aussi le fabriquer ?",
       paragraphs: [
-        "Stellantis va arrêter quatre usines françaises en octobre. À Sochaux et à Rennes, la raison est surprenante : il manque des batteries pour les versions « grande autonomie » de ses voitures électriques, alors que les commandes suivent [12][13].",
-        "Ces batteries viennent d'ACC, la coentreprise européenne créée par Stellantis, Mercedes-Benz et Saft (filiale de TotalEnergies) justement pour moins dépendre de l'Asie [13]. Elle n'arrive pas encore à suivre le rythme.",
-        "Car la demande décolle : entre janvier et août 2026, les ventes de voitures 100 % électriques ont bondi de 45 % dans l'Union européenne, à 1,64 million. Au deuxième trimestre, elles ont même dépassé les voitures à essence pour la première fois, avec 22 % du marché [14][15].",
-        "Ce n'est pas la première fois que la batterie freine la voiture électrique. En 1914, Henry Ford annonçait déjà une Ford T électrique, avec des batteries de Thomas Edison. Trop lentes à charger et trop chères, elles l'ont fait renoncer à la fin de l'année, après 1,5 million de dollars dépensés [40].",
-        "Le prix reste le grand frein. Une analyse de France Stratégie, faite avec les prix de 2022, chiffrait le surcoût d'une citadine électrique à environ 16 000 euros à l'achat, contre environ 1 200 euros d'économies par an à l'usage [39].",
-        "Et les aides publiques, qui compensaient alors la moitié à la totalité de ce surcoût, profitaient peu aux usines françaises : la plupart des voitures électriques achetées en France étaient fabriquées à l'étranger [39].",
-        "L'enjeu est là : l'Europe veut fabriquer ses propres batteries pour garder ses usines et ses emplois. Mais face aux géants chinois, qui produisent environ 70 % des batteries du monde [5], chaque retard laisse la place aux importations."
+        "En novembre, 47 % des voitures neuves vendues en France étaient 100 % électriques, deux fois plus qu'un an plus tôt (24 %) : pour la première fois, elles passent devant les hybrides [43]. Le Tesla Model Y est le modèle le plus vendu du mois, et le chinois BYD entre dans le top 10 des marques [44].",
+        "Toute l'Europe suit le mouvement. En octobre, les immatriculations de voitures 100 % électriques ont bondi de 61,4 % dans l'Union européenne [41]. Elles pèsent 29,8 % du marché, contre 18,9 % un an plus tôt, et 23,4 % sur les dix premiers mois de 2026 [42].",
+        "Mais ce succès profite peu aux marques françaises. En novembre, quand le marché français prend 13 %, Renault recule de 6 % et Stellantis ne progresse que de 7,7 % [45]. Ceux qui vendent le plus d'électriques en France ne sont pas forcément ceux qui les fabriquent en France.",
+        "Alors Bruxelles change d'arme. En 2024, elle avait taxé les voitures électriques chinoises [52] ; les marques chinoises s'étaient tournées vers les hybrides, que ces droits ne visaient pas. Depuis le 1er décembre et jusqu'au 18 juin 2027, des quotas plafonnent les hybrides importées : 191 780 pour la Chine, 170 889 pour le Japon [46]. La banque Citi estime que cela privera la Chine de plus de 500 000 ventes en 2027 [48].",
+        "Le piège, c'est que le quota compte le pays où la voiture est assemblée, pas la marque. Le Maroc, où Renault (à Tanger) et Stellantis (à Kénitra) fabriquent des hybrides pour l'Europe, n'a droit qu'à 23 954 voitures sur la période : moins que les 27 135 que l'UE lui avait achetées au seul premier trimestre 2026 [47].",
+        "Le 9 décembre, la Commission européenne est allée plus loin avec DiversifyEU, un « bouton d'urgence » pour imposer vite droits de douane ou quotas aux fournisseurs « à haut risque ». Premiers visés : les aimants permanents, au cœur des moteurs électriques ; les batteries au lithium pourraient suivre [49]. L'UE dépend d'un seul fournisseur pour environ 92 % de ses aimants [50].",
+        "Au même moment, l'objectif 2035 vacille. Le 4 novembre, la commission Environnement du Parlement européen a voté pour ramener de 100 % à 87,5 % la baisse des émissions de CO2 des voitures neuves en 2035, ce qui permettrait de vendre encore des thermiques et des hybrides après cette date [51].",
+        "L'enjeu a donc changé depuis octobre. Il ne s'agit plus de convaincre les acheteurs, qui passent à l'électrique plus vite que prévu, mais de faire en sorte que les voitures qu'ils achètent soient fabriquées en Europe, avec des pièces qui ne dépendent pas d'un seul pays."
       ],
       refs: [
-        { p: 3, article: "voiture-champ-de-bataille", part: 1 },
-        { p: 5, article: "voiture-champ-de-bataille", part: 6 }
+        { p: 3, article: "voiture-champ-de-bataille", part: 7 },
+        { p: 7, article: "voiture-champ-de-bataille", part: 6 }
       ],
       articles: ["voiture-champ-de-bataille"],
       figures: [
-        { value: "4", label: "usines Stellantis à l'arrêt en octobre", src: 12 },
-        { value: "+45 %", label: "de ventes de voitures électriques dans l'UE (janv.-août 2026)", src: 14 },
-        { value: "22 %", label: "de part de marché au 2e trimestre, devant l'essence", src: 15 }
+        { value: "47 %", label: "des voitures neuves vendues en France en novembre sont électriques", src: 43 },
+        { value: "+61,4 %", label: "d'électriques immatriculées dans l'UE en octobre, sur un an", src: 41 },
+        { value: "23 954", label: "hybrides marocaines autorisées dans l'UE en 200 jours", src: 47 }
       ],
       toWatch: [
-        { when: "12 octobre", text: "Mondial de l'Auto à Paris : Renault y présente un Espace électrique (concept E-Space)." },
-        { when: "15 au 30 octobre", text: "Arrêts de production chez Stellantis à Mulhouse, Poissy, Rennes et Sochaux [12]." },
-        { when: "10 novembre", text: "Fin de la suspension des restrictions chinoises sur les terres rares, indispensables aux moteurs électriques." },
-        { when: "À venir", text: "Vote reporté du Parlement européen sur l'assouplissement de l'objectif 2035 [8]." }
+        { when: "Prochaine étape", text: "Vote de l'ensemble des eurodéputés sur l'assouplissement de l'objectif 2035, puis négociation avec les États membres [51]." },
+        { when: "À venir", text: "DiversifyEU doit encore être adopté par le Parlement européen et les États membres [50]." },
+        { when: "18 juin 2027", text: "Fin des quotas provisoires sur les voitures hybrides importées [46]." }
       ]
     },
     // Enjeux des semaines passées, le plus récent en premier : { week, question, paragraphs, figures, toWatch }.
-    pastWeekly: [],
+    pastWeekly: [
+      {
+        week: "Semaine du 5 octobre 2026",
+        question: "Trop de clients, pas assez de batteries : l'Europe peut-elle rattraper la Chine ?",
+        paragraphs: [
+          "Stellantis va arrêter quatre usines françaises en octobre. À Sochaux et à Rennes, la raison est surprenante : il manque des batteries pour les versions « grande autonomie » de ses voitures électriques, alors que les commandes suivent [12][13].",
+          "Ces batteries viennent d'ACC, la coentreprise européenne créée par Stellantis, Mercedes-Benz et Saft (filiale de TotalEnergies) justement pour moins dépendre de l'Asie [13]. Elle n'arrive pas encore à suivre le rythme.",
+          "Car la demande décolle : entre janvier et août 2026, les ventes de voitures 100 % électriques ont bondi de 45 % dans l'Union européenne, à 1,64 million. Au deuxième trimestre, elles ont même dépassé les voitures à essence pour la première fois, avec 22 % du marché [14][15].",
+          "Ce n'est pas la première fois que la batterie freine la voiture électrique. En 1914, Henry Ford annonçait déjà une Ford T électrique, avec des batteries de Thomas Edison. Trop lentes à charger et trop chères, elles l'ont fait renoncer à la fin de l'année, après 1,5 million de dollars dépensés [40].",
+          "Le prix reste le grand frein. Une analyse de France Stratégie, faite avec les prix de 2022, chiffrait le surcoût d'une citadine électrique à environ 16 000 euros à l'achat, contre environ 1 200 euros d'économies par an à l'usage [39].",
+          "Et les aides publiques, qui compensaient alors la moitié à la totalité de ce surcoût, profitaient peu aux usines françaises : la plupart des voitures électriques achetées en France étaient fabriquées à l'étranger [39].",
+          "L'enjeu est là : l'Europe veut fabriquer ses propres batteries pour garder ses usines et ses emplois. Mais face aux géants chinois, qui produisent environ 70 % des batteries du monde [5], chaque retard laisse la place aux importations."
+        ],
+        refs: [
+          { p: 3, article: "voiture-champ-de-bataille", part: 1 },
+          { p: 5, article: "voiture-champ-de-bataille", part: 6 }
+        ],
+        articles: ["voiture-champ-de-bataille"],
+        figures: [
+          { value: "4", label: "usines Stellantis à l'arrêt en octobre", src: 12 },
+          { value: "+45 %", label: "de ventes de voitures électriques dans l'UE (janv.-août 2026)", src: 14 },
+          { value: "22 %", label: "de part de marché au 2e trimestre, devant l'essence", src: 15 }
+        ],
+        toWatch: [
+          { when: "12 octobre", text: "Mondial de l'Auto à Paris : Renault y présente un Espace électrique (concept E-Space)." },
+          { when: "15 au 30 octobre", text: "Arrêts de production chez Stellantis à Mulhouse, Poissy, Rennes et Sochaux [12]." },
+          { when: "10 novembre", text: "Fin de la suspension des restrictions chinoises sur les terres rares, indispensables aux moteurs électriques." },
+          { when: "À venir", text: "Vote reporté du Parlement européen sur l'assouplissement de l'objectif 2035 [8]." }
+        ]
+      }
+    ],
     hotspots: [
       {
         id: "batterie", label: "Batterie", at: [0.5, 0.18, 0.5],
@@ -367,7 +397,19 @@ window.GEOCO.focus = [
       { short: "Carnegie", name: "Carnegie Endowment, « China, Central Asia and electric cars » (août 2025)", url: "https://carnegieendowment.org/russia-eurasia/politika/2025/08/china-central-asia-electric-cars?lang=en" },
       { short: "Business Daily", name: "Business Daily Africa, « Kenya buys 94pc of used vehicles from Japan »", url: "https://www.businessdailyafrica.com/bd/markets/market-news/kenya-buys-94pc-of-used-vehicles-from-japan--4336552" },
       { short: "France Stratégie", name: "France Stratégie, « Voiture électrique : à quel coût ? », La Note d'analyse n° 115, novembre 2022", url: "https://shs.cairn.info/revue-la-note-d-analyse-2022-10-page-1?lang=fr" },
-      { short: "Fridenson", name: "Patrick Fridenson, « Les conflits comme moteurs de la première croissance de l'industrie automobile », dans Les sciences sociales face à l'automobile, 2026", url: "https://shs.cairn.info/les-sciences-sociales-face-a-lautomobile--9791031808581-page-31?lang=fr" }
+      { short: "Fridenson", name: "Patrick Fridenson, « Les conflits comme moteurs de la première croissance de l'industrie automobile », dans Les sciences sociales face à l'automobile, 2026", url: "https://shs.cairn.info/les-sciences-sociales-face-a-lautomobile--9791031808581-page-31?lang=fr" },
+      { short: "Auto Infos", name: "Auto Infos, « Europe : les immatriculations de voitures 100 % électriques bondissent de 61,4 % en octobre » (novembre 2026), d'après l'ACEA", url: "https://www.auto-infos.fr/article/europe-les-immatriculations-de-voitures-100-electriques-bondissent-de-61-4-en-octobre.294518" },
+      { short: "Tesla Mag", name: "Tesla Mag, « Ventes de voitures électriques en Europe, octobre 2026 : chiffres ACEA » (novembre 2026)", url: "https://www.tesla-mag.com/acea-octobre-2026-electrique-devant-essence-diesel-tesla/" },
+      { short: "Beev", name: "Beev, d'après AAA Data, « Marché automobile novembre 2026 : 47 % d'électriques » (1er décembre 2026)", url: "https://www.beev.co/blog/actualites/marche-automobile-novembre-2026-chiffres-aaa-data/" },
+      { short: "Auto Infos", name: "Auto Infos, d'après Reuters, « Le marché automobile français bondit de 13 % en novembre, porté par Tesla et les marques chinoises » (1er décembre 2026)", url: "https://www.auto-infos.fr/article/le-marche-automobile-francais-bondit-de-13-en-novembre-porte-par-tesla-et-les-marques-chinoises.294627" },
+      { short: "L'argus", name: "L'argus, « Le marché auto confirme son dynamisme en novembre mais les marques françaises perdent du terrain » (1er décembre 2026)", url: "https://www.largus.fr/pros/actualite-automobile/le-marche-auto-confirme-son-dynamisme-en-novembre-mais-les-marques-francaises-perdent-du-terrain-40019657.html" },
+      { short: "Eurometal", name: "Eurometal, « EU to impose quotas on hybrid car imports from 1 December » (novembre 2026)", url: "https://eurometal.net/eu-to-impose-quotas-on-hybrid-car-imports-from-1-december/" },
+      { short: "Hespress", name: "Hespress, « In Numbers: EU caps Moroccan hybrid vehicle imports at 23,954 under new 200-day quota » (novembre 2026)", url: "https://en.hespress.com/149984-in-numbers-eu-caps-moroccan-hybrid-vehicle-imports-at-23954-under-new-200-day-quota.html" },
+      { short: "Investing.com", name: "Investing.com, « European carmakers rise as EU caps hybrid car imports from Dec. 1 » (25 novembre 2026)", url: "https://ph.investing.com/news/stock-market-news/european-carmakers-rise-as-eu-caps-hybrid-car-imports-from-dec-1-2720990" },
+      { short: "AP", name: "AP via WTOP, « EU rolls out economic defenses aimed at China in all but name » (9 décembre 2026)", url: "https://wtop.com/world/2026/12/eu-rolls-out-economic-defenses-aimed-at-china-in-all-but-name" },
+      { short: "Toute l'Europe", name: "Toute l'Europe, « Dépendances stratégiques : la Commission européenne présente un plan pour diversifier les approvisionnements de l'UE et réagir aux menaces commerciales » (9 décembre 2026)", url: "https://www.touteleurope.eu/l-ue-dans-le-monde/dependances-strategiques-la-commission-europeenne-presente-un-plan-pour-diversifier-les-approvisionnements-de-l-ue-et-reagir-aux-menaces-commerciales/" },
+      { short: "Journal du Geek", name: "Journal du Geek, « Le 100 % électrique en 2035, c'est presque fini : les eurodéputés sauvent le moteur thermique » (5 novembre 2026)", url: "https://www.journaldugeek.com/2026/11/05/le-100-electrique-en-2035-cest-presque-fini-les-eurodeputes-sauvent-le-moteur-thermique/" },
+      { short: "Commission européenne", name: "Commission européenne, communiqué IP/24/5589 sur les droits compensateurs sur les voitures électriques chinoises (octobre 2024)", url: "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_5589/IP_24_5589_EN.pdf" }
     ]
   }
 ];

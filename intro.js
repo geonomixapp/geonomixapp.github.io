@@ -32,6 +32,7 @@
     const p = reduced || skipped ? 1 : Math.min(1, Math.max(0, (t - C0) / CD));
     const e = ease(p);
     curve.style.strokeDashoffset = 1 - e;
+    curve.style.opacity = p > 0 ? 1 : 0; // bout arrondi : sinon un point rouge attend avant le tracé
     const pt = curve.getPointAtLength(len * e);
     tip.setAttribute("cx", pt.x); tip.setAttribute("cy", pt.y);
     tip.style.opacity = p > 0 && p < 1 ? 1 : 0;
