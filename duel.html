@@ -1955,15 +1955,12 @@ body:has(#play:not([hidden])) .appnav { display: none; }
     if (rank >= 5 && rank < 20) return MORE_TITLES[rank - 5];
     return ""; // après la 20e place, pas de titre
   }
-  // Style du Top 5 : mis tout seul selon le vrai rang au classement des points (plus d'aperçu à choisir).
+  // Plus de style spécial pour le Top 5 (demande de l'auteur, 10 déc. 2026 : « je veux pas qu'il y ait de changement ») :
+  // la page reste la même quel que soit le rang ; les titres restent visibles au classement.
   function applyStatus() {
-    const r = rankOf(me);
-    document.body.classList.toggle("elite", r >= 0 && r < 5);
-    document.body.classList.toggle("master", r === 0);
-    document.body.classList.toggle("rank2", r === 1);
-    document.body.classList.toggle("rank3", r === 2);
+    ["elite", "master", "rank2", "rank3"].forEach((c) => document.body.classList.remove(c));
     const chip = $("#grade-chip");
-    if (chip) { chip.textContent = r >= 0 && r < 5 ? SHORT[r] : ""; chip.hidden = !(r >= 0 && r < 5); }
+    if (chip) { chip.textContent = ""; chip.hidden = true; }
   }
 
   // ================= Écrans =================
