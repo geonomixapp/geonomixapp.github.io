@@ -81,14 +81,26 @@ vec3 heat(float t){
 // Texture du gaz : filaments qui tournent à la vitesse de Kepler (plus vite près du trou),
 // deux échantillons décalés qui se relaient pour que l'étirement ne s'accumule jamais.
 float gas(float rr, float phi){
-  float w = 0.9 * pow(rr, -1.5);
-  float P = 36.0;
+  // Le gaz tourne à la vitesse de Kepler (plus vite près du trou noir).
+  float w = 3.2 * pow(rr, -1.5);
+  float P = 10.0;
   float t1 = mod(uT, P), t2 = mod(uT + P * 0.5, P);
   float k1 = 1.0 - abs(2.0 * t1 / P - 1.0);
   float a1 = phi - w * t1, a2 = phi - w * t2;
   float n1 = fbm(vec3(cos(a1) * 2.4, sin(a1) * 2.4, rr * 1.7)) * 0.65 + noise(vec3(cos(a1) * 8.0, sin(a1) * 8.0, rr * 6.0)) * 0.35;
   float n2 = fbm(vec3(cos(a2) * 2.4, sin(a2) * 2.4, rr * 1.7)) * 0.65 + noise(vec3(cos(a2) * 8.0, sin(a2) * 8.0, rr * 6.0)) * 0.35;
-  return mix(n2, n1, k1);
+  float n = mix(n2, n1, k1);
+  // Amas de gaz brûlants qui font le tour en s'étirant un peu.
+  float hot = 0.0;
+  for (int i = 0; i < 4; i++) {
+    float fi = float(i);
+    float rc = 3.6 + fi * 1.55;
+    float ac = fi * 2.3 + 3.2 * pow(rc, -1.5) * uT;
+    float da = atan(sin(phi - ac), cos(phi - ac));
+    float dr = rr - rc;
+    hot += exp(-dr * dr * 5.0 - da * da * (9.0 - fi * 1.5)) * (0.75 - fi * 0.1);
+  }
+  return n + hot;
 }
 
 // Fond derrière l'accueil (même dégradé que le CSS de .globe-hero).
