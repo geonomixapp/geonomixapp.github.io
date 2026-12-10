@@ -2015,3 +2015,22 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 .an-avis { margin: 0; padding: 8px 0; font-size: 15.5px; line-height: 1.5; border-top: 1px solid var(--hairline); }
 .an-avis:first-of-type { border-top: 0; padding-top: 0; }
 @media (max-width: 420px) { .an-in b { font-size: 15px; } .an-res b { font-size: 18px; } .an-chg { font-size: 26px; } }
+
+/* Actus Finance resserrées (demande de l'auteur, 10 déc. 2026 : « moins d'espace entre les textes et les paragraphes ») */
+.dense-fin .section { padding: 26px 0; }
+.dense-fin .hero { padding-bottom: 8px; }
+.dense-fin .title { font-size: clamp(26px, 4.4vw, 38px); margin-bottom: 12px; }
+.dense-fin .copy, .dense-fin .lead { font-size: 17.5px; line-height: 1.42; }
+.dense-fin .copy + .copy { margin-top: 10px; }
+.dense-fin .eyebrow { margin-bottom: 6px; }
+.dense-fin .cite-group { margin-top: 6px; margin-bottom: 0; }
+.dense-fin .past { margin-top: 10px; gap: 8px; }
+.dense-fin .past li { padding: 11px 14px; }
+.dense-fin .mkt-row { padding-top: 10px; padding-bottom: 10px; }
+.dense-fin .an-card { padding: 13px 15px; margin-top: 10px; }
+.dense-fin .analyse .an-grid { margin-top: 10px; gap: 10px; }
+.dense-fin .an-sl { margin: 6px 0; }
+.dense-fin .an-out { margin: 8px 0 4px; }
+.dense-fin .next-box { margin-top: 8px; margin-bottom: 8px; }
+.dense-fin .panel { margin-top: 8px; }
+.dense-fin .section .wrap > .reveal + .reveal { margin-top: 0; }

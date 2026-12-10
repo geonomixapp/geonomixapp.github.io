@@ -2328,6 +2328,8 @@
     if (!n) return renderNotFound();
     const cult = (n.culture || []).map((c) => byId(culture, c)).filter(Boolean);
     const doss = coursesFor(n);
+    // Actus Finance plus serrées (demande de l'auteur, 10 déc. 2026 : « moins d'espace entre les textes et les paragraphes »).
+    app.classList.toggle("dense-fin", n.theme === "fin");
     if (finLocked(n)) {
       app.innerHTML = `
         <section class="wrap hero">
@@ -4062,6 +4064,7 @@ function statGrid(figures, sources, theme = "geo") {
     }
 
     if (window.GeocoEspace) window.GeocoEspace.stop();
+    app.classList.remove("dense-fin");
     // Démo des fonds d'espace de l'accueil : #/fond/etoiles, #/fond/trounoir, #/fond/aucun.
     if (section === "fond") { if (window.GeocoEspace) window.GeocoEspace.set(param); location.replace("#/"); return; }
     if (section === "cours" || section === "dossier") param ? renderDossier(param) : renderCoursIndex();

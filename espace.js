@@ -14,8 +14,9 @@
   "use strict";
   const KEY = "geoco.fond";
   const MODES = ["etoiles", "trounoir"];
-  const get = () => { try { const v = localStorage.getItem(KEY); return MODES.includes(v) ? v : ""; } catch (e) { return ""; } };
-  const set = (v) => { try { MODES.includes(v) ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} };
+  // Étoiles par défaut (choix de l'auteur, 10 déc. 2026) ; « aucun » est gardé comme choix explicite.
+  const get = () => { try { const v = localStorage.getItem(KEY); return MODES.includes(v) ? v : v === "aucun" ? "" : "etoiles"; } catch (e) { return "etoiles"; } };
+  const set = (v) => { try { localStorage.setItem(KEY, MODES.includes(v) ? v : "aucun"); } catch (e) {} };
   const PHONE = () => Math.min(screen.width, screen.height) < 600;
   const LIGHT = (() => { try { return matchMedia("(pointer: coarse)").matches || /iPad|iPhone|Android/.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform)); } catch (e) { return true; } })();
 
