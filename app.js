@@ -1509,7 +1509,8 @@
     // « week » (page Actu, demande de l'auteur du 27 nov. 2026 : « juste cette semaine, puis un bouton, pour moins
     // d'entrave aux news ») : les rendez-vous des 7 prochains jours (6 au plus ; sinon les 2 prochains), puis « Tout l'agenda ».
     const week = max === "week";
-    const list = week ? (items.filter((a) => days(a.date) <= 7).slice(0, 4).length ? items.filter((a) => days(a.date) <= 7).slice(0, 4) : items.slice(0, 2))
+    // Réduit à 3 rendez-vous le 10 déc. 2026 (l'auteur : « réduis un peu, un bouton pour tout afficher, les actus en priorité »).
+    const list = week ? items.slice(0, 3)
       : max ? items.slice(0, max) : items;
     let last = "";
     return `
@@ -1528,12 +1529,17 @@
             </span>
           </button>`;
         }).join("")}
-        ${max && items.length > list.length ? `<button class="more-btn ag-more" type="button">${I18N.t("Tout l'agenda")} (${items.length})</button>` : ""}
+        ${max && items.length > list.length ? `<button class="more-btn ag-more" type="button">${I18N.t("Tout afficher")} (${items.length})</button>` : ""}
       </div>`;
   }
   function bindAgenda(root) {
     const more = root.querySelector(".ag-more");
-    if (more) more.addEventListener("click", () => { const box = more.closest("#ag-box") || more.parentElement.parentElement; box.innerHTML = agendaHTML(); bindAgenda(box); });
+    if (more) more.addEventListener("click", () => {
+      const box = more.closest("#ag-box") || more.parentElement.parentElement;
+      box.innerHTML = agendaHTML() + `<button class="more-btn ag-less" type="button">${I18N.t("Réduire")}</button>`;
+      bindAgenda(box);
+      box.querySelector(".ag-less").addEventListener("click", () => { box.innerHTML = agendaHTML("week"); bindAgenda(box); box.scrollIntoView({ block: "nearest" }); });
+    });
     root.querySelectorAll(".ag-item").forEach((b) => b.addEventListener("click", (e) => {
       if (e.target.closest("a")) return;
       b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") !== "true");
@@ -1582,23 +1588,9 @@
   ];
   function renderActuIndex(variant) {
     const V = actuVariant = variant || 0;
-    const heroHTML = `
-      <section class="wrap hero">
-        <p class="eyebrow reveal">Actu</p>
-        <h1 class="title reveal">L'actu éco et géopo.<br><span class="grad mix">Expliquée.</span></h1>
-        <p class="lead reveal">L'économie et la géopolitique sont liées : un détroit bloqué fait flamber l'essence, une guerre commerciale change le prix de ton téléphone. Chaque jour, ce qui compte et pourquoi ça te concerne.</p>
-      </section>`;
     const heroShort = `<section class="wrap hero hero-short"><p class="eyebrow reveal">Actu</p><h1 class="title reveal">L'actu éco et géopo. <span class="grad mix">Expliquée.</span></h1></section>`;
     const lettreHTML = lettres.length ? `<section class="wrap lettre-wrap">${lettreCard()}</section>` : "";
-    const etudesHTML = `
-      <section class="wrap etudes" aria-labelledby="etudes-title">
-        <div class="etudes-head">
-          <h2 class="title reveal" id="etudes-title">Étude de cas.</h2>
-          <a class="more-link reveal" href="#/etudes">Tout voir ›</a>
-        </div>
-        ${etudesBlock(false)}
-      </section>`;
-    const agendaBlock = agenda.length ? `<section class="wrap agenda-wrap" aria-labelledby="ag-title">
+    const agendaBlock = agenda.length ? `<section class="wrap agenda-wrap ag-first" aria-labelledby="ag-title">
         <h2 class="title reveal" id="ag-title">${I18N.t("À venir.")}</h2>
         <div class="reveal" id="ag-box">${agendaHTML("week")}</div>
       </section>` : "";
@@ -1624,12 +1616,14 @@
     const pair = `<section class="wrap actu-pair">${lettres.length ? `<div>${lettreCard()}</div>` : ""}${agenda.length ? `<div class="agenda-wrap"><h2 class="title reveal" id="ag-title">${I18N.t("À venir.")}</h2><div class="reveal" id="ag-box">${agendaHTML("week")}</div></div>` : ""}</section>`;
     const switcher = V || location.hash.startsWith("#/maquette") ? `<nav class="maq-switch" aria-label="Maquettes de la page Actu"><span class="maq-t">${MAQUETTES[V][1]}</span><span class="maq-b">${MAQUETTES.map(([l], i) => `<a href="#/maquette/${i}" aria-current="${i === V}">${l}</a>`).join("")}</span></nav>` : "";
     const ORDER = {
-      0: [heroHTML, lettreHTML, etudesHTML, agendaBlock, newsHTML],
-      1: [newsHTML, agendaBlock, lettreHTML, etudesHTML],
-      2: [heroShort, newsHTML, agendaBlock, lettreHTML, etudesHTML],
-      3: [newsHTML, agendaBlock, lettreHTML, etudesHTML],
-      4: [newsHTML, etudesHTML],
-      5: [newsHTML, pair, etudesHTML],
+      // Page Actu (l'auteur, 10 déc. 2026) : plus de podcast ni d'étude de cas ; titre court, « À venir » réduit
+      // (3 dates + « Tout afficher »), puis les actus tout de suite ; la lettre du matin après.
+      0: [agendaBlock, newsHTML, lettreHTML],
+      1: [newsHTML, agendaBlock, lettreHTML],
+      2: [heroShort, newsHTML, agendaBlock, lettreHTML],
+      3: [newsHTML, agendaBlock, lettreHTML],
+      4: [newsHTML],
+      5: [newsHTML, pair],
     };
     app.innerHTML = ORDER[V].join("") + switcher;
     bindAgenda(app);

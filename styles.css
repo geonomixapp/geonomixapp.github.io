@@ -1958,3 +1958,10 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 /* Globe de l'accueil réduit au carré de la Terre sur téléphone : pas de bandes de défilement, toute la marge défile. */
 .globe-hero.phone-globe .swipe-band { display: none; }
 .globe-hero.phone-globe .globe-zoom { bottom: 6px; }
+
+/* Page Actu (10 déc. 2026) : « À venir » discret en tête, les actus juste dessous. */
+.agenda-wrap.ag-first { padding-top: 8px; padding-bottom: 0; }
+.agenda-wrap.ag-first .title { font-size: clamp(22px, 3vw, 28px); margin: 0 0 6px; }
+.agenda-wrap.ag-first .ag-compact .ag-item { padding-top: 8px; padding-bottom: 8px; }
+.agenda-wrap.ag-first .ag-bucket { margin: 6px 0 4px; }
+.agenda-wrap.ag-first + .actu-days { padding-top: 12px; }

@@ -594,7 +594,9 @@
   "Impossible d'ouvrir ce PDF.": "No se puede abrir este PDF.",
   "L'ouvrir quand même": "Abrirlo de todos modos",
   "Mis à jour à {h}": "Actualizado a las {h}",
-  "Mis à jour": "Actualizado"
+  "Mis à jour": "Actualizado",
+  "Tout afficher": "Mostrar todo",
+  "Réduire": "Mostrar menos"
  },
  "months": {
   "janvier": "enero",

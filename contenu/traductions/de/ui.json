@@ -599,7 +599,9 @@
   "Impossible d'ouvrir ce PDF.": "Dieses PDF lässt sich nicht öffnen.",
   "L'ouvrir quand même": "Trotzdem öffnen",
   "Mis à jour à {h}": "Aktualisiert um {h}",
-  "Mis à jour": "Aktualisiert"
+  "Mis à jour": "Aktualisiert",
+  "Tout afficher": "Alle anzeigen",
+  "Réduire": "Weniger anzeigen"
  },
  "months": {
   "janvier": "Januar",
