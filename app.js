@@ -63,7 +63,11 @@
   let plusState = null;
   try { plusState = JSON.parse(localStorage.getItem(PLUS_KEY) || "null"); } catch (e) {}
   const today = () => new Date().toISOString().slice(0, 10);
-  const isPlus = () => !!(plusState && (!plusState.jusqua || plusState.jusqua >= today()));
+  // Interrupteur : "ouvert": true dans data/plus.js ouvre tout le contenu Geonomix+ à tout le monde (pour tester sans abonnement).
+  // Pour remettre l'abonnement : node tools/plus.mjs ouvert non.
+  const OUVERT = PLUS.ouvert === true;
+  const isPlus = () => OUVERT || !!(plusState && (!plusState.jusqua || plusState.jusqua >= today()));
+  const plusInfo = () => plusState || (OUVERT ? { label: "Accès ouvert à tous pour l'instant", via: "ouvert" } : null);
   function setPlus(state) {
     plusState = state;
     try { state ? localStorage.setItem(PLUS_KEY, JSON.stringify(state)) : localStorage.removeItem(PLUS_KEY); } catch (e) {}
@@ -125,7 +129,7 @@
   // Cinématique de bienvenue (bienvenue.js) juste après l'abonnement ou un code valide.
   function welcomePlus() {
     if (!window.GeocoBienvenue) return;
-    const st = plusState || {};
+    const st = plusInfo() || {};
     window.GeocoBienvenue.play({
       titre: I18N.t("Bienvenue dans Geonomix+"),
       sous: st.fondateur ? "⭐ " + I18N.t("Membre fondateur") : (st.label ? I18N.t(st.label) : I18N.t("Tout est débloqué.")),
@@ -1807,9 +1811,9 @@
       status.innerHTML = isPlus() ? `
         <div class="plus-active reveal in">
           <span aria-hidden="true">✓</span>
-          <div><b>${offre.name} est actif sur cet appareil.</b>${plusState.fondateur ? ` <span class="founder-badge">⭐ Membre fondateur</span>` : ""}<br><span>${plusState.label}${plusState.jusqua ? ` · jusqu'au ${formatDate(plusState.jusqua)}` : ""}</span></div>
+          <div><b>${offre.name} est actif sur cet appareil.</b>${plusInfo().fondateur ? ` <span class="founder-badge">⭐ Membre fondateur</span>` : ""}<br><span>${plusInfo().label}${plusInfo().jusqua ? ` · jusqu'au ${formatDate(plusInfo().jusqua)}` : ""}</span></div>
           <button class="more-btn" type="button" id="plus-intro">▶ Revoir la bienvenue</button>
-          ${plusState.via === "revenuecat" ? "" : `<button class="more-btn" type="button" id="plus-off">Désactiver</button>`}
+          ${plusInfo().via === "revenuecat" || plusInfo().via === "ouvert" ? "" : `<button class="more-btn" type="button" id="plus-off">Désactiver</button>`}
         </div>` : "";
       const off = status.querySelector("#plus-off");
       if (off) off.addEventListener("click", () => { setPlus(null); drawStatus(); refreshLocks(); });
@@ -3725,7 +3729,7 @@ function statGrid(figures, sources, theme = "geo") {
     try { pseudo = (localStorage.getItem("geoco.duel.pseudo") || "").trim(); } catch (e) {}
     let duel = null;
     try { duel = JSON.parse(localStorage.getItem("geoduel-v3") || "null"); } catch (e) {}
-    const st = isPlus() ? (plusState || {}) : null;
+    const st = isPlus() ? (plusInfo() || {}) : null;
     const lu = timeData.lu || {};
     const initial = (pseudo || "G").slice(0, 1).toUpperCase();
 

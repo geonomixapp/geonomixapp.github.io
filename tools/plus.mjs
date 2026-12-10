@@ -42,7 +42,11 @@ if (ji >= 0 && !(days > 0)) { console.error("--jours attend un nombre de jours, 
 const [cmd, a, b, c] = argv.filter((x, i) => x !== "--fondateur" && x !== "--unique" && !(mi >= 0 && (i === mi || i === mi + 1)) && !(ji >= 0 && (i === ji || i === ji + 1)));
 P.fondateurs = P.fondateurs || { places: 50, restantes: 50, essaiMois: 2, prix: 2.99, paiement: "", ouvert: true };
 P.revenuecat = P.revenuecat || { cle: "", droit: "plus", offre: "", paquets: { mensuel: "$rc_monthly", annuel: "$rc_annual", fondateurs: "" } };
-if (cmd === "code" && a) {
+if (cmd === "ouvert" && (a === "oui" || a === "non")) {
+  // Tout le contenu Geonomix+ ouvert à tous (oui) ou réservé aux abonnés (non).
+  P.ouvert = a === "oui";
+  console.log(P.ouvert ? "Geonomix+ ouvert à tous." : "Geonomix+ réservé aux abonnés.");
+} else if (cmd === "code" && a) {
   P.codes = P.codes.filter((x) => x.h !== hashCode(a));
   P.codes.push(Object.assign({ h: hashCode(a), label: b || "Code offert" }, c ? { jusqua: c } : {}, months ? { mois: months } : {}, days ? { jours: days } : {}, founderFlag ? { fondateur: true } : {}, uniqueFlag ? { unique: true } : {}));
   console.log(`Code ajouté : « ${b || "Code offert"} »${c ? ` jusqu'au ${c}` : ""}. À donner tel quel : ${a.trim().toUpperCase()}`);

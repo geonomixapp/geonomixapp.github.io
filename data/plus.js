@@ -148,5 +148,6 @@ window.GEOCO.plus = {
       "annuel": "$rc_annual",
       "fondateurs": ""
     }
-  }
+  },
+  "ouvert": true
 };
