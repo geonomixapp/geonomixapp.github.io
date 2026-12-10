@@ -2180,6 +2180,127 @@
       </section>`;
   }
 
+  // « L'analyse Geonomix » (demande de l'auteur, 10 déc. 2026 : « développer les actus finance, faire l'analyse : ce que
+  // valait l'action, TRI, VAN… comme les sites de finance ») : champ `analyse` de data/news.js, blocs facultatifs :
+  //   intro, cours {name, unit, points [{d, v, src}], ref? {label, v, src}, note?}, valo [{value, label, src}],
+  //   calc {title?, text?, unit, price, priceLabel, base, baseLabel, years, rate, growth, conv, exit, hyp [], scenarios
+  //   [{name, tone, what, set {rate, growth, conv, exit}}]}, avis [{who, what}], risques [].
+  // Le calcul (VAN, TRI, délai de récupération) se refait en direct dans la page ; ses réglages de départ sont des
+  // hypothèses Geonomix, toujours écrites comme telles ; les chiffres de départ (prix, Ebitda) sont sourcés.
+  const fmtN = (v, d = 1) => (Math.round(v * 10 ** d) / 10 ** d).toLocaleString(I18N.lang || "fr", { minimumFractionDigits: d, maximumFractionDigits: d });
+  function anCompute(c, s) {
+    const N = c.years || 10, flows = [];
+    let e = c.base;
+    for (let t = 1; t <= N; t++) { if (t > 1) e *= 1 + s.growth / 100; flows.push(e * s.conv / 100 + (t === N && s.exit ? e * s.exit : 0)); }
+    const npv = (r) => flows.reduce((a, f, i) => a + f / (1 + r) ** (i + 1), -c.price);
+    let lo = -0.9, hi = 1.5, irr = null;
+    if (npv(lo) > 0 && npv(hi) < 0) { for (let k = 0; k < 80; k++) { const m = (lo + hi) / 2; npv(m) > 0 ? (lo = m) : (hi = m); } irr = (lo + hi) / 2; }
+    let cum = -c.price, back = null; const path = [cum];
+    flows.forEach((f, i) => { cum += f / (1 + s.rate / 100) ** (i + 1); path.push(cum); if (back === null && cum >= 0) back = i + 1; });
+    return { van: npv(s.rate / 100), irr, back, path, N };
+  }
+  function anPaint(box) {
+    const c = JSON.parse(box.dataset.calc), s = {};
+    box.querySelectorAll("input[type=range]").forEach((i) => { s[i.name] = +i.value; const o = box.querySelector(`[data-out="${i.name}"]`); if (o) o.textContent = fmtN(+i.value, i.step < 1 ? 1 : 0) + (i.name === "exit" ? " ×" : " %"); });
+    const r = anCompute(c, s), u = c.unit;
+    const van = box.querySelector(".an-van b"), irr = box.querySelector(".an-irr b"), back = box.querySelector(".an-back b");
+    van.textContent = (r.van >= 0 ? "+" : "−") + fmtN(Math.abs(r.van), Math.abs(r.van) < 1 ? 2 : 1) + " " + u;
+    van.parentNode.className = "an-res an-van " + (r.van >= 0 ? "up" : "down");
+    irr.textContent = r.irr === null ? "—" : fmtN(r.irr * 100) + " %";
+    irr.parentNode.className = "an-res an-irr " + (r.irr !== null && r.irr * 100 >= s.rate ? "up" : "down");
+    back.textContent = r.back ? I18N.t("{n} ans").replace("{n}", r.back) : I18N.t("pas en {n} ans").replace("{n}", r.N);
+    const W = 320, H = 120, P = 6, mn = Math.min(...r.path, 0), mx = Math.max(...r.path, 0), y = (v) => P + (H - 2 * P) * (mx - v) / (mx - mn || 1), x = (i) => P + (W - 2 * P) * i / r.N;
+    const d = r.path.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+    box.querySelector(".an-curve").innerHTML = `<line x1="${P}" x2="${W - P}" y1="${y(0)}" y2="${y(0)}" class="an-zero"/><path d="${d}" class="${r.van >= 0 ? "up" : "down"}"/>${r.path.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="2.4" class="${v >= 0 ? "up" : "down"}"/>`).join("")}`;
+    box.querySelectorAll(".an-scn").forEach((b) => b.setAttribute("aria-pressed", String(Object.entries(JSON.parse(b.dataset.set)).every(([k, v]) => s[k] === v))));
+  }
+  if (!window.__anBound) {
+    window.__anBound = true;
+    document.addEventListener("input", (e) => { const b = e.target.closest && e.target.closest(".an-calc"); if (b) anPaint(b); });
+    document.addEventListener("click", (e) => {
+      const sc = e.target.closest && e.target.closest(".an-scn"); if (!sc) return;
+      const b = sc.closest(".an-calc"); Object.entries(JSON.parse(sc.dataset.set)).forEach(([k, v]) => { const i = b.querySelector(`input[name="${k}"]`); if (i) i.value = v; });
+      anPaint(b);
+    });
+  }
+  function anCours(k, src) {
+    const p = k.points || []; if (p.length < 2) return "";
+    const W = 340, H = 150, L = 8, R = 8, T = 22, B = 30, vals = p.map((x) => x.v).concat(k.ref ? [k.ref.v] : []);
+    let mn = Math.min(...vals), mx = Math.max(...vals); const pad = (mx - mn) * 0.15 || 1; mn -= pad; mx += pad;
+    const x = (i) => L + (W - L - R) * i / (p.length - 1), y = (v) => T + (H - T - B) * (mx - v) / (mx - mn);
+    const chg = (p[p.length - 1].v / p[0].v - 1) * 100, cls = chg >= 0 ? "up" : "down";
+    const d = p.map((q, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(q.v).toFixed(1)}`).join("");
+    const cites = [...new Set(p.map((q) => q.src).concat(k.ref ? [k.ref.src] : []).filter(Boolean))].map((n) => `[${n}]`).join("");
+    return `
+      <div class="an-card an-cours">
+        <h3>${I18N.t("Ce que valait l'action")}${k.name ? ` · ${k.name}` : ""}</h3>
+        <p class="an-chg ${cls}">${chg >= 0 ? "+" : "−"}${fmtN(Math.abs(chg))} %<small> ${p[0].d} → ${p[p.length - 1].d}</small></p>
+        <svg viewBox="0 0 ${W} ${H}" class="an-svg" role="img" aria-label="${I18N.t("Ce que valait l'action")}">
+          ${k.ref ? `<line x1="${L}" x2="${W - R}" y1="${y(k.ref.v)}" y2="${y(k.ref.v)}" class="an-ref"/><text x="${L}" y="${y(k.ref.v) - 6}" text-anchor="start" class="an-reft">${k.ref.label} : ${fmtN(k.ref.v, 2)} ${k.unit}</text>` : ""}
+          <path d="${d}" class="${cls}"/>
+          ${p.map((q, i) => `<circle cx="${x(i)}" cy="${y(q.v)}" r="3.5" class="${cls}"/><text x="${x(i)}" y="${H - 8}" text-anchor="${i === 0 ? "start" : i === p.length - 1 ? "end" : "middle"}" class="an-d">${q.d}</text><text x="${x(i)}" y="${y(q.v) - 8}" text-anchor="${i === 0 ? "start" : i === p.length - 1 ? "end" : "middle"}" class="an-v">${fmtN(q.v, 2)}</text>`).join("")}
+        </svg>
+        ${k.note ? `<p class="an-small">${cite(k.note, src)}</p>` : ""}
+        <p class="an-src">${cite(cites, src)}</p>
+      </div>`;
+  }
+  function anCalc(c, src) {
+    const sl = (name, label, min, max, step) => c[name] === undefined ? "" : `
+      <label class="an-sl"><span>${label}</span><output data-out="${name}"></output>
+        <input type="range" name="${name}" min="${min}" max="${max}" step="${step}" value="${c[name]}"></label>`;
+    const calc = { price: c.price, base: c.base, years: c.years || 10, unit: c.unit };
+    return `
+      <div class="an-card an-calc" data-calc='${JSON.stringify(calc)}'>
+        <h3>${c.title || I18N.t("Le calcul Geonomix : VAN et TRI")}</h3>
+        ${c.text ? `<p class="an-small">${cite(c.text, src)}</p>` : ""}
+        <div class="an-in">
+          <div><small>${c.priceLabel}</small><b>${fmtN(c.price)} ${c.unit}</b></div>
+          <div><small>${c.baseLabel}</small><b>${fmtN(c.base, 2)} ${c.unit}</b></div>
+          <div><small>${I18N.t("Prix payé / Ebitda")}</small><b>${fmtN(c.price / c.base)} ×</b></div>
+        </div>
+        ${(c.scenarios || []).length ? `<div class="an-scns">${c.scenarios.map((s) => `<button type="button" class="an-scn ${s.tone || ""}" data-set='${JSON.stringify(s.set)}' title="${(s.what || "").replace(/"/g, "&quot;")}">${s.name}</button>`).join("")}</div>` : ""}
+        ${sl("rate", I18N.t("Taux d'actualisation (le rendement exigé)"), 4, 14, 0.5)}
+        ${sl("growth", I18N.t("Croissance de l'Ebitda par an"), -5, 30, 0.5)}
+        ${sl("conv", I18N.t("Part de l'Ebitda qui reste en cash"), 20, 90, 5)}
+        ${sl("exit", I18N.t("Revente au bout de {n} ans, en fois l'Ebitda").replace("{n}", c.years || 10), 0, 30, 0.5)}
+        <div class="an-out">
+          <p class="an-res an-van"><small>${I18N.t("VAN")}</small><b></b></p>
+          <p class="an-res an-irr"><small>${I18N.t("TRI")}</small><b></b></p>
+          <p class="an-res an-back"><small>${I18N.t("Mise récupérée en")}</small><b></b></p>
+        </div>
+        <svg viewBox="0 0 320 120" class="an-svg an-curve" aria-hidden="true"></svg>
+        <p class="an-small an-legend">${I18N.t("La courbe : l'argent mis au départ, puis ce qui revient chaque année, ramené à aujourd'hui. Elle passe au-dessus du trait quand la mise est remboursée.")}</p>
+        <details class="an-how"><summary>${I18N.t("Comment lire VAN et TRI")}</summary>
+          <p>${I18N.t("La VAN (valeur actuelle nette) additionne tout ce que l'achat rapporte, chaque année ramenée à aujourd'hui avec le taux d'actualisation, moins le prix payé. Positive : l'achat crée de la valeur pour ce rendement exigé. Négative : il en détruit.")}</p>
+          <p>${I18N.t("Le TRI (taux de rendement interne) est le taux qui met la VAN à zéro : le rendement annuel de l'achat. On le compare au rendement exigé : au-dessus, c'est une bonne affaire.")}</p>
+        </details>
+        ${(c.hyp || []).length ? `<ul class="an-hyp">${c.hyp.map((h) => `<li>${cite(h, src)}</li>`).join("")}</ul>` : ""}
+        <p class="an-src">${I18N.t("Hypothèses Geonomix pour comprendre, pas des prévisions de l'entreprise ni un conseil.")}</p>
+      </div>`;
+  }
+  function analyseBlock(n) {
+    const a = n.analyse;
+    if (!a) return "";
+    if (!isPlus()) return finTeaser(I18N.t("L'analyse Geonomix."), [a.cours && I18N.t("Ce que valait l'action"), a.calc && I18N.t("VAN et TRI"), a.avis && I18N.t("Ce qu'en disent les analystes")].filter(Boolean).join(" · "));
+    const src = n.sources;
+    return `
+      <section class="section analyse">
+        <div class="wrap">
+          <p class="eyebrow reveal"><span class="theme-chip fin"><i aria-hidden="true"></i>${I18N.t("Finance")}</span></p>
+          <h2 class="title reveal">${I18N.t("L'analyse Geonomix.")}</h2>
+          ${[].concat(a.intro || []).map((t) => `<p class="copy reveal">${para(t, src)}</p>`).join("")}
+          <div class="an-grid reveal">
+            ${a.cours ? anCours(a.cours, src) : ""}
+            ${(a.valo || []).length ? `<div class="an-card an-valo"><h3>${I18N.t("Les chiffres qui font le prix")}</h3>${a.valo.map((v) => `<div class="an-kv"><b>${v.value}</b><span>${cite(v.label, src)}</span></div>`).join("")}</div>` : ""}
+          </div>
+          ${a.calc ? `<div class="reveal">${anCalc(a.calc, src)}</div>` : ""}
+          ${(a.avis || []).length ? `<div class="an-card reveal"><h3>${I18N.t("Ce qu'en disent les analystes")}</h3>${a.avis.map((v) => `<p class="an-avis"><b>${v.who}</b> ${cite(v.what, src)}</p>`).join("")}</div>` : ""}
+          ${(a.risques || []).length ? `<div class="an-card reveal"><h3>${I18N.t("Ce qui peut tout changer")}</h3><ul class="an-risk">${a.risques.map((r) => `<li>${cite(r, src)}</li>`).join("")}</ul></div>` : ""}
+          <p class="mkt-note reveal">${I18N.t("Pour comprendre, pas un conseil pour acheter ou vendre.")}</p>
+        </div>
+      </section>`;
+  }
+
   function marketsBlock(n) {
     const m = n.markets;
     if (!m || !(m.items || []).length) return "";
@@ -2253,6 +2374,8 @@
       ${n.next ? `<section class="wrap"><div class="next-box reveal"><p class="eyebrow">${I18N.t("Et après ?")}</p>${[].concat(n.next).map((x) => `<p><b>${x.when}</b> ${cite(x.what, n.sources)}</p>`).join("")}</div></section>` : ""}
 
       ${marketsBlock(n)}
+
+      ${analyseBlock(n)}
 
       ${pastBlock(n)}
 
@@ -3981,6 +4104,7 @@ function statGrid(figures, sources, theme = "geo") {
     if (brandLogo) brandLogo.src = section ? "assets/logo-sombre.png" : "assets/logo-sombre-accueil.png";
     timeTrack(section, param);
     groupCites(app);
+    app.querySelectorAll(".an-calc").forEach(anPaint);
     watchReveals();
   }
 
@@ -3989,7 +4113,7 @@ function statGrid(figures, sources, theme = "geo") {
   // sans doublon, dans une ligne discrète « Sources : … » après chaque groupe de 3 paragraphes (ou une liste entière).
   // Les citations (pull) et chiffres clés gardent leur mention en place.
   function groupCites(root) {
-    const KEEP = ".stat, .pull, .stat-grid, .ag-src, .source-list, .cite-group";
+    const KEEP = ".stat, .pull, .stat-grid, .ag-src, .source-list, .cite-group, .an-card";
     const units = new Map(); // bloc (p ou liste) -> ses mentions
     root.querySelectorAll("a.cite").forEach((a) => {
       if (a.closest(KEEP)) return;

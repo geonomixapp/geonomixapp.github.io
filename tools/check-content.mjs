@@ -97,6 +97,20 @@ news.forEach((n, i) => {
     });
   }
   // « Côté marchés » (thème Finance) : chaque ligne sur une entreprise est sourcée, une variation de cours aussi.
+  if (n.analyse) {
+    const a = n.analyse, src = (t) => /\[\d+\]/.test(t || "");
+    if (a.cours) (a.cours.points || []).forEach((q) => { if (!q.d || typeof q.v !== "number" || !q.src) err(w, "analyse.cours : chaque point a d, v (nombre) et src"); });
+    if (a.cours && a.cours.ref && !a.cours.ref.src) err(w, "analyse.cours.ref doit être sourcé (src)");
+    (a.valo || []).forEach((v) => { if (!v.value || !src(v.label)) err(w, `analyse.valo « ${v.value} » doit être sourcé [n] dans label`); });
+    (a.avis || []).forEach((v) => { if (!src(v.what)) err(w, `analyse.avis de ${v.who} doit être sourcé [n]`); });
+    if (a.calc) {
+      const c = a.calc;
+      ["price", "base", "rate", "growth", "conv"].forEach((k) => { if (typeof c[k] !== "number") err(w, `analyse.calc.${k} doit être un nombre`); });
+      if (!src(c.text)) err(w, "analyse.calc.text doit sourcer le prix et le point de départ [n]");
+      if (!(c.hyp || []).length) err(w, "analyse.calc : écrire les hypothèses (hyp), présentées comme hypothèses Geonomix");
+    }
+  }
+  if (n.theme === "fin" && !n.analyse && n.date >= "2026-12-10") warn.push(`${w} : actu finance sans analyse (champ analyse : cours, multiples, VAN / TRI)`);
   if (n.markets) {
     const m = n.markets;
     if (!Array.isArray(m.items) || !m.items.length) err(w, "markets : items manquant");

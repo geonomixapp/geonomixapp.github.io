@@ -2797,8 +2797,134 @@ window.GEOCO.news = [
     "short": "Stock Analysis",
     "name": "Stock Analysis, « Verizon agrees to buy fiber provider Fidium for $6.5B and Array's C-band spectrum for $1.5B » (7 décembre 2026)",
     "url": "https://stockanalysis.com/news/verizon-buys-fidium-array-spectrum-8b/"
+   },
+   {
+    "short": "Journal Arta",
+    "name": "Journal Arta, « Verizon share price sits on its $48.72 ceiling after $8 billion fiber and spectrum push » (8 décembre 2026)",
+    "url": "https://journalarta.com/en/2026/12/08/verizon-share-price-sits-on-its-48-72-ceiling-after-8-billion-fiber-and-spectrum-push/"
+   },
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance, Verizon Communications (VZ), historique des cours (séance du 8 décembre 2026)",
+    "url": "https://finance.yahoo.com/quote/VZ/history/"
+   },
+   {
+    "short": "Börse Global",
+    "name": "Börse Global, « Verizon Aktie: HSBC schraubt Kursziel auf 49 Dollar hoch » (décembre 2026)",
+    "url": "https://www.boerse-global.de/verizon-aktie-hsbc-schraubt-kursziel-auf-49-dollar-hoch/849225"
    }
-  ]
+  ],
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : Verizon paie 6,5 milliards de dollars pour Fidium, soit 9,5 fois l'Ebitda attendu en 2027 [1]. La Bourse n'a pas sanctionné l'achat : l'action a fini en hausse lundi puis mardi [7][8]. Reste à savoir si ce prix sera remboursé : c'est ce que mesurent la VAN et le TRI, à refaire toi-même ci-dessous.",
+   "cours": {
+    "name": "Verizon (VZ), en dollars",
+    "unit": "$",
+    "points": [
+     {
+      "d": "4 déc.",
+      "v": 48.45,
+      "src": 7
+     },
+     {
+      "d": "7 déc.",
+      "v": 48.72,
+      "src": 7
+     },
+     {
+      "d": "8 déc.",
+      "v": 49.03,
+      "src": 8
+     }
+    ],
+    "ref": {
+     "label": "Objectif HSBC",
+     "v": 49,
+     "src": 9
+    },
+    "note": "Lundi 7 décembre, jour de l'annonce, l'action a clôturé à 48,72 dollars, en hausse de 0,56 % [7] ; le cours du 4 décembre est recalculé à partir de cette hausse. Mardi, elle a fini à 49,03 dollars [8], juste au-dessus de l'objectif de cours relevé à 49 dollars par HSBC [9]."
+   },
+   "valo": [
+    {
+     "value": "9,5 ×",
+     "label": "l'Ebitda 2027 estimé de Fidium, économies et avantages fiscaux compris : le prix annoncé par Verizon [1]."
+    },
+    {
+     "value": "14,5 ×",
+     "label": "le multiple payé par Bell Canada pour Ziply en 2025 : le point de comparaison choisi par Verizon [2]."
+    },
+    {
+     "value": "≈ 3 250 $",
+     "label": "payés par foyer raccordable à la fibre (6,5 milliards pour environ 2 millions de logements) : calcul Geonomix à partir du communiqué [1]."
+    },
+    {
+     "value": "× 2,1",
+     "label": "le prix de Fidium face à la valeur de 3,1 milliards retenue lors du retrait de la Bourse de Consolidated Communications en 2023 [1][3]."
+    }
+   ],
+   "calc": {
+    "unit": "Md$",
+    "price": 6.5,
+    "priceLabel": "Prix payé pour Fidium",
+    "base": 0.684,
+    "baseLabel": "Ebitda 2027 estimé (prix ÷ 9,5)",
+    "years": 10,
+    "rate": 7,
+    "growth": 2,
+    "conv": 50,
+    "exit": 9.5,
+    "text": "On suppose que Verizon garde Fidium dix ans puis le revend. Chaque année, une partie de l'Ebitda reste en cash une fois payés les travaux sur le réseau et les impôts. Le point de départ, environ 684 millions de dollars d'Ebitda, se déduit du prix et du multiple annoncés [1].",
+    "scenarios": [
+     {
+      "name": "Prudent",
+      "tone": "down",
+      "what": "Pas de croissance, moins de cash, revente moins chère",
+      "set": {
+       "rate": 7,
+       "growth": 0,
+       "conv": 40,
+       "exit": 7
+      }
+     },
+     {
+      "name": "Central",
+      "what": "Hypothèses de départ",
+      "set": {
+       "rate": 7,
+       "growth": 2,
+       "conv": 50,
+       "exit": 9.5
+      }
+     },
+     {
+      "name": "Optimiste",
+      "tone": "up",
+      "what": "Les clients prennent la fibre et le mobile ensemble",
+      "set": {
+       "rate": 7,
+       "growth": 4,
+       "conv": 60,
+       "exit": 11
+      }
+     }
+    ],
+    "hyp": [
+     "Rendement exigé de 7 % par an : hypothèse Geonomix pour un grand opérateur télécom, à faire varier.",
+     "Croissance de 2 % par an et 50 % de l'Ebitda en cash : hypothèses Geonomix ; la fibre demande encore beaucoup d'investissements.",
+     "Revente au bout de dix ans au même multiple de 9,5 fois : hypothèse Geonomix. Le rachat ne sera bouclé que début 2028 [1] : le calcul ignore ce délai."
+    ]
+   },
+   "avis": [
+    {
+     "who": "HSBC",
+     "what": "a relevé son objectif de cours sur Verizon à 49 dollars après la signature [9]."
+    }
+   ],
+   "risques": [
+    "Le feu vert des autorités : la finalisation n'est attendue que début 2028 [1].",
+    "Le multiple de 9,5 fois compte les économies espérées et les avantages fiscaux : sans eux, le prix paraît plus élevé [1].",
+    "Verizon digère déjà le rachat de Frontier, d'environ 20 milliards de dollars [2]."
+   ]
+  }
  },
  {
   "id": "2026-12-09-japon-pib-revise-contraction",
@@ -5748,8 +5874,95 @@ window.GEOCO.news = [
     "short": "Investing.com",
     "name": "Investing.com, « Capital Power bondit après un accord de rachat de 14 milliards $ avec Apollo et CPP Investments » (3 décembre 2026)",
     "url": "https://fr.investing.com/news/stock-market-news/capital-power-bondit-apres-un-accord-de-rachat-de-14-milliards--avec-apollo-et-cpp-investments-3722400"
+   },
+   {
+    "short": "Stock Titan",
+    "name": "Stock Titan, « Modine (NYSE: MOD) reports record adjusted FY 2026 and upbeat 2027 outlook » (2026)",
+    "url": "https://www.stocktitan.net/sec-filings/MOD/8-k-modine-manufacturing-co-reports-material-event-39d40a3b5075.html"
+   },
+   {
+    "short": "SEC (Modexus)",
+    "name": "Modexus Solutions, formulaire 8-K déposé à la SEC, résultats et objectifs de l'exercice 2027 (29 juillet 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926088230/mod-20260729xex99d2.htm"
    }
-  ]
+  ],
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : à 15 milliards de dollars, Samsung paierait environ deux fois la valeur en Bourse de Modexus [5], et plus de 22 fois son Ebitda visé pour l'exercice 2027 [11]. Un tel prix n'est rentable que si les centres de données de l'IA continuent de grossir très vite : fais varier la croissance ci-dessous pour voir à partir de quand l'achat se rembourse.",
+   "valo": [
+    {
+     "value": "≈ 2 ×",
+     "label": "la valeur en Bourse de Modexus, environ 7,6 milliards de dollars avant la fuite [5] ; l'action a bondi de plus de 62 % après la clôture [4]."
+    },
+    {
+     "value": "3,18 Md$",
+     "label": "de ventes sur l'exercice 2026 (+23 %), pour 471 millions d'Ebitda ajusté (+20 %) [10] : le prix vaut environ 4,7 fois les ventes et 32 fois l'Ebitda (calcul Geonomix)."
+    },
+    {
+     "value": "650 à 680 M$",
+     "label": "l'Ebitda ajusté visé par Modexus pour l'exercice 2027, avec des ventes aux centres de données en hausse de 60 à 80 % [11]."
+    },
+    {
+     "value": "8 Md$",
+     "label": "le prix de Harman en 2017, jusque-là le plus gros rachat sud-coréen à l'étranger [2]."
+    }
+   ],
+   "calc": {
+    "unit": "Md$",
+    "price": 15,
+    "priceLabel": "Prix évoqué",
+    "base": 0.665,
+    "baseLabel": "Ebitda 2027 visé (milieu)",
+    "years": 10,
+    "rate": 9,
+    "growth": 15,
+    "conv": 55,
+    "exit": 15,
+    "text": "On suppose que Samsung garde Modexus dix ans puis que l'entreprise est valorisée à un multiple de son Ebitda. Le point de départ, 665 millions de dollars, est le milieu de l'objectif annoncé par Modexus pour l'exercice 2027 [11].",
+    "scenarios": [
+     {
+      "name": "L'IA ralentit",
+      "tone": "down",
+      "what": "Croissance de 5 %, revente à 10 fois",
+      "set": {
+       "rate": 9,
+       "growth": 5,
+       "conv": 50,
+       "exit": 10
+      }
+     },
+     {
+      "name": "Central",
+      "what": "Hypothèses de départ",
+      "set": {
+       "rate": 9,
+       "growth": 15,
+       "conv": 55,
+       "exit": 15
+      }
+     },
+     {
+      "name": "L'IA continue",
+      "tone": "up",
+      "what": "Croissance de 25 %, revente à 18 fois",
+      "set": {
+       "rate": 9,
+       "growth": 25,
+       "conv": 60,
+       "exit": 18
+      }
+     }
+    ],
+    "hyp": [
+     "Rendement exigé de 9 % par an : hypothèse Geonomix pour un industriel exposé à l'IA, plus risqué qu'un opérateur télécom.",
+     "Croissance de 15 % par an pendant dix ans et 55 % de l'Ebitda en cash : hypothèses Geonomix, en dessous de la croissance visée pour 2027 [11].",
+     "Revente à 15 fois l'Ebitda, moins que les 22 fois payés : hypothèse Geonomix, une croissance plus lente coûte moins cher."
+    ]
+   },
+   "risques": [
+    "Rien n'est signé : les discussions peuvent encore échouer, selon Bloomberg [1].",
+    "Le jour de la fuite, le KOSPI a chuté de 5 % sur des doutes autour des revenus d'OpenAI [7] : le prix suppose que les dépenses dans l'IA continuent."
+   ]
+  }
  },
  {
   "id": "2026-12-05-lpp-pologne-record-taxe-colis-shein",
@@ -6072,7 +6285,49 @@ window.GEOCO.news = [
     "name": "Boursorama, « Safran signe un protocole d'accord en vue de racheter Theon » (3 décembre 2026)",
     "url": "https://www.boursorama.com/bourse/actualites/safran-signe-un-protocole-d-accord-en-vue-de-racheter-theon-316c6ef7e6a7f701a46712ab875f74ed"
    }
-  ]
+  ],
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : Holmarcom a payé 672,10 dirhams par action à BNP Paribas [2], nettement plus que le cours de la mi-novembre [2]. C'est la « prime de contrôle ». La question des petits actionnaires : l'OPA leur offrira-t-elle autant ?",
+   "cours": {
+    "name": "BMCI, en dirhams",
+    "unit": "DH",
+    "points": [
+     {
+      "d": "mi-novembre",
+      "v": 563,
+      "src": 2
+     },
+     {
+      "d": "30 nov. (bloc)",
+      "v": 672.1,
+      "src": 2
+     }
+    ],
+    "note": "Le deuxième point n'est pas un cours de Bourse mais le prix payé à BNP Paribas sur le marché de blocs le 30 novembre [2]. L'écart mesure la prime payée pour prendre le contrôle."
+   },
+   "valo": [
+    {
+     "value": "≈ +19 %",
+     "label": "la prime de 672,10 dirhams sur le cours d'environ 563 dirhams de la mi-novembre : calcul Geonomix [2]."
+    },
+    {
+     "value": "≈ 8,9 Md DH",
+     "label": "la valeur de 100 % de la banque au prix payé à BNP Paribas (5,95 milliards pour 66,74 %) : calcul Geonomix [2]."
+    },
+    {
+     "value": "≈ 2,2 Md DH",
+     "label": "ce que coûteraient les 24,88 % restants au même prix : calcul Geonomix ; le prix de l'OPA n'est pas encore connu [1][4]."
+    },
+    {
+     "value": "75,12 %",
+     "label": "le capital contrôlé par Holmarcom et AtlantaSanad, qui agissent de concert [4][5]."
+    }
+   ],
+   "risques": [
+    "Le prix proposé aux petits porteurs ne sera connu qu'avec la note d'information visée par l'AMMC [1].",
+    "Tant que la cotation est suspendue, les actionnaires ne peuvent pas vendre en Bourse [1][4]."
+   ]
+  }
  },
  {
   "id": "2026-12-05-oracle-coreweave-dependance-openai",
