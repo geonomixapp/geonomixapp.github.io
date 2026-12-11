@@ -103,6 +103,9 @@ news.forEach((n, i) => {
     if (a.cours && a.cours.ref && !a.cours.ref.src) err(w, "analyse.cours.ref doit être sourcé (src)");
     (a.valo || []).forEach((v) => { if (!v.value || !src(v.label)) err(w, `analyse.valo « ${v.value} » doit être sourcé [n] dans label`); });
     (a.avis || []).forEach((v) => { if (!src(v.what)) err(w, `analyse.avis de ${v.who} doit être sourcé [n]`); });
+    [].concat(a.graph || []).forEach((g) => { if (!g.sym || /\s/.test(g.sym)) err(w, "analyse.graph : chaque courbe a un symbole Yahoo Finance (sym, ex. VZ, 8035.T, ^TNX)"); if (g.at && !/^\d{4}-\d{2}-\d{2}$/.test(g.at)) err(w, "analyse.graph.at : date AAAA-MM-JJ"); });
+    if (a.pros) (a.pros.items || []).forEach((x) => { if (!["achat", "neutre", "vente"].includes(x.stance)) err(w, `analyse.pros : stance de ${x.who} = achat, neutre ou vente`); if (!src(x.what)) err(w, `analyse.pros : l'avis de ${x.who} doit être sourcé [n]`); });
+    if (a.pros && a.pros.consensus && !src(a.pros.consensus.text)) err(w, "analyse.pros.consensus.text doit être sourcé [n]");
     if (a.calc) {
       const c = a.calc;
       ["price", "base", "rate", "growth", "conv"].forEach((k) => { if (typeof c[k] !== "number") err(w, `analyse.calc.${k} doit être un nombre`); });

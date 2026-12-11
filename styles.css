@@ -2034,3 +2034,48 @@ html.pdfv-open, html.pdfv-open body { overflow: hidden; }
 .dense-fin .next-box { margin-top: 8px; margin-bottom: 8px; }
 .dense-fin .panel { margin-top: 8px; }
 .dense-fin .section .wrap > .reveal + .reveal { margin-top: 0; }
+
+/* Vraies courbes de Bourse (Yahoo Finance) et « Ce qu'en disent les pros » (demande de l'auteur, 11 déc. 2026 : « comme les pros ») */
+.an-graph { padding-bottom: 14px; }
+.ag-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.ag-top h3 { margin: 0; } .ag-top h3 small { margin-left: 8px; color: var(--muted); letter-spacing: .04em; }
+.ag-now { margin: 0; text-align: right; } .ag-now b { font: 700 24px var(--serif); font-variant-numeric: tabular-nums; margin-right: 8px; }
+.ag-now span { font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums; } .ag-now .up { color: #34d399; } .ag-now .down { color: #ff6b6b; }
+.ag-bar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin: 10px 0 6px; }
+.ag-per { display: inline-flex; background: rgba(255,255,255,.06); border-radius: 999px; padding: 3px; }
+.ag-per button, .ag-cmp { all: unset; cursor: pointer; padding: 6px 12px; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ag-per button[aria-pressed="true"] { background: var(--text); color: #0b0b0d; }
+.ag-cmp { border: 1px solid var(--hairline); font-weight: 600; } .ag-cmp[aria-pressed="true"] { border-color: #f5c542; color: #f5c542; }
+.ag-per button:focus-visible, .ag-cmp:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.ag-plot { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.ag-svg { display: block; width: 100%; overflow: visible; }
+.ag-grid { stroke: rgba(255,255,255,.08); } .ag-yl, .ag-xl { fill: var(--muted); font: 500 11px var(--font); font-variant-numeric: tabular-nums; }
+.ag-line { fill: none; stroke-width: 2; stroke-linejoin: round; } .ag-line.up { stroke: #34d399; } .ag-line.down { stroke: #ff6b6b; }
+.ag-area { stroke: none; } .ag-area.up { fill: rgba(52,211,153,.10); } .ag-area.down { fill: rgba(255,107,107,.10); }
+.ag-bench { fill: none; stroke: #f5c542; stroke-width: 1.6; stroke-dasharray: 5 4; opacity: .9; }
+.ag-mark { stroke: rgba(255,255,255,.55); stroke-dasharray: 2 3; } .ag-markt { fill: var(--text); font: 700 11px var(--font); }
+.ag-x { stroke: rgba(255,255,255,.4); } .ag-dot { fill: var(--surface); stroke: var(--text); stroke-width: 2; }
+.ag-tip { position: absolute; top: -6px; transform: translateX(-50%); margin: 0; padding: 4px 10px; border-radius: 999px; background: rgba(22,22,26,.95); border: 1px solid var(--hairline); font-size: 12.5px; font-weight: 600; white-space: nowrap; pointer-events: none; font-variant-numeric: tabular-nums; }
+.ag-wait { margin: 0; padding: 40px 0; text-align: center; color: var(--muted); font-size: 14px; } .ag-wait[hidden] { display: none; }
+.ag-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 6px; margin-top: 10px; }
+.ag-stats div { background: rgba(255,255,255,.04); border-radius: 12px; padding: 8px 10px; min-width: 0; }
+.ag-stats small { display: block; font-size: 11.5px; color: var(--muted); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ag-stats b { font: 700 16px var(--serif); font-variant-numeric: tabular-nums; } .ag-stats .up { color: #34d399; } .ag-stats .down { color: #ff6b6b; }
+.ag-src a { color: inherit; }
+.pro-cons { margin-bottom: 12px; }
+.pro-bar { display: flex; height: 24px; border-radius: 8px; overflow: hidden; gap: 2px; }
+.pro-bar i { font-style: normal; font-size: 12.5px; font-weight: 700; display: grid; place-items: center; color: #0b0b0d; min-width: 22px; }
+.pro-bar i.achat { background: #34d399; } .pro-bar i.neutre { background: #9aa0a6; } .pro-bar i.vente { background: #ff6b6b; }
+.pro-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 14px; }
+.pro-side { margin: 0 0 6px; font-size: 12.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.pro-side.up { color: #34d399; } .pro-side.down { color: #ff9b6b; }
+.pro { padding: 10px 0; border-top: 1px solid var(--hairline); }
+.pro p { margin: 0; font-size: 15px; line-height: 1.48; }
+.pro .pro-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-bottom: 4px; }
+.pro-h small { color: var(--muted); font-size: 12.5px; }
+.pro-st { margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(255,255,255,.07); white-space: nowrap; }
+.pro-st.achat { color: #34d399; } .pro-st.neutre { color: #c9ccd1; } .pro-st.vente { color: #ff6b6b; }
+.pro .pro-rec { margin-top: 6px; font-size: 13.5px; color: var(--muted); font-style: italic; }
+.pro-lect { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: rgba(245,197,66,.07); font-size: 14.5px; line-height: 1.5; }
+.pro-lect b { color: #f5c542; margin-right: 4px; }
+@media (max-width: 420px) { .ag-now { text-align: left; } .ag-now b { font-size: 21px; } }

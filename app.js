@@ -2223,6 +2223,152 @@
       anPaint(b);
     });
   }
+  // Vraies courbes de Bourse (Yahoo Finance, data/cours.js fabriqué par la GitHub Action « Cours de Bourse »).
+  // Demande de l'auteur (10 déc. 2026) : « des courbes sur l'évolution de l'action, de l'obligation, sur 1 an, 5 mois, 5 ans… comme les pros ».
+  // Champ `analyse.graph` : [{ sym, name?, bench?, kind?: "rate", at?: "AAAA-MM-JJ", why? }].
+  const AN_D0 = Date.UTC(2000, 0, 1), AN_DAY = 86400000;
+  const AN_PER = [["1M", 31], ["6M", 183], ["1A", 366], ["5A", 1830]];
+  let anCoursWait = null;
+  function anNeedCours() {
+    if (window.GEOCO.cours) return Promise.resolve(window.GEOCO.cours);
+    if (!anCoursWait) anCoursWait = new Promise((ok) => {
+      const s = document.createElement("script"); s.src = "data/cours.js";
+      s.onload = () => ok(window.GEOCO.cours || null); s.onerror = () => { anCoursWait = null; ok(null); };
+      document.head.appendChild(s);
+    });
+    return anCoursWait;
+  }
+  function anSeries(sym) {
+    const c = window.GEOCO.cours, s = c && c.data && c.data[sym]; if (!s) return null;
+    if (!s._d) { let d = 0; s._d = s.t.map((x) => (d += x)); }
+    return s;
+  }
+  const anDate = (day, o) => new Date(AN_D0 + day * AN_DAY).toLocaleDateString(I18N.lang || "fr", Object.assign({ timeZone: "UTC" }, o || { day: "numeric", month: "short", year: "numeric" }));
+  const anDay = (iso) => Math.round((Date.parse(iso) - AN_D0) / AN_DAY);
+  function anGraph(g, n, src) {
+    const rate = g.kind === "rate";
+    return `
+      <div class="an-card an-graph${rate ? " rate" : ""}" data-sym="${g.sym}" data-bench="${g.bench || ""}" data-at="${g.at || n.date}" data-per="${g.per || (rate ? "1A" : "6M")}" data-rate="${rate ? 1 : ""}">
+        <div class="ag-top">
+          <h3>${g.name || g.sym}<small>${g.sym.replace(/^\^/, "")}</small></h3>
+          <p class="ag-now"><b></b><span></span></p>
+        </div>
+        <div class="ag-bar">
+          <div class="ag-per" role="group">${AN_PER.map(([k]) => `<button type="button" data-p="${k}">${I18N.t(k)}</button>`).join("")}</div>
+          ${g.bench ? `<button type="button" class="ag-cmp" aria-pressed="false">${I18N.t("Comparer à")} <span></span></button>` : ""}
+        </div>
+        <div class="ag-plot"><svg class="ag-svg" role="img" aria-label="${g.name || g.sym}"></svg><p class="ag-tip" hidden></p><p class="ag-wait">${I18N.t("Courbe en cours de chargement…")}</p></div>
+        <div class="ag-stats"></div>
+        ${g.why ? `<p class="an-small">${cite(g.why, src)}</p>` : ""}
+        <p class="an-src ag-src"></p>
+      </div>`;
+  }
+  function anStats(d, v, rate) {
+    const first = v[0], last = v[v.length - 1];
+    let hi = -Infinity, lo = Infinity, peak = -Infinity, dd = 0; const r = [];
+    for (let i = 0; i < v.length; i++) {
+      hi = Math.max(hi, v[i]); lo = Math.min(lo, v[i]); peak = Math.max(peak, v[i]);
+      if (!rate) dd = Math.min(dd, v[i] / peak - 1);
+      if (i && !rate) r.push(Math.log(v[i] / v[i - 1]));
+    }
+    let vol = null;
+    if (r.length > 5) {
+      const m = r.reduce((a, b) => a + b, 0) / r.length, sd = Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / (r.length - 1));
+      vol = sd * Math.sqrt(365.25 / ((d[d.length - 1] - d[0]) / r.length));
+    }
+    return { chg: rate ? last - first : (last / first - 1) * 100, hi, lo, dd: dd * 100, vol: vol === null ? null : vol * 100 };
+  }
+  function anGraphPaint(box) {
+    const s = anSeries(box.dataset.sym), wait = box.querySelector(".ag-wait");
+    if (!s) { wait.textContent = I18N.t("Courbe pas encore disponible : elle arrive avec la prochaine mise à jour des cours."); return; }
+    wait.hidden = true;
+    const rate = !!box.dataset.rate, per = box.dataset.per, days = (AN_PER.find((p) => p[0] === per) || AN_PER[1])[1];
+    const end = s._d[s._d.length - 1], from = end - days;
+    let i0 = s._d.findIndex((d) => d >= from); if (i0 < 0) i0 = 0; if (i0 > 0) i0--;
+    const D = s._d.slice(i0), V = s.v.slice(i0);
+    const b = box.dataset.bench && anSeries(box.dataset.bench), cmp = b && box.querySelector(".ag-cmp").getAttribute("aria-pressed") === "true";
+    if (b) box.querySelector(".ag-cmp span").textContent = b.n;
+    let Y = V, BY = null;
+    if (cmp) {
+      const at = (day) => { let k = 0; while (k + 1 < b._d.length && b._d[k + 1] <= day) k++; return b.v[k]; };
+      const b0 = at(D[0]); Y = V.map((x) => (x / V[0]) * 100); BY = D.map((d) => (at(d) / b0) * 100);
+    }
+    const all = BY ? Y.concat(BY) : Y; let mn = Math.min(...all), mx = Math.max(...all); const pad = (mx - mn) * 0.08 || 1; mn -= pad; mx += pad;
+    const svgEl = box.querySelector(".ag-svg"), W = Math.max(280, Math.round(svgEl.getBoundingClientRect().width || box.clientWidth - 36)), H = W < 480 ? 190 : 240, L = 4, R = 52, T = 12, B = 26;
+    svgEl.setAttribute("viewBox", `0 0 ${W} ${H}`); svgEl.setAttribute("height", H);
+    const x = (d) => L + (W - L - R) * (d - D[0]) / ((D[D.length - 1] - D[0]) || 1), y = (v) => T + (H - T - B) * (mx - v) / (mx - mn);
+    const st = anStats(D, V, rate), up = st.chg >= 0, cls = up ? "up" : "down";
+    const path = (arr) => arr.map((v, i) => `${i ? "L" : "M"}${x(D[i]).toFixed(1)},${y(v).toFixed(1)}`).join("");
+    const unit = rate ? " %" : " " + (s.c === "USD" ? "$" : s.c === "EUR" ? "€" : s.c);
+    const fmtV = (v) => cmp ? fmtN(v, 1) : fmtN(v, Math.abs(v) >= 1000 ? 0 : 2);
+    let grid = "";
+    for (let k = 0; k <= 3; k++) { const v = mn + pad + (mx - mn - 2 * pad) * k / 3; grid += `<line x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" class="ag-grid"/><text x="${W - R + 6}" y="${(y(v) + 4).toFixed(1)}" class="ag-yl">${fmtV(v)}</text>`; }
+    const nx = W < 480 ? 3 : 4; let xl = "";
+    for (let k = 0; k < nx; k++) { const d = D[0] + (D[D.length - 1] - D[0]) * (k + 0.5) / nx; xl += `<text x="${x(d).toFixed(1)}" y="${H - 7}" text-anchor="middle" class="ag-xl">${anDate(d, days > 400 ? { year: "numeric" } : days > 40 ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short" })}</text>`; }
+    const atD = anDay(box.dataset.at); const mark = atD >= D[0] && atD <= D[D.length - 1] ? `<line x1="${x(atD)}" x2="${x(atD)}" y1="${T}" y2="${H - B}" class="ag-mark"/><text x="${x(atD) - 4}" y="${T + 10}" text-anchor="end" class="ag-markt">${I18N.t("L'actu")}</text>` : "";
+    const area = `${path(Y)}L${x(D[D.length - 1]).toFixed(1)},${H - B}L${x(D[0]).toFixed(1)},${H - B}Z`;
+    box.querySelector(".ag-svg").innerHTML = `${grid}${xl}<path d="${area}" class="ag-area ${cls}"/>${BY ? `<path d="${path(BY)}" class="ag-bench"/>` : ""}<path d="${path(Y)}" class="ag-line ${cls}"/>${mark}<line class="ag-x" y1="${T}" y2="${H - B}" x1="-9" x2="-9"/><circle class="ag-dot" r="4" cx="-9" cy="-9"/>`;
+    const now = box.querySelector(".ag-now");
+    now.querySelector("b").textContent = fmtN(V[V.length - 1], Math.abs(V[V.length - 1]) >= 1000 ? 0 : 2) + unit;
+    const chgTxt = rate ? `${up ? "+" : "−"}${fmtN(Math.abs(st.chg) * 100, 0)} ${I18N.t("pb")}` : `${up ? "+" : "−"}${fmtN(Math.abs(st.chg))} %`;
+    now.querySelector("span").className = cls; now.querySelector("span").textContent = `${chgTxt} · ${I18N.t(per)}`;
+    const cell = (k, v, c) => `<div><small>${k}</small><b class="${c || ""}">${v}</b></div>`;
+    const bst = BY ? (BY[BY.length - 1] / 100 - 1) * 100 : null;
+    box.querySelector(".ag-stats").innerHTML =
+      cell(I18N.t("Variation"), chgTxt, cls) +
+      cell(I18N.t("Plus haut"), fmtN(st.hi, st.hi >= 1000 ? 0 : 2) + unit) + cell(I18N.t("Plus bas"), fmtN(st.lo, st.lo >= 1000 ? 0 : 2) + unit) +
+      (rate ? "" : cell(I18N.t("Volatilité (an)"), st.vol === null ? "–" : fmtN(st.vol, 0) + " %")) +
+      (rate ? "" : cell(I18N.t("Pire baisse"), "−" + fmtN(Math.abs(st.dd), 1) + " %", "down")) +
+      (bst !== null ? cell(b.n, `${bst >= 0 ? "+" : "−"}${fmtN(Math.abs(bst))} %`, bst >= 0 ? "up" : "down") : "");
+    const c = window.GEOCO.cours;
+    box.querySelector(".ag-src").innerHTML = `${I18N.t("Cours de clôture")} : <a href="${c.source.url}" target="_blank" rel="noopener">${c.source.short}</a> · ${I18N.t("dernier cours le {d}").replace("{d}", anDate(anDay(s.u)))}`;
+    box.querySelectorAll(".ag-per button").forEach((bt) => bt.setAttribute("aria-pressed", String(bt.dataset.p === per)));
+    box._ag = { D, Y, V, x, y, cmp, unit, W };
+  }
+  function anGraphMove(box, ev) {
+    const g = box._ag; if (!g) return;
+    const svg = box.querySelector(".ag-svg"), r = svg.getBoundingClientRect();
+    const px = ((ev.clientX - r.left) / r.width) * g.W;
+    let k = 0, best = Infinity; g.D.forEach((d, i) => { const dx = Math.abs(g.x(d) - px); if (dx < best) { best = dx; k = i; } });
+    const X = g.x(g.D[k]), Yp = g.y(g.Y[k]);
+    const ln = svg.querySelector(".ag-x"), dot = svg.querySelector(".ag-dot");
+    ln.setAttribute("x1", X); ln.setAttribute("x2", X); dot.setAttribute("cx", X); dot.setAttribute("cy", Yp);
+    const tip = box.querySelector(".ag-tip"); tip.hidden = false;
+    tip.textContent = `${anDate(g.D[k])} · ${fmtN(g.V[k], Math.abs(g.V[k]) >= 1000 ? 0 : 2)}${g.unit}`;
+    tip.style.left = Math.min(Math.max((X / g.W) * 100, 22), 78) + "%";
+  }
+  function anGraphsMount(root) {
+    const boxes = root.querySelectorAll(".an-graph"); if (!boxes.length) return;
+    anNeedCours().then(() => boxes.forEach((b) => b.isConnected && anGraphPaint(b)));
+  }
+  if (!window.__agBound) {
+    window.__agBound = true;
+    document.addEventListener("click", (e) => {
+      const t = e.target.closest && e.target.closest(".ag-per button, .ag-cmp"); if (!t) return;
+      const box = t.closest(".an-graph");
+      if (t.dataset.p) box.dataset.per = t.dataset.p; else t.setAttribute("aria-pressed", String(t.getAttribute("aria-pressed") !== "true"));
+      anGraphPaint(box);
+    });
+    document.addEventListener("pointermove", (e) => { const p = e.target.closest && e.target.closest(".ag-plot"); if (p) anGraphMove(p.closest(".an-graph"), e); });
+    document.addEventListener("pointerdown", (e) => { const p = e.target.closest && e.target.closest(".ag-plot"); if (p) anGraphMove(p.closest(".an-graph"), e); });
+  }
+  // « Ce qu'en disent les pros » : champ `analyse.pros` = { consensus?: {buy, hold, sell, text?, src}, lecture?, items: [{who, role?, stance: achat (colonne « confiants ») | neutre | vente (« prudents »), rating? (pastille, ex. « Neutre · objectif 45 $ »), what, record?}] }.
+  function anPros(p, src) {
+    if (!p || !(p.items || []).length) return "";
+    const item = (x) => `<div class="pro ${x.stance}"><p class="pro-h"><b>${x.who}</b>${x.role ? `<small>${x.role}</small>` : ""}${x.rating ? `<span class="pro-st ${x.stance}">${x.rating}</span>` : ""}</p><p>${cite(x.what, src)}</p>${x.record ? `<p class="pro-rec">${cite(x.record, src)}</p>` : ""}</div>`;
+    const bulls = p.items.filter((x) => x.stance === "achat"), bears = p.items.filter((x) => x.stance !== "achat");
+    const c = p.consensus, tot = c ? (c.buy || 0) + (c.hold || 0) + (c.sell || 0) : 0;
+    return `
+      <div class="an-card an-pros reveal">
+        <h3>${I18N.t("Ce qu'en disent les pros")}</h3>
+        ${c && tot ? `<div class="pro-cons"><div class="pro-bar">${[["buy", "achat"], ["hold", "neutre"], ["sell", "vente"]].map(([k, s]) => c[k] ? `<i class="${s}" style="flex:${c[k]}">${c[k]}</i>` : "").join("")}</div><p class="an-small">${cite(c.text || "", src)}</p></div>` : ""}
+        <div class="pro-cols">
+          ${bulls.length ? `<div><p class="pro-side up">${I18N.t("Les plus confiants")}</p>${bulls.map(item).join("")}</div>` : ""}
+          ${bears.length ? `<div><p class="pro-side down">${I18N.t("Les plus prudents")}</p>${bears.map(item).join("")}</div>` : ""}
+        </div>
+        ${p.lecture ? `<p class="pro-lect"><b>${I18N.t("Comment les lire")}</b> ${cite(p.lecture, src)}</p>` : ""}
+      </div>`;
+  }
   function anCours(k, src) {
     const p = k.points || []; if (p.length < 2) return "";
     const W = 340, H = 150, L = 8, R = 8, T = 22, B = 30, vals = p.map((x) => x.v).concat(k.ref ? [k.ref.v] : []);
@@ -2281,7 +2427,7 @@
   function analyseBlock(n) {
     const a = n.analyse;
     if (!a) return "";
-    if (!isPlus()) return finTeaser(I18N.t("L'analyse Geonomix."), [a.cours && I18N.t("Ce que valait l'action"), a.calc && I18N.t("VAN et TRI"), a.avis && I18N.t("Ce qu'en disent les analystes")].filter(Boolean).join(" · "));
+    if (!isPlus()) return finTeaser(I18N.t("L'analyse Geonomix."), [a.graph && I18N.t("Les courbes sur 5 ans"), a.cours && I18N.t("Ce que valait l'action"), a.pros && I18N.t("Ce qu'en disent les pros"), a.calc && I18N.t("VAN et TRI"), a.avis && I18N.t("Ce qu'en disent les analystes")].filter(Boolean).join(" · "));
     const src = n.sources;
     return `
       <section class="section analyse">
@@ -2289,11 +2435,13 @@
           <p class="eyebrow reveal"><span class="theme-chip fin"><i aria-hidden="true"></i>${I18N.t("Finance")}</span></p>
           <h2 class="title reveal">${I18N.t("L'analyse Geonomix.")}</h2>
           ${[].concat(a.intro || []).map((t) => `<p class="copy reveal">${para(t, src)}</p>`).join("")}
+          ${[].concat(a.graph || []).map((g) => `<div class="reveal">${anGraph(g, n, src)}</div>`).join("")}
           <div class="an-grid reveal">
             ${a.cours ? anCours(a.cours, src) : ""}
             ${(a.valo || []).length ? `<div class="an-card an-valo"><h3>${I18N.t("Les chiffres qui font le prix")}</h3>${a.valo.map((v) => `<div class="an-kv"><b>${v.value}</b><span>${cite(v.label, src)}</span></div>`).join("")}</div>` : ""}
           </div>
           ${a.calc ? `<div class="reveal">${anCalc(a.calc, src)}</div>` : ""}
+          ${anPros(a.pros, src)}
           ${(a.avis || []).length ? `<div class="an-card reveal"><h3>${I18N.t("Ce qu'en disent les analystes")}</h3>${a.avis.map((v) => `<p class="an-avis"><b>${v.who}</b> ${cite(v.what, src)}</p>`).join("")}</div>` : ""}
           ${(a.risques || []).length ? `<div class="an-card reveal"><h3>${I18N.t("Ce qui peut tout changer")}</h3><ul class="an-risk">${a.risques.map((r) => `<li>${cite(r, src)}</li>`).join("")}</ul></div>` : ""}
           <p class="mkt-note reveal">${I18N.t("Pour comprendre, pas un conseil pour acheter ou vendre.")}</p>
@@ -4108,6 +4256,7 @@ function statGrid(figures, sources, theme = "geo") {
     timeTrack(section, param);
     groupCites(app);
     app.querySelectorAll(".an-calc").forEach(anPaint);
+    anGraphsMount(app);
     watchReveals();
   }
 

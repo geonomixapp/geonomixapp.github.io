@@ -2316,8 +2316,54 @@ window.GEOCO.news = [
     "short": "RenewEconomy",
     "name": "RenewEconomy, « Blade breaks at world's most ecological offshore wind farm » (décembre 2026)",
     "url": "https://reneweconomy.com.au/blade-breaks-at-worlds-most-ecological-offshore-wind-farm/amp/"
+   },
+   {
+    "short": "Placera",
+    "name": "Placera (Finwire), « Vestas rasar 12 procent efter rotorbladsincident – JP Morgan ser risk för höga kostnader » (7 décembre 2026)",
+    "url": "https://www.placera.se/telegram/vestas-wind-systems-vestas-rasar-12-procent-efter-rotorbladsincident-jp-morgan-ser-risk-for-hoga-kostnader-20261207"
+   },
+   {
+    "short": "Saur Energy",
+    "name": "Saur Energy, « Vestas shares plunge 15% after second blade failure raises fresh questions over flagship offshore turbine » (décembre 2026)",
+    "url": "https://www.saurenergy.com/solar-energy-news/vestas-shares-plunge-15-after-second-blade-failure-raises-fresh-questions-over-flagship-offshore-turbine-12875668"
    }
-  ]
+  ],
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : pour un investisseur, la question n'est pas le prix d'une pale, mais de savoir si le défaut touche toute la V236, la grande turbine en mer de Vestas. C'est le deuxième incident sur ce modèle cette année [2].",
+   "graph": [
+    {
+     "sym": "VWS.CO",
+     "name": "Vestas, à Copenhague",
+     "bench": "^STOXX",
+     "at": "2026-12-07"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "JPMorgan",
+      "stance": "achat",
+      "what": "juge peu probable un défaut de conception : le premier prototype de V236 a été installé il y a plus de quatre ans. La banque chiffre le coût à quelques dizaines de millions d'euros, dans le haut de la fourchette, étalés du quatrième trimestre 2026 au premier semestre 2027 [2][7]."
+     },
+     {
+      "who": "Un autre analyste cité par Reuters",
+      "stance": "achat",
+      "what": "évoque une pale abîmée pendant le transport ou l'installation, sans preuve à ce stade [2] : un accident, pas un défaut de série."
+     },
+     {
+      "who": "Les vendeurs du 7 décembre",
+      "role": "le marché",
+      "stance": "vente",
+      "what": "ont fait perdre 18,5 % à l'action, sa pire séance depuis 2017 [3] : deux pales cassées sur des V236 en cinq mois, après He Dreiht en juillet, font craindre un problème de série [2][8]."
+     }
+    ],
+    "lecture": "Personne ne connaît encore la cause : l'enquête doit durer trois à quatre mois [2]. Les analystes parient sur un incident isolé, le marché fait payer le doute. C'est souvent la nouvelle suivante, la cause trouvée, qui donne raison à l'un ou à l'autre."
+   },
+   "risques": [
+    "Si l'enquête trouve un défaut de série, le coût ne serait plus de quelques dizaines de millions : toutes les V236 installées seraient concernées (lecture Geonomix).",
+    "La mise en service de Hollandse Kust West pourrait prendre du retard, selon une banque citée par Saur Energy [8]."
+   ]
+  }
  },
  {
   "id": "2026-12-09-tokyo-electron-chute-accord-nvidia-pekin",
@@ -2486,7 +2532,17 @@ window.GEOCO.news = [
     "name": "Al Jazeera, « Asian stock markets rise after earlier tech rout » (27 novembre 2026)",
     "url": "https://aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout"
    }
-  ]
+  ],
+  "analyse": {
+   "graph": [
+    {
+     "sym": "8035.T",
+     "name": "Tokyo Electron, à Tokyo",
+     "bench": "^N225",
+     "at": "2026-12-08"
+    }
+   ]
+  }
  },
  {
   "id": "2026-12-09-fed-hausse-marches-bce-boj",
@@ -2655,7 +2711,23 @@ window.GEOCO.news = [
     "name": "Yahoo Finance (AP), « Federal Reserve raises rates again, with 2 more hikes expected in 2027 » (9 décembre 2026)",
     "url": "https://finance.yahoo.com/economy/policy/articles/federal-expected-raise-interest-rates-101238447.html"
    }
-  ]
+  ],
+  "analyse": {
+   "graph": [
+    {
+     "sym": "^TNX",
+     "kind": "rate",
+     "name": "Taux de l'État américain à 10 ans",
+     "at": "2026-12-09",
+     "why": "Le taux à 10 ans ne suit pas mécaniquement la Fed : il reflète ce que les investisseurs attendent pour les dix prochaines années, inflation comprise (lecture Geonomix)."
+    },
+    {
+     "sym": "^GSPC",
+     "name": "S&P 500",
+     "at": "2026-12-09"
+    }
+   ]
+  }
  },
  {
   "id": "2026-12-09-verizon-rachete-fidium-fibre",
@@ -2812,6 +2884,21 @@ window.GEOCO.news = [
     "short": "Börse Global",
     "name": "Börse Global, « Verizon Aktie: HSBC schraubt Kursziel auf 49 Dollar hoch » (décembre 2026)",
     "url": "https://www.boerse-global.de/verizon-aktie-hsbc-schraubt-kursziel-auf-49-dollar-hoch/849225"
+   },
+   {
+    "short": "Fierce Network",
+    "name": "Fierce Network, « $6B is too high for Verizon to buy Fidium, says BNP analyst » (novembre 2026)",
+    "url": "https://www.fierce-network.com/broadband/6b-too-high-verizon-buy-fidium-says-bnp-analyst"
+   },
+   {
+    "short": "Beinsure",
+    "name": "Beinsure, « Verizon stock price forecast: investment bank targets for 2027 » (29 octobre 2026)",
+    "url": "https://beinsure.com/news/verizon-nysevz-stock-forecast-new-wall-street-price-targets/"
+   },
+   {
+    "short": "Parameter",
+    "name": "Parameter, « Is Verizon (VZ) stock a buy after its $8 billion fiber and spectrum deals? » (décembre 2026)",
+    "url": "https://parameter.io/is-verizon-vz-stock-a-buy-after-its-8-billion-fiber-and-spectrum-deals/"
    }
   ],
   "analyse": {
@@ -2913,17 +3000,48 @@ window.GEOCO.news = [
      "Revente au bout de dix ans au même multiple de 9,5 fois : hypothèse Geonomix. Le rachat ne sera bouclé que début 2028 [1] : le calcul ignore ce délai."
     ]
    },
-   "avis": [
-    {
-     "who": "HSBC",
-     "what": "a relevé son objectif de cours sur Verizon à 49 dollars après la signature [9]."
-    }
-   ],
    "risques": [
     "Le feu vert des autorités : la finalisation n'est attendue que début 2028 [1].",
     "Le multiple de 9,5 fois compte les économies espérées et les avantages fiscaux : sans eux, le prix paraît plus élevé [1].",
     "Verizon digère déjà le rachat de Frontier, d'environ 20 milliards de dollars [2]."
-   ]
+   ],
+   "graph": [
+    {
+     "sym": "VZ",
+     "name": "Verizon",
+     "bench": "^GSPC",
+     "at": "2026-12-07"
+    },
+    {
+     "sym": "^TNX",
+     "kind": "rate",
+     "name": "Taux de l'État américain à 10 ans",
+     "why": "Pourquoi regarder l'obligation : Verizon est souvent acheté pour son dividende, presque comme une obligation. Quand le taux de l'État à 10 ans monte, l'action devient moins attirante, et le rendement exigé dans le calcul de VAN ci-dessous monte avec lui (lecture Geonomix)."
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "HSBC",
+      "stance": "achat",
+      "rating": "objectif 49 $",
+      "what": "a relevé son objectif de cours à 49 dollars après la signature [9]."
+     },
+     {
+      "who": "Raymond James",
+      "stance": "achat",
+      "what": "rappelle que les trois plus grands marchés de Fidium étaient autrefois des territoires de Verizon : l'opérateur rachète un terrain qu'il connaît [12]."
+     },
+     {
+      "who": "Sam McHugh",
+      "role": "BNP Paribas Exane",
+      "stance": "neutre",
+      "rating": "objectif 45 $",
+      "what": "avait jugé en novembre que 6 milliards de dollars, c'était trop cher pour Fidium, tout en notant qu'à cette taille, payer trop ne pèserait pas beaucoup sur Verizon [10]. Son objectif de cours, ramené de 46 à 45 dollars fin octobre, reste sous le cours actuel [11][8]."
+     }
+    ],
+    "lecture": "Un objectif de cours est l'avis d'une banque à douze mois, pas une prévision sûre. Ici, les avis se tiennent entre 45 et 49 dollars, autour d'un cours d'environ 49 dollars [8][9][11] : personne n'y voit une affaire en or ni un désastre. Le vrai test viendra après 2028, quand on saura si Fidium rapporte ce qu'annoncent les 9,5 fois l'Ebitda [1]."
+   }
   }
  },
  {
@@ -5701,7 +5819,17 @@ window.GEOCO.news = [
     "name": "ABC News, « Super Micro Computer tumbles 25% on 10K reporting delay, accusations of accounting irregularities » (28 août 2024)",
     "url": "https://abcnews.go.com/Business/wireStory/super-micro-computer-tumbles-25-10k-reporting-delay-113216356"
    }
-  ]
+  ],
+  "analyse": {
+   "graph": [
+    {
+     "sym": "NVDA",
+     "name": "Nvidia",
+     "bench": "^NDX",
+     "at": "2026-12-04"
+    }
+   ]
+  }
  },
  {
   "id": "2026-12-05-samsung-modexus-refroidissement-15-milliards",
@@ -5739,7 +5867,8 @@ window.GEOCO.news = [
    "Dans les échanges après la clôture de Wall Street, l'action Modexus a grimpé de plus de 62 % [4][5]. Le prix évoqué représente environ le double de sa valeur en Bourse, d'environ 7,6 milliards de dollars [5].",
    "Bloomberg avait déjà révélé en novembre l'intérêt de Samsung pour Modine [1]. Modexus n'a pas commenté et Samsung n'a pas répondu dans l'immédiat [3].",
    "Samsung avait déjà fait un pas dans la climatisation industrielle : le rachat de l'européen FlaktGroup a été bouclé en novembre 2025 [2].",
-   "L'annonce est tombée le jour où l'action Samsung Electronics a perdu 6,07 % à Séoul, dans la chute des valeurs de l'IA [7]."
+   "L'annonce est tombée le jour où l'action Samsung Electronics a perdu 6,07 % à Séoul, dans la chute des valeurs de l'IA [7].",
+   "Mise à jour : l'accord est signé. Le 8 décembre, Samsung Electronics a accepté de racheter Modexus 267,35 dollars par action, en espèces, soit environ 14,5 milliards de dollars, 87 % au-dessus du cours de clôture du 4 décembre [12][13]. L'action a gagné 24 % le jour de l'annonce [18]."
   ],
   "why": [
    "Ce qu'il faut retenir : Samsung ne veut plus seulement vendre les puces mémoire de l'IA, il veut aussi fournir ce qui empêche les serveurs de surchauffer, un marché qui grossit avec chaque nouveau centre de données [1][2].",
@@ -5798,8 +5927,8 @@ window.GEOCO.news = [
   },
   "next": [
    {
-    "when": "Semaine du 7 décembre 2026",
-    "what": "Annonce possible de l'accord, selon Bloomberg [1]."
+    "when": "Mi-2027",
+    "what": "Finalisation visée, après le vote des deux tiers des actionnaires de Modexus, le feu vert des autorités de la concurrence et l'examen du CFIUS, le comité américain qui contrôle les investissements étrangers [12][17]."
    }
   ],
   "dossiers": [
@@ -5884,14 +6013,49 @@ window.GEOCO.news = [
     "short": "SEC (Modexus)",
     "name": "Modexus Solutions, formulaire 8-K déposé à la SEC, résultats et objectifs de l'exercice 2027 (29 juillet 2026)",
     "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926088230/mod-20260729xex99d2.htm"
+   },
+   {
+    "short": "BizTimes",
+    "name": "BizTimes, « Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion » (décembre 2026)",
+    "url": "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/"
+   },
+   {
+    "short": "24/7 Wall St.",
+    "name": "24/7 Wall St., « Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium » (9 décembre 2026)",
+    "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
+   },
+   {
+    "short": "BizTimes",
+    "name": "BizTimes, « Baird analyst says Modexus acquisition by Samsung is plausible for the right price » (décembre 2026)",
+    "url": "https://biztimes.com/baird-analyst-says-modexus-acquisition-by-samsung-is-plausible-for-the-right-price/"
+   },
+   {
+    "short": "Finimize",
+    "name": "Finimize, « Samsung's biggest deal yet targets AI data center cooling » (décembre 2026)",
+    "url": "https://finimize.com/content/samsungs-biggest-deal-yet-targets-ai-data-center-cooling"
+   },
+   {
+    "short": "Tech Times",
+    "name": "Tech Times, « Samsung said near $15 billion Modine deal, 31 times EBITDA; Nvidia says AI racks skip chillers » (7 décembre 2026)",
+    "url": "https://www.techtimes.com/articles/332284/20261207/samsung-said-near-15-billion-modine-deal-31-times-ebitda-nvidia-says-ai-racks-skip-chillers.htm"
+   },
+   {
+    "short": "StartupHub.ai",
+    "name": "StartupHub.ai, « Samsung $14.5B bid reframes Modexus Solutions stock debate » (décembre 2026)",
+    "url": "https://www.startuphub.ai/ai-news/public-companies/2026/samsung-14-5b-bid-reframes-modexus-solutions-stock-debate"
+   },
+   {
+    "short": "TIKR",
+    "name": "TIKR, « Modexus Soars 24% on All-Cash $14.5 Billion Samsung Buyout: “A Significant Step” » (décembre 2026)",
+    "url": "https://www.tikr.com/blog/modexus-soars-24-on-all-cash-14-5-billion-samsung-buyout-a-significant-step"
    }
   ],
   "analyse": {
-   "intro": "Ce qu'il faut regarder : à 15 milliards de dollars, Samsung paierait environ deux fois la valeur en Bourse de Modexus [5], et plus de 22 fois son Ebitda visé pour l'exercice 2027 [11]. Un tel prix n'est rentable que si les centres de données de l'IA continuent de grossir très vite : fais varier la croissance ci-dessous pour voir à partir de quand l'achat se rembourse.",
+   "intro": "Ce qu'il faut regarder : Samsung paie finalement 14,5 milliards de dollars, 87 % de plus que le cours d'avant la fuite [12][13], soit près de 22 fois l'Ebitda visé par Modexus pour l'exercice 2027 [11] (calcul Geonomix). Un tel prix n'est rentable que si les centres de données de l'IA continuent de grossir très vite : fais varier la croissance ci-dessous pour voir à partir de quand l'achat se rembourse.",
    "valo": [
     {
-     "value": "≈ 2 ×",
-     "label": "la valeur en Bourse de Modexus, environ 7,6 milliards de dollars avant la fuite [5] ; l'action a bondi de plus de 62 % après la clôture [4]."
+     "value": "+87 %",
+     "label": "la prime payée par Samsung : 267,35 dollars par action, contre le cours de clôture du 4 décembre, avant la fuite [12][13]."
     },
     {
      "value": "3,18 Md$",
@@ -5908,8 +6072,8 @@ window.GEOCO.news = [
    ],
    "calc": {
     "unit": "Md$",
-    "price": 15,
-    "priceLabel": "Prix évoqué",
+    "price": 14.5,
+    "priceLabel": "Prix signé",
     "base": 0.665,
     "baseLabel": "Ebitda 2027 visé (milieu)",
     "years": 10,
@@ -5917,7 +6081,7 @@ window.GEOCO.news = [
     "growth": 15,
     "conv": 55,
     "exit": 15,
-    "text": "On suppose que Samsung garde Modexus dix ans puis que l'entreprise est valorisée à un multiple de son Ebitda. Le point de départ, 665 millions de dollars, est le milieu de l'objectif annoncé par Modexus pour l'exercice 2027 [11].",
+    "text": "On suppose que Samsung garde Modexus dix ans puis que l'entreprise est valorisée à un multiple de son Ebitda. Prix : 14,5 milliards de dollars [12]. Le point de départ, 665 millions de dollars, est le milieu de l'objectif annoncé par Modexus pour l'exercice 2027 [11].",
     "scenarios": [
      {
       "name": "L'IA ralentit",
@@ -5959,9 +6123,45 @@ window.GEOCO.news = [
     ]
    },
    "risques": [
-    "Rien n'est signé : les discussions peuvent encore échouer, selon Bloomberg [1].",
+    "L'accord est signé mais pas bouclé : vote des deux tiers des actionnaires, autorités de la concurrence et CFIUS, pour une finalisation visée mi-2027 [12][17].",
     "Le jour de la fuite, le KOSPI a chuté de 5 % sur des doutes autour des revenus d'OpenAI [7] : le prix suppose que les dépenses dans l'IA continuent."
-   ]
+   ],
+   "graph": [
+    {
+     "sym": "MOD",
+     "name": "Modexus Solutions (ex-Modine)",
+     "bench": "^GSPC",
+     "at": "2026-12-04"
+    },
+    {
+     "sym": "005930.KS",
+     "name": "Samsung Electronics, à Séoul",
+     "bench": "^KS11",
+     "at": "2026-12-08"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Tim Wojs",
+      "role": "analyste, Baird",
+      "stance": "achat",
+      "what": "jugeait dès novembre l'opération plausible « au bon prix », quand l'action Modexus était tombée à 106 dollars [14]."
+     },
+     {
+      "who": "Les analystes cités par Finimize",
+      "stance": "neutre",
+      "what": "s'interrogent sur le prix rapporté aux bénéfices : Samsung paie environ 33 fois les bénéfices attendus, alors que les analystes prévoient des bénéfices stables sur l'exercice en cours [15]."
+     },
+     {
+      "who": "Nvidia",
+      "role": "le géant des puces de l'IA",
+      "stance": "vente",
+      "what": "affirme, selon Tech Times, que ses baies de serveurs d'IA peuvent se passer de refroidisseurs (« chillers »), l'un des produits de ce marché [16] : un doute sur la demande future."
+     }
+    ],
+    "lecture": "Une fois l'offre signée, l'action ne suit plus vraiment les résultats de Modexus mais l'écart avec les 267,35 dollars promis : c'est l'« arbitrage de fusion ». Tant que l'accord n'est pas bouclé, l'action reste sous ce prix ; plus l'écart est grand, plus le marché doute que l'opération aille au bout [17]."
+   }
   }
  },
  {
@@ -6119,7 +6319,16 @@ window.GEOCO.news = [
     "name": "Yahoo Finance (Reuters), « Polish fashion group LPP says it won't return to Russia; shares bounce back » (mars 2024)",
     "url": "https://ca.finance.yahoo.com/news/shares-polish-fashion-group-lpp-085048179.html"
    }
-  ]
+  ],
+  "analyse": {
+   "graph": [
+    {
+     "sym": "LPP.WA",
+     "name": "LPP, à Varsovie",
+     "at": "2026-12-04"
+    }
+   ]
+  }
  },
  {
   "id": "2026-12-05-maroc-bmci-opa-holmarcom",
