@@ -16,7 +16,8 @@ const FIXED = {
 };
 
 const src = fs.readFileSync(path.join(ROOT, "data/news.js"), "utf8");
-const news = JSON.parse(src.slice(src.indexOf("["), src.lastIndexOf("]") + 1));
+const start = src.indexOf("[", src.indexOf("window.GEOCO.news"));
+const news = JSON.parse(src.slice(start, src.lastIndexOf("]") + 1));
 const syms = new Map(Object.entries(FIXED));
 for (const n of news) {
   const g = n.analyse && n.analyse.graph;
