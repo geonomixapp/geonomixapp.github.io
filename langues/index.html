@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tournures</title>
+<meta name="claude:search" content="Application pour apprendre l'anglais et l'espagnol à un niveau avancé, construite sur les quatre activités des cours de langue : reading, listening, writing et speaking. On lit et écoute des textes authentiques, on reformule des phrases avec des tournures clés, on traduit, on rédige et on parle, avec une correction souple qui tolère accents et fautes de frappe. Bandeau bleu cobalt, tuiles de compétences, points d'expérience et série de jours, dans l'esprit d'une appli d'apprentissage des langues.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b0e22);--ink:light-dark(#12142b,#eef0ff);--mut:light-dark(#575c7c,#a9aed3);
+  --card:light-dark(#f3f4fb,#141938);--line:light-dark(#d9dcef,#2a3060);
+  --band:light-dark(#2b3fe0,#1c2696);--co:light-dark(#2b3fe0,#93a0ff);
+  --sun:#ffd84a;--sunsoft:light-dark(#fff3bf,#3a3213);
+  --bad:light-dark(#c8371f,#ff8a70);--badsoft:light-dark(#ffe6df,#3a1a14);
+  --ok:light-dark(#0b7d52,#5ad8a0);--oksoft:light-dark(#dcf4e9,#10342a);
+  --mid:light-dark(#8a5a00,#ffd27a);--midsoft:light-dark(#fff0c7,#352a0e);
+  --f1:"Archivo","Helvetica Neue",Arial,sans-serif;--f2:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f2);overflow-x:clip}
+h1,h2,h3{font-family:var(--f1);margin:0;line-height:1.08}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+
+/* bandeau */
+.band{background:var(--band);color:#fff;padding-block:14px 26px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.3rem var(--f1)}
+.brand svg{flex:none}
+.seg{display:inline-flex;background:rgba(255,255,255,.14);border-radius:999px;padding:4px}
+.seg button{border:0;background:none;color:#fff;padding:8px 16px;border-radius:999px;min-height:40px;font-weight:700}
+.seg button[aria-pressed=true]{background:#fff;color:#1c2696}
+.stats{display:flex;gap:18px;flex-wrap:wrap}
+.stat b{display:block;font:800 1.35rem/1 var(--f1)}
+.stat span{font-size:.82rem;opacity:.85}
+.units{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.units button{border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff;border-radius:999px;padding:7px 14px;min-height:40px;font-size:.92rem}
+.units button[aria-pressed=true]{background:rgba(255,255,255,.18);border-color:#fff;font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:20px}
+.hero h1{font-size:clamp(2rem,5vw,3.25rem);font-weight:800;letter-spacing:-.015em}
+.hero p{font-size:1.05rem;opacity:.92;max-width:62ch}
+.lvl{display:inline-block;background:var(--sun);color:#12142b;font-weight:700;border-radius:6px;padding:1px 8px;margin-right:8px;font-size:.9rem}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.sk{border:0;text-align:left;background:rgba(255,255,255,.1);color:#fff;border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:4px;min-height:118px}
+.sk svg{opacity:.95}
+.sk b{font:800 1.2rem var(--f1)}
+.sk small{font-size:.86rem;opacity:.85}
+.sk .pg{margin-top:auto;height:6px;border-radius:9px;background:rgba(255,255,255,.22);overflow:hidden}
+.sk .pg i{display:block;height:100%;background:var(--sun);border-radius:9px}
+.sk[aria-pressed=true]{background:var(--sun);color:#12142b}
+.sk[aria-pressed=true] .pg{background:rgba(18,20,43,.15)}
+.sk[aria-pressed=true] .pg i{background:#12142b}
+@media(max-width:760px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.sk{min-height:96px}}
+
+/* corps */
+.main{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;padding-block:28px 64px}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+aside{display:flex;flex-direction:column;gap:12px}
+aside h2{font-size:1.25rem}
+.tn{background:var(--card);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.tn h3{font-size:1.05rem;color:var(--co)}
+.tn p{font-size:.95rem}
+.tn .ex{display:flex;gap:8px;align-items:flex-start;font-style:italic}
+.tn .tr{color:var(--mut);font-size:.88rem}
+.note{font-size:.9rem;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.88rem}
+section.act{display:flex;flex-direction:column;gap:18px}
+.act>h2{font-size:clamp(1.5rem,3vw,2rem)}
+.intro{color:var(--mut);max-width:68ch}
+h3.sub{font-size:1.15rem;margin-top:12px}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card.done{border-color:var(--ok)}
+.q{font-weight:700}
+.q .k{display:block;font-weight:400;color:var(--mut);font-size:.9rem}
+.src{background:var(--card);border-radius:8px;padding:8px 12px;font-style:italic}
+input[type=text],textarea{width:100%;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+textarea{min-height:88px;resize:vertical;line-height:1.5}
+textarea.big{min-height:220px}
+input[type=text]:focus,textarea:focus{border-color:var(--co);outline:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:0;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:700;background:var(--co);color:light-dark(#fff,#0b0e22);display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:none;color:var(--co);border:1.5px solid var(--co)}
+.btn.soft{background:var(--card);color:var(--ink)}
+.btn.on{background:var(--bad);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+.choice button{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 16px;min-height:44px;font-weight:700}
+.choice button[aria-pressed=true]{border-color:var(--co);background:var(--co);color:light-dark(#fff,#0b0e22)}
+
+/* texte de lecture */
+.text{background:var(--card);border-radius:14px;padding:clamp(16px,3vw,28px);display:flex;flex-direction:column;gap:14px;font-size:1.06rem;line-height:1.7}
+.text h3{font-size:1.35rem}
+.text p{max-width:68ch}
+.gl{border:0;background:var(--sunsoft);border-bottom:2px solid var(--sun);padding:0 2px;border-radius:3px;font:inherit;line-height:inherit;color:inherit}
+.glbox{position:sticky;bottom:12px;background:var(--ink);color:var(--bg);border-radius:10px;padding:10px 14px;font-size:.98rem}
+.glbox:empty{display:none}
+
+/* écoute */
+.player{background:var(--band);color:#fff;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.player .btn{background:#fff;color:#1c2696}
+.player .btn.ghost{background:none;color:#fff;border-color:rgba(255,255,255,.6)}
+.player .btn[aria-pressed=true]{background:var(--sun);color:#12142b;border-color:var(--sun)}
+.lines{display:flex;flex-direction:column;gap:8px}
+.ln{display:flex;gap:10px;align-items:flex-start}
+.ln b{flex:none;width:5.5em;font-size:.86rem;opacity:.85;padding-top:4px}
+.ln span{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 10px;transition:background .2s}
+.lines.hide .ln span{color:transparent;text-shadow:0 0 9px rgba(255,255,255,.75);user-select:none}
+.ln.cur span{background:var(--sun);color:#12142b!important;text-shadow:none!important}
+.gap{display:inline-block;width:9em;padding:4px 8px!important;margin:2px 2px}
+.gap.ok{border-color:var(--ok);background:var(--oksoft)}
+.gap.bad{border-color:var(--bad);background:var(--badsoft)}
+.gapline{line-height:2.3}
+.fix{color:var(--ok);font-weight:700;margin-left:4px}
+
+/* retour */
+.fb{border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;font-size:.97rem}
+.fb.ok{background:var(--oksoft)}.fb.mid{background:var(--midsoft)}.fb.bad{background:var(--badsoft)}
+.fb .v{font-weight:800;font-family:var(--f1)}
+.fb.ok .v{color:var(--ok)}.fb.mid .v{color:var(--mid)}.fb.bad .v{color:var(--bad)}
+.diff{line-height:2}
+.w-ok{}
+.w-acc,.w-typo{background:var(--sunsoft);border-bottom:2px dotted var(--mid);border-radius:3px;padding:0 2px}
+.w-acc sup,.w-typo sup{color:var(--mid);font-weight:700}
+.w-bad,.w-extra{text-decoration:line-through;color:var(--bad)}
+.w-miss,.w-fix{color:var(--ok);font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
+.ideas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ideas li::before{content:"";display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:8px;background:var(--bad)}
+.ideas li.y::before{background:var(--ok)}
+.alt{font-size:.9rem;color:var(--mut)}
+.meter{display:flex;flex-wrap:wrap;gap:8px}
+.pill{border-radius:999px;padding:4px 10px;font-size:.88rem;background:var(--card);border:1.5px solid var(--line)}
+.pill.y{border-color:var(--ok);color:var(--ok);font-weight:700}
+.ai{border:1.5px solid var(--co);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.ai .grade{font:800 2rem/1 var(--f1);color:var(--co)}
+.ai ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.ai .corr{background:var(--card);border-radius:8px;padding:10px 12px;white-space:pre-wrap}
+.mic{width:44px;height:44px;justify-content:center;padding:0}
+.timer{font:700 1rem var(--f1);color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;transition:.25s;pointer-events:none;z-index:9}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1.5px solid var(--line);padding-block:18px 28px;color:var(--mut);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 7a5 5 0 0 1 5-5h13a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-8l-6 5v-5H9a5 5 0 0 1-5-5z" fill="#ffd84a"/><path d="M12 15a5 5 0 0 0 5 5h8l6 5v-5a5 5 0 0 0 0-10" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+        Tournures
+      </div>
+      <div class="seg" role="group" aria-label="Langue étudiée">
+        <button id="lang-en" data-act="lang" data-v="en">Anglais</button>
+        <button id="lang-es" data-act="lang" data-v="es">Espagnol</button>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="units" id="units" role="group" aria-label="Unités"></div>
+    <div class="hero" id="hero"></div>
+    <div class="skills" id="skills" role="group" aria-label="Activités"></div>
+  </div>
+</header>
+
+<div class="wrap main">
+  <aside id="aside"></aside>
+  <section class="act" id="act" aria-live="polite"></section>
+</div>
+
+<footer>
+  <div class="wrap">Tournures, prototype. Textes et dialogues écrits pour l’exercice. Les progrès restent dans ce navigateur.</div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ============ CONTENU ============
+   Syntaxe des réponses acceptées : [mot] = facultatif, {a|b} = au choix.
+   Dans les textes : [[expression|explication]] = expression cliquable. */
+const UNITS = {
+en: [
+{ id:'en1', level:'B2', title:'Working from anywhere', theme:'Le télétravail redessine les villes, les carrières et le marché du logement.',
+  tournures:[
+    {f:'be / get used to + V-ing', fr:'Être habitué / s’habituer à. Toujours suivi du gérondif. À ne pas confondre avec « used to + base verbale » (habitude passée).', ex:'I’m used to working late.', tr:'J’ai l’habitude de travailler tard.'},
+    {f:'The more…, the more / -er…', fr:'Plus…, plus… Comparatif répété en tête de chaque proposition, sans inversion.', ex:'The more you practise, the easier it gets.', tr:'Plus tu t’entraînes, plus c’est facile.'},
+    {f:'whereas / even though', fr:'Whereas oppose deux faits (alors que) ; even though concède un fait réel (bien que, même si).', ex:'Even though it was late, she kept working.', tr:'Bien qu’il soit tard, elle a continué à travailler.'},
+    {f:'It’s high time + sujet + prétérit', fr:'Il est grand temps que… Le verbe est au prétérit alors que le sens est présent.', ex:'It’s high time we changed the way we work.', tr:'Il est grand temps que nous changions notre façon de travailler.'}
+  ],
+  reading:{ title:'The office that never came back', paras:[
+    'When the pandemic forced offices to close in 2020, few people expected remote work to outlive the crisis. Yet five years on, millions of employees have [[got used to|se sont habitués à (+ V-ing)]] working from their kitchen tables, and many say they [[would rather|préféreraient]] change jobs than go back to the office full-time.',
+    'The consequences reach far beyond the workplace. In city centres, cafés and sandwich shops that [[used to depend on|dépendaient autrefois de (habitude passée)]] commuters have seen their revenue fall, [[whereas|alors que (opposition)]] small towns two hours from the capital are booming. Property prices there have risen sharply, [[much to the frustration of|au grand dam de]] local families who can no longer afford to stay.',
+    'Employers remain divided. Some argue that creativity suffers when colleagues never meet in person; others point out that productivity has, [[if anything|au contraire, voire]], increased. [[The more|Plus… (début du comparatif double)]] flexibility companies offer, [[the easier|plus c’est facile]] it becomes for them to attract talent from all over the country.',
+    'Still, remote work is not for everyone. Young employees, in particular, [[miss out on|passent à côté de]] the informal advice they would once have picked up by the coffee machine. [[It’s high time|Il est grand temps que (+ prétérit)]] companies found new ways to train them.'],
+    questions:[
+      {t:'tf', q:'Most people expected in 2020 that remote work would become permanent.', a:false, quote:'few people expected remote work to outlive the crisis'},
+      {t:'tf', q:'Housing has become more expensive in some small towns.', a:true, quote:'Property prices there have risen sharply'},
+      {t:'find', q:'Trouve l’expression qui signifie « dont le chiffre d’affaires a baissé ».', a:['have seen their revenue fall','seen their revenue fall','their revenue fall']},
+      {t:'find', q:'Trouve le mot qui désigne les personnes qui font le trajet domicile-travail.', a:['commuters','commuter']},
+      {t:'open', q:'Why are city-centre businesses struggling? Answer in your own words.', ideas:[
+        {l:'Moins de travailleurs viennent en ville', k:['commut','fewer (people|workers|employees)','less (people|workers|employees)','no one','nobody','(not|no longer) (come|go|commute|travel)','(stay|work)(s|ing)? (at |from )?home','remote']},
+        {l:'Ils perdent des clients / des revenus', k:['revenue','customer','client','money','sales','income','earn','lose','lost','profit']}], need:2,
+        model:'Because fewer commuters come into the city centre now that so many people work from home, cafés and sandwich shops have lost a large share of their customers and revenue.'},
+      {t:'open', q:'Why might remote work be a disadvantage for young employees?', ideas:[
+        {l:'Ils ne reçoivent plus de conseils informels', k:['advice','tips','learn','mentor','guid','train','teach']},
+        {l:'Moins de contacts avec les collègues expérimentés', k:['colleague','coffee','meet','informal','contact','interact','office','in person','senior','experienced']}], need:2,
+        model:'They miss out on the informal advice they used to pick up from more experienced colleagues when they met them around the office.'}
+    ]},
+  listening:{ title:'Podcast : « Three years without an office »', intro:'Maya interroge Tom, manager d’une entreprise passée au 100 % télétravail.',
+    lines:[
+      {w:'Maya', v:'airy', t:'So Tom, your company went fully remote three years ago. Any regrets?'},
+      {w:'Tom', v:'rounded', t:'Not really. At first, I wasn’t used to managing people I never saw, and I’ll admit it was quite stressful.'},
+      {w:'Maya', v:'airy', t:'What changed?'},
+      {w:'Tom', v:'rounded', t:'We started meeting in person once a month. The more we did it, the better the team got along.'},
+      {w:'Maya', v:'airy', t:'And what about productivity?'},
+      {w:'Tom', v:'rounded', t:'It actually went up, even though we cut the number of meetings by half.'},
+      {w:'Maya', v:'airy', t:'Would you ever go back to the old way?'},
+      {w:'Tom', v:'rounded', t:'Honestly, I’d rather quit. But I do think it’s high time we gave young staff more support.'}],
+    gaps:[
+      {s:'At first, I wasn’t ___ managing people I never saw.', a:['used to']},
+      {s:'The more we did it, the ___ the team got along.', a:['better']},
+      {s:'It actually went up, ___ we cut the number of meetings by half.', a:['even though']},
+      {s:'Honestly, I’d ___ quit.', a:['rather']},
+      {s:'It’s high time we ___ young staff more support.', a:['gave']}],
+    questions:[
+      {t:'open', q:'How often does Tom’s team meet in person?', ideas:[{l:'Une fois par mois', k:['once a month','every month','monthly','one time a month','once per month']}], need:1, model:'Once a month.'},
+      {t:'open', q:'What does Tom think the company should do now?', ideas:[
+        {l:'Il s’agit des jeunes salariés', k:['young','junior','new (staff|employees|workers|recruits)','newcomer']},
+        {l:'Leur apporter plus de soutien', k:['support','help','train','mentor','guid','attention']}], need:2, model:'He thinks it is high time the company gave young staff more support.'}
+    ]},
+  writing:{
+    rewrite:[
+      {i:'Réécris avec « be used to ».', src:'Working at night is normal for me now.', a:['I am [now] used to working at night','I am used to working at night now']},
+      {i:'Réécris avec « The more…, the… ».', src:'If you practise more, speaking becomes easier.', a:['The more you {practise|practice}[,] the easier {speaking becomes|it becomes|it gets|speaking gets|it is to speak}']},
+      {i:'Réécris avec « It’s high time ».', src:'We really should update our software — we’re late.', a:['It is high time we updated our software','It is high time for us to update our software']},
+      {i:'Réécris avec « would rather ».', src:'I prefer to stay at home rather than go to the office.', a:['I would rather stay [at] home than go to the office','I would rather stay [at] home than go [in]to the office']}],
+    translate:[
+      {fr:'Je n’ai pas l’habitude de parler anglais au travail.', a:['I am not {used|accustomed} to speaking English {at work|in the office}','I do not usually speak English at work']},
+      {fr:'Plus on attend, plus c’est difficile.', a:['The {longer|more} {we|you} wait[,] the {harder|more difficult} it {is|gets|becomes}']},
+      {fr:'Alors que les grandes villes se vident, les petites villes se développent.', a:['{Whereas|While} {big|large|major} cities are {emptying|emptying out|becoming empty|getting empty}[,] small towns are {growing|booming|developing|expanding}','Small towns are {growing|booming|developing|expanding} {whereas|while} {big|large|major} cities are {emptying|emptying out|becoming empty|getting empty}']}],
+    free:{prompt:'Your company wants everyone back in the office five days a week. Write an email to your manager to negotiate a hybrid arrangement.', min:120, max:180,
+      targets:[
+        {l:'be / get used to + V-ing', r:'\\b(am|is|are|was|were|be|been|get|got|getting|become|became) used to \\w+ing\\b'},
+        {l:'The more…, the…', r:'\\bthe (more|less|\\w+er)\\b.{0,80}?\\bthe (more|less|\\w+er)\\b'},
+        {l:'would rather', r:'\\bwould rather\\b'},
+        {l:'Opposition : whereas, even though…', r:'\\b(whereas|even though|although|while|however|nevertheless|on the other hand)\\b'},
+        {l:'Formules d’un e-mail', r:'\\b(dear|best regards|kind regards|sincerely|yours)\\b'}]}
+  },
+  speaking:{
+    shadow:['I’m still not used to working from home.','The more flexible the job, the happier the staff.','It’s high time we rethought the way we work.'],
+    prompt:{q:'Would you rather work from home or in an office? Speak for about one minute and give at least two reasons.', hint:'Pistes : trajet, concentration, isolement, équilibre vie pro / vie perso.', targets:[
+      {l:'would rather', r:'\\bwould rather\\b'},{l:'be / get used to + V-ing', r:'\\bused to \\w+ing\\b'},{l:'The more…, the…', r:'\\bthe (more|less|\\w+er)\\b.{0,80}?\\bthe (more|less|\\w+er)\\b'},{l:'Connecteur d’opposition', r:'\\b(whereas|even though|although|however|on the other hand)\\b'}]}
+  }
+},
+{ id:'en2', level:'C1', title:'Truth in the age of feeds', theme:'Désinformation, réseaux sociaux et esprit critique.',
+  tournures:[
+    {f:'Not only + inversion…, but… also', fr:'Non seulement… mais aussi. Après « Not only » en tête, l’auxiliaire passe devant le sujet (do/does/did si besoin).', ex:'Not only did she apologise, but she also paid for the damage.', tr:'Non seulement elle s’est excusée, mais elle a aussi payé les dégâts.'},
+    {f:'Had + sujet + participe passé', fr:'Si + plus-que-parfait, en registre soutenu : on supprime « if » et on inverse.', ex:'Had I known, I would have called you.', tr:'Si j’avais su, je t’aurais appelé.'},
+    {f:'be said / thought to (have done)', fr:'Passif d’opinion : on dit que, on pense que, il paraît que. « to have + participe » pour un fait passé.', ex:'He is said to have left the country.', tr:'On dit qu’il a quitté le pays.'},
+    {f:'No sooner… than / Hardly… when', fr:'À peine… que. Adverbe négatif en tête, donc inversion, généralement au plus-que-parfait.', ex:'No sooner had we arrived than it started to rain.', tr:'À peine étions-nous arrivés qu’il s’est mis à pleuvoir.'}
+  ],
+  reading:{ title:'Why lies travel faster', paras:[
+    '[[Not only do|Non seulement… (inversion)]] false stories spread faster than accurate ones online, [[but they also|mais en plus]] travel further. A widely cited study of Twitter found that lies were seventy per cent more likely to be shared than the truth, largely because they tend to be more surprising.',
+    'The people who share them are rarely malicious. Most [[are thought to|on pense qu’ils…]] pass on misleading posts out of outrage or a desire to warn their friends. [[No sooner has|À peine… (inversion)]] a dramatic headline appeared [[than|que]] thousands of users have reposted it, often without reading beyond the title.',
+    'Platforms have experimented with labels, fact-checks and slowing down sharing, [[with mixed results|avec des résultats mitigés]]. Some researchers argue that the most effective tool is “prebunking”: teaching people the tricks of manipulators before they encounter them, much like a vaccine.',
+    '[[Had schools taken|Si les écoles avaient pris (inversion)]] media literacy seriously twenty years ago, we might be better equipped today. Finland, which [[is said to have|aurait, dit-on]] one of the most resilient populations in Europe, has taught pupils to question sources since primary school. [[Rather than|Plutôt que de]] banning content, it bets on judgement.'],
+    questions:[
+      {t:'tf', q:'According to the text, false information is shared more because it is more surprising.', a:true, quote:'largely because they tend to be more surprising'},
+      {t:'tf', q:'Most people who share misleading posts intend to deceive others.', a:false, quote:'The people who share them are rarely malicious'},
+      {t:'find', q:'Trouve le mot qui signifie « mal intentionné ».', a:['malicious']},
+      {t:'find', q:'Trouve le mot qui désigne le fait d’apprendre à repérer les manipulations à l’avance.', a:['prebunking']},
+      {t:'open', q:'Explain the comparison between prebunking and a vaccine.', ideas:[
+        {l:'On expose les gens aux techniques avant de les rencontrer', k:['before','in advance','beforehand','ahead','prepare','expos']},
+        {l:'Cela les protège / les aide à les repérer', k:['protect','immun','resist','defen','recogni','spot','identif','detect','fight']}], need:2,
+        model:'Like a vaccine, prebunking exposes people to manipulation techniques in advance, so that they can recognise and resist them when they come across real fake news.'},
+      {t:'open', q:'What is Finland’s approach, and how does it differ from banning content?', ideas:[
+        {l:'Apprendre à l’école à questionner les sources', k:['school','pupil','children','teach','educat','question','critical','judg']},
+        {l:'Former le jugement plutôt qu’interdire', k:['not ban','instead of','rather than','no ban','without banning','censor','does not ban','doesn.t ban']}], need:2,
+        model:'Finland teaches pupils to question sources from primary school onwards: rather than banning content, it relies on people’s own judgement.'}
+    ]},
+  listening:{ title:'Radio : « Is fact-checking enough? »', intro:'Ruth, journaliste, interroge le Dr Amir, chercheur en sciences de l’information.',
+    lines:[
+      {w:'Ruth', v:'glassy', t:'Dr Amir, is fact-checking a waste of time?'},
+      {w:'Dr Amir', v:'rounded', t:'Not at all, but it is slow. By the time a correction is published, the false claim has already been seen by millions.'},
+      {w:'Ruth', v:'glassy', t:'So what would you recommend?'},
+      {w:'Dr Amir', v:'rounded', t:'Hardly a week goes by without a new scandal, so we need habits, not just tools. Before sharing anything, ask yourself who benefits from it.'},
+      {w:'Ruth', v:'glassy', t:'Isn’t that a lot to ask of ordinary users?'},
+      {w:'Dr Amir', v:'rounded', t:'Perhaps. But had we started earlier, it would be second nature by now.'}],
+    gaps:[
+      {s:'By the time a correction is ___, the false claim has already been seen by millions.', a:['published']},
+      {s:'___ a week goes by without a new scandal.', a:['Hardly']},
+      {s:'We need habits, not ___ tools.', a:['just']},
+      {s:'Before sharing anything, ask yourself who ___ from it.', a:['benefits']},
+      {s:'Had we started ___, it would be second nature by now.', a:['earlier']}],
+    questions:[
+      {t:'open', q:'What is the main weakness of fact-checking, according to Dr Amir?', ideas:[{l:'C’est trop lent', k:['slow','too late','takes (too long|time)','already','late']}], need:1, model:'It is too slow: by the time a correction comes out, millions of people have already seen the false claim.'},
+      {t:'open', q:'What simple question should users ask before sharing?', ideas:[{l:'À qui cela profite-t-il ?', k:['who benefits','who gains','who profits','benefit','advantage','gain']}], need:1, model:'They should ask themselves who benefits from the post.'}
+    ]},
+  writing:{
+    rewrite:[
+      {i:'Commence par « Not only ».', src:'The article was false, and it was also widely shared.', a:['Not only was the article false[,] [but] it was also widely shared','Not only was the article false[,] but [it was] also widely shared']},
+      {i:'Commence par « Had ».', src:'If I had checked the source, I wouldn’t have shared it.', a:['Had I checked the source[,] I would not have shared it']},
+      {i:'Utilise « is said to have ».', src:'People say that the minister deleted the post.', a:['The minister is said to have deleted the post']},
+      {i:'Commence par « No sooner ».', src:'The video was posted and immediately went viral.', a:['No sooner had the video been posted than it went viral','No sooner was the video posted than it went viral']}],
+    translate:[
+      {fr:'Non seulement il a menti, mais il a aussi accusé les journalistes.', a:['Not only did he lie[,] but he also {accused|blamed} the journalists','Not only did he lie[,] but [he] also {accused|blamed} the journalists','Not only did he lie[,] he also {accused|blamed} the journalists']},
+      {fr:'Si j’avais su, je ne l’aurais pas partagé.', a:['Had I known[,] I would not have shared it','If I had known[,] I would not have shared it']},
+      {fr:'On pense que ce compte est géré par un robot.', a:['This account is {thought|believed} to be {run|managed|operated} by a {bot|robot}','It is {thought|believed} that this account is {run|managed|operated} by a {bot|robot}']}],
+    free:{prompt:'Should social media platforms be held responsible for the fake news they host? Write an argumentative essay.', min:180, max:250,
+      targets:[
+        {l:'Not only + inversion', r:'\\bnot only (do|does|did|is|are|was|were|have|has|had|can|could|will|would|should|must)\\b'},
+        {l:'Had + sujet + participe', r:'\\bhad (i|we|they|he|she|you|people|platforms|governments|users|companies|schools) \\w+(ed|en|wn|ght|ne|t)\\b'},
+        {l:'be said / thought to', r:'\\b(is|are|was|were) (said|thought|believed|known|reported) to\\b'},
+        {l:'Connecteurs : moreover, nevertheless…', r:'\\b(furthermore|moreover|nevertheless|nonetheless|however|on the other hand|in addition|consequently|therefore|thus)\\b'},
+        {l:'Conclusion', r:'\\b(to conclude|in conclusion|all in all|to sum up|ultimately)\\b'}]}
+  },
+  speaking:{
+    shadow:['Not only do lies spread faster, but they also travel further.','Had I known it was fake, I would never have shared it.','No sooner had the post gone viral than it was deleted.'],
+    prompt:{q:'Have you ever believed or shared something that turned out to be false? Tell the story and what you learned from it.', hint:'Raconte au passé, puis tire une leçon : « Had I known… », « Not only did I… ».', targets:[
+      {l:'Had + sujet + participe', r:'\\bhad (i|we|they|he|she|you) \\w+(ed|en|wn|ght|ne|t)\\b'},{l:'Not only + inversion', r:'\\bnot only (do|does|did|is|are|was|were|have|has|had)\\b'},{l:'Passif : said / thought to', r:'\\b(is|are|was|were) (said|thought|believed) to\\b'},{l:'Récit : prétérit + plus-que-parfait', r:'\\bhad (already |just |never )?\\w+(ed|en|wn|ght)\\b'}]}
+  }
+}],
+es: [
+{ id:'es1', level:'B2', title:'Vivir de alquiler', theme:'Le logement des jeunes en Espagne : loyers, colocation et départ tardif du foyer.',
+  tournures:[
+    {f:'llevar + durée + gérondif', fr:'Action qui dure depuis un certain temps (= « depuis »). Très idiomatique à l’oral.', ex:'Llevo dos años estudiando inglés.', tr:'J’étudie l’anglais depuis deux ans.'},
+    {f:'aunque + indicatif / subjonctif', fr:'Indicatif = fait réel (bien que). Subjonctif = hypothèse ou fait qu’on ne discute pas (même si).', ex:'Aunque gane más, no podrá comprar.', tr:'Même s’il gagne plus, il ne pourra pas acheter.'},
+    {f:'Es urgente / necesario que + subjonctif', fr:'Une expression impersonnelle de jugement suivie de « que » entraîne le subjonctif.', ex:'Es necesario que bajen los precios.', tr:'Il faut que les prix baissent.'},
+    {f:'Ojalá + subjonctif', fr:'Souhait. Subjonctif présent = encore possible ; subjonctif imparfait = peu probable ou irréel.', ex:'Ojalá tuviera más espacio.', tr:'Si seulement j’avais plus de place.'}
+  ],
+  reading:{ title:'Treinta años y todavía en casa', paras:[
+    'En España, la edad media a la que los jóvenes se independizan ronda los treinta años, una de las más altas de Europa. [[Aunque|Bien que (+ indicatif : fait réel)]] muchos tienen trabajo, los sueldos no [[siguen el ritmo de|suivent le rythme de]] los alquileres, que en ciudades como Madrid o Barcelona han subido más de un cuarenta por ciento en una década.',
+    'Lucía, de 28 años, [[lleva tres años buscando|cherche depuis trois ans (llevar + gérondif)]] un piso que pueda pagar sola. «Cada vez que encuentro algo razonable, [[ya lo han alquilado|il est déjà loué]] antes de que pueda visitarlo», explica. Mientras tanto, comparte piso con otras tres personas y destina casi la mitad de su sueldo al alquiler.',
+    'Los expertos señalan varias causas: la escasez de vivienda pública, la [[proliferación|multiplication]] de pisos turísticos y la llegada de grandes inversores. [[Es urgente que|Il est urgent que (+ subjonctif)]] las administraciones construyan más, afirman, pero los proyectos tardan años en [[salir adelante|aboutir]].',
+    'Algunos jóvenes han optado por soluciones nuevas: cooperativas de vivienda, pueblos que ofrecen casas a quien se empadrone allí o, simplemente, quedarse en el hogar familiar. «[[Ojalá|Si seulement (+ subjonctif imparfait)]] no tuviera que elegir entre mi independencia y mi futuro», resume Lucía.'],
+    questions:[
+      {t:'tf', q:'Los jóvenes españoles se independizan antes que la media europea.', a:false, quote:'una de las más altas de Europa'},
+      {t:'tf', q:'Lucía vive sola en un piso pequeño.', a:false, quote:'comparte piso con otras tres personas'},
+      {t:'find', q:'Trouve l’expression qui signifie « pendant ce temps ».', a:['mientras tanto']},
+      {t:'find', q:'Trouve le mot qui signifie « manque, pénurie ».', a:['escasez','la escasez']},
+      {t:'open', q:'¿Por qué muchos jóvenes no consiguen independizarse aunque tengan trabajo?', ideas:[
+        {l:'Les salaires sont trop bas', k:['sueldo','salario','ganan poco','no ganan','dinero','ingreso']},
+        {l:'Les loyers sont trop chers et augmentent', k:['alquiler','caro','precio','suben','subido','subida','pagar']}], need:2,
+        model:'Porque los sueldos no siguen el ritmo de los alquileres, que han subido muchísimo en las grandes ciudades.'},
+      {t:'open', q:'Cita dos causas del problema según los expertos.', ideas:[
+        {l:'Pas assez de logements publics', k:['vivienda publica','viviendas publicas','vivienda social','escasez','pocas viviendas','falta de vivienda']},
+        {l:'Les logements touristiques', k:['turist','airbnb','vacacional']},
+        {l:'L’arrivée des investisseurs', k:['inversor','fondos','invers']}], need:2,
+        model:'La escasez de vivienda pública y la proliferación de pisos turísticos (y también la llegada de grandes inversores).'}
+    ]},
+  listening:{ title:'Conversación : « ¿Te mudas? »', intro:'Carmen et Javi, deux amis madrilènes, parlent du départ de Javi.',
+    lines:[
+      {w:'Carmen', v:'airy', t:'Javi, ¿al final te mudas a Valencia?'},
+      {w:'Javi', v:'rounded', t:'Sí, llevo meses pensándolo. Aquí en Madrid pago ochocientos euros por una habitación.'},
+      {w:'Carmen', v:'airy', t:'¡Qué barbaridad! ¿Y allí cuánto vas a pagar?'},
+      {w:'Javi', v:'rounded', t:'Algo menos, aunque tampoco es barato. Pero puedo teletrabajar, así que no necesito vivir cerca de la oficina.'},
+      {w:'Carmen', v:'airy', t:'Ojalá yo pudiera hacer lo mismo. Mi jefe quiere que vayamos todos los días.'},
+      {w:'Javi', v:'rounded', t:'Pues ya es hora de que le propongas un acuerdo. ¡Nunca se sabe!'}],
+    gaps:[
+      {s:'Sí, llevo meses ___.', a:['pensándolo']},
+      {s:'Aquí en Madrid pago ochocientos euros por una ___.', a:['habitación']},
+      {s:'Algo menos, ___ tampoco es barato.', a:['aunque']},
+      {s:'Ojalá yo ___ hacer lo mismo.', a:['pudiera','pudiese']},
+      {s:'Mi jefe quiere que ___ todos los días.', a:['vayamos']}],
+    questions:[
+      {t:'open', q:'¿Por qué Javi puede mudarse a Valencia?', ideas:[{l:'Il peut télétravailler', k:['teletrabaj','desde casa','a distancia','remoto','no necesita (ir|vivir)']}], need:1, model:'Porque puede teletrabajar y no necesita vivir cerca de la oficina.'},
+      {t:'open', q:'¿Qué le aconseja Javi a Carmen?', ideas:[{l:'Proposer un arrangement à son chef', k:['acuerdo','propon','negoci','hablar con (su|el) jefe','pedir']}], need:1, model:'Le aconseja que le proponga un acuerdo a su jefe.'}
+    ]},
+  writing:{
+    rewrite:[
+      {i:'Réécris avec « llevar + gérondif ».', src:'Busco piso desde hace dos años.', a:['Llevo dos años buscando piso']},
+      {i:'Réécris avec « Es necesario que » (sujet : el gobierno).', src:'Hay que construir más viviendas públicas.', a:['Es necesario que el gobierno construya más viviendas públicas']},
+      {i:'Réécris avec « Ojalá » (souhait peu probable).', src:'Me gustaría tener un piso con terraza, pero es imposible.', a:['Ojalá {tuviera|tuviese} un piso con terraza']},
+      {i:'Réécris avec « Aunque ».', src:'Tiene trabajo, pero no puede independizarse.', a:['Aunque tiene trabajo[,] no puede independizarse','No puede independizarse aunque tiene trabajo','Aunque tenga trabajo[,] no puede independizarse']}],
+    translate:[
+      {fr:'Je cherche un appartement depuis six mois.', a:['Llevo seis meses buscando {piso|un piso|apartamento|un apartamento}','Busco {piso|un piso|apartamento|un apartamento} desde hace seis meses','Hace seis meses que busco {piso|un piso|apartamento|un apartamento}']},
+      {fr:'Pourvu que le loyer n’augmente pas !', a:['Ojalá no suba el alquiler','Ojalá el alquiler no suba']},
+      {fr:'Même s’ils gagnent plus, ils ne pourront pas acheter.', a:['Aunque ganen más[,] no {podrán|van a poder} comprar']}],
+    free:{prompt:'Escribe una carta al ayuntamiento de tu ciudad para proponer dos medidas que faciliten el acceso de los jóvenes a la vivienda.', min:130, max:180,
+      targets:[
+        {l:'llevar + gérondif', r:'\\bllev(o|as|a|amos|ais|an) .{1,25}?\\w+(ando|iendo|yendo)\\b'},
+        {l:'Es necesario / urgente que + subj.', r:'\\bes (necesario|urgente|importante|fundamental|imprescindible) que\\b'},
+        {l:'Ojalá', r:'\\bojala\\b'},
+        {l:'Aunque', r:'\\baunque\\b'},
+        {l:'Formules de lettre', r:'\\b(estimad[oa]s?|atentamente|un saludo|cordialmente|me dirijo)\\b'}]}
+  },
+  speaking:{
+    shadow:['Llevo tres años buscando un piso que pueda pagar.','Aunque tenga trabajo, no puedo independizarme.','Ojalá no tuviera que elegir entre mi independencia y mi futuro.'],
+    prompt:{q:'¿Prefieres vivir solo, compartir piso o quedarte con tu familia? Explica tus razones durante un minuto.', hint:'Pistes : le prix, la liberté, la cohabitation, ton projet d’avenir.', targets:[
+      {l:'llevar + gérondif', r:'\\bllev(o|as|a|amos|ais|an) .{1,25}?\\w+(ando|iendo|yendo)\\b'},{l:'Aunque', r:'\\baunque\\b'},{l:'Ojalá', r:'\\bojala\\b'},{l:'Es necesario / importante que', r:'\\bes (necesario|urgente|importante|mejor) que\\b'}]}
+  }
+},
+{ id:'es2', level:'C1', title:'El precio del turismo', theme:'Tourisme de masse : quand les habitants ne se reconnaissent plus dans leur ville.',
+  tournures:[
+    {f:'Si + subjonctif imparfait, conditionnel', fr:'Hypothèse sur le présent. Jamais de conditionnel après « si ».', ex:'Si tuviera tiempo, viajaría más.', tr:'Si j’avais le temps, je voyagerais plus.'},
+    {f:'Por mucho que + subjonctif', fr:'On a beau… Concession forte : l’effort n’y change rien.', ex:'Por mucho que lo intente, no lo consigue.', tr:'Il a beau essayer, il n’y arrive pas.'},
+    {f:'Cuanto(s) más…, más / menos…', fr:'Plus…, plus / moins… « Cuanto » s’accorde avec le nom qui suit : cuantos más turistas, cuanta más gente.', ex:'Cuantos más turistas hay, más caro es todo.', tr:'Plus il y a de touristes, plus tout est cher.'},
+    {f:'De ahí que + subjonctif', fr:'D’où le fait que. Introduit une conséquence, toujours au subjonctif.', ex:'Llovió mucho, de ahí que se cancelara el partido.', tr:'Il a beaucoup plu, d’où l’annulation du match.'}
+  ],
+  reading:{ title:'Barrios convertidos en decorado', paras:[
+    'Cada verano, ciudades como Barcelona, Palma o San Sebastián reciben a millones de visitantes. El turismo representa en torno al doce por ciento del PIB español y da empleo a más de dos millones de personas, [[de ahí que|d’où le fait que (+ subjonctif)]] pocos políticos se atrevan a cuestionarlo.',
+    'Sin embargo, el malestar crece. En 2024, miles de vecinos salieron a la calle con pistolas de agua y pancartas que decían «Tourists go home». [[Por mucho que|Ils ont beau (+ subjonctif)]] los manifestantes insistan en que no están contra los turistas, sino contra un modelo, el mensaje ha [[dado la vuelta al mundo|fait le tour du monde]].',
+    'Los vecinos denuncian que los barrios históricos se han convertido en parques temáticos: las tiendas de siempre cierran y en su lugar abren tiendas de recuerdos. [[Cuantos más|Plus il y a de… (accord avec « turistas »)]] turistas llegan, más suben los precios y menos vecinos pueden quedarse.',
+    'Las soluciones no son sencillas. Algunas ciudades han limitado los pisos turísticos o subido la tasa turística. [[Si se repartieran|Si l’on répartissait (subjonctif imparfait)]] mejor los visitantes a lo largo del año y del territorio, dicen algunos expertos, el problema [[sería|serait]] mucho menos grave. Otros [[acaban de|viennent de]] proponer limitar directamente el número de cruceros.'],
+    questions:[
+      {t:'tf', q:'El turismo representa una parte importante de la economía española.', a:true, quote:'El turismo representa en torno al doce por ciento del PIB español'},
+      {t:'tf', q:'Los manifestantes dicen que están en contra de los turistas.', a:false, quote:'no están contra los turistas, sino contra un modelo'},
+      {t:'find', q:'Trouve le mot qui signifie « mécontentement ».', a:['malestar','el malestar']},
+      {t:'find', q:'Trouve l’expression qui signifie « à leur place ».', a:['en su lugar']},
+      {t:'open', q:'¿Por qué dicen los vecinos que los barrios se han convertido en parques temáticos?', ideas:[
+        {l:'Les commerces traditionnels ferment', k:['tiendas de siempre','cierran','cerrado','comercio','tradicional','desaparec']},
+        {l:'Remplacés par des boutiques de souvenirs', k:['recuerdo','souvenir','para turistas','turistic']}], need:2,
+        model:'Porque las tiendas de siempre cierran y en su lugar abren tiendas de recuerdos pensadas solo para los turistas.'},
+      {t:'open', q:'¿Qué solución proponen algunos expertos?', ideas:[
+        {l:'Mieux répartir les visiteurs', k:['repart','distribu']},
+        {l:'Sur l’année et sur le territoire', k:['a lo largo del ano','todo el ano','territorio','temporada','otras zonas','otras regiones','estaciones']}], need:2,
+        model:'Repartir mejor a los visitantes a lo largo del año y del territorio, para que no se concentren en los mismos lugares en verano.'}
+    ]},
+  listening:{ title:'Reportaje : « Mi barrio ya no es mío »', intro:'Une journaliste interroge Rosa, qui vit depuis quarante ans dans le centre de Barcelone.',
+    lines:[
+      {w:'Periodista', v:'glassy', t:'Rosa, usted lleva cuarenta años en este barrio. ¿Qué ha cambiado?'},
+      {w:'Rosa', v:'airy', t:'Todo. Donde antes estaba la panadería, ahora venden camisetas e imanes. Ya no conozco a mis vecinos.'},
+      {w:'Periodista', v:'glassy', t:'¿Y no cree que el turismo también trae riqueza?'},
+      {w:'Rosa', v:'airy', t:'Claro que sí, pero no para nosotros. Por mucho que digan que crea empleo, los sueldos son bajísimos.'},
+      {w:'Periodista', v:'glassy', t:'¿Qué le pediría al ayuntamiento?'},
+      {w:'Rosa', v:'airy', t:'Si dependiera de mí, prohibiría los pisos turísticos en el centro. Cuantos menos haya, mejor.'}],
+    gaps:[
+      {s:'Donde antes estaba la ___, ahora venden camisetas e imanes.', a:['panadería']},
+      {s:'Ya no ___ a mis vecinos.', a:['conozco']},
+      {s:'Por mucho que ___ que crea empleo, los sueldos son bajísimos.', a:['digan']},
+      {s:'Si ___ de mí, prohibiría los pisos turísticos en el centro.', a:['dependiera','dependiese']},
+      {s:'Cuantos menos haya, ___.', a:['mejor']}],
+    questions:[
+      {t:'open', q:'¿Qué tipo de tiendas han sustituido a la panadería?', ideas:[{l:'Des boutiques de souvenirs (t-shirts, aimants)', k:['camiseta','iman','recuerdo','souvenir','turist']}], need:1, model:'Tiendas para turistas, que venden camisetas e imanes.'},
+      {t:'open', q:'¿Qué haría Rosa si pudiera decidir?', ideas:[
+        {l:'Interdire', k:['prohib','eliminar','quitar','cerrar','no permit','limitar']},
+        {l:'Les logements touristiques du centre', k:['piso','centro','alojamiento','apartamento']}], need:2, model:'Prohibiría los pisos turísticos en el centro de la ciudad.'}
+    ]},
+  writing:{
+    rewrite:[
+      {i:'Réécris avec « Si + subjonctif imparfait ».', src:'No tengo dinero, por eso no viajo más.', a:['Si {tuviera|tuviese} [más] dinero[,] viajaría más']},
+      {i:'Réécris avec « Por mucho que ».', src:'Aunque protesten mucho, el ayuntamiento no cambia nada.', a:['Por mucho que protesten[,] el ayuntamiento no {cambia|cambiará|va a cambiar} nada']},
+      {i:'Réécris avec « Cuantos más…, más… ».', src:'Si llegan más cruceros, hay más contaminación.', a:['Cuantos más cruceros {llegan|lleguen|hay|haya}[,] más contaminación hay']},
+      {i:'Réécris avec « de ahí que ».', src:'Los alquileres son muy caros; por eso los vecinos se van.', a:['Los alquileres son muy caros[,] de ahí que los vecinos se {vayan|marchen}']}],
+    translate:[
+      {fr:'Si les touristes venaient en hiver, il y aurait moins de monde.', a:['Si los turistas {vinieran|viniesen} en invierno[,] habría menos gente']},
+      {fr:'On a beau limiter les appartements touristiques, les prix continuent de monter.', a:['Por mucho que {se limiten|limiten} los {pisos|apartamentos} turísticos[,] los precios {siguen|continúan} subiendo']},
+      {fr:'Plus il y a de touristes, moins il y a d’habitants.', a:['Cuantos más turistas {hay|haya}[,] menos {vecinos|habitantes} hay','Cuantos más turistas {hay|haya}[,] menos {vecinos|habitantes} quedan']}],
+    free:{prompt:'Escribe un artículo de opinión: ¿debería limitarse el número de turistas en las ciudades españolas?', min:180, max:250,
+      targets:[
+        {l:'Si + subjonctif imparfait', r:'\\bsi (se )?\\w+(ra|ras|ramos|ran|se|ses|semos|sen)\\b'},
+        {l:'Por mucho que', r:'\\bpor (mucho|mas) que\\b'},
+        {l:'Cuanto(s) más / menos', r:'\\bcuant(o|a|os|as) (mas|menos)\\b'},
+        {l:'De ahí que', r:'\\bde ahi que\\b'},
+        {l:'Connecteurs : sin embargo, no obstante…', r:'\\b(sin embargo|no obstante|ademas|por lo tanto|por consiguiente|en cambio|en conclusion|en definitiva)\\b'}]}
+  },
+  speaking:{
+    shadow:['Si se repartieran mejor los visitantes, el problema sería menos grave.','Por mucho que insistan, el mensaje ha dado la vuelta al mundo.','Cuantos más turistas llegan, más suben los precios.'],
+    prompt:{q:'Imagina que eres alcalde o alcaldesa de una ciudad muy turística. ¿Qué medidas tomarías? Habla durante un minuto.', hint:'Utilise au moins une hypothèse : « Si yo fuera alcalde… ».', targets:[
+      {l:'Si + subjonctif imparfait', r:'\\bsi (yo )?(se )?\\w+(ra|ras|ramos|ran|se|ses|semos|sen)\\b'},{l:'Conditionnel', r:'\\b\\w+(ria|rias|riamos|rian)\\b'},{l:'Por mucho que', r:'\\bpor (mucho|mas) que\\b'},{l:'Cuanto(s) más / menos', r:'\\bcuant(o|a|os|as) (mas|menos)\\b'}]}
+  }
+}]
+};
+
+const LANG = {
+  en:{name:'Anglais', bcp:'en-GB', tts:'en', T:'True', F:'False'},
+  es:{name:'Espagnol', bcp:'es-ES', tts:'es', T:'Verdadero', F:'Falso'}
+};
+const IC = {
+  reading:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1z"/><path d="M21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1z"/></svg>',
+  listening:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg>',
+  writing:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>',
+  speaking:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  play:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',
+  stop:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  spk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>',
+  mic:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  spark:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/></svg>'
+};
+const SKILLS = [
+  {id:'reading', n:'Reading', fr:'Compréhension écrite'},
+  {id:'listening', n:'Listening', fr:'Compréhension orale'},
+  {id:'writing', n:'Writing', fr:'Expression écrite'},
+  {id:'speaking', n:'Speaking', fr:'Expression orale'}
+];
+
+/* ============ ÉTAT ============ */
+const KEY = 'tournures-v1';
+const DEF = {lang:'en', unit:{en:0, es:0}, skill:'reading', xp:0, done:{}, fb:{}, drafts:{}, days:[], combo:0, showT:false};
+let S;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const unit = () => UNITS[S.lang][S.unit[S.lang]] || UNITS[S.lang][0];
+const today = () => { const d = new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+
+/* ============ CORRECTION SOUPLE ============ */
+const strip = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const CONTR = [[/\b(i)m\b/g,'$1 am'],[/\b(do|does|did|is|are|was|were|have|has|had|would|could|should|must)nt\b/g,'$1 not'],[/\bdont\b/g,'do not'],[/\bcant\b/g,'cannot'],[/\bwont\b/g,'will not'],[/\b(you|they|we)re\b/g,'$1 are'],[/\b(i|you|we|they)ve\b/g,'$1 have'],[/\bwon't\b/g,'will not'],[/\bcan't\b/g,'cannot'],[/\bshan't\b/g,'shall not'],[/n't\b/g,' not'],[/'re\b/g,' are'],[/'m\b/g,' am'],[/'ve\b/g,' have'],[/'ll\b/g,' will'],[/'d\b/g,' would'],[/\b(it|that|there|he|she|what|who|where|here|this)'s\b/g,'$1 is'],[/\bcan not\b/g,'cannot']];
+function flat(s, lang) {
+  s = String(s).toLowerCase().replace(/[’‘`´]/g, "'");
+  if (lang === 'en') CONTR.forEach(([r, t]) => s = s.replace(r, t));
+  return s;
+}
+function toks(s, lang) {
+  return flat(s, lang).replace(/[^\p{L}\p{N}'\s]/gu, ' ').replace(/'/g, lang === 'en' ? "'" : ' ').split(/\s+/).filter(Boolean);
+}
+function lev(a, b) {
+  const m = a.length, n = b.length; if (!m) return n; if (!n) return m;
+  let p = Array.from({length:n+1}, (_, j) => j);
+  for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j]+1, c[j-1]+1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1)); p = c; }
+  return p[n];
+}
+function wcmp(u, t) {
+  if (u === t) return ['ok', 0];
+  const su = strip(u), st = strip(t);
+  if (su === st) return ['acc', .1];
+  const L = Math.max(su.length, st.length), d = lev(su, st);
+  if (su.slice(-1) !== st.slice(-1)) return ['bad', 1]; // terminaison différente : erreur de grammaire, pas de frappe
+  if (L >= 4 && d <= (L >= 8 ? 2 : 1)) return ['typo', .3];
+  return ['bad', 1];
+}
+function expand(s) {
+  const out = [], go = x => {
+    if (out.length > 300) return;
+    const m = x.match(/\{([^{}]*)\}|\[([^\[\]]*)\]/);
+    if (!m) { out.push(x.replace(/\s+/g, ' ').replace(/\s+([,.;!?])/g, '$1').trim()); return; }
+    const opts = m[1] !== undefined ? m[1].split('|') : [m[2], ''];
+    opts.forEach(o => go(x.slice(0, m.index) + o + x.slice(m.index + m[0].length)));
+  };
+  go(s); return out;
+}
+function align(U, T) {
+  const m = U.length, n = T.length, D = [], B = [];
+  for (let i = 0; i <= m; i++) { D[i] = []; B[i] = []; for (let j = 0; j <= n; j++) {
+    if (!i && !j) { D[0][0] = 0; continue; }
+    let best = Infinity, b = null;
+    if (i && j) { const [k, c] = wcmp(U[i-1], T[j-1]); if (D[i-1][j-1] + c < best) { best = D[i-1][j-1] + c; b = ['s', k]; } }
+    if (i && D[i-1][j] + 1 < best) { best = D[i-1][j] + 1; b = ['x']; }
+    if (j && D[i][j-1] + 1 < best) { best = D[i][j-1] + 1; b = ['m']; }
+    D[i][j] = best; B[i][j] = b;
+  }}
+  const ops = []; let i = m, j = n;
+  while (i || j) { const b = B[i][j];
+    if (b[0] === 's') { ops.push({k:b[1], u:U[i-1], t:T[j-1]}); i--; j--; }
+    else if (b[0] === 'x') { ops.push({k:'extra', u:U[i-1]}); i--; }
+    else { ops.push({k:'miss', t:T[j-1]}); j--; } }
+  return {cost:D[m][n], ops:ops.reverse()};
+}
+function grade(user, answers, lang, short) {
+  const U = toks(user, lang); let best = null;
+  answers.flatMap(expand).forEach(a => {
+    const T = toks(a, lang), r = align(U, T);
+    const score = 1 - r.cost / Math.max(T.length, U.length, 1);
+    if (!best || score > best.score) best = {score, ops:r.ops, ans:a};
+  });
+  const errs = best.ops.filter(o => ['bad','miss','extra'].includes(o.k)).length;
+  const minor = best.ops.filter(o => ['acc','typo'].includes(o.k)).length;
+  let v;
+  if (!U.length) v = 'wrong';
+  else if (!errs && !minor) v = 'perfect';
+  else if (!errs) v = 'good';
+  else if (!short && errs <= 1 && best.score >= .85) v = 'good';
+  else if (best.score >= .6) v = 'close';
+  else v = 'wrong';
+  return {...best, v, errs, minor};
+}
+function diffHTML(ops) {
+  return ops.map(o => {
+    if (o.k === 'ok') return esc(o.u);
+    if (o.k === 'acc') return `<span class="w-acc" title="Accent">${esc(o.u)}<sup> ${esc(o.t)}</sup></span>`;
+    if (o.k === 'typo') return `<span class="w-typo" title="Faute de frappe">${esc(o.u)}<sup> ${esc(o.t)}</sup></span>`;
+    if (o.k === 'bad') return `<span class="w-bad">${esc(o.u)}</span> <span class="w-fix">${esc(o.t)}</span>`;
+    if (o.k === 'extra') return `<span class="w-extra" title="En trop">${esc(o.u)}</span>`;
+    return `<span class="w-miss" title="Manquant">${esc(o.t)}</span>`;
+  }).join(' ');
+}
+const VERD = {perfect:['Parfait','ok'], good:['Accepté','ok'], close:['Presque','mid'], wrong:['À retravailler','bad']};
+function fbBox(v, body, label) { const [l, c] = VERD[v]; return `<div class="fb ${c}"><span class="v">${label || l}</span>${body}</div>`; }
+function phraseFB(r, answers, lang) {
+  let body = '';
+  if (r.v === 'perfect') body = `<p>${esc(r.ans)}</p>`;
+  else {
+    const notes = [];
+    if (r.minor) notes.push(r.minor === 1 ? '1 détail (accent ou frappe) : on ne le compte pas comme une faute.' : r.minor + ' détails (accents ou frappe) : on ne les compte pas comme des fautes.');
+    if (r.errs) notes.push(r.errs === 1 ? '1 vraie erreur.' : r.errs + ' vraies erreurs.');
+    body = `<p class="diff">${diffHTML(r.ops)}</p><p>${notes.join(' ')}</p><p><b>Version attendue :</b> ${esc(r.ans)}</p>`;
+  }
+  const alts = [...new Set(answers.map(a => expand(a)[0]))].filter(a => a !== r.ans).slice(0, 2);
+  if (alts.length) body += `<p class="alt">Aussi accepté : ${alts.map(esc).join(' · ')}</p>`;
+  return fbBox(r.v, body, r.v === 'good' && r.errs ? 'Accepté, avec une erreur à retenir' : '');
+}
+function ideasCheck(text, ideas) {
+  const t = strip(flat(text, S.lang));
+  return ideas.map(i => i.k.some(k => new RegExp(k, 'i').test(t)));
+}
+function targetsCheck(text, targets) {
+  const t = strip(flat(text, S.lang));
+  return targets.map(x => new RegExp(x.r, 'i').test(t));
+}
+const wc = s => (s.trim().match(/\S+/g) || []).length;
+
+/* ============ PROGRESSION ============ */
+const PTS = {perfect:15, good:10, close:3, wrong:0};
+const RANK = {wrong:0, close:1, good:2, perfect:3};
+function record(id, v, fb) {
+  const prev = S.done[id];
+  S.fb[id] = fb;
+  const ok = v === 'perfect' || v === 'good';
+  S.combo = ok ? S.combo + 1 : 0;
+  let gain = 0;
+  if (!prev || RANK[v] > RANK[prev]) { gain = PTS[v] - (prev ? PTS[prev] : 0); S.done[id] = v; }
+  if (ok && S.combo >= 3) gain += Math.min(S.combo, 10);
+  if (gain > 0) { S.xp += gain; toast(`+${gain} XP${S.combo >= 3 ? ' · série de ' + S.combo : ''}`); }
+  const d = today(); if (!S.days.includes(d)) S.days.push(d);
+  save();
+}
+function streak() {
+  const set = new Set(S.days); let n = 0; const d = new Date();
+  if (!set.has(today())) d.setDate(d.getDate() - 1);
+  for (;;) { const k = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); if (!set.has(k)) break; n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function items(u, sk) {
+  const p = u.id + '-';
+  if (sk === 'reading') return u.reading.questions.map((_, i) => p + 'r' + i);
+  if (sk === 'listening') return [...u.listening.gaps.map((_, i) => p + 'lg' + i), ...u.listening.questions.map((_, i) => p + 'lq' + i)];
+  if (sk === 'writing') return [...u.writing.rewrite.map((_, i) => p + 'wr' + i), ...u.writing.translate.map((_, i) => p + 'wt' + i), p + 'wf'];
+  return [...u.speaking.shadow.map((_, i) => p + 'ss' + i), p + 'sp'];
+}
+const passed = id => S.done[id] === 'perfect' || S.done[id] === 'good';
+function pct(u, sk) { const it = items(u, sk); return Math.round(100 * it.filter(passed).length / it.length); }
+
+let tt;
+function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800); }
+
+/* ============ AUDIO : voix et micro ============ */
+let TTS = null, DIC = null, SAM = null, playing = null, mic = null;
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canTTS = () => !!TTS || 'speechSynthesis' in window;
+const canMic = () => !!DIC || !!SR;
+
+function hl(i) { document.querySelectorAll('.ln').forEach((e, k) => e.classList.toggle('cur', k === i)); }
+function stopAudio() {
+  playing = null;
+  try { TTS?.stop(); } catch(e) {}
+  try { window.speechSynthesis?.cancel(); } catch(e) {}
+  hl(-1); paintPlay();
+}
+function sayWeb(text, rate, pitch) {
+  return new Promise(res => {
+    const u = new SpeechSynthesisUtterance(text), L = LANG[S.lang].bcp;
+    u.lang = L; u.rate = rate; u.pitch = pitch || 1;
+    const v = speechSynthesis.getVoices().filter(v => v.lang.replace('_','-').startsWith(L.slice(0, 2)));
+    const pick = v.find(x => x.lang.replace('_','-') === L) || v[0]; if (pick) u.voice = pick;
+    u.onend = res; u.onerror = res; speechSynthesis.speak(u);
+  });
+}
+async function play(key, lines, rate) {
+  if (playing === key) { stopAudio(); return; }
+  stopAudio(); playing = key; paintPlay();
+  if (TTS) {
+    try { await TTS.speak(lines.map((l, i) => ({text:l.t, voice:l.v, language:LANG[S.lang].tts, rate, id:String(i)}))); } catch(e) {}
+  } else if ('speechSynthesis' in window) {
+    const speakers = [...new Set(lines.map(l => l.w))];
+    for (let i = 0; i < lines.length; i++) {
+      if (playing !== key) return;
+      if (lines.length > 1) hl(i);
+      await sayWeb(lines[i].t, rate, speakers.indexOf(lines[i].w) ? .85 : 1.1);
+    }
+  }
+  if (playing === key) { playing = null; hl(-1); paintPlay(); }
+}
+function paintPlay() {
+  document.querySelectorAll('[data-play]').forEach(b => {
+    const on = playing === b.dataset.play;
+    b.setAttribute('aria-pressed', on);
+    const ic = b.querySelector('.ic'); if (ic) ic.innerHTML = on ? IC.stop : (b.dataset.icon === 'spk' ? IC.spk : IC.play);
+  });
+}
+
+function micToggle(id, append) {
+  if (mic) { const same = mic.id === id; micStop(); if (same) return; }
+  const el = $(id); if (!el) return;
+  mic = {id, base: append && el.value ? el.value.trim() + ' ' : '', fin:'', t0:Date.now()};
+  if (DIC) {
+    DIC.start().catch(e => { toast(e?.code === 'not_granted' || e === 'not_granted' ? 'Micro refusé : tu peux écrire ta réponse.' : 'Micro indisponible.'); micEnd(); });
+  } else if (SR) {
+    const r = new SR(); mic.rec = r;
+    r.lang = LANG[S.lang].bcp; r.interimResults = true; r.continuous = true;
+    r.onresult = e => { let f = '', p = ''; for (const x of e.results) x.isFinal ? f += x[0].transcript + ' ' : p += x[0].transcript; if (mic) { mic.fin = f; micText(p); } };
+    r.onerror = () => toast('Micro indisponible.');
+    r.onend = micEnd;
+    try { r.start(); } catch(e) { micEnd(); }
+  }
+  paintMic(); tick();
+}
+function micText(partial) {
+  if (!mic) return; const el = $(mic.id); if (!el) return;
+  el.value = (mic.base + mic.fin + (partial || '')).replace(/\s+/g, ' ').trimStart();
+  S.drafts[mic.id] = el.value; liveUpdate(mic.id);
+}
+async function micStop() {
+  if (!mic) return;
+  if (DIC) { try { await DIC.stop(); } catch(e) {} micEnd(); }
+  else if (mic.rec) { try { mic.rec.stop(); } catch(e) { micEnd(); } }
+}
+function micEnd() { if (!mic) return; micText(''); mic = null; save(); paintMic(); }
+function paintMic() {
+  document.querySelectorAll('[data-mic]').forEach(b => {
+    const on = mic && mic.id === b.dataset.mic;
+    b.classList.toggle('on', !!on); b.setAttribute('aria-pressed', !!on);
+    b.setAttribute('aria-label', on ? 'Arrêter le micro' : 'Parler');
+  });
+}
+function tick() {
+  document.querySelectorAll('[data-timer]').forEach(t => {
+    t.textContent = mic && mic.id === t.dataset.timer ? Math.floor((Date.now() - mic.t0) / 1000) + ' s' : '';
+  });
+  if (mic) setTimeout(tick, 500);
+}
+
+/* ============ AFFICHAGE ============ */
+function renderTop() {
+  ['en','es'].forEach(l => $('lang-' + l).setAttribute('aria-pressed', S.lang === l));
+  $('stats').innerHTML = [[S.xp, 'XP'], [streak(), streak() > 1 ? 'jours d’affilée' : 'jour d’affilée'], [Math.round(SKILLS.reduce((a, s) => a + pct(unit(), s.id), 0) / 4) + ' %', 'de l’unité']]
+    .map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('units').innerHTML = UNITS[S.lang].map((u, i) => `<button data-act="unit" data-v="${i}" aria-pressed="${i === S.unit[S.lang]}">${esc(u.level)} · ${esc(u.title)}</button>`).join('');
+  const u = unit();
+  $('hero').innerHTML = `<h1>${esc(u.title)}</h1><p><span class="lvl">${esc(u.level)}</span>${esc(u.theme)}</p>`;
+  $('skills').innerHTML = SKILLS.map(s => `<button class="sk" data-act="skill" data-v="${s.id}" aria-pressed="${S.skill === s.id}">${IC[s.id]}<b>${s.n}</b><small>${s.fr}</small><span class="pg"><i style="width:${pct(u, s.id)}%"></i></span></button>`).join('');
+}
+function renderAside() {
+  const u = unit();
+  $('aside').innerHTML = `<h2>Tournures clés</h2>
+    <p class="note">Les structures à réutiliser dans toutes les activités de l’unité.</p>
+    ${u.tournures.map((t, i) => `<div class="tn"><h3>${esc(t.f)}</h3><p>${esc(t.fr)}</p>
+      <p class="ex">${canTTS() ? `<button class="btn soft mic" data-act="say" data-play="tn${i}" data-icon="spk" data-t="${esc(t.ex)}" aria-label="Écouter l’exemple"><span class="ic">${IC.spk}</span></button>` : ''}<span>${esc(t.ex)}</span></p>
+      <p class="tr">${esc(t.tr)}</p></div>`).join('')}
+    <h2 style="margin-top:12px">Comment on corrige</h2>
+    <p class="note">On compare ta phrase à toutes les formulations acceptées et on garde la plus proche. Les accents oubliés et les fautes de frappe sont signalés mais ne comptent pas comme des erreurs ; une seule vraie erreur dans une phrase longue reste acceptée.</p>
+    <div class="legend"><span class="w-typo">frappe<sup> ok</sup></span><span><span class="w-bad">faux</span> <span class="w-fix">juste</span></span><span class="w-miss">oublié</span><span class="w-extra">en trop</span></div>
+    ${SAM ? '<p class="note">Pour les réponses libres, « Corriger avec Claude » donne une correction détaillée, une note sur 20 et un niveau.</p>' : ''}`;
+}
+function ta(id, ph, cls) { return `<textarea id="${id}" class="${cls || ''}" placeholder="${esc(ph)}" spellcheck="false" lang="${S.lang}">${esc(S.drafts[id] || '')}</textarea>`; }
+function inp(id, ph, cls) { return `<input type="text" id="${id}" class="${cls || ''}" placeholder="${esc(ph || '')}" value="${esc(S.drafts[id] || '')}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="${S.lang}">`; }
+const fbOf = id => S.fb[id] || '';
+const cardCls = id => passed(id) ? 'card done' : 'card';
+const aiBtn = (id, kind) => SAM ? `<button class="btn ghost" data-act="ai" data-id="${id}" data-kind="${kind}">${IC.spark} Corriger avec Claude</button>` : '';
+const micBtn = (id, append) => canMic() ? `<button class="btn mic" data-act="mic" data-mic="${id}" data-append="${append ? 1 : ''}" aria-label="Parler">${IC.mic}</button>` : '';
+
+function qCard(q, id, n) {
+  const L = LANG[S.lang];
+  if (q.t === 'tf') {
+    const c = S.drafts[id + '-b'];
+    return `<div class="${cardCls(id)}"><p class="q">${n}. ${esc(q.q)}<span class="k">${L.T} ou ${L.F} ? Justifie avec une citation du texte.</span></p>
+      <div class="row choice"><button data-act="tf" data-id="${id}" data-v="t" aria-pressed="${c === 't'}">${L.T}</button><button data-act="tf" data-id="${id}" data-v="f" aria-pressed="${c === 'f'}">${L.F}</button></div>
+      ${inp(id + '-q', 'Copie la phrase du texte qui le prouve')}
+      <div class="row"><button class="btn" data-act="check" data-id="${id}" data-kind="tf">Vérifier</button></div>${fbOf(id)}</div>`;
+  }
+  if (q.t === 'find') return `<div class="${cardCls(id)}"><p class="q">${n}. ${esc(q.q)}</p>${inp(id, 'Ta réponse')}
+      <div class="row"><button class="btn" data-act="check" data-id="${id}" data-kind="find">Vérifier</button></div>${fbOf(id)}</div>`;
+  return `<div class="${cardCls(id)}"><p class="q">${n}. ${esc(q.q)}<span class="k">Réponds avec tes propres mots, en ${L.name.toLowerCase()}.</span></p>${ta(id, 'Ta réponse')}
+      <div class="row"><button class="btn" data-act="check" data-id="${id}" data-kind="open">Vérifier les idées</button>${aiBtn(id, 'open')}</div>${fbOf(id)}<div id="${id}-ai">${S.fb[id + '-ai'] || ''}</div></div>`;
+}
+
+function renderReading(u) {
+  const R = u.reading, p = u.id + '-';
+  return `<h2>Reading</h2><p class="intro">Lis le texte en entier une première fois sans t’arrêter. Touche ensuite les expressions surlignées pour voir leur sens, puis réponds : vrai ou faux justifié, repérage, et questions ouvertes.</p>
+    <article class="text"><div class="row" style="justify-content:space-between"><h3>${esc(R.title)}</h3>
+      ${canTTS() ? `<button class="btn soft" data-act="readtext" data-play="${p}text" data-icon="spk"><span class="ic">${IC.spk}</span>Écouter</button>` : ''}</div>
+      ${R.paras.map(x => `<p>${esc(x).replace(/\[\[(.+?)\|(.+?)\]\]/g, (m, a, b) => `<button class="gl" data-act="gloss" data-g="${b}">${a}</button>`)}</p>`).join('')}
+      <div class="glbox" id="glbox"></div></article>
+    ${R.questions.map((q, i) => qCard(q, p + 'r' + i, i + 1)).join('')}`;
+}
+
+function renderListening(u) {
+  const Lt = u.listening, p = u.id + '-', rate = S.rate || 1;
+  return `<h2>Listening</h2><p class="intro">${esc(Lt.intro)} Écoute d’abord sans lire, une ou deux fois. Complète ensuite les trous, puis réponds aux questions. La transcription reste floutée tant que tu ne la demandes pas.</p>
+    <div class="player">
+      <div class="row" style="justify-content:space-between"><b style="font-family:var(--f1);font-size:1.15rem">${esc(Lt.title)}</b>
+        <div class="row">
+          ${canTTS() ? `<button class="btn" data-act="playdlg" data-play="${p}dlg"><span class="ic">${IC.play}</span>Écouter</button>` : '<span>La synthèse vocale n’est pas disponible dans ce navigateur.</span>'}
+          <button class="btn ghost" data-act="rate" aria-pressed="${rate < 1}">Lent</button>
+          <button class="btn ghost" data-act="trans" aria-pressed="${!!S.showT}">${S.showT ? 'Masquer' : 'Transcription'}</button>
+        </div></div>
+      <div class="lines ${S.showT ? '' : 'hide'}">${Lt.lines.map(l => `<div class="ln"><b>${esc(l.w)}</b><span>${esc(l.t)}</span></div>`).join('')}</div>
+    </div>
+    <h3 class="sub">Ce que tu as entendu</h3>
+    <div class="card">${Lt.gaps.map((g, i) => { const id = p + 'lg' + i, parts = g.s.split('___');
+      return `<p class="gapline">${i + 1}. ${esc(parts[0])}${inp(id, '', 'gap' + (S.done[id] ? (passed(id) ? ' ok' : ' bad') : ''))}${esc(parts[1] || '')}${S.done[id] && !passed(id) ? `<span class="fix">${esc(g.a[0])}</span>` : ''}</p>`; }).join('')}
+      <div class="row"><button class="btn" data-act="gaps">Vérifier les trous</button></div></div>
+    <h3 class="sub">Compréhension</h3>
+    ${Lt.questions.map((q, i) => qCard(q, p + 'lq' + i, i + 1)).join('')}`;
+}
+
+function renderWriting(u) {
+  const W = u.writing, p = u.id + '-', id = p + 'wf', txt = S.drafts[id] || '';
+  return `<h2>Writing</h2><p class="intro">Trois étapes : reformuler avec la tournure imposée, traduire du français, puis rédiger un texte complet. Plusieurs formulations sont acceptées à chaque fois.</p>
+    <h3 class="sub">Reformulation</h3>
+    ${W.rewrite.map((w, i) => { const k = p + 'wr' + i; return `<div class="${cardCls(k)}"><p class="q">${esc(w.i)}</p><p class="src">${esc(w.src)}</p>${inp(k, 'Ta phrase')}
+      <div class="row"><button class="btn" data-act="check" data-id="${k}" data-kind="rewrite">Vérifier</button></div>${fbOf(k)}</div>`; }).join('')}
+    <h3 class="sub">Thème : du français vers ${S.lang === 'en' ? 'l’anglais' : 'l’espagnol'}</h3>
+    ${W.translate.map((w, i) => { const k = p + 'wt' + i; return `<div class="${cardCls(k)}"><p class="src">${esc(w.fr)}</p>${inp(k, 'Ta traduction')}
+      <div class="row"><button class="btn" data-act="check" data-id="${k}" data-kind="translate">Vérifier</button></div>${fbOf(k)}</div>`; }).join('')}
+    <h3 class="sub">Expression libre</h3>
+    <div class="${cardCls(id)}"><p class="q">${esc(W.free.prompt)}<span class="k">${W.free.min} à ${W.free.max} mots. Réutilise au moins deux tournures de l’unité.</span></p>
+      ${ta(id, 'Écris ton texte ici…', 'big')}
+      <div class="meter" id="${id}-meter">${meterHTML(txt, W.free)}</div>
+      <div class="row"><button class="btn" data-act="check" data-id="${id}" data-kind="free">Évaluer</button>${aiBtn(id, 'free')}</div>
+      ${fbOf(id)}<div id="${id}-ai">${S.fb[id + '-ai'] || ''}</div></div>`;
+}
+function meterHTML(txt, f) {
+  const n = wc(txt), hit = targetsCheck(txt, f.targets);
+  const ok = n >= f.min && n <= f.max;
+  return `<span class="pill${ok ? ' y' : ''}">${n} mots</span>` + f.targets.map((t, i) => `<span class="pill${hit[i] ? ' y' : ''}">${esc(t.l)}</span>`).join('');
+}
+
+function renderSpeaking(u) {
+  const Sp = u.speaking, p = u.id + '-', id = p + 'sp', P = Sp.prompt;
+  const noMic = canMic() ? '' : '<p class="note">Le micro n’est pas disponible ici : dis la phrase à voix haute, puis tape-la de mémoire.</p>';
+  return `<h2>Speaking</h2><p class="intro">D’abord la répétition : écoute la phrase, reproduis-la avec le même rythme, et vérifie ce qui a été compris. Ensuite, une prise de parole libre d’environ une minute.</p>${noMic}
+    <h3 class="sub">Répéter après le modèle</h3>
+    ${Sp.shadow.map((s, i) => { const k = p + 'ss' + i; return `<div class="${cardCls(k)}">
+      <div class="row">${canTTS() ? `<button class="btn soft" data-act="say" data-play="${k}" data-icon="spk" data-t="${esc(s)}"><span class="ic">${IC.spk}</span>Écouter</button>` : ''}
+      <span class="q">${S.done[k] ? esc(s) : 'Phrase ' + (i + 1) + (canTTS() ? '' : ' : ' + esc(s))}</span></div>
+      <div class="row">${micBtn(k)}<div style="flex:1">${inp(k, canMic() ? 'Touche le micro et répète la phrase' : 'Tape ce que tu as dit')}</div><span class="timer" data-timer="${k}"></span></div>
+      <div class="row"><button class="btn" data-act="check" data-id="${k}" data-kind="shadow">Vérifier</button></div>${fbOf(k)}</div>`; }).join('')}
+    <h3 class="sub">Prise de parole</h3>
+    <div class="${cardCls(id)}"><p class="q">${esc(P.q)}<span class="k">${esc(P.hint)}</span></p>
+      <div class="row">${micBtn(id, true)}<span class="timer" data-timer="${id}"></span><span class="note">${canMic() ? 'Ta parole s’écrit ci-dessous ; tu peux corriger ce que le micro a mal compris.' : 'Écris ce que tu dirais, comme à l’oral.'}</span></div>
+      ${ta(id, canMic() ? 'Ta prise de parole apparaîtra ici…' : 'Écris ta réponse…', 'big')}
+      <div class="meter" id="${id}-meter">${meterHTML(S.drafts[id] || '', {min:90, max:220, targets:P.targets})}</div>
+      <div class="row"><button class="btn" data-act="check" data-id="${id}" data-kind="talk">Évaluer</button>${aiBtn(id, 'talk')}</div>
+      ${fbOf(id)}<div id="${id}-ai">${S.fb[id + '-ai'] || ''}</div></div>`;
+}
+
+function renderAct() {
+  const u = unit(), f = {reading:renderReading, listening:renderListening, writing:renderWriting, speaking:renderSpeaking}[S.skill];
+  $('act').innerHTML = f(u);
+  paintPlay(); paintMic();
+}
+function render() { renderTop(); renderAside(); renderAct(); }
+function soft() { renderTop(); renderAct(); }
+
+/* ============ VÉRIFICATIONS ============ */
+function findQ(id) {
+  const u = unit(), m = id.slice(u.id.length + 1).match(/^([a-z]+)(\d*)$/), k = m[1], i = +m[2];
+  return {u, k, i,
+    q: k === 'r' ? u.reading.questions[i] : k === 'lq' ? u.listening.questions[i] : k === 'wr' ? u.writing.rewrite[i] : k === 'wt' ? u.writing.translate[i] : k === 'ss' ? u.speaking.shadow[i] : k === 'wf' ? u.writing.free : k === 'sp' ? u.speaking.prompt : null};
+}
+function check(id, kind) {
+  const {q} = findQ(id), val = (S.drafts[id] || '').trim(), lang = S.lang;
+  if (kind === 'tf') {
+    const c = S.drafts[id + '-b'], quote = (S.drafts[id + '-q'] || '').trim();
+    if (!c) { toast('Choisis d’abord vrai ou faux.'); return; }
+    const right = (c === 't') === q.a;
+    const Q = toks(q.quote, lang).filter(w => w.length > 2), Uq = new Set(toks(quote, lang).map(strip));
+    const cover = Q.length ? Q.filter(w => Uq.has(strip(w))).length / Q.length : 0;
+    const v = !right ? 'wrong' : cover >= .6 ? 'perfect' : cover >= .3 ? 'good' : 'close';
+    const L = LANG[lang], msg = !right ? `<p>La bonne réponse est <b>${q.a ? L.T : L.F}</b>.</p>` : !quote ? '<p>Bonne réponse, mais il manque la justification : c’est elle qui rapporte les points à l’examen.</p>' : cover < .6 ? '<p>Bonne réponse. Ta citation est incomplète.</p>' : '<p>Bonne réponse, bien justifiée.</p>';
+    record(id, v, fbBox(v, msg + `<p><b>Citation :</b> « ${esc(q.quote)} »</p>`));
+  } else if (kind === 'open') {
+    if (!val) { toast('Écris d’abord ta réponse.'); return; }
+    const hit = ideasCheck(val, q.ideas), n = hit.filter(Boolean).length;
+    const v = n >= q.ideas.length && n >= q.need ? 'perfect' : n >= q.need ? 'good' : n ? 'close' : 'wrong';
+    record(id, v, fbBox(v, `<ul class="ideas">${q.ideas.map((x, i) => `<li class="${hit[i] ? 'y' : ''}">${esc(x.l)}</li>`).join('')}</ul>
+      <p class="alt">Idées attendues : ${q.need} sur ${q.ideas.length}. La langue n’est pas notée ici${SAM ? ' : utilise « Corriger avec Claude » pour ça' : ''}.</p><p><b>Réponse modèle :</b> ${esc(q.model)}</p>`));
+  } else if (kind === 'find') {
+    if (!val) { toast('Écris d’abord ta réponse.'); return; }
+    const r = grade(val, q.a, lang, true); record(id, r.v, phraseFB(r, q.a, lang));
+  } else if (kind === 'rewrite' || kind === 'translate') {
+    if (!val) { toast('Écris d’abord ta phrase.'); return; }
+    const r = grade(val, q.a, lang, false); record(id, r.v, phraseFB(r, q.a, lang));
+  } else if (kind === 'shadow') {
+    if (!val) { toast(canMic() ? 'Touche le micro et répète la phrase.' : 'Tape d’abord la phrase.'); return; }
+    const r = grade(val, [q], lang, false);
+    const tip = r.v === 'perfect' || r.v === 'good' ? '<p>Très bien compris. Réécoute pour caler ton rythme et l’accent de phrase.</p>' : '<p>Les mots soulignés n’ont pas été reconnus : réécoute, articule-les, puis recommence.</p>';
+    record(id, r.v, fbBox(r.v, `<p class="diff">${diffHTML(r.ops)}</p>${tip}<p><b>Modèle :</b> ${esc(q)}</p>`));
+  } else if (kind === 'free' || kind === 'talk') {
+    const f = kind === 'free' ? q : {min:90, max:220, targets:q.targets};
+    const n = wc(val), hit = targetsCheck(val, f.targets).filter(Boolean).length;
+    if (n < 15) { toast('Ton texte est encore trop court.'); return; }
+    const inRange = n >= f.min * .9 && n <= f.max * 1.15;
+    const v = inRange && hit >= 3 ? 'perfect' : inRange && hit >= 2 ? 'good' : hit >= 1 || inRange ? 'close' : 'wrong';
+    const msg = [`<p>${n} mots (attendu : ${f.min} à ${f.max}). ${hit} tournure${hit > 1 ? 's' : ''} de l’unité repérée${hit > 1 ? 's' : ''}.</p>`];
+    if (!inRange) msg.push(n < f.min ? '<p>Développe davantage : un exemple concret, une conséquence, une nuance.</p>' : '<p>Resserre : supprime les répétitions et garde tes meilleurs arguments.</p>');
+    if (hit < 2) msg.push('<p>Glisse au moins deux structures de la colonne « Tournures clés ».</p>');
+    msg.push(SAM ? '<p class="alt">Cette évaluation porte sur la forme. Pour la grammaire et le vocabulaire, demande la correction de Claude.</p>' : '<p class="alt">Cette évaluation porte sur la longueur et les tournures, pas encore sur la grammaire.</p>');
+    record(id, v, fbBox(v, msg.join('')));
+  }
+  soft();
+}
+function checkGaps() {
+  const u = unit(), p = u.id + '-'; let ok = 0;
+  u.listening.gaps.forEach((g, i) => {
+    const id = p + 'lg' + i, val = (S.drafts[id] || '').trim();
+    if (!val) return;
+    const r = grade(val, g.a, S.lang, true);
+    const v = r.v === 'perfect' || r.v === 'good' ? r.v : 'wrong';
+    if (v !== 'wrong') ok++;
+    record(id, v, '');
+  });
+  toast(ok + ' trou' + (ok > 1 ? 's' : '') + ' juste' + (ok > 1 ? 's' : '') + ' sur ' + u.listening.gaps.length);
+  soft();
+}
+
+/* ============ CORRECTION PAR CLAUDE ============ */
+async function askClaude(id, kind, btn) {
+  const {u, q} = findQ(id), val = (S.drafts[id] || '').trim(), box = $(id + '-ai');
+  if (wc(val) < 3) { toast('Écris d’abord ta réponse.'); return; }
+  const L = S.lang === 'en' ? 'anglais' : 'espagnol';
+  const task = kind === 'open' ? `Question de compréhension : « ${q.q} ». Réponse modèle : « ${q.model} ».`
+    : kind === 'free' ? `Sujet d’expression écrite (${q.min}-${q.max} mots) : « ${q.prompt} ».`
+    : `Prise de parole orale transcrite automatiquement (ignore la ponctuation et les majuscules, et ne compte pas les petits défauts de transcription comme des fautes) : « ${q.q} ».`;
+  const prompt = `Tu es professeur d’${L} pour des lycéens et étudiants francophones qui visent un niveau ${u.level} et au-delà. Tu es exigeant sur la langue mais bienveillant : distingue les vraies erreurs (grammaire, temps, construction, faux-amis) des détails (frappe, accent), et ne sanctionne pas une formulation correcte simplement différente de la tienne.
+${task}
+Tournures travaillées dans l’unité : ${u.tournures.map(t => t.f).join(' ; ')}.
+Production de l’élève :
+"""
+${val}
+"""
+Réponds uniquement avec un objet JSON, sans texte autour, de cette forme :
+{"note": nombre entier sur 20, "niveau": "A2"|"B1"|"B2"|"C1"|"C2", "bilan": "deux phrases en français sur le contenu et la langue", "version_corrigee": "le texte de l’élève corrigé, en gardant ses idées et son style", "erreurs": [{"extrait": "passage fautif", "correction": "forme correcte", "explication": "règle courte en français", "gravite": "importante"|"mineure"}], "tournures_reussies": ["structure bien utilisée"], "a_essayer": "une tournure ou expression plus riche à réutiliser, avec un exemple adapté à son texte"}
+Au plus 8 erreurs, les plus utiles d’abord.`;
+  btn.disabled = true; box.innerHTML = '<p class="note">Claude relit ta production…</p>';
+  try {
+    const r = await SAM.json(prompt, {modelTier:'default'});
+    const E = Array.isArray(r.erreurs) ? r.erreurs : [];
+    const html = `<div class="ai"><div class="row" style="justify-content:space-between"><span class="grade">${esc(r.note)}/20</span><span class="lvl">${esc(r.niveau)}</span></div>
+      <p>${esc(r.bilan)}</p>
+      ${E.length ? `<b>Erreurs</b><ul>${E.map(e => `<li><span class="w-bad">${esc(e.extrait)}</span> <span class="w-fix">${esc(e.correction)}</span>${e.gravite === 'mineure' ? ' <span class="note">(détail)</span>' : ''}<br><span class="note">${esc(e.explication)}</span></li>`).join('')}</ul>` : '<p>Aucune erreur relevée.</p>'}
+      ${r.version_corrigee ? `<b>Version corrigée</b><div class="corr">${esc(r.version_corrigee)}</div>` : ''}
+      ${Array.isArray(r.tournures_reussies) && r.tournures_reussies.length ? `<p><b>Bien vu :</b> ${r.tournures_reussies.map(esc).join(' · ')}</p>` : ''}
+      ${r.a_essayer ? `<p><b>À essayer :</b> ${esc(r.a_essayer)}</p>` : ''}</div>`;
+    S.fb[id + '-ai'] = html; box.innerHTML = html;
+    const n = +r.note;
+    if (n >= 10 && (kind !== 'open')) record(id, n >= 15 ? 'perfect' : 'good', S.fb[id] || '');
+    save();
+  } catch(e) {
+    box.innerHTML = `<p class="note">${e?.code === 'rate_limited' ? 'Trop de demandes pour le moment, réessaie dans une minute.' : e?.code === 'not_granted' ? 'Correction par Claude refusée.' : 'La correction n’a pas abouti. Réessaie.'}</p>`;
+  }
+  btn.disabled = false;
+}
+
+/* ============ ÉVÉNEMENTS ============ */
+function liveUpdate(id) {
+  const u = unit();
+  if (id === u.id + '-wf') { const m = $(id + '-meter'); if (m) m.innerHTML = meterHTML(S.drafts[id] || '', u.writing.free); }
+  if (id === u.id + '-sp') { const m = $(id + '-meter'); if (m) m.innerHTML = meterHTML(S.drafts[id] || '', {min:90, max:220, targets:u.speaking.prompt.targets}); }
+}
+document.addEventListener('input', e => {
+  const t = e.target; if (!t.id) return;
+  S.drafts[t.id] = t.value; liveUpdate(t.id); save();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && e.target.matches('input[type=text]')) {
+    e.preventDefault();
+    const card = e.target.closest('.card'); const b = card && card.querySelector('[data-act=check],[data-act=gaps]'); if (b) b.click();
+  }
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const a = b.dataset.act, u = unit();
+  if (a === 'mic') { micToggle(b.dataset.mic, !!b.dataset.append); return; }
+  if (a === 'lang') { stopAudio(); micStop(); S.lang = b.dataset.v; save(); render(); return; }
+  if (a === 'unit') { stopAudio(); micStop(); S.unit[S.lang] = +b.dataset.v; save(); render(); return; }
+  if (a === 'skill') { stopAudio(); micStop(); S.skill = b.dataset.v; save(); soft(); return; }
+  if (a === 'gloss') { $('glbox').textContent = b.textContent + ' : ' + b.dataset.g; return; }
+  if (a === 'tf') { S.drafts[b.dataset.id + '-b'] = b.dataset.v; save(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
+  if (a === 'check') { check(b.dataset.id, b.dataset.kind); return; }
+  if (a === 'gaps') { checkGaps(); return; }
+  if (a === 'ai') { askClaude(b.dataset.id, b.dataset.kind, b); return; }
+  if (a === 'say') { play(b.dataset.play, [{w:'', v:'rounded', t:b.dataset.t}], S.rate || 1); return; }
+  if (a === 'readtext') { play(b.dataset.play, u.reading.paras.map(x => ({w:'', v:'rounded', t:x.replace(/\[\[(.+?)\|.+?\]\]/g, '$1')})), S.rate || 1); return; }
+  if (a === 'playdlg') { play(b.dataset.play, u.listening.lines, S.rate || 1); return; }
+  if (a === 'rate') { S.rate = (S.rate || 1) < 1 ? 1 : .8; save(); b.setAttribute('aria-pressed', S.rate < 1); return; }
+  if (a === 'trans') { S.showT = !S.showT; save(); document.querySelector('.lines').classList.toggle('hide', !S.showT); b.setAttribute('aria-pressed', S.showT); b.textContent = S.showT ? 'Masquer' : 'Transcription'; return; }
+});
+
+/* ============ DÉMARRAGE ============ */
+function start(d) {
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) {}
+  const src = d && d.lang ? d : saved;
+  S = Object.assign(structuredClone(DEF), src);
+  S.unit = Object.assign({en:0, es:0}, src.unit);
+  render();
+  window.claude?.hot?.snapshot?.(() => S);
+  const use = window.claude?.use;
+  if (use) {
+    use('tts').then(t => { if (!t) return; TTS = t;
+      t.onLine?.(({id}) => { if (id != null && playing && playing.endsWith('dlg')) hl(+id); });
+      t.onState?.(({state}) => { if (state === 'idle' && playing) { playing = null; hl(-1); paintPlay(); } });
+      render(); }).catch(() => {});
+    use('dictation').then(x => { if (!x) return; DIC = x;
+      x.onPartial(({text}) => micText(text));
+      x.onFinal(({text}) => { if (mic) { mic.fin += text + ' '; micText(''); } });
+      x.onState(({state}) => { if (state === 'idle') micEnd(); });
+      render(); }).catch(() => {});
+    use('sample').then(x => { if (!x) return; SAM = x; render(); }).catch(() => {});
+  }
+  if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => {};
+}
+const hot = window.claude?.hot;
+hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+}
+</script>
+</body>
+</html>
