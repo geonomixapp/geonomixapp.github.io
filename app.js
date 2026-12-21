@@ -661,8 +661,12 @@
 
   function renderHome() {
     const readCount = dossiers.filter((d) => readSet.has(d.id)).length;
-    const today = news.length ? news[0].date : null;
-    const todays = nearFirst(news.filter((n) => n.date === today));
+    // « Aujourd'hui » = le dernier jour qui compte au moins 3 actus : une actu seule ajoutée à une date plus récente
+    // (dernière minute de la nuit, actu ajoutée à la main) ne doit pas cacher toutes celles de la veille.
+    const perDay = {};
+    news.forEach((n) => { perDay[n.date] = (perDay[n.date] || 0) + 1; });
+    const today = news.length ? (Object.keys(perDay).sort().reverse().find((d) => perDay[d] >= 3) || news[0].date) : null;
+    const todays = nearFirst(news.filter((n) => n.date >= today));
     // Sur le globe : toutes les actus des deux dernières semaines (plus de points partout dans le monde).
     const weekAgo = today ? new Date(new Date(today + "T12:00:00") - 15 * 864e5).toISOString().slice(0, 10) : null;
     const onGlobe = news.filter((n) => n.geo && n.geo.length && (!weekAgo || n.date >= weekAgo));

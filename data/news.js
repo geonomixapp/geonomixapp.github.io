@@ -17,8 +17,8 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
-  "id": "2026-12-10-ubisoft-tencent-448-millions-dette",
-  "date": "2026-12-10",
+  "id": "2026-12-09-ubisoft-tencent-448-millions-dette",
+  "date": "2026-12-09",
   "region": "Europe",
   "theme": "fin",
   "zones": [
@@ -32,7 +32,7 @@ window.GEOCO.news = [
      48.8421
     ],
     "name": "Saint-Mandé, France",
-    "label": "Ubisoft"
+    "label": "France"
    },
    {
     "coords": [
@@ -40,7 +40,7 @@ window.GEOCO.news = [
      22.5431
     ],
     "name": "Shenzhen, Chine",
-    "label": "Tencent"
+    "label": "Chine"
    }
   ],
   "title": "Ubisoft appelle encore Tencent à la rescousse : 448 millions d'euros pour payer sa dette, l'action bondit de 16,6 %",
