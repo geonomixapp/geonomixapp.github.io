@@ -17,6 +17,283 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-10-ubisoft-tencent-448-millions-dette",
+  "date": "2026-12-10",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "coords": [
+     2.4183,
+     48.8421
+    ],
+    "name": "Saint-Mandé, France",
+    "label": "Ubisoft"
+   },
+   {
+    "coords": [
+     114.0579,
+     22.5431
+    ],
+    "name": "Shenzhen, Chine",
+    "label": "Tencent"
+   }
+  ],
+  "title": "Ubisoft appelle encore Tencent à la rescousse : 448 millions d'euros pour payer sa dette, l'action bondit de 16,6 %",
+  "summary": "Le 9 décembre, l'éditeur français d'Assassin's Creed a annoncé que le géant chinois Tencent allait lui apporter 448 millions d'euros en trois morceaux : des actions et des obligations de sa filiale Vantage Studios, et des obligations convertibles d'Ubisoft. Objectif : rembourser 675 millions d'euros d'obligations dus en novembre 2027 [1][2][5].",
+  "points": [
+   "Le conseil d'administration d'Ubisoft a approuvé l'accord le 8 décembre et l'a annoncé le 9 : environ 448 millions d'euros apportés par Tencent, en trois tranches [1].",
+   "Tranche 1 : 175 millions d'euros d'actions nouvelles de Vantage Studios, la filiale qui regroupe Assassin's Creed, Far Cry et Rainbow Six. Tranche 2 : 175 millions d'euros d'obligations de Vantage convertibles en actions [1][4][8].",
+   "Tranche 3 : 98 millions d'euros d'OCEANE émises par Ubisoft elle-même, des obligations à dix ans qui rapportent 3,6 % par an et peuvent être changées en actions Ubisoft à 7,20 euros, soit 98,9 % au-dessus du cours moyen des trente séances d'avant [2][4].",
+   "La part de Tencent dans Vantage passe de 26,32 % à 29,56 %, et à 32,53 % si toutes les obligations sont converties [1][2]. En échange, Ubisoft s'engage à garder la majorité de Vantage pendant quatre ans, au lieu de deux [1].",
+   "Tencent ne peut pas dépasser 9,99 % du capital ou des droits de vote d'Ubisoft jusqu'en septembre 2030, en vertu d'un engagement signé en 2022 : il ne pourra pas convertir ses OCEANE au-delà de ce seuil [4].",
+   "L'argent servira surtout à refinancer la dette : un emprunt obligataire de 675 millions d'euros arrive à échéance en novembre 2027, sur environ 1,19 milliard d'euros de dette au total selon Reuters [1][5]. C'est le premier des deux volets du plan de refinancement [2].",
+   "Le 10 décembre, l'action a gagné 16,62 % à 3,522 euros, contre 3,02 euros la veille au soir, selon les données d'Euronext [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Ubisoft ne lève pas cet argent pour faire de nouveaux jeux, mais pour pouvoir rembourser ses créanciers. Au premier semestre de son exercice 2026-27, le groupe a perdu 254,5 millions d'euros, et ses ventes (« net bookings ») ont reculé de 16,5 %, à 644,7 millions [7][12].",
+   "Le montage dit beaucoup de qui a le pouvoir. L'essentiel de l'argent, 350 millions sur 448, entre par Vantage Studios, la filiale où sont les grandes séries du groupe, et non par Ubisoft : Tencent prend du poids là où se trouve la valeur, tout en restant sous 10 % dans la maison mère, où la famille Guillemot garde la main [1][4].",
+   "Pour Tencent, c'est un pari à bas risque : ses obligations convertibles lui rapportent un intérêt (3,6 % par an pour celles d'Ubisoft), et ne deviennent des actions que si le cours fait plus que doubler [2][4]. Si Ubisoft va mal, Tencent est créancier, donc remboursé avant les actionnaires.",
+   "C'est la quatrième fois en huit ans que Tencent entre plus avant chez Ubisoft : 5 % du capital en 2018, une part de la holding familiale en 2022, 1,16 milliard d'euros dans Vantage en 2025, et maintenant 448 millions [8][9][11]."
+  ],
+  "forMe": "Si tu joues à Assassin's Creed, Far Cry ou Rainbow Six, ces jeux appartiennent désormais à une filiale détenue à près de 30 % par Tencent [1][8]. Pour l'épargnant, l'action Ubisoft reste très risquée : elle a bondi de 16,6 % en un jour, mais à 3,5 euros elle est encore loin des 7,20 euros auxquels Tencent accepterait de devenir actionnaire [2][3].",
+  "figures": [
+   {
+    "value": "448 M€",
+    "label": "apportés par Tencent, en trois tranches",
+    "src": 1
+   },
+   {
+    "value": "+16,62 %",
+    "label": "la hausse de l'action Ubisoft le 10 décembre, à 3,522 euros",
+    "src": 3
+   },
+   {
+    "value": "29,56 %",
+    "label": "la part de Tencent dans Vantage Studios après l'opération (32,53 % après conversion)",
+    "src": 1
+   },
+   {
+    "value": "675 M€",
+    "label": "d'obligations à rembourser en novembre 2027",
+    "src": 5
+   }
+  ],
+  "deep": {
+   "context": {
+    "title": "Suivre l'argent : d'où viennent les 448 millions, et où ils vont",
+    "paragraphs": [
+     "L'argent vient de Tencent, le groupe chinois de Shenzhen connu pour WeChat et pour être le premier investisseur mondial du jeu vidéo. Il ne passe pas par la Bourse : c'est une opération réservée, négociée en tête-à-tête, qui doit encore recevoir le feu vert des autorités et se terminer « dans les prochains mois » [1].",
+     "Les 448 millions prennent trois formes différentes [1][4] : 175 millions en actions de Vantage (de l'argent qui ne se rembourse jamais, contre une part de propriété), 175 millions en obligations de Vantage sur trois ans sans intérêt (un prêt que Tencent pourra transformer en actions), et 98 millions en OCEANE d'Ubisoft sur dix ans à 3,6 % (un prêt qui rapporte, transformable en actions Ubisoft à 7,20 euros).",
+     "Le prix implicite de Vantage n'a pas bougé depuis 2025 : passer de 26,32 % à 29,56 % du capital en apportant 175 millions revient à valoriser la filiale autour de 3,8 milliards d'euros avant l'apport (calcul Geonomix à partir des pourcentages publiés), le même niveau qu'en novembre 2025 [1][8].",
+     "Où va l'argent : principalement au remboursement de la dette, à commencer par les 675 millions d'obligations de novembre 2027 [1][5]. Un second volet de refinancement doit suivre, et Ubisoft vise un retour à un flux de trésorerie positif à partir de l'exercice 2027-28 [2]."
+    ]
+   },
+   "explainer": {
+    "title": "Comment ça marche : l'OCEANE, un prêt qui peut devenir une action",
+    "text": "Une OCEANE (obligation convertible ou échangeable en actions nouvelles ou existantes) est d'abord un prêt : Ubisoft emprunte 98 millions d'euros à Tencent et lui verse 3,6 % d'intérêts par an pendant dix ans [4]. Mais le prêteur a une option : au lieu d'être remboursé, il peut demander des actions, au prix fixé d'avance de 7,20 euros [2]. Si l'action reste sous ce prix, il garde son prêt et ses intérêts ; si elle le dépasse nettement, il convertit et profite de la hausse. Pour l'entreprise, c'est un emprunt moins cher qu'une obligation classique, car l'option a de la valeur pour le prêteur. Pour les actionnaires actuels, le risque est la dilution : en cas de conversion, de nouvelles actions sont créées et chacun possède une plus petite part du gâteau. Ici, le prix de 7,20 euros, plus du double du cours [3], et le plafond de 9,99 % imposé à Tencent [4] limitent ce risque."
+   }
+  },
+  "past": {
+   "title": "Tencent et Ubisoft : quatre entrées en huit ans",
+   "items": [
+    {
+     "when": "Mars 2018",
+     "what": "Vivendi, qui menaçait de prendre le contrôle d'Ubisoft, vend toute sa part de 27,3 % pour environ 2 milliards d'euros ; Tencent en reprend 5 % pour près de 370 millions d'euros [9].",
+     "lesson": "Tencent est d'abord entré comme allié de la famille Guillemot, pour l'aider à rester maîtresse chez elle [9]."
+    },
+    {
+     "when": "Septembre 2022",
+     "what": "Tencent entre au capital de Guillemot Brothers, la société de la famille qui contrôle Ubisoft, et s'engage à ne pas dépasser 9,99 % d'Ubisoft pendant huit ans [4][11].",
+     "lesson": "Le plafond de 2022 explique pourquoi l'argent de 2025 et 2026 passe par la filiale Vantage plutôt que par Ubisoft [4]."
+    },
+    {
+     "when": "Novembre 2025",
+     "what": "Tencent finalise un apport de 1,16 milliard d'euros pour 26,32 % de Vantage Studios, valorisée 3,8 milliards d'euros [8].",
+     "lesson": "Un an plus tard, il faut remettre de l'argent : le premier apport n'a pas suffi à régler la question de la dette [5][8]."
+    }
+   ]
+  },
+  "next": [
+   {
+    "when": "Dans les prochains mois",
+    "what": "Finalisation de l'opération, après l'examen des autorités de régulation [1]."
+   },
+   {
+    "when": "Novembre 2027",
+    "what": "Remboursement de l'emprunt obligataire de 675 millions d'euros [5]."
+   },
+   {
+    "when": "Exercice 2027-28",
+    "what": "Retour visé à un flux de trésorerie disponible positif [2]."
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Ubisoft",
+     "ticker": "UBI",
+     "move": "+16,62 %",
+     "why": "+16,62 % le 10 décembre, à 3,522 euros : le risque de ne pas pouvoir rembourser en 2027 recule [3]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Ubisoft (communiqué)",
+    "name": "Ubisoft, « Ubisoft annonce un investissement d'environ 450 millions d'euros de Tencent à l'appui de sa feuille de route stratégique », GlobeNewswire (9 décembre 2026)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418564/0/fr/ubisoft-annonce-un-investissement-d-environ-450-millions-d-euros-de-tencent-a-l-appui-de-sa-feuille-de-route-strat%C3%A9gique.html"
+   },
+   {
+    "short": "Idéal Investisseur",
+    "name": "Idéal Investisseur, « Ubisoft : Tencent s'engage à investir 448 M€, premier volet du plan de refinancement » (décembre 2026)",
+    "url": "https://www.ideal-investisseur.fr/actions-b/ubisoft-tencent-sengage-a-investir-448-m-premier-volet-du-plan-de-refinancement/31381.html"
+   },
+   {
+    "short": "Médiaterranée",
+    "name": "Médiaterranée, « Ubisoft grimpe de 16,62 % au lendemain de l'accord avec Tencent » (décembre 2026)",
+    "url": "https://www.mediaterranee.com/1042026-ubisoft-grimpe-de-1662-au-lendemain-de-laccord-avec-tencent.html"
+   },
+   {
+    "short": "France Épargne",
+    "name": "France Épargne, « Ubisoft bondit en Bourse : Tencent injecte 448 millions d'euros pour refinancer sa dette » (décembre 2026)",
+    "url": "https://www.france-epargne.fr/news/ubisoft-bondit-en-bourse-tencent-injecte-448-millions-deuros-pour-refinancer-sa-dette"
+   },
+   {
+    "short": "AI Weekly (Reuters)",
+    "name": "AI Weekly, d'après Reuters et LSEG, « Tencent Invests €448M in Ubisoft to Refinance 2027 Bonds » (décembre 2026)",
+    "url": "https://aiweekly.co/alerts/tencent-invests-448m-in-ubisoft-to-refinance-2027-bonds"
+   },
+   {
+    "short": "TechQuire",
+    "name": "TechQuire, « Tencent, Ubisoft, Vantage Studios : the €448 million deal » (décembre 2026)",
+    "url": "https://tech-quire.com/articles/tencent-ubisoft-vantage-studios-448-million-deal/"
+   },
+   {
+    "short": "Insider Gaming",
+    "name": "Insider Gaming, « Ubisoft reports €254 million loss as net bookings fall » (novembre 2026)",
+    "url": "https://insider-gaming.com/ubisoft-reports-254-million-loss-net-bookings-fall/"
+   },
+   {
+    "short": "Option Finance",
+    "name": "Option Finance, « Ubisoft annonce la finalisation de l'investissement de Tencent dans Vantage Studios » (21 novembre 2025)",
+    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2025-11-21-ubisoft-annonce-la-finalisation-de-linvestissement-de-tencent-dans-vantage-studios.html"
+   },
+   {
+    "short": "Reuters (Business Standard)",
+    "name": "Reuters, via Business Standard, « Vivendi selling Ubisoft stake for $2.45 billion, ends battle for control » (22 mars 2018)",
+    "url": "https://business-standard.com/article/reuters/vivendi-selling-ubisoft-stake-for-2-45-billion-ends-battle-for-control-118032200303_1.html"
+   },
+   {
+    "short": "Frenchweb",
+    "name": "Frenchweb, « Ubisoft : de la sortie de Vivendi aux 448 millions d'euros du refinancement, comment Tencent a gagné en influence » (décembre 2026)",
+    "url": "https://www.frenchweb.fr/ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-comment-tencent-a-gagne-en-influence/900000111"
+   },
+   {
+    "short": "GamesBeat",
+    "name": "GamesBeat, « Ubisoft beefs up ties to Tencent through sale of Guillemot Brothers Ltd stake » (septembre 2022)",
+    "url": "https://gamesbeat.com/ubisoft-beefs-up-ties-to-tencent-through-sale-of-guillemot-brothers-ltd-stake/"
+   },
+   {
+    "short": "Il Sole 24 Ore",
+    "name": "Il Sole 24 Ore, « Deep red in Paris for Ubisoft video games » (novembre 2026)",
+    "url": "https://en.ilsole24ore.com/art/deep-red-paris-ubisoft-video-games-AJKXxENC"
+   }
+  ],
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : Ubisoft gagne du temps, pas de l'argent. L'apport de Tencent repousse le mur de la dette de 2027 [1][5], mais ne change rien aux pertes, 254,5 millions d'euros au premier semestre [7]. La Bourse a salué la bouffée d'air (+16,62 %) [3] ; reste à savoir si les jeux suivront.",
+   "graph": [
+    {
+     "sym": "UBI.PA",
+     "name": "Ubisoft, à Paris",
+     "bench": "^FCHI",
+     "at": "2026-12-09"
+    },
+    {
+     "sym": "0700.HK",
+     "name": "Tencent, à Hong Kong",
+     "at": "2026-12-09"
+    }
+   ],
+   "cours": {
+    "name": "Ubisoft (UBI), en euros",
+    "unit": "€",
+    "points": [
+     {
+      "d": "9 déc.",
+      "v": 3.02,
+      "src": 3
+     },
+     {
+      "d": "10 déc.",
+      "v": 3.522,
+      "src": 3
+     }
+    ],
+    "ref": {
+     "label": "Prix de conversion des OCEANE",
+     "v": 7.2,
+     "src": 2
+    },
+    "note": "L'action a clôturé à 3,02 euros le 9 décembre, jour de l'annonce, puis à 3,522 euros le lendemain, en hausse de 16,62 % [3]. Le prix auquel Tencent pourra changer ses OCEANE en actions, 7,20 euros, est plus de deux fois plus haut [2]."
+   },
+   "valo": [
+    {
+     "value": "448 M€",
+     "label": "au total : 175 M€ d'actions Vantage, 175 M€ d'obligations convertibles Vantage, 98 M€ d'OCEANE Ubisoft [1][4]."
+    },
+    {
+     "value": "7,20 €",
+     "label": "le prix de conversion des OCEANE, 98,9 % au-dessus du cours moyen des trente séances d'avant [2]."
+    },
+    {
+     "value": "≈ 3,8 Md€",
+     "label": "la valeur de Vantage avant l'apport, déduite du passage de 26,32 % à 29,56 % pour 175 M€ : calcul Geonomix [1], au niveau de 2025 [8]."
+    },
+    {
+     "value": "3,6 %",
+     "label": "l'intérêt annuel des OCEANE sur dix ans ; les obligations de Vantage, elles, ne rapportent rien [1][4]."
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Les acheteurs du 10 décembre",
+      "role": "le marché",
+      "stance": "achat",
+      "what": "ont fait gagner 16,62 % à l'action en une séance [3] : le risque de ne pas pouvoir rembourser les 675 millions de 2027 recule [5]."
+     },
+     {
+      "who": "Tencent",
+      "role": "l'investisseur",
+      "stance": "achat",
+      "what": "accepte de prêter à 3,6 % et de ne devenir actionnaire qu'à 7,20 euros [2][4] : un pari prudent, payé en intérêts si l'action stagne, gagnant si elle fait plus que doubler."
+     },
+     {
+      "who": "TechQuire",
+      "role": "site d'analyse",
+      "stance": "neutre",
+      "what": "souligne que l'accord règle la question de la dette sans réparer le compte de résultat : il faut encore des jeux qui se vendent [6]."
+     }
+    ],
+    "lecture": "Ici, les avis ne portent pas sur le même horizon. À court terme, le refinancement rassure [3]. À long terme, tout dépend des ventes : elles ont baissé de 16,5 % au premier semestre [12]. Et Tencent, qui avance pas à pas depuis 2018, est le seul à gagner dans tous les cas [9][10]."
+   },
+   "risques": [
+    "Ce n'est que le premier volet : le second reste à présenter [2].",
+    "L'opération attend encore le feu vert des régulateurs [1].",
+    "Les pertes continuent : 254,5 millions d'euros au premier semestre 2026-27 [7].",
+    "Tencent pèse de plus en plus dans Vantage, où sont les grandes séries du groupe : jusqu'à 32,53 % en cas de conversion [1]."
+   ]
+  }
+ },
+ {
   "id": "2026-12-09-fed-hausse-taux-warsh-defie-trump",
   "date": "2026-12-09",
   "region": "Amériques",
