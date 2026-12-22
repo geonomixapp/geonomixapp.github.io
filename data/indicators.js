@@ -22,13 +22,13 @@ window.GEOCO.indicators = {
     },
     {
       "group": "Économie",
-      "value": "> 100 $",
+      "value": "90,61 $",
       "label": "Le baril de pétrole Brent",
-      "date": "début octobre 2026",
-      "link": "#/actu/2026-10-07-ormuz",
+      "date": "clôture du 21 décembre 2026",
+      "link": "#/actu/2026-12-22-trump-eisenkot-mar-a-lago-iran-ormuz",
       "source": {
-        "short": "Gulf News",
-        "url": "https://gulfnews.com/world/americas/oil-prices-split-as-brent-tops-102-murban-hits-110-per-barrel-on-oct-5-2026-1.500698305"
+        "short": "Prix du baril",
+        "url": "https://prixdubaril.com/"
       }
     },
     {

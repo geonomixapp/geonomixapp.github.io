@@ -2,12 +2,32 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-22",
+    "file": "lettres/2026-12-22.pdf",
+    "titles": [
+      "Puces d'IA : le Congrès américain vote à 331 voix contre 0 pour couper la Chine des processeurs Nvidia les plus puissants",
+      "Trump reçoit le nouveau Premier ministre israélien : frapper l'Iran ou non, une décision à 90 dollars le baril",
+      "Chars Leclerc et Leopard : l'Allemagne prend la moitié de KNDS, à égalité avec la France"
+    ],
+    "fileDark": "lettres/2026-12-22-sombre.pdf"
+  },
+  {
+    "date": "2026-12-21",
+    "file": "lettres/2026-12-21.pdf",
+    "titles": [
+      "Arabie saoudite contre Houthis : frappes sur Sanaa, drone sur un site gazier de Jeddah, un ouvrier tué au port de Jazan",
+      "« Noël du peuple » : 73 000 manifestants contre la vie chère, 662 interpellations et des commerçants qui comptent leurs pertes",
+      "Budgets 2027 : la France a enfin ses comptes pour l'an prochain, adoptés au 49.3 avec un déficit visé à 5 % du PIB"
+    ],
+    "fileDark": "lettres/2026-12-21-sombre.pdf"
+  },
+  {
     "date": "2026-12-09",
     "file": "lettres/2026-12-09.pdf",
     "titles": [
+      "Ubisoft appelle encore Tencent à la rescousse : 448 millions d'euros pour payer sa dette, l'action bondit de 16,6 %",
       "La Fed de Kevin Warsh remonte ses taux à 4-4,25 %, à l'unanimité, malgré l'e-mail de Trump qui exigeait une baisse",
-      "Iran : Washington promet « un règlement de comptes » économique, Téhéran n'a plus « une goutte » de pétrole en mer et le baril remonte",
-      "Budget 2027 : Lecornu passe en force sur la Sécu avec le 49.3, la gauche dépose deux motions de censure, le RN ne veut pas faire tomber le gouvernement"
+      "Iran : Washington promet « un règlement de comptes » économique, Téhéran n'a plus « une goutte » de pétrole en mer et le baril remonte"
     ],
     "fileDark": "lettres/2026-12-09-sombre.pdf"
   },

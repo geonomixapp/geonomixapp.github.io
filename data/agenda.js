@@ -8,745 +8,46 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-08-fed-reunion-decembre",
-    "date": "2026-12-08",
-    "end": "2026-12-09",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Washington, États-Unis",
-    "title": "Réunion de la Fed : hausse de taux envisagée",
-    "why": "Les marchés donnent plus de 80 % de chances à une hausse de 0,25 point [1][2]. Cela renchérirait le dollar et le crédit dans le monde.",
-    "sources": [
-      {
-        "short": "CNBC",
-        "name": "CNBC, « Fed interest rate decision October 2026 »",
-        "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html"
-      },
-      {
-        "short": "QUE.com",
-        "name": "QUE.com, « Job Openings Jump to 7.5 Million… »",
-        "url": "https://que.com/job-openings-jump-to-7-5-million-and-quits-hit-an-18-month-high-raising-the-odds-of-a-december-fed-rate-hike/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-08-bresil-copom-decembre",
-    "date": "2026-12-08",
-    "end": "2026-12-09",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Brasília",
-    "title": "Brésil : réunion de la banque centrale sur la Selic",
-    "why": "Après avoir arrêté ses baisses à 13,75 % le 5 novembre, le Copom se réunit les 8 et 9 décembre, en même temps que la Fed : sa décision dira si le Brésil reste prudent face à un dollar à son plus haut de l'année [1].",
-    "sources": [
-      {
-        "short": "Bloomberg Línea",
-        "name": "Bloomberg Línea Brasil, « Banco Central interrompe cortes e mantém Selic em 13,75% após reeleição de Lula »",
-        "url": "https://www.bloomberglinea.com.br/brasil/banco-central-interrompe-cortes-e-mantem-selic-em-1375-apos-reeleicao-de-lula/"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-14-banque-du-canada-decembre",
-    "date": "2026-12-09",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Ottawa, Canada",
-    "title": "Canada : la banque centrale décide de son taux",
-    "why": "La Banque du Canada a relevé son taux de 2,25 % à 2,5 % le 28 octobre, sa première hausse depuis juillet 2023 ; elle annonce sa dernière décision de l'année le 9 décembre [1][2]. Une deuxième hausse renchérirait les prêts immobiliers et soutiendrait le dollar canadien.",
-    "sources": [
-      {
-        "short": "Banque du Canada",
-        "name": "Banque du Canada, « Bank of Canada raises the policy rate by 25 basis points to 2½% » (28 octobre 2026)",
-        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28"
-      },
-      {
-        "short": "Advisor.ca",
-        "name": "Advisor.ca, « Bank of Canada delivers 1st hike in three years »",
-        "url": "https://www.advisor.ca/economy/policy/bank-of-canada-delivers-1st-hike-in-three-years/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-09-france-senat-vote-budget-2027",
-    "date": "2026-12-09",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Paris, France",
-    "title": "France : le Sénat vote le budget de l'État pour 2027",
-    "why": "Rejeté à l'unanimité par les députés le 4 novembre (458 voix contre), le projet de loi de finances arrive au Sénat dans sa version initiale : l'examen en séance commence le 20 novembre et le vote sur l'ensemble est fixé au mercredi 9 décembre [1][2]. Suivra une commission mixte paritaire mi-décembre, avant la date limite constitutionnelle du 17 décembre, au-delà de laquelle le gouvernement pourrait procéder par ordonnances [1] : un enjeu pour le déficit et la note de la dette française.",
-    "sources": [
-      {
-        "short": "NosParlementaires",
-        "name": "NosParlementaires, « Vote du budget 2027 : dates, rejet 458-0, le Sénat le 9 décembre » (nov. 2026)",
-        "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-      },
-      {
-        "short": "LCP",
-        "name": "LCP Assemblée nationale, « Budget 2027 rejeté : quelles sont les prochaines étapes au Parlement ? » (nov. 2026)",
-        "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-09-broadcom-resultats",
-    "date": "2026-12-09",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Palo Alto, États-Unis",
-    "title": "Broadcom publie ses résultats annuels",
-    "why": "Broadcom, deuxième fabricant de puces pour l’intelligence artificielle derrière Nvidia, publie ses résultats du quatrième trimestre et de l’exercice 2026 après la clôture de Wall Street, a annoncé le groupe [1]. Après le départ de Jensen Huang de Nvidia, ses commandes de puces sur mesure pour Google ou Meta diront si la demande liée à l’IA tient.",
-    "sources": [
-      {
-        "short": "Broadcom",
-        "name": "Broadcom, « Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026 » (9 novembre 2026)",
-        "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
-      },
-      {
-        "short": "Finviz",
-        "name": "Finviz, « Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026 »",
-        "url": "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-09-kenya-banque-centrale-taux",
-    "date": "2026-12-09",
-    "theme": "eco",
-    "region": "Afrique",
-    "place": "Nairobi, Kenya",
-    "title": "Kenya : la banque centrale décide de son taux",
-    "why": "La Banque centrale du Kenya réunit son comité de politique monétaire le 9 décembre [1], après avoir laissé son taux à 8,75 % le 7 octobre [2]. Sa décision pèse sur le coût du crédit pour les ménages et les entreprises kényans.",
-    "sources": [
-      {
-        "short": "Banque centrale du Kenya",
-        "name": "Banque centrale du Kenya (Central Bank of Kenya), « Next MPC Meeting » (9 nov. 2026)",
-        "url": "https://www.centralbank.go.ke/2026/11/09/next-mpc-meeting-6/"
-      },
-      {
-        "short": "Banque centrale du Kenya",
-        "name": "Banque centrale du Kenya, communiqué du comité de politique monétaire du 7 octobre 2026",
-        "url": "https://www.centralbank.go.ke/uploads/mpc_press_release/224745454_MPC%20Press%20Release%20-%20Meeting%20of%20October%207%202026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-09-adobe-resultats",
-    "date": "2026-12-09",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "San José, États-Unis",
-    "title": "Adobe publie ses résultats annuels",
-    "why": "Adobe présente le 9 décembre après la clôture de Wall Street ses comptes du quatrième trimestre et de l'exercice 2026 [1]. Le groupe vise 6,80 à 6,85 milliards de dollars de chiffre d'affaires sur le trimestre [2] ; ses objectifs 2027 diront si l'intelligence artificielle générative menace ou dope ses logiciels (Photoshop, Acrobat).",
-    "sources": [
-      {
-        "short": "Adobe",
-        "name": "Adobe, Investor Relations, calendrier des événements (conférence sur les résultats du T4 2026, 9 déc. 2026, 14 h heure du Pacifique)",
-        "url": "https://www.adobe.com/uk/investor-relations.html"
-      },
-      {
-        "short": "Morningstar (Business Wire)",
-        "name": "Morningstar, reprise du communiqué Business Wire « Adobe Reports Record Q3 Results » (10 sept. 2026)",
-        "url": "https://www.morningstar.com/news/business-wire/20260910832552/adobe-reports-record-q3-results"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-turquie-banque-centrale-taux",
-    "date": "2026-12-10",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Ankara, Turquie",
-    "title": "Turquie : dernière réunion de l'année de la banque centrale",
-    "why": "La banque centrale turque a baissé son taux directeur d'un point, de 37 % à 36 %, le 22 octobre ; le 10 décembre est sa dernière réunion de 2026 [1][2]. Une nouvelle baisse dirait si la lutte contre l'inflation est jugée assez avancée, avec un effet direct sur la livre turque.",
-    "sources": [
-      {
-        "short": "Hürriyet Daily News",
-        "name": "Hürriyet Daily News, « Central Bank to release final Inflation report on Nov 12 »",
-        "url": "https://www.hurriyetdailynews.com/amp/central-bank-to-release-final-inflation-report-on-nov-12-229093"
-      },
-      {
-        "short": "Banque centrale de Turquie",
-        "name": "Banque centrale de la République de Turquie, communiqués de presse 2026",
-        "url": "https://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb+en/main+menu/announcements/press+releases/2026"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-etats-unis-inflation-novembre",
-    "date": "2026-12-10",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Washington, États-Unis",
-    "title": "États-Unis : l'inflation de novembre, juste après la réunion de la Fed",
-    "why": "Le Bureau des statistiques du travail publie l'indice des prix de novembre le jeudi 10 décembre à 8 h 30, heure de New York, au lendemain de la réunion de la Fed [1][2]. Un chiffre élevé renforcerait l'idée de nouvelles hausses de taux, avec des effets sur le dollar, les taux d'emprunt et la Bourse.",
-    "sources": [
-      {
-        "short": "BLS",
-        "name": "Bureau of Labor Statistics (bls.gov), « Schedule of Releases for the Consumer Price Index »",
-        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
-      },
-      {
-        "short": "BLS",
-        "name": "Bureau of Labor Statistics (bls.gov), « Release calendar, December 2026 »",
-        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-suisse-bns-taux",
-    "date": "2026-12-10",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Zurich, Suisse",
-    "title": "Suisse : dernière décision de taux de l’année de la BNS",
-    "why": "La Banque nationale suisse rend son évaluation de politique monétaire le 10 décembre, selon son calendrier [1]. Son taux est à zéro et le franc suisse, valeur refuge, attire les capitaux quand le monde s’inquiète : un franc trop fort pénalise les exportateurs suisses (montres, machines, médicaments).",
-    "sources": [
-      {
-        "short": "BNS",
-        "name": "Banque nationale suisse, « Time schedule and past appearances by Governing Board members »",
-        "url": "https://www.snb.ch/en/ifor/media/id/media_events"
-      },
-      {
-        "short": "FinanceCalendar",
-        "name": "FinanceCalendar, « SNB Rate Decision December 2026 »",
-        "url": "https://www.financecalendar.com/event/snb-rate-decision-december-2026/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-costco-resultats-t1",
-    "date": "2026-12-10",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Issaquah, États-Unis",
-    "title": "Costco publie ses résultats du premier trimestre",
-    "why": "Le géant américain des entrepôts-clubs présente le 10 décembre après la clôture de Wall Street ses comptes du premier trimestre de son exercice 2027 [1]. Les analystes attendent environ 74,4 milliards de dollars de chiffre d'affaires et 4,92 dollars de bénéfice par action [2] : un baromètre de la consommation américaine en pleine saison des fêtes.",
-    "sources": [
-      {
-        "short": "Costco",
-        "name": "Costco Wholesale, relations investisseurs, « Q1 2027 Earnings Call » (10 décembre 2026, 14 h heure du Pacifique)",
-        "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx"
-      },
-      {
-        "short": "MarketBeat",
-        "name": "MarketBeat, « Costco Wholesale (COST) Q1 2027 Earnings Date, Time & Estimates »",
-        "url": "https://www.marketbeat.com/earnings/reports/2026-12-10-costco-wholesale-co-stock/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-perou-banque-centrale",
-    "date": "2026-12-10",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Lima, Pérou",
-    "title": "Pérou : dernière décision de taux de l'année de la banque centrale",
-    "why": "La Banque centrale de réserve du Pérou (BCRP) réunit son directoire le 10 décembre [1][2]. Le 12 novembre, elle a relevé son taux de 4,25 % à 4,50 %, sa première hausse depuis janvier 2023, face à une inflation au plus haut depuis trois ans et au risque d'El Niño [1][2] : une deuxième hausse renchérirait encore le crédit pour les ménages et les entreprises péruviens.",
-    "sources": [
-      {
-        "short": "Infobae (EFE)",
-        "name": "Infobae, « Banco Central de Perú eleva tasa de referencia a 4,50 % por mayor inflación y El Niño » (13 nov. 2026)",
-        "url": "https://www.infobae.com/america/agencias/2026/11/13/banco-central-de-peru-eleva-tasa-de-referencia-a-450-por-mayor-inflacion-y-el-nino/"
-      },
-      {
-        "short": "La República",
-        "name": "La República, « BCRP sube a 4,50% su tasa de referencia ante inflación en máximos de tres años »",
-        "url": "https://larepublica.pe/economia/2026/11/12/bcrp-eleva-su-tasa-de-interes-a-450-y-rompe-14-meses-de-pausa-ante-inflacion-record-en-tres-anos-hnews-271524"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-10-israel-confiance-eisenkot",
-    "date": "2026-12-10",
-    "theme": "geo",
+    "id": "2026-12-22-iran-administrations-fermees",
+    "date": "2026-12-22",
+    "theme": "mix",
     "region": "Moyen-Orient",
-    "place": "Jérusalem",
-    "title": "Israël : la Knesset vote la confiance au gouvernement de Gadi Eisenkot",
-    "why": "Les députés israéliens se prononcent jeudi 10 décembre à 14 h sur le nouveau gouvernement formé par Gadi Eisenkot [1][2]. Minoritaire, il peut se jouer à quelques voix : un échec rouvrirait la crise politique et la perspective de nouvelles élections.",
+    "place": "Téhéran, Iran",
+    "title": "Iran : administrations fermées dans tout le pays pour économiser le gaz",
+    "why": "Troisième jour férié d’urgence de l’hiver : le gouvernement ferme les bureaux pour économiser du gaz, signe d’une crise énergétique liée à la guerre et au blocus américain [1][2].",
+    "news": "2026-12-21-iran-penurie-gaz-administrations-fermees-ormuz",
     "sources": [
       {
-        "short": "Al Jazeera",
-        "name": "Al Jazeera, « Israel’s Knesset to hold confidence vote on new Eisenkot government » (9 décembre 2026)",
-        "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
-      },
-      {
-        "short": "Times of Israel",
-        "name": "The Times of Israel, « Knesset vote on formation of Eisenkot government set for tomorrow at 2 p.m. » (9 décembre 2026)",
-        "url": "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-11-etats-unis-financement-federal",
-    "date": "2026-12-11",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Washington",
-    "title": "États-Unis : fin du financement provisoire de l'État fédéral",
-    "why": "La loi de financement provisoire signée le 2 septembre garde les administrations ouvertes jusqu'au 11 décembre [1][2]. Sans nouveau vote du Congrès, l'État fédéral retombe en paralysie (« shutdown »), comme lors du blocage de 43 jours de l'an dernier ; la bataille est repoussée après les élections de mi-mandat.",
-    "sources": [
-      {
-        "short": "NASFAA",
-        "name": "NASFAA, « Trump Signs Short-Term Spending Bill for FY 2027 »",
-        "url": "https://www.nasfaa.org/news-item/39750/Trump_Signs_Short-Term_Spending_Bill_for_FY_2027"
-      },
-      {
-        "short": "Political.org",
-        "name": "Political.org, « Trump signs Continuing Appropriations and Extensions Act 2027, averting shutdown through December 11 »",
-        "url": "https://political.org/2026/09/02/trump-signs-continuing-appropriations-and-extensions-act-2027-averting-shutdown-through-december-11/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-11-france-censure-secu",
-    "date": "2026-12-11",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Paris, France",
-    "title": "France : les députés votent sur les motions de censure contre le budget de la Sécurité sociale",
-    "why": "Après le 49.3 du 8 décembre, l'Assemblée examine les motions de censure déposées par la gauche [1]. Si elles échouent, le texte est considéré comme adopté ; si l'une passe, le gouvernement Lecornu tombe et le budget 2027 est de nouveau bloqué.",
-    "news": "2026-12-09-lecornu-49-3-secu-censure-senat-budget",
-    "sources": [
-      {
-        "short": "LCP",
-        "name": "LCP, « Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement » (décembre 2026)",
-        "url": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-11-fmi-egypte-revue-finale",
-    "date": "2026-12-11",
-    "theme": "eco",
-    "region": "Afrique",
-    "place": "Washington",
-    "title": "Le FMI examine la dernière revue du prêt de 8 milliards de dollars à l'Égypte",
-    "why": "Le conseil d'administration du FMI se réunit le 11 décembre sur la revue finale du programme égyptien [1], qui peut débloquer environ 2,3 milliards de dollars avant la fin du programme le 15 décembre [2]. Sans nouveau programme annoncé, Le Caire devra rassurer seul les marchés sur sa dette.",
-    "sources": [
-      {
-        "short": "Zawya",
-        "name": "Zawya, « IMF board to discuss final review of Egypt's program on December 11 » (décembre 2026)",
-        "url": "https://zawya.com/en/economy/imf-board-to-discuss-final-review-of-egypts-program-on-december-11-2696656"
+        "short": "CBS News",
+        "name": "CBS News, « Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten » (20 décembre 2026)",
+        "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
       },
       {
         "short": "The National",
-        "name": "The National, « IMF reaches final deal with Egypt as loan programme nears end » (19 novembre 2026)",
-        "url": "https://www.thenationalnews.com/business/economy/2026/11/19/imf-reaches-final-deal-with-egypt-as-loan-programme-nears-end/"
+        "name": "The National, « Iran shuts government offices again as war-hit energy supplies come under strain » (21 décembre 2026)",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/"
       }
     ]
   },
   {
-    "id": "2026-12-14-g20-miami",
-    "date": "2026-12-14",
-    "end": "2026-12-15",
+    "id": "2026-12-22-trump-eisenkot-mar-a-lago",
+    "date": "2026-12-22",
     "theme": "geo",
-    "region": "Amériques",
-    "place": "Miami, États-Unis",
-    "title": "Sommet du G20 à Miami",
-    "why": "Les vingt plus grandes économies se retrouvent au golf de Doral, propriété du président américain [1][2]. Commerce, dettes des pays pauvres et guerre en Ukraine devraient dominer.",
+    "region": "Moyen-Orient",
+    "place": "Mar-a-Lago, États-Unis",
+    "title": "Trump rencontre le Premier ministre israélien Eisenkot",
+    "why": "Première rencontre entre les deux dirigeants, à 16 heures en Floride [1]. De nouvelles frappes sur l'Iran sont sur la table [2] : une décision qui jouerait aussitôt sur le prix du pétrole et sur la trêve à Gaza.",
+    "news": "2026-12-22-trump-eisenkot-mar-a-lago-iran-ormuz",
     "sources": [
       {
-        "short": "Wikipédia",
-        "name": "Wikipédia (anglais), « 2026 G20 Miami summit »",
-        "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+        "short": "Reuters (US News)",
+        "name": "US News (Reuters), « Israeli PM Eisenkot to Meet Trump on December 22, His Office Says » (17 décembre 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-17/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says"
       },
       {
-        "short": "G20 Research Group",
-        "name": "G20 Research Group, université de Toronto",
-        "url": "https://g20.utoronto.ca/summits/2026miami.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-14-oracle-resultats",
-    "date": "2026-12-14",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Austin, États-Unis",
-    "title": "Oracle publie ses résultats trimestriels",
-    "why": "Oracle doit publier le lundi 14 décembre ses résultats du deuxième trimestre de son exercice 2027 (septembre-novembre 2026) [1][2]. Les analystes attendent environ 21,75 milliards de dollars de chiffre d'affaires [2] : ses commandes dans le cloud et ses dépenses en centres de données sont scrutées comme un baromètre de l'investissement dans l'intelligence artificielle.",
-    "sources": [
-      {
-        "short": "Yahoo Finance",
-        "name": "Yahoo Finance, « Dear Oracle Stock Fans, Mark Your Calendars for December 14 » (déc. 2026)",
-        "url": "https://finance.yahoo.com/technology/ai/articles/dear-oracle-stock-fans-mark-152946203.html"
-      },
-      {
-        "short": "El Fondo",
-        "name": "El Fondo, « Oracle reports second-quarter results on Monday » (aperçu des résultats du T2 2027)",
-        "url": "https://www.el-fondo.com/en/news/oracle-reports-second-quarter-results-on-monday"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-15-chili-banque-centrale-taux",
-    "date": "2026-12-15",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Santiago, Chili",
-    "title": "Chili : dernière réunion de l’année de la banque centrale",
-    "why": "La Banque centrale du Chili a fixé au mardi 15 décembre sa prochaine réunion de politique monétaire, avec un communiqué à partir de 18 heures [1]. Le premier producteur mondial de cuivre voit le prix du métal reculer depuis cinq semaines : une décision qui pèse sur le peso chilien et le crédit.",
-    "sources": [
-      {
-        "short": "Banque centrale du Chili",
-        "name": "Banco Central de Chile, « Comunicado RPM octubre 2026 »",
-        "url": "https://www.bcentral.cl/documents/33528/8728153/Comunicado+RPM+octubre+2026.pdf/c04e2f7b-1a4e-4dc5-881c-84c8e4610d17?t=1793133291280"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-15-hongrie-banque-centrale-taux",
-    "date": "2026-12-15",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Budapest, Hongrie",
-    "title": "Hongrie : dernière décision de taux de l'année de la banque centrale",
-    "why": "Le conseil monétaire de la Banque nationale de Hongrie tient sa dernière réunion de taux de l'année le 15 décembre [1]. Il avait baissé son taux de 0,25 point à 5,50 % en août [2] : une nouvelle baisse rendrait le crédit moins cher mais pourrait affaiblir le forint.",
-    "sources": [
-      {
-        "short": "MNB",
-        "name": "Banque nationale de Hongrie (MNB), calendrier des réunions du conseil monétaire",
-        "url": "https://mnb.hu/en/monetary-policy/the-monetary-council"
-      },
-      {
-        "short": "MNB",
-        "name": "Banque nationale de Hongrie, communiqué sur la réunion du conseil monétaire du 25 août 2026",
-        "url": "https://mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-25-august-2026"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-15-indonesie-banque-centrale-taux",
-    "date": "2026-12-15",
-    "end": "2026-12-16",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Jakarta",
-    "title": "Indonésie : dernière décision de taux de l'année",
-    "why": "Le conseil des gouverneurs de Bank Indonesia tient sa réunion mensuelle les 15 et 16 décembre [1]. Sa décision compte pour la roupie, sous pression avec le dollar fort et le pétrole cher, et pour le coût du crédit dans la première économie d'Asie du Sud-Est.",
-    "sources": [
-      {
-        "short": "Bank Indonesia (banque centrale)",
-        "name": "Bank Indonesia, « Board of Governors Meeting Schedule » (calendrier 2026)",
-        "url": "https://www.bi.go.id/en/publikasi/kalender/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-15-haiti-liste-provisoire-candidats",
-    "date": "2026-12-15",
-    "theme": "geo",
-    "region": "Amériques",
-    "place": "Port-au-Prince",
-    "title": "Haïti : publication de la liste provisoire des candidats à la présidentielle",
-    "why": "Le Conseil électoral provisoire doit afficher la liste provisoire des candidats, suivie de 48 heures de contestations [1]. On saura notamment si des candidats sanctionnés à l'étranger, comme l'ex-président Michel Martelly, sont admis à concourir [2].",
-    "news": "2026-11-30-haiti-candidatures-presidentielle-bukele",
-    "sources": [
-      {
-        "short": "CEP Haïti",
-        "name": "Conseil électoral provisoire, communiqué du 26 novembre 2026 sur la clôture du dépôt des pièces",
-        "url": "https://cephaiti.ht/cloture-de-la-periode-dinscription-en-ligne-des-candidats-le-15-novembre-et-de-celle-consacree-au-depot-des-pieces-le-30-novembre-2026"
-      },
-      {
-        "short": "Latin Post",
-        "name": "Latin Post, « Haiti's Historic Presidential Race Opens With a Widow, a Sanctioned Ex-President and a UN-Accused Prosecutor » (17 novembre 2026)",
-        "url": "https://www.latinpost.com/articles/167748/20261117/haitis-historic-presidential-race-opens-widow-sanctioned-ex-president-un-accused-prosecutor.htm"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-16-colombie-fin-session-loi-sauvetage",
-    "date": "2026-12-16",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Bogotá",
-    "title": "Colombie : fin de la session du Congrès, date limite pour la loi de sauvetage budgétaire",
-    "why": "Les sessions ordinaires du Congrès colombien s'achèvent le 16 décembre, et le gouvernement veut que la loi de sauvetage économique soit votée avant la fin de l'année [1][2]. Sans vote, le vice-président Restrepo avertit que le pays pourrait entrer en défaut en 2027.",
-    "sources": [
-      {
-        "short": "Rio Times",
-        "name": "The Rio Times, « Colombia rescue law faces Congress »",
-        "url": "https://www.riotimesonline.com/colombia-rescue-law-faces-congress-2026/"
-      },
-      {
-        "short": "Semana",
-        "name": "Semana, « Sin reforma, Colombia entrará en default en 2027 »",
-        "url": "https://www.semana.com/economia/macroeconomia/articulo/sin-reforma-colombia-entrara-en-default-en-2027-la-advertencia-del-vicepresidente-y-del-ministro-de-hacienda/202641/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-16-suede-riksbank-taux",
-    "date": "2026-12-16",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Stockholm",
-    "title": "Suède : la Riksbank décide de son taux",
-    "why": "La banque centrale suédoise publie sa décision le 16 décembre à 9 h 30, avec son rapport de politique monétaire [1]. Le 4 novembre, elle a relevé son taux à 2 % en citant les coûts de la guerre au Moyen-Orient, et jugé « probable » une nouvelle hausse dans l'année qui vient [2].",
-    "sources": [
-      {
-        "short": "Riksbank",
-        "name": "Sveriges Riksbank, calendrier 2026, 16 décembre : publication de la décision de politique monétaire",
-        "url": "https://www.riksbank.se/sv/press-och-publicerat/kalender/kalender-2026/2026-12-16/"
-      },
-      {
-        "short": "Riksbank",
-        "name": "Sveriges Riksbank, communiqué « Styrräntan höjs till 2 procent » (4 nov. 2026)",
-        "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-hojs-till-2-procent/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-bce-taux",
-    "date": "2026-12-17",
-    "theme": "fin",
-    "region": "Europe",
-    "place": "Francfort",
-    "title": "La BCE fixe son taux pour la zone euro",
-    "why": "Dernière décision de l'année de la Banque centrale européenne, avec ses nouvelles prévisions de croissance et d'inflation [1][2]. Elle fixe le coût des crédits immobiliers et la rémunération de l'épargne dans les pays de l'euro.",
-    "sources": [
-      {
-        "short": "Finance Calendar",
-        "name": "Finance Calendar, « ECB Rate Decision December 2026 »",
-        "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
-      },
-      {
-        "short": "Eco3min",
-        "name": "Eco3min, « ECB Meeting Calendar »",
-        "url": "https://eco3min.fr/en/ecb-meeting-calendar/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-banque-angleterre-taux",
-    "date": "2026-12-17",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Londres, Royaume-Uni",
-    "title": "Royaume-Uni : dernière décision de taux de l'année de la Banque d'Angleterre",
-    "why": "La Banque d'Angleterre annonce sa décision le jeudi 17 décembre à midi, heure de Londres, le même jour que la BCE [1][2]. Avec l'énergie chère depuis la guerre du Golfe, elle doit choisir entre freiner l'inflation et soutenir une économie fragile : sa décision fait bouger la livre et le coût des crédits immobiliers britanniques.",
-    "sources": [
-      {
-        "short": "Banque d'Angleterre",
-        "name": "Bank of England (banque centrale), « Monetary Policy Committee dates for 2026 »",
-        "url": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
-      },
-      {
-        "short": "MoneyWeek",
-        "name": "MoneyWeek, « When is the next Bank of England base rate meeting? »",
-        "url": "https://moneyweek.com/economy/when-is-the-next-bank-of-england-interest-rate-mpc-meeting"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-philippines-banque-centrale-taux",
-    "date": "2026-12-17",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Manille, Philippines",
-    "title": "Philippines : dernière décision de taux de l'année de la banque centrale",
-    "why": "Le conseil monétaire de la Bangko Sentral ng Pilipinas tient sa dernière réunion régulière de l'année le 17 décembre [1][2]. Elle avait relevé ses taux en juin [3] : sa décision compte pour le peso et le coût du crédit aux Philippines.",
-    "sources": [
-      {
-        "short": "BusinessWorld",
-        "name": "BusinessWorld, calendrier des réunions de la BSP en 2026 (23 avril, 18 juin, 27 août, 22 oct., 17 déc.)",
-        "url": "https://www.bworldonline.com/?p=739010"
-      },
-      {
-        "short": "UOB",
-        "name": "UOB, note de recherche sur la BSP (23 oct. 2026), prochaine réunion le 17 décembre 2026",
-        "url": "https://uob.com.sg/assets/web-resources/research/pdf/MN_261023.pdf"
-      },
-      {
-        "short": "FocusEconomics",
-        "name": "FocusEconomics, « Philippines central bank meeting 18-06-2026: BSP raises rates in June »",
-        "url": "https://www.focus-economics.com/countries/philippines/news/monetary-policy/philippines-central-bank-meeting-18-06-2026-bsp-raises-rates-in-june/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-mexique-banxico-taux",
-    "date": "2026-12-17",
-    "theme": "eco",
-    "region": "Amériques",
-    "place": "Mexico, Mexique",
-    "title": "Mexique : dernière décision de taux de l'année de la banque centrale",
-    "why": "La Banque du Mexique (Banxico) annonce le 17 décembre sa dernière décision de l'année [1][2]. Le 5 novembre, elle a surpris les marchés en baissant son taux d'un quart de point, à 6,25 % [3] : une nouvelle baisse rendrait le crédit moins cher mais pourrait affaiblir le peso, une pause signalerait que la baisse des taux est finie pour un moment.",
-    "sources": [
-      {
-        "short": "México, ¿cómo vamos?",
-        "name": "México, ¿cómo vamos?, « Tasa de interés de referencia » (prochaine annonce de Banxico le 17 décembre 2026)",
-        "url": "https://mexicocomovamos.mx/infobites/tasa-de-interes-de-referencia/"
-      },
-      {
-        "short": "Investing.com",
-        "name": "Investing.com México, « Minutas Banxico dividen a los analistas: ¿recorte de tasas o alza de 50pb en 2027? » (nov. 2026, réunion du 17 décembre)",
-        "url": "https://mx.investing.com/news/economy-news/minutas-banxico-dividen-a-los-analistas-recorte-de-tasas-o-alza-de-50pb-en-2027-3856923"
-      },
-      {
-        "short": "El Financiero",
-        "name": "El Financiero, « Contra todo pronóstico: Banxico recorta tasa de interés a 6.25 y adelanta larga permanencia » (6 nov. 2026)",
-        "url": "https://www.elfinanciero.com.mx/economia/2026/11/06/contra-todo-pronostico-banxico-recorta-tasa-de-interes-a-625-y-adelanta-larga-permanencia/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-conseil-europeen-decembre",
-    "date": "2026-12-17",
-    "end": "2026-12-18",
-    "theme": "geo",
-    "region": "Europe",
-    "place": "Bruxelles",
-    "title": "Conseil européen de décembre : dernier sommet de l'année des Vingt-Sept",
-    "why": "Les chefs d'État et de gouvernement de l'UE se retrouvent à Bruxelles les 17 et 18 décembre, selon le calendrier officiel du Conseil [1] ; le Conseil des affaires générales le prépare le 15 décembre [2]. Après le sommet extraordinaire de fin novembre sur le budget 2028-2034, c'est la dernière occasion de l'année de trancher sur l'argent de l'Union, l'Ukraine et la défense.",
-    "sources": [
-      {
-        "short": "Conseil de l'UE",
-        "name": "Conseil de l'Union européenne, « Meeting calendar » (réunions du Conseil européen)",
-        "url": "https://www.consilium.europa.eu/en/meetings/future-euco-meetings/"
-      },
-      {
-        "short": "Présidence irlandaise",
-        "name": "Présidence irlandaise du Conseil de l'UE, « General Affairs Council », 15 déc. 2026",
-        "url": "https://irish-presidency.consilium.europa.eu/en/events/general-affairs-council-1512/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-norvege-norges-bank-taux",
-    "date": "2026-12-17",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Oslo",
-    "title": "Norvège : la Norges Bank décide de son taux",
-    "why": "La banque centrale norvégienne annonce sa décision le 17 décembre à 10 h, avec son rapport de politique monétaire [1]. Le 5 novembre, elle a laissé son taux à 4,5 % après une hausse en septembre, en se disant prête à le relever encore [2][3] : une hausse renchérirait les crédits immobiliers et soutiendrait la couronne.",
-    "sources": [
-      {
-        "short": "Norges Bank",
-        "name": "Norges Bank, calendrier des décisions de taux : 17 décembre 2026",
-        "url": "https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/26-12-17/"
-      },
-      {
-        "short": "Norges Bank",
-        "name": "Norges Bank, communiqué sur la décision de taux du 5 novembre 2026",
-        "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-11-05-rate/"
-      },
-      {
-        "short": "Morningstar (Dow Jones)",
-        "name": "Morningstar (Dow Jones), « Norges Bank Holds Key Interest Rate, Signals Readiness to Tighten » (5 nov. 2026)",
-        "url": "https://www.morningstar.com/news/dow-jones/202611054081/norges-bank-holds-key-interest-rate-signals-readiness-to-tighten-update"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-micron-resultats-t1",
-    "date": "2026-12-17",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Boise, États-Unis",
-    "title": "Micron publie ses résultats du premier trimestre",
-    "why": "Le fabricant américain de mémoires présente le jeudi 17 décembre après la clôture ses comptes de septembre-novembre [1]. Il vise 61,5 milliards de dollars de chiffre d'affaires (à 1,5 milliard près), après un record de 54,2 milliards au trimestre précédent [2] : ses prévisions diront si la ruée sur les puces pour l'intelligence artificielle tient toujours.",
-    "sources": [
-      {
-        "short": "GlobeNewswire",
-        "name": "Micron Technology (GlobeNewswire), « Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 »",
-        "url": "https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html"
-      },
-      {
-        "short": "SEC",
-        "name": "Micron Technology, formulaire 8-K, communiqué des résultats du quatrième trimestre de l'exercice 2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17-nike-resultats",
-    "date": "2026-12-17",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Beaverton, États-Unis",
-    "title": "Nike publie ses résultats du deuxième trimestre",
-    "why": "Nike publie le jeudi 17 décembre, vers 13 h 15 (heure du Pacifique), après la clôture de Wall Street, ses comptes du deuxième trimestre de son exercice 2027 (septembre-novembre) [1][2]. Ils couvrent le début de la saison des fêtes et diront si la demande de chaussures et de vêtements de sport résiste aux droits de douane et à l'inflation.",
-    "sources": [
-      {
-        "short": "Nike",
-        "name": "NIKE, Inc., « NIKE, Inc. Announces Second Quarter Fiscal 2027 Earnings and Conference Call » (communiqué, 20 nov. 2026)",
-        "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
-      },
-      {
-        "short": "Stockhouse",
-        "name": "Stockhouse, reprise du communiqué de Nike (20 nov. 2026)",
-        "url": "https://stockhouse.com/news/press-releases/2026/11/20/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-18-banque-du-japon-taux",
-    "date": "2026-12-18",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Tokyo, Japon",
-    "title": "Japon : dernière décision de taux de l'année de la Banque du Japon",
-    "why": "La dernière réunion de l'année se tient les 17 et 18 décembre, avec la décision le vendredi 18 [1][2]. Le taux directeur est à 1,25 % [3] : une hausse soutiendrait le yen, très faible face au dollar, et ferait monter les taux d'emprunt au Japon, dont les investisseurs placent beaucoup d'argent à l'étranger.",
-    "sources": [
-      {
-        "short": "Banque du Japon",
-        "name": "Bank of Japan (banque centrale), « Monetary Policy Meetings »",
-        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/"
-      },
-      {
-        "short": "Finance Calendar",
-        "name": "Finance Calendar, « Bank of Japan Rate Decision December 2026 »",
-        "url": "https://www.financecalendar.com/?p=1260"
-      },
-      {
-        "short": "Universal Asset Owners",
-        "name": "Universal Asset Owners, « Bank of Japan holds 1.25%: GPIF, insurers, yen carry »",
-        "url": "https://www.universalassetowners.com/newsroom/bank-of-japan-holds-1-25-gpif-insurers-yen-carry/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-18-russie-banque-centrale",
-    "date": "2026-12-18",
-    "theme": "fin",
-    "region": "Europe",
-    "place": "Moscou, Russie",
-    "title": "Russie : dernière décision de taux de l'année de la banque centrale",
-    "why": "La Banque de Russie annonce le 18 décembre à 13 h 30 (heure de Moscou) sa dernière décision de l'année [1][2]. Elle avait laissé son taux directeur à 14 % le 23 octobre et relevé sa prévision d'inflation pour 2026 [2] : son choix fixe le coût du crédit pour les entreprises et les ménages russes, et pèse sur le rouble.",
-    "sources": [
-      {
-        "short": "Banque de Russie",
-        "name": "Banque de Russie, « Calendar of key rate decisions »",
-        "url": "https://www.cbr.ru/eng/dkp/cal_mp/"
-      },
-      {
-        "short": "Yahoo Finance (Reuters)",
-        "name": "Yahoo Finance (Reuters), « Russian central bank keeps key rate on hold at 14%, raises 2026 inflation forecast »",
-        "url": "https://finance.yahoo.com/news/russian-central-bank-keeps-key-155153111.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-23-belgique-inflation-decembre",
-    "date": "2026-12-23",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Bruxelles, Belgique (Statbel)",
-    "title": "Belgique : l'inflation de décembre et l'indexation des salaires",
-    "why": "Statbel publie le 23 décembre l'indice des prix de décembre ; une nouvelle indexation des salaires et allocations est attendue ce mois-ci [1]. En novembre, l'inflation belge est restée au-dessus de 5 % (5,09 %), tirée par l'énergie (+33,7 % sur un an) [2] : elle pèse sur le coût du travail des entreprises.",
-    "verify": "Date du 23 décembre et indexation attendue données par loonindex.be ; le calendrier officiel de Statbel n'a pas pu être consulté.",
-    "sources": [
-      {
-        "short": "Loonindex",
-        "name": "Loonindex.be, « Loonindex : volgende indexering verwacht in december 2026 » (prochain indice Statbel le 23 déc. 2026)",
-        "url": "https://www.loonindex.be/"
-      },
-      {
-        "short": "Brussels Times",
-        "name": "The Brussels Times, « Belgian inflation falls in November but remains above 5% » (27 nov. 2026)",
-        "url": "https://www.brusselstimes.com/belgium/2426047/belgian-inflation-falls-in-november-but-remains-above-5"
+        "short": "Axios",
+        "name": "Axios, « Trump to meet Israel's Gadi Eisenkot at Mar-a-Lago as he weighs Iran strikes » (13 décembre 2026)",
+        "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
       }
     ]
   },
@@ -784,7 +85,6 @@ window.GEOCO.agenda = [
     "place": "Madrid",
     "title": "Espagne : date limite pour l'installation du nouveau Parlement",
     "why": "La Constitution impose de convoquer le nouveau Congrès des députés dans les 25 jours qui suivent les élections [2] : selon l’agence EFE, le Congrès et le Sénat issus du scrutin du 29 novembre doivent donc être constitués au plus tard ce jour-là [1]. C’est le point de départ de l’investiture : le débat pour élire Feijóo pourrait se tenir les 4 et 5 janvier, ou les 7 et 8 janvier [1].",
-    "news": "2026-11-30-espagne-feijoo-gagne-legislatives",
     "sources": [
       {
         "short": "Infobae / EFE",
@@ -799,19 +99,112 @@ window.GEOCO.agenda = [
     ]
   },
   {
-    "id": "2026-12-24-altria-imperial-date-limite",
+    "id": "2026-12-23-roumanie-budget-responsabilite",
+    "date": "2026-12-23",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Bucarest, Roumanie",
+    "title": "Roumanie : le gouvernement joue sa place sur le budget 2027",
+    "why": "Le Premier ministre Luca Niculescu engage sa responsabilité devant le Parlement le 22 ou le 23 décembre [1][2]. Si une motion de censure passait, le pays commencerait l'année sans gouvernement stable ni budget, et emprunterait plus cher.",
+    "news": "2026-12-22-roumanie-budget-2027-gouvernement-engage-sa-responsabilite",
+    "sources": [
+      {
+        "short": "Toute l'Europe",
+        "name": "Toute l'Europe, « L'agenda européen : les principaux événements prévus du 21 au 27 décembre 2026 »",
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/l-agenda-europeen-les-principaux-evenements-prevus-du-21-au-27-decembre-2026/"
+      },
+      {
+        "short": "Romania Journal",
+        "name": "The Romania Journal, « Grindeanu: Cabinet to Assume Responsibility for 2027 Budget! » (décembre 2026)",
+        "url": "https://www.romaniajournal.ro/politics/grindeanu-cabinet-to-assume-responsibility-for-2027-budget/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-etats-unis-pib-inflation-pce",
+    "date": "2026-12-23",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "États-Unis : croissance de l'été et inflation de novembre",
+    "why": "La croissance du 3e trimestre est publiée à 8 h 30, heure de Washington [1]. L'inflation PCE, l'indice préféré de la Fed, est attendue à 3,7 % sur un an [2] : au-dessus, le taux à 10 ans pourrait encore grimper, et les crédits avec lui.",
+    "news": "2026-12-22-wall-street-quatrieme-hausse-taux-5-pour-cent",
+    "sources": [
+      {
+        "short": "BEA",
+        "name": "Bureau of Economic Analysis, calendrier des publications",
+        "url": "https://www.bea.gov/news/schedule"
+      },
+      {
+        "short": "Plus500",
+        "name": "Plus500, « 21 Dec Week Ahead: PCE Inflation, US GDP & a Near-5% Treasury Yield » (décembre 2026)",
+        "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-imperial-altria-offre-ferme",
     "date": "2026-12-24",
     "theme": "fin",
     "region": "Europe",
     "place": "Londres, Royaume-Uni",
-    "title": "Tabac : date limite pour une offre d'Altria sur Imperial Brands",
-    "why": "Selon les règles boursières britanniques, Altria a jusqu'au 24 décembre à 17 heures (Londres) pour déposer une offre ferme sur Imperial Brands ou y renoncer [1]. Une offre créerait un nouveau géant mondial du tabac ; un renoncement pourrait effacer le bond de 13,3 % de l'action Imperial du 26 novembre [1].",
-    "news": "2026-11-27-altria-imperial-brands-tabac",
+    "title": "Tabac : dernier jour pour racheter Imperial Brands",
+    "why": "Altria et Japan Tobacco ont jusqu'à 17 heures (Londres) pour déposer une offre ferme sur Imperial Brands ou y renoncer, après quatre refus [1][2]. Un accord créerait un partage mondial du tabac ; un abandon ferait sans doute retomber l'action.",
+    "news": "2026-12-22-imperial-brands-quatrieme-offre-altria-japan-tobacco",
     "sources": [
       {
-        "short": "Reuters (US News)",
-        "name": "Reuters (US News), « US Marlboro Maker Altria Explores Imperial Cash Bid, Possible Carve-Up » (26 novembre 2026)",
-        "url": "https://www.usnews.com/news/top-news/articles/2026-11-26/marlboro-maker-altria-explores-takeover-of-uks-imperial-brands"
+        "short": "Altria",
+        "name": "Altria (communiqué), « Altria Announces Further Improved Possible Offer for Imperial Brands plc » (21 décembre 2026)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/altria-announces-further-improved-possible-071100097.html"
+      },
+      {
+        "short": "Japan Times",
+        "name": "The Japan Times, « Imperial Brands rejects latest bid by Altria Group and Japan Tobacco » (22 décembre 2026)",
+        "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-ukraine-treve-de-noel",
+    "date": "2026-12-24",
+    "end": "2026-12-26",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Ukraine et Russie",
+    "title": "Ukraine : trêve de Noël annoncée par Moscou",
+    "why": "La Russie dit suspendre ses attaques du 24 au 26 décembre si l'Ukraine fait de même [1]. Un test avant la reprise des discussions à trois, espérée après les fêtes [2].",
+    "news": "2026-12-22-ukraine-canada-3-milliards-budget-2027-treve-noel",
+    "sources": [
+      {
+        "short": "Nacionale",
+        "name": "Nacionale, « Is there a Christmas ceasefire in Ukraine? » (décembre 2026)",
+        "url": "https://www.nacionale.com/en/articles/is-there-a-christmas-ceasefire-in-ukraine-december-24-26-russia-truce-dates"
+      },
+      {
+        "short": "Free Press Journal",
+        "name": "The Free Press Journal, « Russia Welcomes US Mediation, Eyes Fresh Trilateral Ukraine Peace Talks After Christmas & New Year » (décembre 2026)",
+        "url": "https://www.freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-fidji-dissolution-parlement",
+    "date": "2026-12-24",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Suva, Fidji",
+    "title": "Fidji : le Parlement est dissous avant les élections",
+    "why": "Le Premier ministre Sitiveni Rabuka met fin à la législature le 24 décembre [1]. Le vote est annoncé pour le 3 février, avec un référendum sur la Constitution [2], dans un archipel que la Chine et l'Australie courtisent.",
+    "sources": [
+      {
+        "short": "PINA",
+        "name": "PINA, « Fiji PM confirms 24 December dissolution of Parliament » (10 décembre 2026)",
+        "url": "https://pina.com.fj/2026/12/10/fiji-pm-confirms-24-december-dissolution-of-parliament/"
+      },
+      {
+        "short": "RNZ",
+        "name": "RNZ, « Fiji finally sets a date for general election, referendum »",
+        "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum"
       }
     ]
   },
@@ -837,27 +230,6 @@ window.GEOCO.agenda = [
     ]
   },
   {
-    "id": "2026-12-31-mongolie-ganqimaodu-travaux",
-    "date": "2026-12-31",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Ganqimaodu, frontière Chine-Mongolie",
-    "title": "Fin possible des travaux au poste frontière de Ganqimaodu",
-    "why": "Selon l'ambassade de Chine citée par l'AP, les travaux de modernisation qui ralentissent les camions pourraient durer jusqu'à fin décembre. Tant qu'ils durent, les exportations de cuivre d'Oyu Tolgoi vers la Chine restent freinées, avec des pertes pouvant atteindre 1,2 milliard de dollars d'ici la fin de l'année [1][2].",
-    "sources": [
-      {
-        "short": "AP (ABC News)",
-        "name": "AP via ABC News, « Mongolian mining company says copper exports have dropped due to China border restrictions »",
-        "url": "https://abcnews.com/Technology/wireStory/mongolian-mining-company-copper-exports-dropped-due-china-137666814"
-      },
-      {
-        "short": "Fortune",
-        "name": "Fortune, 29 octobre 2026",
-        "url": "https://fortune.com/2026/10/29/mongolia-300-million-copper-exports-china-border-1-2-billion/"
-      }
-    ]
-  },
-  {
     "id": "2026-12-31-onu-fin-mandat-guterres",
     "date": "2026-12-31",
     "theme": "geo",
@@ -870,6 +242,279 @@ window.GEOCO.agenda = [
         "short": "Reuters",
         "name": "Reuters (via The Korea Herald), course au secrétariat général de l'ONU (21 novembre 2026)",
         "url": "https://www.koreaherald.com/article/10943238"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-liban-retrait-finul",
+    "date": "2026-12-31",
+    "theme": "geo",
+    "region": "Moyen-Orient",
+    "place": "Naqoura, Liban",
+    "title": "Liban : les Casques bleus commencent à partir",
+    "why": "La Finul, où servent environ 700 Français, entame son retrait [1][2]. Sans force pour la remplacer, le sud du Liban se retrouverait sans témoin entre Israël et le Hezbollah.",
+    "news": "2026-12-22-macron-liban-casques-bleus-apres-finul",
+    "sources": [
+      {
+        "short": "Franceinfo",
+        "name": "Franceinfo, « Pourquoi Emmanuel Macron se rend-il au Liban […] ? » (21 décembre 2026)",
+        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html"
+      },
+      {
+        "short": "CNews",
+        "name": "CNews, « Emmanuel Macron est arrivé au Liban » (21 décembre 2026)",
+        "url": "https://www.cnews.fr/monde/2026-12-21/pourquoi-emmanuel-macron-se-rend-il-aupres-des-troupes-francaises-ce-lundi-au"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-bangladesh-retour-hasina",
+    "date": "2026-12-31",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Dacca, Bangladesh",
+    "title": "Bangladesh : la date limite que s'est fixée Sheikh Hasina pour rentrer",
+    "why": "L'ex-Première ministre, condamnée à mort, a promis de rentrer d'Inde d'ici le 31 décembre [1]. Son arrivée pourrait embraser le pays, grand fournisseur de vêtements de l'Europe.",
+    "news": "2026-12-22-bangladesh-hasina-retour-affrontements-gopalganj",
+    "sources": [
+      {
+        "short": "Reuters (US News)",
+        "name": "US News (Reuters), « Six Killed in Bangladesh as Supporters of Former PM Hasina Clash With Security Forces » (19 décembre 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-canada-droits-auto-50",
+    "date": "2027-01-01",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Ottawa, Canada",
+    "title": "Droits de douane américains de 50 % sur les voitures et l’acier canadiens",
+    "why": "Sauf accord ou report, les droits sur l’automobile canadienne passent de 25 % à 50 % [1][2] : un choc pour les usines de l’Ontario et les prix des voitures en Amérique du Nord.",
+    "news": "2026-12-21-canada-droits-de-douane-auto-50-carney",
+    "sources": [
+      {
+        "short": "CNBC",
+        "name": "CNBC, article sur la hausse des droits de douane visant l'automobile canadienne (24 août 2026)",
+        "url": "https://www.cnbc.com/2026/08/24/trump-canada-auto-tariffs-trade-war.html"
+      },
+      {
+        "short": "WCAX (AP)",
+        "name": "WCAX (AP), « Trump could delay 50% tariffs on Canadian vehicles, US ambassador says » (18 décembre 2026)",
+        "url": "https://wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-iran-ormuz-interdiction-israel",
+    "date": "2027-01-01",
+    "theme": "geo",
+    "region": "Moyen-Orient",
+    "place": "Détroit d’Ormuz",
+    "title": "L’Iran interdit Ormuz aux navires passés par Israël",
+    "why": "Pendant 24 mois, Téhéran veut fermer le détroit aux navires qui font escale dans des ports israéliens [1] : un risque de plus pour le fret et l’assurance maritime dans le Golfe.",
+    "news": "2026-12-21-iran-penurie-gaz-administrations-fermees-ormuz",
+    "sources": [
+      {
+        "short": "Al Jazeera",
+        "name": "Al Jazeera, « Iran's 24-month Hormuz ban on ships visiting Israeli ports: What we know » (11 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-03-etats-unis-chambre-president",
+    "date": "2027-01-03",
+    "theme": "geo",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "La nouvelle Chambre démocrate élit son président",
+    "why": "Après les élections de mi-mandat, Hakeem Jeffries doit succéder à Mike Johnson [1][2] : Donald Trump perd le contrôle du Congrès, qui vote le budget et les droits de douane.",
+    "news": "2026-12-21-etats-unis-trump-rapport-fraude-electorale",
+    "sources": [
+      {
+        "short": "OPB/NPR",
+        "name": "OPB/NPR, « Democrats win full control of Congress » (4 novembre 2026)",
+        "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+      },
+      {
+        "short": "OPB (NPR)",
+        "name": "OPB, « Democrat Hakeem Jeffries is nominated to become House speaker, a historic first » (18 novembre 2026)",
+        "url": "https://www.opb.org/article/2026/11/18/democrat-hakeem-jeffries-is-nominated-to-become-house-speaker-a-historic-first/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-06-zone-euro-inflation-decembre",
+    "date": "2027-01-06",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Luxembourg (Eurostat)",
+    "title": "Zone euro : première estimation de l'inflation de décembre",
+    "why": "Eurostat publie le chiffre le 6 janvier ; en novembre, l'inflation était à 3,7 % [1]. Un nouveau recul donnerait un peu d'air à la BCE, qui se réunit les 3 et 4 février [2].",
+    "sources": [
+      {
+        "short": "Eurostat",
+        "name": "Eurostat, « Euro area annual inflation down to 3.7% » (1er décembre 2026)",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
+      },
+      {
+        "short": "BCE",
+        "name": "Banque centrale européenne, calendrier des réunions",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-08-etats-unis-emploi-decembre",
+    "date": "2027-01-08",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "États-Unis : l'emploi de décembre",
+    "why": "Le rapport tombe à 8 h 30, heure de Washington [1][2]. Après 6 000 emplois perdus en novembre, un nouveau recul compliquerait la hausse de taux que les marchés attendent de la Fed fin janvier.",
+    "sources": [
+      {
+        "short": "Chartwatch",
+        "name": "Chartwatch, « CPI Release Dates: Next CPI Dec 10, Jobs Report Jan 8 »",
+        "url": "https://chartwatch.tv/cpi-nfp-release-dates"
+      },
+      {
+        "short": "Fresh Calendars",
+        "name": "Fresh Calendars, « BLS Jobs Report Schedule 2027: First Release Jan. 8 »",
+        "url": "https://freshcalendars.com/news/jobs-report-november-6-2026-time-bls-release-schedule-2027/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-09-argentine-remboursement-dette",
+    "date": "2027-01-09",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Buenos Aires, Argentine",
+    "title": "Argentine : 4,4 milliards de dollars à rembourser",
+    "why": "Buenos Aires compte sur le FMI et sur un accord avec la Chine pour payer ses créanciers [1][2]. Un accroc relancerait la peur d'un défaut et ferait chuter le peso.",
+    "news": "2026-12-22-argentine-9-janvier-4-4-milliards-swap-chinois",
+    "sources": [
+      {
+        "short": "Río Negro",
+        "name": "Diario Río Negro, « Swap chino, FMI y reservas » (décembre 2026)",
+        "url": "https://www.rionegro.com.ar/economia/swap-chino-fmi-y-reservas-como-se-arma-el-pago-de-deuda-del-9-de-enero-de-2027-4843555/"
+      },
+      {
+        "short": "iProfesional",
+        "name": "iProfesional, « Caputo reveló cómo pagará el vencimiento de deuda de enero » (2026)",
+        "url": "https://www.iprofesional.com/finanzas/470053-deuda-us4400-millones-como-hara-gobierno-pagar-sin-usar-reservas-central-noviembre-2026"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-10-etats-unis-chine-fin-treve",
+    "date": "2027-01-10",
+    "theme": "mix",
+    "region": "Asie",
+    "place": "Washington et Pékin",
+    "title": "Fin de la trêve commerciale entre les États-Unis et la Chine",
+    "why": "Sans prolongation, les droits de douane et les restrictions chinoises sur les terres rares pourraient revenir [2]. Les deux pays disent travailler à un nouveau délai [1], mais la loi américaine sur les puces complique les choses.",
+    "news": "2026-12-22-etats-unis-congres-puces-ia-chine-331-0",
+    "sources": [
+      {
+        "short": "Fortune",
+        "name": "Fortune, « China confirms U.S. trade truce extension talks ahead of Jan. 10 tariff deadline » (18 décembre 2026)",
+        "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+      },
+      {
+        "short": "Nacionale",
+        "name": "Nacionale, « Will Trump and Xi extend the trade truce? » (décembre 2026)",
+        "url": "https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-14-jpmorgan-resultats",
+    "date": "2027-01-14",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "New York, États-Unis",
+    "title": "JPMorgan ouvre la saison des résultats",
+    "why": "La première banque américaine publie ses comptes avant l'ouverture [1]. Elle dira si ménages et entreprises remboursent encore bien leurs crédits, avec un taux américain à 10 ans autour de 5 %.",
+    "sources": [
+      {
+        "short": "Wall Street Horizon",
+        "name": "Wall Street Horizon, « JPMorgan Chase & Co Earnings Date »",
+        "url": "https://www.wallstreethorizon.com/jpmorgan-earnings-calendar"
+      },
+      {
+        "short": "Yahoo Finance",
+        "name": "Yahoo Finance, calendrier des résultats du 14 janvier 2027",
+        "url": "https://finance.yahoo.com/calendar/earnings?from=2026-12-22&to=2027-01-20&day=2027-01-14"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-18-forum-davos",
+    "date": "2027-01-18",
+    "end": "2027-01-22",
+    "theme": "mix",
+    "region": "Europe",
+    "place": "Davos, Suisse",
+    "title": "Forum économique mondial de Davos",
+    "why": "Chefs d'État et grands patrons se retrouvent du 18 au 22 janvier [1][2]. C'est souvent là que se dessinent les accords sur les droits de douane, l'énergie et l'IA.",
+    "sources": [
+      {
+        "short": "The Davos Cabinet",
+        "name": "The Davos Cabinet, « Davos 2027 Dates: 18 to 22 January 2027 »",
+        "url": "https://thedavoscabinet.com/editorial/davos-2027-dates-and-how-the-week-works/"
+      },
+      {
+        "short": "Davos Access",
+        "name": "Davos Access, « Davos 2027 Dates: 18 to 22 January »",
+        "url": "https://davosaccess.com/davos-2027"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-27-fed-decision-taux",
+    "date": "2027-01-27",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "États-Unis : première décision de la Fed en 2027",
+    "why": "Les marchés voient 83 % de chances d'une nouvelle hausse [2], à l'issue de la réunion des 26 et 27 janvier [1]. Le dollar et les crédits du monde entier suivraient.",
+    "news": "2026-12-22-wall-street-quatrieme-hausse-taux-5-pour-cent",
+    "sources": [
+      {
+        "short": "YX Insights",
+        "name": "YX Insights, « FOMC January 2027 »",
+        "url": "https://www.yxinsights.com/p/fomc-january-2027"
+      },
+      {
+        "short": "Daily Letter",
+        "name": "The Daily Letter, « 10 Year Treasury Yield Closes at 5.02 Percent » (21 décembre 2026)",
+        "url": "https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-28-nexans-assemblee-xignux",
+    "date": "2027-01-28",
+    "theme": "fin",
+    "region": "Europe",
+    "place": "Paris, France",
+    "title": "Nexans : les actionnaires votent l’entrée du mexicain Xignux",
+    "why": "L’assemblée générale doit approuver, aux deux tiers des voix, l’augmentation de capital réservée à Xignux, qui finance une partie du rachat de Viakable [1][2].",
+    "news": "2026-12-21-nexans-xignux-entre-au-capital",
+    "sources": [
+      {
+        "short": "GlobeNewswire (Nexans)",
+        "name": "GlobeNewswire (communiqué Nexans), « Nexans annonce une structure de financement révisée pour l'acquisition de Viakable, Xignux deviendra actionnaire de Nexans » (18 décembre 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424178/0/fr/nexans-annonce-une-structure-de-financement-r%C3%A9vis%C3%A9e-pour-l-acquisition-de-viakable-xignux-deviendra-actionnaire-de-nexans.html"
+      },
+      {
+        "short": "Upside24",
+        "name": "Upside24, « Nexans ne demande plus que 1,5Md€ à ses actionnaires pour racheter Viakable » (décembre 2026)",
+        "url": "https://www.upside24.com/articles/nexans-reduit-augmentation-capital-xignux-actionnaire"
       }
     ]
   },
