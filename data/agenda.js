@@ -8,50 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-22-iran-administrations-fermees",
-    "date": "2026-12-22",
-    "theme": "mix",
-    "region": "Moyen-Orient",
-    "place": "Téhéran, Iran",
-    "title": "Iran : administrations fermées dans tout le pays pour économiser le gaz",
-    "why": "Troisième jour férié d’urgence de l’hiver : le gouvernement ferme les bureaux pour économiser du gaz, signe d’une crise énergétique liée à la guerre et au blocus américain [1][2].",
-    "news": "2026-12-21-iran-penurie-gaz-administrations-fermees-ormuz",
-    "sources": [
-      {
-        "short": "CBS News",
-        "name": "CBS News, « Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten » (20 décembre 2026)",
-        "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/"
-      },
-      {
-        "short": "The National",
-        "name": "The National, « Iran shuts government offices again as war-hit energy supplies come under strain » (21 décembre 2026)",
-        "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-22-trump-eisenkot-mar-a-lago",
-    "date": "2026-12-22",
-    "theme": "geo",
-    "region": "Moyen-Orient",
-    "place": "Mar-a-Lago, États-Unis",
-    "title": "Trump rencontre le Premier ministre israélien Eisenkot",
-    "why": "Première rencontre entre les deux dirigeants, à 16 heures en Floride [1]. De nouvelles frappes sur l'Iran sont sur la table [2] : une décision qui jouerait aussitôt sur le prix du pétrole et sur la trêve à Gaza.",
-    "news": "2026-12-22-trump-eisenkot-mar-a-lago-iran-ormuz",
-    "sources": [
-      {
-        "short": "Reuters (US News)",
-        "name": "US News (Reuters), « Israeli PM Eisenkot to Meet Trump on December 22, His Office Says » (17 décembre 2026)",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-17/israeli-pm-eisenkot-to-meet-trump-on-december-22-his-office-says"
-      },
-      {
-        "short": "Axios",
-        "name": "Axios, « Trump to meet Israel's Gadi Eisenkot at Mar-a-Lago as he weighs Iran strikes » (13 décembre 2026)",
-        "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
-      }
-    ]
-  },
-  {
     "id": "2026-12-23-thailande-banque-centrale",
     "date": "2026-12-23",
     "theme": "fin",
@@ -105,7 +61,7 @@ window.GEOCO.agenda = [
     "region": "Europe",
     "place": "Bucarest, Roumanie",
     "title": "Roumanie : le gouvernement joue sa place sur le budget 2027",
-    "why": "Le Premier ministre Luca Niculescu engage sa responsabilité devant le Parlement le 22 ou le 23 décembre [1][2]. Si une motion de censure passait, le pays commencerait l'année sans gouvernement stable ni budget, et emprunterait plus cher.",
+    "why": "Le Premier ministre Luca Niculescu engage sa responsabilité devant le Parlement mercredi 23 décembre [1][3]. Mardi, le parti AUR n'avait pas réuni assez de signatures pour une motion de censure [4]. Si une motion passait malgré tout, le pays commencerait l'année sans gouvernement stable ni budget, et emprunterait plus cher.",
     "news": "2026-12-22-roumanie-budget-2027-gouvernement-engage-sa-responsabilite",
     "sources": [
       {
@@ -117,6 +73,16 @@ window.GEOCO.agenda = [
         "short": "Romania Journal",
         "name": "The Romania Journal, « Grindeanu: Cabinet to Assume Responsibility for 2027 Budget! » (décembre 2026)",
         "url": "https://www.romaniajournal.ro/politics/grindeanu-cabinet-to-assume-responsibility-for-2027-budget/"
+      },
+      {
+        "short": "Atlas News",
+        "name": "Atlas News, « Guvernul își angajează miercuri răspunderea în Parlament pentru bugetul pe 2027 » (décembre 2026)",
+        "url": "https://www.atlasnews.ro/bugetul-pe-2027-angajarea-raspunderii-motiune-aur/"
+      },
+      {
+        "short": "Gazeta de Sud",
+        "name": "Gazeta de Sud, « AUR nu a reușit să strângă semnăturile necesare pentru o moțiune de cenzură împotriva bugetului pe 2027 » (22 décembre 2026)",
+        "url": "https://www.gds.ro/politica/2026-12-22/aur-nu-a-reusit-sa-stranga-semnaturile-necesare-pentru-o-motiune-de-cenzura-impotriva-bugetului-pe-2027/"
       }
     ]
   },
@@ -230,6 +196,29 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-28-italie-senat-budget",
+    "date": "2026-12-28",
+    "end": "2026-12-30",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Rome, Italie",
+    "title": "Italie : vote définitif du budget 2027 au Sénat",
+    "why": "Le Sénat doit adopter sans changement le texte voté par les députés le 22 décembre [1][2]. Sans vote avant le 31 décembre, l'Italie commencerait l'année avec un budget provisoire, ce que les prêteurs n'aiment pas.",
+    "news": "2026-12-23-italie-budget-2027-chambre-210-voix",
+    "sources": [
+      {
+        "short": "QuiFinanza",
+        "name": "QuiFinanza, « La Manovra 2027 è stata approvata alla Camera » (22 décembre 2026)",
+        "url": "https://quifinanza.it/politica/manovra-2027-voto-finale-camera/1029061/"
+      },
+      {
+        "short": "Il Politico Web",
+        "name": "Il Politico Web, « Manovra 2027, fiducia il 21 e voto finale il 22 dicembre » (décembre 2026)",
+        "url": "https://www.ilpoliticoweb.it/manovra-2027-camera-fiducia-voto-finale-22-dicembre/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-onu-fin-mandat-guterres",
     "date": "2026-12-31",
     "theme": "geo",
@@ -281,6 +270,28 @@ window.GEOCO.agenda = [
         "short": "Reuters (US News)",
         "name": "US News (Reuters), « Six Killed in Bangladesh as Supporters of Former PM Hasina Clash With Security Forces » (19 décembre 2026)",
         "url": "https://www.usnews.com/news/world/articles/2026-12-19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-niger-expulsion-mahamid",
+    "date": "2026-12-31",
+    "theme": "geo",
+    "region": "Afrique",
+    "place": "Diffa, Niger",
+    "title": "Niger : date limite donnée aux Arabes Mahamid pour quitter le pays",
+    "why": "Au moins 14 759 personnes ont déjà fui, surtout vers le Nigeria, qui a fermé des postes-frontières [1][2]. Un départ forcé massif déstabiliserait encore la région du lac Tchad, où sévissent des groupes djihadistes.",
+    "news": "2026-12-23-niger-expulse-arabes-mahamid-nigeria-ferme-frontiere",
+    "sources": [
+      {
+        "short": "Human Rights Watch",
+        "name": "Human Rights Watch, « Niger : Une communauté arabe fait l'objet d'une expulsion massive » (22 décembre 2026)",
+        "url": "https://hrw.org/fr/news/2026/12/22/niger-une-communaute-arabe-fait-lobjet-dune-expulsion-massive"
+      },
+      {
+        "short": "Reuters (US News)",
+        "name": "US News (Reuters), « Nigeria Shuts Some Niger Border Crossings Over Refugee Influx » (22 décembre 2026)",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx"
       }
     ]
   },
@@ -432,6 +443,27 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2027-01-13-etats-unis-inflation-decembre",
+    "date": "2027-01-13",
+    "theme": "fin",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "États-Unis : l'inflation de décembre",
+    "why": "C'est le dernier grand chiffre avant la réunion de la Fed des 26 et 27 janvier [1][2]. Des prix encore trop rapides renforceraient l'idée d'une nouvelle hausse des taux, donc de crédits plus chers dans le monde entier.",
+    "sources": [
+      {
+        "short": "Tradoshi",
+        "name": "Tradoshi, « Fed meeting dates 2026-2027 and the trader's economic calendar »",
+        "url": "https://tradoshi.com/en/blog/fed-meeting-dates-economic-calendar"
+      },
+      {
+        "short": "Kagels Trading",
+        "name": "Kagels Trading, « US Economic Calendar: Key Dates This Week and Into 2027 »",
+        "url": "https://kagels-trading.com/blog/economic-calendar/"
+      }
+    ]
+  },
+  {
     "id": "2027-01-14-jpmorgan-resultats",
     "date": "2027-01-14",
     "theme": "fin",
@@ -449,6 +481,27 @@ window.GEOCO.agenda = [
         "short": "Yahoo Finance",
         "name": "Yahoo Finance, calendrier des résultats du 14 janvier 2027",
         "url": "https://finance.yahoo.com/calendar/earnings?from=2026-12-22&to=2027-01-20&day=2027-01-14"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-16-nigeria-presidentielle",
+    "date": "2027-01-16",
+    "theme": "geo",
+    "region": "Afrique",
+    "place": "Abuja, Nigeria",
+    "title": "Nigeria : élection présidentielle et législatives",
+    "why": "Le pays le plus peuplé d'Afrique, grand producteur de pétrole, choisit son président et ses députés [1]. Le sortant Bola Tinubu est donné en tête, mais la vie chère est le premier souci des électeurs [2].",
+    "sources": [
+      {
+        "short": "AFP (EWN)",
+        "name": "EWN (AFP), « Nigeria sets new date for presidential elections » (27 février 2026)",
+        "url": "https://ewn.co.za/2026/02/27/nigeria-sets-new-date-for-presidential-elections"
+      },
+      {
+        "short": "allAfrica",
+        "name": "allAfrica, « Africa: All of Africa Today » (22 décembre 2026)",
+        "url": "https://allafrica.com/stories/202612220127.html"
       }
     ]
   },
@@ -471,6 +524,28 @@ window.GEOCO.agenda = [
         "short": "Davos Access",
         "name": "Davos Access, « Davos 2027 Dates: 18 to 22 January »",
         "url": "https://davosaccess.com/davos-2027"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-22-banque-du-japon",
+    "date": "2027-01-22",
+    "theme": "fin",
+    "region": "Asie",
+    "place": "Tokyo, Japon",
+    "title": "Japon : première décision de taux de l'année",
+    "why": "La Banque du Japon ouvre l'année des grandes banques centrales [1][2]. Après la hausse à 1,5 % de décembre, un nouveau signal ferait bouger le yen, et avec lui les Bourses où des investisseurs placent l'argent emprunté au Japon.",
+    "news": "2026-12-21-japon-banque-du-japon-taux-1-5",
+    "sources": [
+      {
+        "short": "Trade Sider",
+        "name": "Trade Sider, « Central bank calendar 2027: Fed, ECB, BoE, BoJ meeting dates »",
+        "url": "https://www.tradesiderterminal.com/en/central-banks/"
+      },
+      {
+        "short": "Macrosetup",
+        "name": "Macrosetup, « Central bank meeting dates 2027: FOMC, ECB, BoE MPC, RBA »",
+        "url": "https://www.macrosetup.com/central-bank-meeting-dates-2027"
       }
     ]
   },

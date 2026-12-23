@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-23",
+    "file": "lettres/2026-12-23.pdf",
+    "titles": [
+      "L'Iran dit avoir tiré sur une base américaine au Koweït, quatre pétroliers en feu près d'Ormuz : le baril bondit à 93,90 dollars",
+      "« Rien d'immédiat » : après deux heures avec le Premier ministre israélien, Trump écarte pour l'instant de nouvelles frappes sur l'Iran",
+      "Stellantis arrête son usine de Rennes tout le mois de février : une seule voiture à produire, et elle ne se vend pas assez"
+    ],
+    "fileDark": "lettres/2026-12-23-sombre.pdf"
+  },
+  {
     "date": "2026-12-22",
     "file": "lettres/2026-12-22.pdf",
     "titles": [

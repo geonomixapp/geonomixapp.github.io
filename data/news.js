@@ -17,7 +17,2968 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-23-iran-koweit-ali-al-salem-ormuz-petroliers",
+  "date": "2026-12-23",
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Europe",
+   "Asie"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "name": "Ali Al Salem, Koweït",
+    "label": "Koweït",
+    "coords": [
+     47.5208,
+     29.3467
+    ]
+   },
+   {
+    "name": "Détroit d'Ormuz",
+    "label": "Ormuz",
+    "coords": [
+     56.45,
+     26.57
+    ]
+   }
+  ],
+  "title": "L'Iran dit avoir tiré sur une base américaine au Koweït, quatre pétroliers en feu près d'Ormuz : le baril bondit à 93,90 dollars",
+  "summary": "Les Gardiens de la révolution iraniens affirment avoir visé une batterie antimissile américaine sur la base d'Ali Al Salem, au Koweït, et disent que quatre pétroliers ont brûlé près d'Ormuz. Washington prévient que les hostilités peuvent « s'intensifier rapidement ». Le Brent a pris 3,6 % en une séance [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kuwaiti-led_Exercise_Enhances_Combined_Counter-Drone_Capabilities_%289438855%29.jpg/1280px-Kuwaiti-led_Exercise_Enhances_Combined_Counter-Drone_Capabilities_%289438855%29.jpg",
+   "alt": "Tir d'un missile Patriot dans le désert",
+   "caption": "Tir de missile Patriot par des soldats américains lors de l'exercice Sky Shield, au Koweït, en décembre 2025 (photo d'archives)",
+   "credit": "Photo : armée américaine, domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "L'Iran dit avoir lancé des missiles sol-sol contre un système Patriot, l'arme américaine qui sert à abattre les missiles. L'armée koweïtienne confirme avoir combattu des missiles et des drones hostiles, sans dire d'où ils venaient, ni parler de dégâts ou de victimes [4].",
+   "Personne d'indépendant n'a confirmé que le Patriot a été touché [4].",
+   "Téhéran présente ces tirs comme une réponse : il accuse les États-Unis d'une frappe de drone en Irak, lundi 21 décembre, qui a tué trois Iraniens et un Irakien [5].",
+   "En mer, l'agence maritime britannique UKMTO signale qu'un vraquier et un pétrolier ont été touchés lundi par des projectiles inconnus à Ormuz, et ont pris feu. Les Gardiens de la révolution parlent, eux, de quatre pétroliers en flammes [3].",
+   "Mardi 22 décembre, le département d'État américain a appelé ses citoyens dans la région à redoubler de prudence, après des tirs contre des sites liés aux États-Unis au Koweït et à Bahreïn [2].",
+   "Le Brent, le pétrole de référence en Europe, a fini à 93,90 dollars, au plus haut depuis près de trois semaines. Le baril américain WTI a clôturé à 84,34 dollars [6].",
+   "Seule bonne nouvelle : l'ONU annonce des « progrès clairs » avec Téhéran pour laisser passer des navires d'engrais et d'aide [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le conflit ne se joue plus seulement en mer. Quand un pays voisin comme le Koweït se retrouve sous les tirs, tout le Golfe devient une zone à risque, avec ses ports, ses raffineries et ses bases.",
+   "Environ un cinquième du pétrole mondial passe par Ormuz [6]. Chaque navire touché fait monter deux prix à la fois : celui du baril, et celui du voyage, car assureurs et armateurs demandent plus cher pour prendre le risque.",
+   "Le mécanisme préparé par l'ONU vise surtout la nourriture. Des agents maritimes déposeraient des demandes pour les cargaisons d'engrais, et l'ONU préviendrait les armées pour éviter les tirs [7]. Son responsable, Jorge Moreira da Silva, parle de cinq navires par jour, dix jours après un éventuel accord entre l'Iran et les États-Unis [7]. Cet accord politique n'existe pas encore.",
+   "Mercredi matin en Asie, le Brent est un peu redescendu, à 93,42 dollars. La raison : Donald Trump a dit n'avoir aucun projet immédiat contre l'Iran [6]. Le prix suit donc deux nouvelles contraires, les tirs d'un côté, la retenue de Washington de l'autre."
+  ],
+  "forMe": "Un baril plus cher se voit à la pompe en quelques jours, puis dans le prix des livraisons, de l'avion et du chauffage au fioul. Si tu dois voyager dans le Golfe, consulte les conseils du ministère des Affaires étrangères avant de partir.",
+  "figures": [
+   {
+    "value": "93,90 $",
+    "label": "le baril de Brent mardi soir, +3,6 % en une séance",
+    "src": 6
+   },
+   {
+    "value": "4 pétroliers",
+    "label": "en feu près d'Ormuz, selon l'Iran",
+    "src": 3
+   },
+   {
+    "value": "4 morts",
+    "label": "dans la frappe en Irak que Téhéran attribue à Washington",
+    "src": 5
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Janvier 2027",
+    "what": "Donald Trump a dit qu'il déciderait en janvier de la suite à donner face à l'Iran [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Euronews",
+    "name": "Euronews, « US warns hostilities with Iran may escalate rapidly as Iranian attacks and Hormuz clashes intensify » (23 décembre 2026)",
+    "url": "https://euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+   },
+   {
+    "short": "Unbiased Headlines",
+    "name": "Unbiased Headlines, « US Warns Iran Hostilities Could 'Escalate Rapidly' After Iranian Missile Attacks on Kuwait and Bahrain » (22 décembre 2026)",
+    "url": "https://unbiasedheadlines.com/article/us-warns-iran-hostilities-could-escalate-rapidly-after-iranian-missile-attacks"
+   },
+   {
+    "short": "Unbiased Headlines",
+    "name": "Unbiased Headlines, « Brent Rises Near 3% to $93 as Houthis Claim New Saudi Strikes and Iran Says Four Tankers Burned in Hormuz » (22 décembre 2026)",
+    "url": "https://unbiasedheadlines.com/article/brent-rises-near-3-to-93-as-houthis-claim-new-saudi-strikes-and-iran-says-four"
+   },
+   {
+    "short": "Daily Sabah",
+    "name": "Daily Sabah, « Kuwait intercepts attack while Iran takes aim at US Patriot system » (décembre 2026)",
+    "url": "https://dailysabah.com/world/mid-east/kuwait-intercepts-attack-while-iran-takes-aim-at-us-patriot-system"
+   },
+   {
+    "short": "Fox News",
+    "name": "Fox News, « Iran claims missile and drone attack on US base in Kuwait as sirens sound » (décembre 2026)",
+    "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
+   },
+   {
+    "short": "The Nation Thailand",
+    "name": "The Nation, « Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount » (22 décembre 2026)",
+    "url": "https://www.nationthailand.com/news/world/40074950"
+   },
+   {
+    "short": "New Straits Times",
+    "name": "New Straits Times, « UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism » (décembre 2026)",
+    "url": "https://www.nst.com.my/world/world/2026/12/1604478/un-reports-clear-progress-talks-iran-strait-hormuz-mechanism"
+   },
+   {
+    "short": "Axios",
+    "name": "Axios, « Trump says there's \"no immediate plan\" on Iran after meeting Eisenkot » (23 décembre 2026)",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-trump-eisenkot-pas-de-plan-immediat-iran",
+  "date": "2026-12-23",
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Mar-a-Lago, Floride, États-Unis",
+    "label": "Floride",
+    "coords": [
+     -80.037,
+     26.6771
+    ]
+   },
+   {
+    "name": "Jérusalem, Israël",
+    "label": "Israël",
+    "coords": [
+     35.2137,
+     31.7683
+    ]
+   }
+  ],
+  "title": "« Rien d'immédiat » : après deux heures avec le Premier ministre israélien, Trump écarte pour l'instant de nouvelles frappes sur l'Iran",
+  "summary": "Donald Trump a reçu mardi 22 décembre, à Mar-a-Lago, le nouveau Premier ministre israélien Gadi Eisenkot. À la sortie, il assure ne pas avoir de « projet immédiat » contre l'Iran, tout en exigeant que Téhéran « capitule pratiquement ». Et il se moque des accusations de Benjamin Netanyahu contre son successeur [1][2].",
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1280px-Gadi_Eisenkot_2.jpg",
+   "alt": "Portrait de Gadi Eisenkot",
+   "caption": "Gadi Eisenkot, Premier ministre israélien depuis le 10 décembre, en juin 2026",
+   "credit": "Photo : Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "points": [
+   "C'était leur première rencontre. Elle a duré environ deux heures, dans la résidence du président en Floride [1].",
+   "« Nous ne cherchons rien d'immédiat », a dit Donald Trump aux journalistes. Il avait annoncé une décision pour janvier : il dit maintenant qu'il choisira la suite si l'Iran ne « capitule pas pratiquement » [1][2].",
+   "Gadi Eisenkot, ancien chef de l'armée, ne voit pas de menace assez proche pour justifier une nouvelle vague de frappes [1]. Il a toutefois rappelé que l'Iran peut encore enrichir de l'uranium et fabriquer des missiles balistiques [3].",
+   "Benjamin Netanyahu affirme avoir ordonné, le 9 décembre, son dernier jour complet au pouvoir, de préparer une grande attaque contre l'Iran, que le nouveau gouvernement aurait annulée. Eisenkot dément en avoir été informé [2].",
+   "Trump a pris parti : il ne croit pas que Netanyahu aurait attaqué sans le feu vert américain [2]. Il l'accuse aussi de vouloir saboter le nouveau gouvernement [2].",
+   "Le président américain soutiendrait en revanche une action israélienne contre le Hamas si le mouvement refuse de rendre ses armes [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : pour la première fois depuis des mois, Washington et Jérusalem disent en même temps qu'il n'y a pas d'urgence à frapper l'Iran. Cela ne met pas fin à la guerre, mais éloigne le scénario le plus grave.",
+   "Les marchés l'ont compris tout de suite. Le baril, qui venait de bondir de 3,6 %, a reculé dès l'ouverture en Asie mercredi [4]. Une phrase de président vaut parfois plus que plusieurs navires touchés.",
+   "Il y a aussi une bataille intérieure israélienne. Netanyahu, battu, se présente comme celui qui voulait agir. Eisenkot, lui, doit prouver qu'il protège le pays sans relancer une guerre. Le soutien public de Trump l'aide, alors que des partisans de l'ancien Premier ministre manifestent contre son gouvernement (lecture Geonomix).",
+   "La prudence reste de mise. Le même jour, l'Iran revendiquait des tirs contre une base américaine au Koweït [5]. Si un soldat américain est tué, le « rien d'immédiat » peut changer en quelques heures (lecture Geonomix)."
+  ],
+  "forMe": "Moins de risque de guerre ouverte, c'est moins de pression sur le pétrole, donc sur ton plein et tes factures. Mais ce répit tient à des paroles : tant qu'aucun accord n'est signé, les prix peuvent repartir du jour au lendemain.",
+  "figures": [
+   {
+    "value": "2 heures",
+    "label": "la durée du premier tête-à-tête Trump-Eisenkot",
+    "src": 1
+   },
+   {
+    "value": "9 décembre",
+    "label": "le jour où Netanyahu dit avoir préparé une frappe, avant de partir",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Janvier 2027",
+    "what": "Décision attendue de Donald Trump sur l'Iran [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Axios",
+    "name": "Axios, « Trump says there's \"no immediate plan\" on Iran after meeting Eisenkot » (23 décembre 2026)",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+   },
+   {
+    "short": "The Media Line",
+    "name": "The Media Line, « Trump Says No Immediate Plans for Iran Strikes, Accuses Netanyahu of Trying To Sabotage Eisenkot Gov't » (décembre 2026)",
+    "url": "https://themedialine.org/headlines/trump-says-no-immediate-plans-for-iran-strikes-accuses-netanyahu-of-trying-to-sabotage-eisenkot-govt/"
+   },
+   {
+    "short": "Israel.com",
+    "name": "Israel.com, « Trump says no immediate plan on Iran after first meeting with Eisenkot » (décembre 2026)",
+    "url": "https://www.israel.com/news/eisenkot-meets-trump-at-mar-a-lago-12-days-after-taking-office"
+   },
+   {
+    "short": "The Nation Thailand",
+    "name": "The Nation, « Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount » (22 décembre 2026)",
+    "url": "https://www.nationthailand.com/news/world/40074950"
+   },
+   {
+    "short": "Daily Sabah",
+    "name": "Daily Sabah, « Kuwait intercepts attack while Iran takes aim at US Patriot system » (décembre 2026)",
+    "url": "https://dailysabah.com/world/mid-east/kuwait-intercepts-attack-while-iran-takes-aim-at-us-patriot-system"
+   },
+   {
+    "short": "Times of Israel",
+    "name": "The Times of Israel, « In first meeting, Trump lauds Eisenkot's 'tremendous victory,' says no immediate plan to attack Iran » (décembre 2026)",
+    "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-stellantis-rennes-arret-fevrier-2027",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Chartres-de-Bretagne, près de Rennes, France",
+    "label": "France",
+    "coords": [
+     -1.715,
+     48.048
+    ]
+   }
+  ],
+  "title": "Stellantis arrête son usine de Rennes tout le mois de février : une seule voiture à produire, et elle ne se vend pas assez",
+  "summary": "La direction de Stellantis a annoncé mardi 22 décembre l'arrêt complet de l'usine de Rennes-La Janais du 1er au 28 février 2027. Le site est déjà fermé depuis la mi-décembre. Il ne fabrique plus qu'un modèle, la Citroën C5 Aircross, dont les stocks débordent [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Usine_PSA_Rennes_-_vue_a%C3%A9rienne_20171027-01.jpg/1280px-Usine_PSA_Rennes_-_vue_a%C3%A9rienne_20171027-01.jpg",
+   "alt": "Vue aérienne de l'usine automobile de Rennes-La Janais",
+   "caption": "L'usine de Rennes-La Janais, à Chartres-de-Bretagne, vue du ciel le 27 octobre 2017",
+   "credit": "Photo : Pymouss, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "L'annonce a été faite aux élus du personnel lors d'une réunion extraordinaire du comité social et économique [1].",
+   "Le 15 décembre, la direction avait déjà décidé un mois d'arrêt. La production s'est même arrêtée plus tôt que prévu, à cause de stocks trop élevés [2][4].",
+   "La reprise est espérée le 1er mars. Entre début décembre et fin février, les ouvriers n'auront donc travaillé qu'environ un mois [3].",
+   "Selon France 3, le site emploie environ 1 500 salariés, dont 900 sont touchés par l'arrêt de la production [5]. D'autres médias parlent de 1 850 personnes [3].",
+   "Les intérimaires sont les plus exposés : jusqu'à 250 de leurs 360 postes pourraient disparaître, craignent les syndicats [1].",
+   "« Nous sommes très inquiets pour 2027 » : c'est ainsi qu'Ouest-France résume l'humeur dans l'usine [4]. La CFDT demande un calendrier précis et des informations sur le projet avec le chinois Dongfeng [1].",
+   "L'usine de Sochaux, dans le Doubs, perd de son côté huit jours de production [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une usine qui ne fabrique qu'un seul modèle n'a pas de filet. Si ce modèle se vend mal, tout s'arrête, et avec lui les sous-traitants, les transporteurs et les commerces autour.",
+   "Pourquoi fermer plutôt que ralentir ? Une chaîne automobile coûte presque aussi cher à moitié vide que pleine : bâtiments, énergie, machines. Il vaut mieux l'arrêter un mois, écouler les voitures déjà produites, puis repartir (lecture Geonomix).",
+   "L'espoir s'appelle Dongfeng. En mai 2026, Stellantis et le constructeur chinois ont signé un protocole d'accord pour une société commune en Europe, à 51 % Stellantis et 49 % Dongfeng, avec l'idée de produire à Rennes des voitures électriques ou hybrides de la marque chinoise [7]. Un journal évoque un démarrage en 2028 ; aucune date officielle n'est donnée [8].",
+   "C'est un renversement. Hier, les Européens ouvraient des usines en Chine. Demain, des voitures chinoises pourraient sauver une usine bretonne, tout en concurrençant les modèles français dans les concessions (lecture Geonomix)."
+  ],
+  "forMe": "Si tu cherches une voiture, des stocks élevés donnent un argument pour négocier. Si tu travailles dans l'automobile ou chez un sous-traitant, regarde quels modèles sortent de ton usine : c'est ce qui compte le plus pour ton emploi.",
+  "figures": [
+   {
+    "value": "28 jours",
+    "label": "d'arrêt total, du 1er au 28 février 2027",
+    "src": 1
+   },
+   {
+    "value": "1 modèle",
+    "label": "encore fabriqué à Rennes, la Citroën C5 Aircross",
+    "src": 2
+   },
+   {
+    "value": "250 sur 360",
+    "label": "postes d'intérimaires menacés, selon les syndicats",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er mars 2027",
+    "what": "Reprise espérée de la production à Rennes [3]."
+   }
+  ],
+  "markets": {
+   "items": [
+    {
+     "name": "Stellantis",
+     "ticker": "STLAP",
+     "why": "L'arrêt de Rennes évite d'ajouter des voitures à des stocks déjà élevés, mais une usine fermée coûte de l'argent sans rien rapporter [2]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Rennes Infos Autrement",
+    "name": "Rennes Infos Autrement, « Stellantis Rennes : l'usine à l'arrêt durant tout le mois de février » (22 décembre 2026)",
+    "url": "https://www.rennes-infos-autrement.fr/stellantis-rennes-lusine-a-larret-durant-tout-le-mois-de-fevrier/"
+   },
+   {
+    "short": "Ouest-France",
+    "name": "Ouest-France, « Marché au ralenti, stocks, batteries… L'usine automobile du groupe Stellantis à Rennes met sa production à l'arrêt pendant quatre semaines » (décembre 2026)",
+    "url": "https://www.ouest-france.fr/economie/entreprises/psa/marche-au-ralenti-stocks-batteries-lusine-automobile-du-groupe-stellantis-a-rennes-met-sa-production-a-larret-pendant-quatre-semaines-eced4ef4-f247-11f1-bc2f-c3f38f7e51a5"
+   },
+   {
+    "short": "Numerama",
+    "name": "Numerama (Kiosk News), « Pendant que le gouvernement se veut rassurant, Stellantis ferme son usine de Rennes pour un mois de plus » (décembre 2026)",
+    "url": "https://kiosknews.app/article/53f0ff3fa4f0edb6"
+   },
+   {
+    "short": "Ouest-France",
+    "name": "Ouest-France, « “Nous sommes très inquiets pour 2027” : l'usine Stellantis de Rennes ferme pour un mois d'arrêt dès ce soir » (décembre 2026)",
+    "url": "https://www.ouest-france.fr/economie/entreprises/psa/nous-sommes-tres-inquiets-pour-2027-lusine-stellantis-de-rennes-ferme-pour-un-mois-darret-des-ce-soir-deux-jours-plus-tot-que-prevu-ed95be80-f4c3-11f1-af69-3079f260c458"
+   },
+   {
+    "short": "France 3 (franceinfo)",
+    "name": "France 3 Bretagne, « “Ce sera certainement du jamais vu” : l'usine Stellantis de Rennes menacée par de nouvelles semaines de chômage technique » (décembre 2026)",
+    "url": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/ce-sera-certainement-du-jamais-vu-face-a-l-effondrement-des-ventes-l-usine-stellantis-de-rennes-menacee-par-de-nouvelles-semaines-de-chomage-technique-3469814.html"
+   },
+   {
+    "short": "Stéphane Larue",
+    "name": "Stéphane Larue, « Stellantis Rennes s'arrête tout février 2027, Sochaux perd huit jours de production » (décembre 2026)",
+    "url": "https://stephanelarue.com/stellantis-rennes-s-arrete-tout-fevrier-2027-sochaux-perd-huit-jours-de-production"
+   },
+   {
+    "short": "Auto Infos",
+    "name": "Auto Infos, « Stellantis ouvre en grand les portes de la France au Chinois Dongfeng » (mai 2026)",
+    "url": "https://www.auto-infos.fr/article/stellantis-ouvre-en-grand-les-portes-de-la-france-au-chinois-dongfeng.292049"
+   },
+   {
+    "short": "Le Journal des entreprises",
+    "name": "Le Journal des entreprises, « L'usine Stellantis de Rennes-La Janais va bien produire un véhicule du chinois Dongfeng » (2026)",
+    "url": "https://www.lejournaldesentreprises.com/article/lusine-stellantis-de-rennes-la-janais-va-bien-produire-un-vehicule-du-chinois-dongfeng-2143082"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-ue-asml-loi-match-pays-bas-refusent",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "mix",
+  "zones": [
+   "Europe",
+   "Asie",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Veldhoven, Pays-Bas",
+    "label": "Pays-Bas",
+    "coords": [
+     5.4046,
+     51.4087
+    ]
+   },
+   {
+    "name": "Bruxelles, Belgique",
+    "label": "Bruxelles",
+    "coords": [
+     4.3517,
+     50.8503
+    ]
+   }
+  ],
+  "title": "Puces : Bruxelles et La Haye se dressent contre la loi américaine qui vise ASML, le champion européen",
+  "summary": "Au lendemain du vote du Congrès américain, Ursula von der Leyen « regrette » une loi qui forcerait l'Europe à limiter ses ventes de machines à puces à la Chine. Le gouvernement néerlandais parle d'une « mauvaise nouvelle ». En jeu : ASML, qui réalise environ 30 % de ses ventes en Chine [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/ASML_headquarters_Veldhoven.jpg/1280px-ASML_headquarters_Veldhoven.jpg",
+   "alt": "Le siège d'ASML à Veldhoven",
+   "caption": "Le siège d'ASML à Veldhoven, aux Pays-Bas, en mai 2008",
+   "credit": "Photo : A ansems, domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "La loi, appelée MATCH Act, a été adoptée lundi 21 décembre par 331 voix contre 0 à la Chambre des représentants. Il ne manque que la signature de Donald Trump [3][4].",
+   "Elle donne 150 jours aux alliés, dont les Pays-Bas et le Japon, pour copier les règles américaines sur les machines qui gravent les puces les plus avancées [3].",
+   "La Commission européenne y voit une loi « extraterritoriale » : des élus américains décideraient de ce qu'une entreprise européenne peut vendre depuis l'Europe [1].",
+   "Ursula von der Leyen espère encore un compromis avant l'entrée en vigueur [1]. António Costa, président du Conseil européen, promet de s'opposer à toute application qui nuirait à l'Union [3].",
+   "Aux Pays-Bas, le gouvernement de Rob Jetten juge le texte inutile et peu judicieux [2]. Son ministre du Commerce, Sjoerd Sjoerdsma, avait prévenu : « On ne dictera pas aux Pays-Bas ce qu'ils doivent faire » [5].",
+   "ASML craint de ne plus pouvoir bien entretenir ses machines déjà installées en Chine. Le groupe garde toutefois son plan pour 2027 : augmenter de 30 % sa capacité de production de machines dites DUV [6].",
+   "L'action ASML a perdu jusqu'à 4,5 % en Bourse après le vote [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les États-Unis et la Chine se battent pour les puces, mais c'est une entreprise européenne qui pourrait payer l'addition.",
+   "ASML fabrique les machines qui dessinent les circuits sur le silicium. Vendre une machine n'est que le début : il faut ensuite la régler, la réparer, changer ses pièces. Couper l'entretien reviendrait donc à éteindre peu à peu des usines chinoises déjà équipées (lecture Geonomix).",
+   "L'Europe est coincée. Si elle obéit, elle perd des ventes et risque la colère de Pékin, qui a promis des contre-mesures. Si elle refuse, Washington peut imposer ses règles aux machines qui contiennent des pièces américaines (lecture Geonomix).",
+   "Tout dépend maintenant de Donald Trump, qui a exprimé des réserves sur ces limites [3]. Il négocie en même temps avec Pékin : leur trêve commerciale expire le 10 janvier [8]. La loi peut devenir une arme, ou une monnaie d'échange."
+  ],
+  "forMe": "Il y a des puces dans ton téléphone, ta voiture et ta console. Si les échanges se bloquent, les usines tournent moins bien et les prix montent, comme lors de la pénurie qui a suivi le Covid. Et ASML pèse dans beaucoup de fonds européens, donc peut-être dans ton épargne.",
+  "figures": [
+   {
+    "value": "150 jours",
+    "label": "laissés aux alliés pour s'aligner sur les règles américaines",
+    "src": 3
+   },
+   {
+    "value": "30 %",
+    "label": "environ, la part de la Chine dans les ventes d'ASML",
+    "src": 3
+   },
+   {
+    "value": "331 contre 0",
+    "label": "le vote à la Chambre des représentants",
+    "src": 4
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "sanctions"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "10 janvier 2027",
+    "what": "Fin de la trêve commerciale entre les États-Unis et la Chine [8]."
+   }
+  ],
+  "markets": {
+   "items": [
+    {
+     "name": "ASML",
+     "ticker": "ASML",
+     "move": "−4,5 %",
+     "why": "L'action a reculé de 4,5 % après le vote de la loi, qui menace ses ventes et son entretien de machines en Chine [7]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Euronews",
+    "name": "Euronews, « EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink » (22 décembre 2026)",
+    "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+   },
+   {
+    "short": "NL Times",
+    "name": "NL Times, « U.S. Congress passes MATCH Act microchip regulations that will impact ASML » (22 décembre 2026)",
+    "url": "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml"
+   },
+   {
+    "short": "The Korea Times",
+    "name": "The Korea Times, « European Union and the Netherlands push back on new US chip restrictions in latest trade dispute » (23 décembre 2026)",
+    "url": "https://www.koreatimes.co.kr/world/20261223/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Chip stocks fall after House passes bill tightening AI export controls » (22 décembre 2026)",
+    "url": "https://cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+   },
+   {
+    "short": "NL Times",
+    "name": "NL Times, « Netherlands draws line over U.S. plan to restrict ASML exports to China » (26 novembre 2026)",
+    "url": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china"
+   },
+   {
+    "short": "Tech Times",
+    "name": "Tech Times, « ASML Warns MATCH Act Could Weaken China Servicing, Keeps 30% DUV Chip Tool Capacity Plan » (22 décembre 2026)",
+    "url": "https://www.techtimes.com/articles/332876/20261222/asml-warns-match-act-could-weaken-china-servicing-keeps-30-duv-chip-tool-capacity-plan.htm"
+   },
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance, « Von der Leyen Pushes Back as Match Act Sends ASML Stock Down 4.5% » (décembre 2026)",
+    "url": "https://finance.yahoo.com/technology/articles/von-der-leyen-pushes-back-112555479.html"
+   },
+   {
+    "short": "AP (ABC News)",
+    "name": "AP (ABC News), « China's trade surplus edges closer to last year's record » (décembre 2026)",
+    "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-perou-puno-coulee-de-boue-interoceanique",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "mix",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "San Gabán, Puno, Pérou",
+    "label": "Pérou",
+    "coords": [
+     -70.4,
+     -13.44
+    ]
+   }
+  ],
+  "title": "Pérou : une coulée de boue emporte deux autocars sur la route de l'Amazonie, au moins 23 morts",
+  "summary": "Dans la nuit de lundi à mardi, une coulée de boue a balayé la route Interocéanique à San Gabán, dans le sud du Pérou. Au moins 23 personnes sont mortes, dont cinq enfants. C'est le deuxième drame du genre en deux semaines, dans un pays frappé par un El Niño exceptionnel [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Puerto_Maldonado_New_Interoceanic_Highway_Bridge.jpg/1280px-Puerto_Maldonado_New_Interoceanic_Highway_Bridge.jpg",
+   "alt": "Le pont de la route Interocéanique à Puerto Maldonado",
+   "caption": "Le pont de la route Interocéanique à Puerto Maldonado, ville d'où venaient les autocars, en octobre 2012",
+   "credit": "Photo : USDA Forest Service Alaska Region, CC BY 2.0, via Wikimedia Commons"
+  },
+  "points": [
+   "La coulée est tombée lundi 21 décembre au soir, près du village de Chacaneque, dans la province de Carabaya, région de Puno [1].",
+   "Elle a emporté deux autocars, trois minibus et une voiture, selon le représentant local de l'État. Les cars reliaient Puerto Maldonado, en Amazonie, à Juliaca, sur les hauts plateaux [1][4].",
+   "Le bilan des blessés varie : environ 120 selon l'agence publique Andina, une centaine selon d'autres médias [2][3].",
+   "Le ministre des Transports, José Tangherlini, explique que la boue a d'abord couvert deux tronçons d'environ 500 mètres, puis s'est étalée sur 2,4 kilomètres [2].",
+   "Le ministre Marco Vinelli, qui préside la commission chargée d'El Niño, a confirmé le bilan. Des hélicoptères participent aux recherches [3][1].",
+   "Quelques jours plus tôt, un autre glissement de terrain avait tué au moins 25 personnes à Huancavelica, dont huit mineurs [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : au Pérou, El Niño n'est plus un mot de météo. C'est une facture qui se compte en vies, en routes coupées et en croissance perdue.",
+   "El Niño est un réchauffement du Pacifique qui change les pluies sur toute la planète. L'épisode actuel serait le plus fort depuis le début des mesures, en 1950 [5]. Sur les pentes des Andes, des pluies très fortes transforment la terre en boue, qui dévale les vallées avec les rochers.",
+   "La route touchée n'est pas n'importe laquelle. L'Interocéanique Sud relie la côte péruvienne à l'Amazonie et au Brésil. Quand elle ferme, les camions, le carburant et les marchandises n'arrivent plus dans la région (lecture Geonomix).",
+   "L'économie suit. En décembre, la banque centrale a abaissé sa prévision de croissance pour 2026 de 3,2 % à 3 %, en citant El Niño [6]. La banque BBVA estime que le phénomène coûtera environ 0,9 point de croissance en 2026 et 1,3 point en 2027 [7]. L'agriculture et la pêche, qui dépendent du climat, souffrent d'abord."
+  ],
+  "forMe": "Le Pérou envoie en Europe des avocats, des myrtilles, du raisin et des asperges. De mauvaises récoltes peuvent se voir sur les étals cet hiver. Si tu voyages dans les Andes pendant la saison des pluies, évite les trajets de nuit en montagne.",
+  "figures": [
+   {
+    "value": "23 morts",
+    "label": "au moins, dont 5 enfants",
+    "src": 1
+   },
+   {
+    "value": "2,4 km",
+    "label": "de route recouverts par la boue",
+    "src": 2
+   },
+   {
+    "value": "1,3 point",
+    "label": "de croissance en moins en 2027 à cause d'El Niño, selon BBVA",
+    "src": 7
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "RPP",
+    "name": "RPP, « Puno: al menos 23 muertos y más de 100 heridos por huaico en vía Interoceánica » (22 décembre 2026)",
+    "url": "https://rpp.pe/peru/puno/puno-al-menos-23-personas-murieron-y-mas-de-30-resultaron-heridas-por-huaico-en-via-interoceanica-noticia-1723902"
+   },
+   {
+    "short": "Andina",
+    "name": "Andina (agence publique), « Puno: huaico en San Gabán deja 23 fallecidos, 120 heridos y afecta 2.4 km de carretera » (22 décembre 2026)",
+    "url": "https://andina.pe/agencia/noticia-puno-huaico-san-gaban-deja-23-fallecidos-120-heridos-y-afecta-24-km-carretera-1104685.aspx"
+   },
+   {
+    "short": "Yahoo News",
+    "name": "Yahoo News, « At least 23 killed in second deadly mudslide in Peru » (22 décembre 2026)",
+    "url": "https://www.yahoo.com/news/world/articles/least-23-killed-second-deadly-174715836.html"
+   },
+   {
+    "short": "Gestión",
+    "name": "Gestión, « Puno: huaico arrastra buses y otros vehículos en la Interoceánica y deja fallecidos y desaparecidos » (décembre 2026)",
+    "url": "https://gestion.pe/peru/puno-huaico-arrastra-buses-y-otros-vehiculos-en-la-interoceanica-y-deja-fallecidos-y-desaparecidos-noticia/"
+   },
+   {
+    "short": "The Korea Times",
+    "name": "The Korea Times, « Latest landslide in southern Peru kills at least 23 people » (23 décembre 2026)",
+    "url": "https://www.koreatimes.co.kr/world/20261223/latest-landslide-in-southern-peru-kills-at-least-23-people"
+   },
+   {
+    "short": "Particle",
+    "name": "Particle, « BCRP Cuts 2026 Growth Forecast to 3.0% Citing Extraordinary El Niño Costero » (décembre 2026)",
+    "url": "https://particle.news/story/bcrp-cuts-2026-growth-forecast-to-30-citing-extraordinary-el-nio-costero"
+   },
+   {
+    "short": "BBVA Research",
+    "name": "BBVA Research, « El Niño: Impacts in Peru » (2026)",
+    "url": "https://www.bbvaresearch.com/en/publicaciones/el-nino-impacts-in-peru/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-ukraine-missile-fp7-treve-prisonniers",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Kiev, Ukraine",
+    "label": "Ukraine",
+    "coords": [
+     30.5234,
+     50.4501
+    ]
+   }
+  ],
+  "title": "Ukraine : Zelensky annonce la première frappe réussie d'un missile balistique maison, à trois jours de la trêve de Noël",
+  "summary": "Volodymyr Zelensky affirme qu'un FP-7, missile balistique fabriqué en Ukraine, a atteint une cible militaire russe. L'annonce tombe mardi 22 décembre, le jour d'un appel avec Donald Trump et juste avant des pauses négociées pour Noël. Aucune vérification indépendante n'est disponible [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/NYCW_2026_-_Volodymyr_Zelenskyy_01.jpg/1280px-NYCW_2026_-_Volodymyr_Zelenskyy_01.jpg",
+   "alt": "Volodymyr Zelensky lors d'un entretien public",
+   "caption": "Volodymyr Zelensky lors d'un entretien à New York, le 22 septembre 2026",
+   "credit": "Photo : Xuthoria, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Le président parle de la première frappe pleinement réussie de cette arme [2]. Son fabricant, l'entreprise ukrainienne Fire Point, confirme que la cible a été touchée [3].",
+   "Le FP-7 peut porter une charge de 200 kilos jusqu'à 250 kilomètres, selon Fire Point [2].",
+   "Le point faible, c'est le nombre : l'entreprise en produit deux ou trois par mois et veut accélérer [2].",
+   "Zelensky dit avoir parlé à Donald Trump mardi [3]. Des pauses soutenues par Washington sont prévues le 25 décembre, au Nouvel An, puis au Noël orthodoxe, en janvier [1].",
+   "Kiev espère aussi libérer 700 prisonniers de guerre de plus « dans un avenir proche » [1].",
+   "Les trêves précédentes ont fait baisser les attaques aériennes, mais chaque camp a accusé l'autre de les violer [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Ukraine veut arriver aux négociations avec ses propres armes, sans dépendre d'un feu vert étranger pour s'en servir.",
+   "Un missile balistique monte très haut, puis retombe à grande vitesse. Il laisse très peu de temps pour réagir et il est bien plus difficile à arrêter qu'un drone ou un missile de croisière. Jusqu'ici, c'est surtout la Russie qui en tirait sur les villes ukrainiennes.",
+   "Les missiles livrés par les alliés viennent souvent avec des conditions sur les cibles. Une arme fabriquée sur place n'en a pas. Mais à deux ou trois exemplaires par mois, elle pèse d'abord comme un signal : elle montre à Moscou que ses bases proches du front ne sont plus à l'abri (lecture Geonomix).",
+   "Montrer sa force et accepter une trêve ne sont pas contradictoires. Avant de négocier, chaque camp cherche à prouver qu'il peut tenir encore. La vraie question viendra après les fêtes : ces pauses de quelques jours peuvent-elles devenir un cessez-le-feu durable ? (lecture Geonomix)"
+  ],
+  "forMe": "La France et l'Union européenne aident à financer l'armée ukrainienne. Plus Kiev produit elle-même, plus cet argent peut aller à des usines sur place. Et une trêve durable ferait baisser une partie de la tension sur le gaz et les céréales.",
+  "figures": [
+   {
+    "value": "250 km",
+    "label": "la portée du missile FP-7, selon son fabricant",
+    "src": 2
+   },
+   {
+    "value": "2 à 3",
+    "label": "missiles FP-7 produits par mois aujourd'hui",
+    "src": 2
+   },
+   {
+    "value": "700",
+    "label": "prisonniers que Kiev espère échanger bientôt",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "25 décembre",
+    "what": "Pause des combats annoncée pour Noël [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "The Storm Media",
+    "name": "The Storm Media, « Ukraine Claims First Homegrown Missile Hit Days Before Russia Truce » (décembre 2026)",
+    "url": "https://world.storm.mg/articles/1193585"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says » (22 décembre 2026)",
+    "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+   },
+   {
+    "short": "The Irish Times",
+    "name": "The Irish Times, « Zelenskiy claims first successful strike using Ukrainian-made ballistic missile » (22 décembre 2026)",
+    "url": "https://www.irishtimes.com/world/europe/2026/12/22/zelenskiy-claims-first-successful-strike-using-ukrainian-made-ballistic-missile/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-france-gazole-prix-coutant-fin-fevrier",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Paris (Bercy), France",
+    "label": "France",
+    "coords": [
+     2.3789,
+     48.84
+    ]
+   }
+  ],
+  "title": "Gazole : Lecornu veut prolonger jusqu'à fin février la vente à prix coûtant, grâce aux réserves stratégiques",
+  "summary": "Le Premier ministre Sébastien Lecornu veut garder un mois de plus le gazole vendu sans marge à la pompe. L'opération, qui puise dans les stocks stratégiques français, devait s'arrêter fin janvier. Le litre est passé de 2,374 euros fin octobre à 1,946 euro mi-décembre. Les conditions restent à fixer [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bar-sur-Seine_%28bei_G%C3%A9raudot%29_Tankstelle_5.jpg/1280px-Bar-sur-Seine_%28bei_G%C3%A9raudot%29_Tankstelle_5.jpg",
+   "alt": "Une pompe à gazole dans une station-service française",
+   "caption": "Une station-service à Bar-sur-Seine, dans l'Aube, en septembre 2022",
+   "credit": "Photo : IgorCalzone1, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "L'annonce date de lundi 21 décembre, sur le réseau X, avant une réunion à Bercy avec les distributeurs de carburant [1].",
+   "C'est une intention, pas encore une décision : le gouvernement doit obtenir l'accord des distributeurs, et promet un point complet à la rentrée [1][2].",
+   "Depuis le 1er novembre, l'État vend dix millions de barils de gazole tirés des stocks stratégiques. En échange, les stations les revendent à prix coûtant, c'est-à-dire sans marge [3].",
+   "L'objectif était une baisse de 12 à 18 centimes par litre pendant trois mois [3][2].",
+   "En réalité, le prix a baissé bien plus : environ 43 centimes entre fin octobre et le 16 décembre [2]. Une partie vient donc du recul du pétrole lui-même.",
+   "Ce recul s'est arrêté net : mardi 22 décembre, le baril de Brent est remonté à 93,90 dollars, en hausse de 3,6 % en une journée [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'État ne fait pas un chèque aux automobilistes, il vend une partie de sa réserve de secours. C'est moins cher pour le budget, mais cela ne peut pas durer toujours.",
+   "Les stocks stratégiques servent à tenir si les livraisons s'arrêtent. Les utiliser pour calmer les prix, c'est parier que la crise d'Ormuz n'ira pas plus loin. Il faudra ensuite racheter ce gazole, au prix du moment (lecture Geonomix).",
+   "Vendre à prix coûtant profite surtout à ceux qui roulent beaucoup : artisans, infirmières libérales, habitants des campagnes. Mais la baisse va à tout le monde, y compris à ceux qui pourraient payer plus. C'est la limite de toute aide qui n'est pas ciblée (lecture Geonomix).",
+   "Les grandes surfaces vivent bien sans marge sur le carburant, car il attire des clients dans leurs rayons. Une petite station de village, elle, n'a souvent que la pompe pour vivre. Voilà pourquoi la discussion avec les distributeurs compte autant."
+  ],
+  "forMe": "Si tu roules au diesel, tu devrais garder un prix réduit au moins jusqu'à fin janvier, et peut-être un mois de plus. Compare les stations sur le site public prix-carburants.gouv.fr : l'écart entre deux pompes voisines dépasse parfois l'effet de la mesure.",
+  "figures": [
+   {
+    "value": "1,946 €",
+    "label": "le litre de gazole au 16 décembre, contre 2,374 € fin octobre",
+    "src": 2
+   },
+   {
+    "value": "10 millions",
+    "label": "de barils tirés des stocks stratégiques",
+    "src": 3
+   },
+   {
+    "value": "12 à 18 centimes",
+    "label": "la baisse par litre visée au départ",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "role-etat",
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Janvier 2027",
+    "what": "Point complet du gouvernement sur les carburants à la rentrée [1]."
+   },
+   {
+    "when": "Fin janvier 2027",
+    "what": "Fin de l'opération si elle n'est pas prolongée [2]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "12actu",
+    "name": "12actu, « Prix du gazole : Lecornu veut prolonger la baisse à la pompe jusqu'à fin février » (21 décembre 2026)",
+    "url": "https://www.12actu.com/2026/12/21/prix-du-gazole-lecornu-veut-prolonger-la-baisse-a-la-pompe-jusqua-fin-fevrier"
+   },
+   {
+    "short": "Echos Plus",
+    "name": "Echos Plus, « Carburants : vers une prolongation de la baisse des prix jusqu'à fin février » (21 décembre 2026)",
+    "url": "https://echosplus.com/2026/12/21/carburants-vers-une-prolongation-de-la-baisse-des-prix-jusqua-fin-fevrier/"
+   },
+   {
+    "short": "Médiaterranée",
+    "name": "Médiaterranée, « Le gouvernement veut prolonger d'un mois la baisse du gazole à la pompe » (21 décembre 2026)",
+    "url": "https://www.mediaterranee.com/2112026-le-gouvernement-veut-prolonger-dun-mois-la-baisse-du-gazole-la-pompe.html"
+   },
+   {
+    "short": "The Nation Thailand",
+    "name": "The Nation, « Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount » (22 décembre 2026)",
+    "url": "https://www.nationthailand.com/news/world/40074950"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-coree-du-sud-croissance-3-9-puces-kospi",
+  "date": "2026-12-23",
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Séoul, Corée du Sud",
+    "label": "Corée du Sud",
+    "coords": [
+     126.978,
+     37.5665
+    ]
+   }
+  ],
+  "title": "Corée du Sud : Séoul promet 3,9 % de croissance grâce aux puces de l'IA, la Bourse plonge le même jour à cause des puces",
+  "summary": "Le gouvernement sud-coréen prévoit 3,9 % de croissance en 2027, après 3,8 % cette année, porté par les semi-conducteurs. Mais mardi 22 décembre, jour de l'annonce, la Bourse de Séoul a perdu 2,21 % : la nouvelle loi américaine contre les puces chinoises inquiète Samsung et SK Hynix [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Samsung_headquarters.jpg/1280px-Samsung_headquarters.jpg",
+   "alt": "Le siège de Samsung à Séoul",
+   "caption": "Le siège de Samsung, dans le quartier de Gangnam à Séoul, en juin 2009",
+   "credit": "Photo : Oskar Alexanderson, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  "points": [
+   "La prévision figure dans la feuille de route économique 2027, présentée mardi en conseil des ministres [1].",
+   "Séoul compte sur trois moteurs : les exportations de puces, l'investissement lié à l'intelligence artificielle et les grosses primes versées par les géants du secteur, qui doivent relancer les achats des ménages [1][4].",
+   "Les investissements en machines et usines augmenteraient de 7 % [4].",
+   "Tout le monde n'en profite pas. Le gouvernement reconnaît que les petits commerces, la construction en région et la consommation vont mal [1].",
+   "L'emploi déçoit : 120 000 postes créés en 2026, contre 160 000 espérés au départ [1].",
+   "À la Bourse, l'indice Kospi a fini à 5 173 points. Samsung Electronics a perdu 3,61 % et SK Hynix 5,21 % [2].",
+   "Les investisseurs étrangers ont vendu pour 1 130 milliards de wons d'actions de plus qu'ils n'en ont acheté [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Corée du Sud est un pays très riche… d'un seul filon. Quand les puces vont bien, tout le pays accélère. Quand elles toussent, la Bourse décroche en quelques heures.",
+   "Samsung et SK Hynix fabriquent les mémoires dont l'intelligence artificielle a un besoin énorme. Elles possèdent aussi des usines en Chine. La loi votée lundi à Washington serre les règles sur les machines envoyées là-bas, et les investisseurs se demandent si ces usines auront droit à une dérogation [5].",
+   "Les économistes parlent de reprise « à deux vitesses ». Une usine de puces ultramoderne rapporte beaucoup mais emploie peu de monde. Le chiffre de croissance peut donc être excellent pendant qu'un restaurateur de province ferme (lecture Geonomix).",
+   "Il y a un second danger : Donald Trump lie la présence des soldats américains au déficit commercial avec la Corée. Séoul dépend donc de Washington pour sa défense, ses ventes et ses règles technologiques, tout à la fois."
+  ],
+  "forMe": "Les mémoires coréennes sont dans la plupart des ordinateurs et des téléphones. Une forte demande de l'IA fait monter leur prix pour tout le monde : si tu dois changer d'ordinateur, compare maintenant plutôt que d'espérer une grosse baisse.",
+  "figures": [
+   {
+    "value": "3,9 %",
+    "label": "la croissance prévue par Séoul en 2027",
+    "src": 1
+   },
+   {
+    "value": "−5,21 %",
+    "label": "la chute de SK Hynix mardi",
+    "src": 2
+   },
+   {
+    "value": "120 000",
+    "label": "emplois créés en 2026, contre 160 000 espérés",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs"
+  ],
+  "culture": [],
+  "markets": {
+   "items": [
+    {
+     "name": "SK Hynix",
+     "ticker": "000660",
+     "move": "−5,21 %",
+     "why": "Le fabricant de mémoires a chuté de 5,21 % sur la crainte de nouvelles limites pour ses usines en Chine [2]."
+    },
+    {
+     "name": "Samsung Electronics",
+     "ticker": "005930",
+     "move": "−3,61 %",
+     "why": "Le numéro un du pays a perdu 3,61 % dans la même séance [2]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Asia Daily",
+    "name": "Asia Daily, « South Korea Forecasts 3.9% Growth in 2027 as Chip Boom Fuels Recovery and Raises Divide Concerns » (décembre 2026)",
+    "url": "https://asiadaily.org/news/23538/"
+   },
+   {
+    "short": "PIQ Markets (Yonhap)",
+    "name": "PIQ Markets, d'après Yonhap, « KOSPI ends 2.21% lower as Samsung, SK hynix fall » (22 décembre 2026)",
+    "url": "https://piqmarkets.com/story/kospi-ends-2-21-lower-as-samsung-sk-hynix-fall"
+   },
+   {
+    "short": "TokenPost",
+    "name": "TokenPost, « South Korea's KOSPI Falls 2.21% as Chip Shares Lead Decline » (22 décembre 2026)",
+    "url": "https://www.tokenpost.com/news/investing/80223"
+   },
+   {
+    "short": "Mangalorean",
+    "name": "Mangalorean, « S. Korean economy to grow 3.9 pc in 2027 on chip boom, consumption rebound » (décembre 2026)",
+    "url": "https://www.mangalorean.com/s-korean-economy-to-grow-3-9-pc-in-2027-on-chip-boom-consumption-rebound/"
+   },
+   {
+    "short": "VLSI.kr",
+    "name": "VLSI.kr, « Why Samsung and SK hynix Stocks Are Falling: KOSPI and US Export Controls » (décembre 2026)",
+    "url": "https://www.vlsi.kr/en/samsung-sk-hynix-stock-falling-kospi-export-controls-en/"
+   },
+   {
+    "short": "AJU Press",
+    "name": "AJU Press, « Kospi drops 1.8% on US chip export curbs » (22 décembre 2026)",
+    "url": "https://www.ajupress.com/view/20261222101708360"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-niger-expulse-arabes-mahamid-nigeria-ferme-frontiere",
+  "date": "2026-12-23",
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Diffa, Niger",
+    "label": "Niger",
+    "coords": [
+     12.6113,
+     13.3154
+    ]
+   },
+   {
+    "name": "Damaturu, État de Yobe, Nigeria",
+    "label": "Nigeria",
+    "coords": [
+     11.9608,
+     11.747
+    ]
+   }
+  ],
+  "title": "Le Niger expulse toute une minorité arabe avant le 31 décembre, le Nigeria ferme des postes-frontières",
+  "summary": "Le pouvoir militaire nigérien a ordonné aux Arabes Mahamid, des éleveurs installés depuis des générations, de quitter le pays avant le 31 décembre. Au moins 14 759 personnes ont déjà fui, surtout vers le Nigeria. Lundi, le Nigeria a fermé plusieurs passages à la frontière [1][2][3].",
+  "points": [
+   "L'ordre a été transmis entre le 14 et le 21 novembre aux représentants de la communauté, dans les régions de Diffa et de Zinder, dans le sud-est du pays, selon Human Rights Watch [1].",
+   "« Chacun de vous doit faire ses bagages et quitter le Niger », a déclaré le général Abdourahamane Tiani, chef du régime [4].",
+   "Niamey accuse des membres du groupe d'aider les djihadistes de Boko Haram et de l'État islamique en Afrique de l'Ouest. Le régime rejette l'idée d'une punition collective [1][3].",
+   "Beaucoup de Mahamid ont pourtant la nationalité nigérienne [1]. L'agence de l'ONU pour les réfugiés craint qu'ils deviennent apatrides, donc sans aucun pays ni papiers [5].",
+   "Près de 13 000 personnes sont arrivées dans l'État nigérian de Yobe, déjà fragile [2].",
+   "Le président nigérian Bola Tinubu a ordonné lundi 21 décembre la fermeture « immédiate » de certains passages. Son ministre de l'Intérieur, Olubunmi Tunji-Ojo, dit que des groupes armés cherchent à profiter de cet afflux [3].",
+   "Le Nigeria demande au Niger d'arrêter les expulsions et sollicite l'ONU et l'Union africaine [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un pays pauvre et en guerre renvoie une partie de ses propres habitants chez des voisins qui le sont aussi. La crise change de pays, elle ne disparaît pas.",
+   "Autour du lac Tchad, quatre pays se partagent une zone où les groupes djihadistes recrutent parmi les gens sans travail et sans protection. Chasser des milliers de familles risque de produire l'effet contraire de celui recherché : des hommes en colère, sans troupeaux ni papiers (lecture Geonomix).",
+   "L'économie locale en souffre aussi. Les Mahamid sont des éleveurs. Sans eux, le commerce du bétail s'arrête, et la fermeture de la frontière coupe des marchés dont vivent les deux côtés (lecture Geonomix).",
+   "Pour le régime de Tiani, arrivé au pouvoir par un coup d'État en 2023, désigner un groupe comme coupable permet de montrer qu'il agit. L'agence de l'ONU pour les réfugiés, elle, a prévenu Niamey qu'une telle expulsion violerait le droit international [5]."
+  ],
+  "forMe": "Le Niger a longtemps fourni de l'uranium aux centrales françaises et reste une route des migrants vers la Méditerranée. Quand la région se déstabilise, l'Europe le ressent sur sa sécurité, ses budgets d'aide et ses frontières.",
+  "figures": [
+   {
+    "value": "14 759",
+    "label": "personnes au moins ont déjà fui, selon l'ONU",
+    "src": 1
+   },
+   {
+    "value": "31 décembre",
+    "label": "la date limite fixée par le régime",
+    "src": 1
+   },
+   {
+    "value": "13 000",
+    "label": "arrivées dans le seul État nigérian de Yobe",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "31 décembre",
+    "what": "Date limite donnée aux Mahamid pour quitter le Niger [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Human Rights Watch",
+    "name": "Human Rights Watch, « Niger : Une communauté arabe fait l'objet d'une expulsion massive » (22 décembre 2026)",
+    "url": "https://hrw.org/fr/news/2026/12/22/niger-une-communaute-arabe-fait-lobjet-dune-expulsion-massive"
+   },
+   {
+    "short": "AP (Washington Post)",
+    "name": "The Washington Post (AP), « Nigeria closes border crossings with Niger after an influx of Arab nomads » (21 décembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/12/21/nigeria-niger-border-closure-nomads-sahel-security/83cd8838-fd84-11f1-80de-af242cb53285_story.html"
+   },
+   {
+    "short": "Reuters (US News)",
+    "name": "US News (Reuters), « Nigeria Shuts Some Niger Border Crossings Over Refugee Influx » (22 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx"
+   },
+   {
+    "short": "The News Chronicle",
+    "name": "The News Chronicle, « Mahamid Arabs Were Expelled Over Drugs And Illegal Arms - Niger President » (décembre 2026)",
+    "url": "https://thenews-chronicle.com/mahamid-arabs-were-expelled-over-drugs-and-illegal-arms-niger-president/"
+   },
+   {
+    "short": "Arab News",
+    "name": "Arab News, « Niger risks making expelled Mahamid Arabs stateless: UN » (décembre 2026)",
+    "url": "https://www.arabnews.com/world/niger-risks-making-expelled-mahamid-arabs-stateless-un-3016845"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-argentine-milei-muraille-120-milliards",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "Buenos Aires, Argentine",
+    "label": "Argentine",
+    "coords": [
+     -58.3816,
+     -34.6037
+    ]
+   }
+  ],
+  "title": "Argentine : Milei promet une « muraille » de 120 milliards de dollars pour défendre le peso avant les élections de 2027",
+  "summary": "Dans un discours télévisé de plus de 17 minutes, mardi 22 décembre, Javier Milei a annoncé que l'Argentine disposera de 120 milliards de dollars pour résister à toute attaque contre sa monnaie en 2027, année d'élections. Il accuse l'opposition d'avoir fait fuir les investisseurs [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Javier_Milei_in_2026.jpg/1280px-Javier_Milei_in_2026.jpg",
+   "alt": "Portrait de Javier Milei",
+   "caption": "Javier Milei, président de l'Argentine, le 21 mars 2026",
+   "credit": "Photo : Elekes Andor, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Le total additionne des choses très différentes : réserves de la banque centrale, échanges de devises avec la Chine et les États-Unis, exportations attendues et grands investissements [2][3].",
+   "On y trouve 20 milliards de dollars de réserves achetées par la banque centrale depuis les élections de 2025 [2].",
+   "S'y ajoutent 15 milliards de marge sur le marché à terme, où la banque centrale parie sur le prix futur du dollar [2].",
+   "Quelques jours plus tôt, le président parlait plutôt de 125 milliards de « puissance de feu », rappelle le quotidien La Nación [1].",
+   "Milei explique les difficultés de 2026 par deux chocs : l'un politique, l'autre lié à la guerre au Moyen-Orient. Il reproche au Congrès 40 lois contre l'équilibre budgétaire et sept tentatives de le destituer [3][4].",
+   "Il défend aussi la nouvelle charte de la banque centrale, qui lui interdit de prêter à l'État, aux provinces et aux communes [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une monnaie tient d'abord par la confiance. Avec ce chiffre géant, Milei veut convaincre les Argentins qu'il est inutile de se ruer sur le dollar.",
+   "Le pays connaît trop bien ce scénario. Avant une élection, les épargnants craignent une dévaluation et achètent des dollars. Le peso baisse, les prix montent, et la peur se réalise toute seule. Montrer beaucoup de réserves sert à casser ce cercle (lecture Geonomix).",
+   "Mais tout n'est pas du dollar disponible. Une ligne d'échange avec Pékin est un crédit, pas une épargne. Des exportations futures ne sont pas encore vendues. Les prêteurs regardent surtout ce que la banque centrale possède vraiment (lecture Geonomix).",
+   "Le marché reste prudent. Fin novembre, le « risque pays », le supplément d'intérêt demandé à l'Argentine, était monté à 1 131 points, son plus haut depuis octobre 2025 [6]. Et le premier test arrive vite : 4,4 milliards de dollars à rembourser le 9 janvier."
+  ],
+  "forMe": "L'Argentine est le laboratoire d'une idée discutée partout : couper fort dans les dépenses pour tuer l'inflation. Et si tu y voyages, garde un œil sur le taux de change : il peut bouger vite pendant une année électorale.",
+  "figures": [
+   {
+    "value": "120 milliards $",
+    "label": "la « muraille » promise pour 2027",
+    "src": 2
+   },
+   {
+    "value": "20 milliards $",
+    "label": "de réserves vraiment achetées depuis les élections de 2025",
+    "src": 2
+   },
+   {
+    "value": "1 131 points",
+    "label": "le pic du risque pays, fin novembre",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "dollar",
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "9 janvier 2027",
+    "what": "L'Argentine doit rembourser 4,4 milliards de dollars [7]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "La Nación",
+    "name": "La Nación, « Cadena nacional: el discurso completo de Javier Milei y el sentido de sus principales afirmaciones » (22 décembre 2026)",
+    "url": "https://www.lanacion.com.ar/politica/cadena-nacional-el-discurso-completo-de-javier-milei-y-el-sentido-de-sus-principales-afirmaciones-nid22122026/"
+   },
+   {
+    "short": "Noticias de Bariloche",
+    "name": "Noticias de Bariloche, « Milei anunció un “muro” de USD 120.000 millones para evitar turbulencias con el dólar en 2027: los seis pilares que lo componen » (décembre 2026)",
+    "url": "https://www.noticiasdebariloche.com.ar/milei-anuncio-un-muro-de-usd-120-000-millones-para-evitar-turbulencias-con-el-dolar-en-2027-los-seis-pilares-que-lo-componen/"
+   },
+   {
+    "short": "CFIN",
+    "name": "CFIN, « Milei anunció un respaldo de USD 120.000 millones para enfrentar una posible corrida cambiaria en 2027 » (décembre 2026)",
+    "url": "https://www.cfin.com.ar/destacados/milei-muro-120000-millones-dolar-2027/"
+   },
+   {
+    "short": "El Esquiú",
+    "name": "El Esquiú, « Milei cerró el 2026 con un balance económico, defendió las reformas y proyectó un 2027 de crecimiento » (22 décembre 2026)",
+    "url": "https://www.elesquiu.com/politica/2026/12/22/milei-cerro-el-2026-con-un-balance-economico-defendio-las-reformas-y-proyecto-un-2027-de-crecimiento-608246.html"
+   },
+   {
+    "short": "El Diario de La Pampa",
+    "name": "El Diario de La Pampa, « Milei celebró la reforma del BCRA y advirtió que habrá “nuevas tempestades” » (décembre 2026)",
+    "url": "https://www.eldiariodelapampa.com.ar/pais/84310/milei-celebro-la-reforma-del-bcra-y-advirtio-que-habra-nuevas-tempestades"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « El Gobierno busca mostrar fortaleza política en el Congreso para aliviar la presión de los mercados financieros » (25 novembre 2026)",
+    "url": "https://www.infobae.com/politica/2026/11/25/el-gobierno-busca-mostrar-fortaleza-politica-en-el-congreso-para-aliviar-la-presion-de-los-mercados-financieros/"
+   },
+   {
+    "short": "Río Negro",
+    "name": "Diario Río Negro, « Swap chino, FMI y reservas » (décembre 2026)",
+    "url": "https://www.rionegro.com.ar/economia/swap-chino-fmi-y-reservas-como-se-arma-el-pago-de-deuda-del-9-de-enero-de-2027-4843555/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-algerie-six-otages-chinois-sahel",
+  "date": "2026-12-23",
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Alger, Algérie",
+    "label": "Algérie",
+    "coords": [
+     3.0588,
+     36.7538
+    ]
+   },
+   {
+    "name": "Nord du Mali",
+    "label": "Mali",
+    "coords": [
+     0.99,
+     20.2
+    ]
+   }
+  ],
+  "title": "L'Algérie récupère six otages chinois détenus plus d'un an par le groupe État islamique au Sahel",
+  "summary": "L'armée algérienne a récupéré dimanche 20 décembre six Chinois retenus depuis plus d'un an par un groupe lié à l'État islamique au Sahel. Alger parle d'une opération de renseignement. Les six hommes, en bonne santé, doivent être remis à leur ambassade. Personne ne dit si une rançon a été versée [1][2][3].",
+  "points": [
+   "Le ministère algérien de la Défense évoque une opération « de qualité », menée par les services de sécurité de l'armée [2]. Il ne donne ni le lieu exact ni le déroulé [3].",
+   "Selon plusieurs médias, les otages étaient détenus au Mali, pays voisin où des groupes djihadistes tiennent de vastes zones rurales [2][4].",
+   "Ils ont été transportés par avion de Bordj Badji Mokhtar, à la frontière malienne, jusqu'à la base de Boufarik, près d'Alger, où des médecins les ont examinés [5].",
+   "Le ministre des Affaires étrangères, Ahmed Attaf, a annoncé la nouvelle à l'ambassadeur de Chine, Dong Guangli, qui a remercié les autorités algériennes [2][3].",
+   "L'affaire n'est pas isolée. Le 16 décembre, l'armée malienne a annoncé avoir libéré 18 autres Chinois, enlevés le 11 décembre sur des sites miniers de Yanfolila, près de la Guinée [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les Chinois sont devenus une cible au Sahel, parce que ce sont eux qui y travaillent encore, dans les mines et sur les chantiers.",
+   "Le modèle des groupes armés est simple et cruel. Enlever des étrangers rapporte de l'argent, fait fuir les entreprises et prouve que l'État ne contrôle plus son territoire. Quand une mine ferme, le pays perd des emplois et des impôts (lecture Geonomix).",
+   "Pour Alger, c'est un succès diplomatique. Ses relations avec la junte malienne ont été très tendues ces dernières années. En rendant ses citoyens à Pékin, son grand partenaire, elle rappelle qu'elle reste un acteur incontournable de la région (lecture Geonomix).",
+   "Pékin est face à un choix. Il investit beaucoup en Afrique, mais refuse en général d'envoyer des soldats protéger ses ouvriers. Plus les enlèvements augmentent, plus cette position devient difficile à tenir (lecture Geonomix)."
+  ],
+  "forMe": "Le Mali est un grand producteur d'or, et sa région compte pour l'uranium et le lithium. L'insécurité rend ces métaux plus chers et plus rares. Elle pousse aussi des familles sur les routes, vers l'Algérie, puis parfois vers l'Europe.",
+  "figures": [
+   {
+    "value": "6 otages",
+    "label": "chinois récupérés par l'armée algérienne",
+    "src": 1
+   },
+   {
+    "value": "Plus d'un an",
+    "label": "de captivité au Sahel",
+    "src": 1
+   },
+   {
+    "value": "18 ouvriers",
+    "label": "chinois libérés au Mali quelques jours plus tôt",
+    "src": 6
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Agence Anadolu",
+    "name": "Agence Anadolu, « Algeria says 6 Chinese nationals kidnapped by ISIS-linked group in Sahel rescued » (décembre 2026)",
+    "url": "https://aa.com.tr/en/middle-east/algeria-says-6-chinese-nationals-kidnapped-by-isis-linked-group-in-sahel-rescued/4166688"
+   },
+   {
+    "short": "El Watan",
+    "name": "El Watan, « Sahel : Alger obtient la libération de six otages chinois détenus au Mali » (décembre 2026)",
+    "url": "https://elwatan.dz/sahel-alger-obtient-la-liberation-de-six-otages-chinois-detenus-au-mali/"
+   },
+   {
+    "short": "Algérie360",
+    "name": "Algérie360, « Six otages chinois libérés au Sahel : l'armée algérienne réussit une opération délicate » (décembre 2026)",
+    "url": "https://www.algerie360.com/otages-chinois-liberes-sahel-armee-algerienne/"
+   },
+   {
+    "short": "Modern Ghana",
+    "name": "Modern Ghana, « Algeria Frees Six Chinese Nationals Held Hostage for More Than a Year in Mali » (décembre 2026)",
+    "url": "https://www.modernghana.com/news/1555799/algeria-frees-six-chinese-nationals-held-hostage.html"
+   },
+   {
+    "short": "Daily News Egypt",
+    "name": "Daily News Egypt, « Chinese hostages: Algeria says it recovered 6 from Mali » (décembre 2026)",
+    "url": "https://africa.dailynewsegypt.com/algeria-chinese-hostages-mali/"
+   },
+   {
+    "short": "Africa Radio",
+    "name": "Africa Radio, « Mali : 18 Chinois enlevés sur des sites miniers libérés par l'armée, selon Bamako » (décembre 2026)",
+    "url": "https://www.africaradio.com/actualite-117896-mali-18-chinois-enleves-sur-des-sites-miniers-liberes-par-l-armee-selon-bamako"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-royaume-uni-croissance-revisee-pouvoir-achat-a-l-arret",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Londres, Royaume-Uni",
+    "label": "Royaume-Uni",
+    "coords": [
+     -0.1276,
+     51.5072
+    ]
+   }
+  ],
+  "title": "Royaume-Uni : l'économie avance, pas le portefeuille des ménages, et la facture d'énergie va bondir en janvier",
+  "summary": "L'office statistique britannique a revu à la baisse la croissance de l'été, de 0,7 % à 0,6 %. Surtout, le revenu réel par habitant n'a pas augmenté du tout. Et en janvier, les tarifs de l'énergie des ménages doivent monter de plus de 25 % [1][2][3].",
+  "points": [
+   "Le chiffre a été publié mardi 22 décembre. Les économistes interrogés par Reuters s'attendaient à ce qu'il reste à 0,7 % [2].",
+   "Sur un an, l'économie britannique a grandi de 1,8 %, au lieu de 1,9 % annoncé d'abord [2].",
+   "Les services tirent le pays, avec 0,8 % de hausse. La construction, elle, recule de 1,3 %, presque deux fois plus que la première estimation [2].",
+   "Le logement neuf s'effondre : l'activité privée y baisse de 7 % en un trimestre [1].",
+   "Les ménages puisent dans leurs économies : la part du revenu mise de côté est tombée à 7,9 % [2].",
+   "« Le tableau d'ensemble reste à peu près le même », tempère Liz McKeon, directrice à l'office statistique [2].",
+   "Bonne surprise pour l'État : il n'a emprunté que 8,7 milliards de livres en novembre, contre 10,5 milliards attendus [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un pays peut s'enrichir sans que ses habitants le sentent. La croissance compte ce qui est produit ; le pouvoir d'achat dépend de ce qui reste une fois les prix payés.",
+   "Le trou de l'été s'explique ainsi : les salaires montent, mais les prix aussi, et le résultat est nul. Pour continuer à consommer, les familles épargnent moins. Cela marche un trimestre ou deux, pas des années (lecture Geonomix).",
+   "Janvier sera difficile. L'énergie va prendre plus de 25 % d'un coup [3]. Le Royaume-Uni importe beaucoup de gaz, et le conflit autour d'Ormuz a renchéri le gaz liquéfié. Chaque livre de chauffage en plus est une livre en moins pour les commerces (lecture Geonomix).",
+   "La banque centrale est coincée. Baisser les taux aiderait le bâtiment et les emprunteurs. Mais si l'énergie fait repartir l'inflation, elle devra attendre. Sa prochaine réunion est prévue le 4 février [4]."
+  ],
+  "forMe": "La France vit une histoire proche : des chiffres corrects, mais l'impression que tout coûte plus cher. Pour savoir où tu en es, compare la hausse de ton salaire à celle des prix, pas à la croissance. Et si tu vas à Londres, l'hiver y sera cher.",
+  "figures": [
+   {
+    "value": "0,6 %",
+    "label": "de croissance au 3e trimestre, au lieu de 0,7 %",
+    "src": 2
+   },
+   {
+    "value": "0 %",
+    "label": "de hausse du revenu réel par habitant",
+    "src": 1
+   },
+   {
+    "value": "+25 %",
+    "label": "au moins sur les tarifs de l'énergie en janvier",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "4 février 2027",
+    "what": "Première décision de taux de la Banque d'Angleterre en 2027 [4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « UK Q3 GDP growth revised down to 0.6%, misses forecast as living standards stall » (22 décembre 2026)",
+    "url": "https://investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5099583"
+   },
+   {
+    "short": "PIQ Markets",
+    "name": "PIQ Markets, « UK third-quarter GDP growth revised down to 0.6%, ONS says » (22 décembre 2026)",
+    "url": "https://piqmarkets.com/story/uk-third-quarter-gdp-growth-revised-down-to-0-6-ons-says"
+   },
+   {
+    "short": "RTÉ",
+    "name": "RTÉ, « UK economic growth revised down in third quarter » (22 décembre 2026)",
+    "url": "https://www.rte.ie/news/business/2026/1222/1603737-uk-third-quarter-gdp-figures/"
+   },
+   {
+    "short": "Macrosetup",
+    "name": "Macrosetup, « Central bank meeting dates 2027: FOMC, ECB, BoE MPC, RBA »",
+    "url": "https://www.macrosetup.com/central-bank-meeting-dates-2027"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-nvidia-note-abaissee-sp-aa-moins",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Santa Clara, Californie, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -121.9552,
+     37.3541
+    ]
+   }
+  ],
+  "title": "Nvidia puni par S&P : la note du roi des puces est abaissée, non pour ses comptes, mais pour sa façon de se surveiller",
+  "summary": "L'agence S&P Global a abaissé d'un cran la note de crédit de Nvidia, de AA à AA-, mardi 22 décembre. Elle critique des contrôles internes défaillants, alors que l'entreprise est visée par des enquêtes sur des puces parties en Chine. L'action a perdu environ 4,5 % dans la journée [1][2][3].",
+  "points": [
+   "S&P ajoute une perspective « négative » : une nouvelle baisse reste possible, surtout si des enquêteurs jugent que Nvidia a mal informé sur son activité en Chine [2][3].",
+   "L'agence ne critique pas l'argent : elle juge les finances « solides ». Ce qui l'inquiète, ce sont « de possibles violations des contrôles à l'exportation » et les enquêtes en cours [4].",
+   "Nvidia a reconnu que des signalements visant un ancien dirigeant ne sont jamais arrivés aux bons responsables [4].",
+   "Des cadres n'ont pas non plus déclaré des relations personnelles, comme l'exige le règlement interne. L'entreprise assure que ses comptes n'en sont pas faussés [4].",
+   "La note de court terme ne bouge pas, à A-1+, la meilleure possible [3]. L'agence concurrente Moody's garde Aa1, mais avait déjà retiré sa perspective positive en novembre [3].",
+   "L'action baissait déjà avant l'annonce, à cause de la loi votée lundi pour couper la Chine des puces d'IA les plus puissantes [2]. Le Nasdaq a fini en recul de 1,1 % [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une entreprise peut crouler sous l'argent et perdre malgré tout la confiance. S&P ne dit pas « Nvidia ne pourra pas payer », mais « nous ne sommes pas sûrs qu'elle nous dise tout ».",
+   "Pourquoi un seul cran compte-t-il ? Parce que Nvidia prête aussi sa bonne réputation. Elle garantit jusqu'à 118 milliards de dollars d'engagements pour des partenaires, surtout pour un campus d'OpenAI dans l'Ohio [3]. Si le garant paraît moins sûr, les prêteurs de ces projets demandent plus cher.",
+   "Les premières garanties de l'Ohio ne commencent qu'à l'exercice 2029, et Nvidia n'a encore rien eu à payer [3]. Le risque n'est donc pas immédiat. Mais il montre combien les géants de l'IA dépendent les uns des autres : le vendeur de puces se porte garant de ses propres clients (lecture Geonomix).",
+   "Reste la géopolitique. Washington veut empêcher la Chine d'obtenir ces puces, et Pékin promet de répliquer. Nvidia se retrouve au milieu, surveillée par la justice américaine et suspecte aux yeux des deux capitales (lecture Geonomix)."
+  ],
+  "forMe": "Nvidia pèse lourd dans les fonds « Monde » et « États-Unis » vendus par les banques françaises. Si tu as une assurance-vie ou un PEA investi en actions, tu en as sans doute un morceau. Regarde quelle part de ton épargne dépend de quelques géants.",
+  "figures": [
+   {
+    "value": "AA → AA-",
+    "label": "la note de Nvidia chez S&P, un cran de moins",
+    "src": 1
+   },
+   {
+    "value": "118 Md$",
+    "label": "de garanties accordées par Nvidia à des partenaires",
+    "src": 3
+   },
+   {
+    "value": "−4,5 %",
+    "label": "l'action Nvidia mardi, environ",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "sanctions"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "10 janvier 2027",
+    "what": "Fin de la trêve commerciale entre Washington et Pékin, dont dépend une partie des ventes de puces [6]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : une note de crédit",
+    "text": "Quand une entreprise emprunte, les prêteurs veulent savoir si elle remboursera. Des agences comme S&P, Moody's et Fitch leur donnent une note, comme à l'école. AAA est la meilleure. Viennent ensuite AA+, AA, AA-, puis A, BBB, et ainsi de suite. Plus la note baisse, plus le taux demandé monte, car le risque semble plus grand. La « perspective » dit dans quel sens la note pourrait bouger. Nvidia, à AA-, reste dans le haut du tableau : elle passe de très bonne élève à bonne élève surveillée."
+   }
+  },
+  "past": {
+   "title": "Quand des géants perdent leur note",
+   "items": [
+    {
+     "when": "12 mars 2009",
+     "what": "S&P retire à General Electric son AAA, la meilleure note, pour AA+, en pleine crise financière [7].",
+     "lesson": "L'action a gagné 12,7 % ce jour-là : les investisseurs craignaient une baisse bien plus forte [8]. Une mauvaise nouvelle attendue peut soulager."
+    },
+    {
+     "when": "Mars 2009",
+     "what": "Fitch abaisse à son tour Berkshire Hathaway, l'entreprise de Warren Buffett, de AAA à AA+ [9].",
+     "lesson": "Même la meilleure réputation ne protège pas : les agences regardaient les pertes possibles sur ses placements (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": "−4,5 %",
+     "why": "Baisse d'environ 4,5 % mardi, entre la loi sur les puces et la note abaissée [3]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : non pas la dette de Nvidia, mais les promesses qu'elle a faites pour les autres.",
+   "graph": [
+    {
+     "sym": "NVDA",
+     "name": "Nvidia",
+     "bench": "^NDX",
+     "at": "2026-12-22"
+    },
+    {
+     "sym": "^TNX",
+     "kind": "rate",
+     "name": "Taux de l'État américain à 10 ans",
+     "why": "Le point de départ de tous les emprunts d'entreprises : à plus de 5 %, chaque cran de note coûte plus cher (lecture Geonomix)."
+    }
+   ],
+   "valo": [
+    {
+     "value": "AA-",
+     "label": "la note chez S&P, avec perspective négative [2]"
+    },
+    {
+     "value": "Aa1",
+     "label": "la note chez Moody's, plus généreuse de deux crans : comparaison Geonomix [3]"
+    },
+    {
+     "value": "118 Md$",
+     "label": "de garanties possibles pour des partenaires [3]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "S&P Global",
+      "role": "agence de notation",
+      "stance": "vente",
+      "what": "abaisse la note et garde une perspective négative, à cause des contrôles internes et des enquêtes [1][2]."
+     },
+     {
+      "who": "Moody's",
+      "role": "agence de notation",
+      "stance": "neutre",
+      "what": "conserve Aa1, avec une perspective passée de positive à stable en novembre [3]."
+     }
+    ],
+    "lecture": "Une note juge la capacité à rembourser, pas le prix de l'action. S&P et Moody's voient la même trésorerie, mais ne donnent pas le même poids aux fautes de gouvernance (lecture Geonomix) [3]."
+   },
+   "risques": [
+    "Une nouvelle baisse si les enquêtes concluent que Nvidia a mal informé sur la Chine [2].",
+    "Une seule affaire de livraisons à Taïwan, encore examinée par l'entreprise [4]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny » (22 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+   },
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance, « Nvidia stock sinks 4% as S&P cuts chip giant's credit rating » (22 décembre 2026)",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+   },
+   {
+    "short": "investingLive",
+    "name": "investingLive, « S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees » (décembre 2026)",
+    "url": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/"
+   },
+   {
+    "short": "The Korea Times",
+    "name": "The Korea Times, « S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny » (23 décembre 2026)",
+    "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+   },
+   {
+    "short": "Eurasia Business News",
+    "name": "Eurasia Business News, « Wall Street Falls as Tech Stocks and Nvidia Slide » (23 décembre 2026)",
+    "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+   },
+   {
+    "short": "AP (ABC News)",
+    "name": "AP (ABC News), « China's trade surplus edges closer to last year's record » (décembre 2026)",
+    "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743615"
+   },
+   {
+    "short": "General Electric",
+    "name": "General Electric, « GE Statement on S&P Ratings Action » (mars 2009)",
+    "url": "https://www.ge.com/news/press-releases/ge-statement-sp-ratings-action"
+   },
+   {
+    "short": "CNN Money",
+    "name": "CNN Money, « GE loses top rating in downgrade » (12 mars 2009)",
+    "url": "https://money.cnn.com/2009/03/12/news/companies/ge_credit_downgrade/index.htm"
+   },
+   {
+    "short": "Insurance Journal",
+    "name": "Insurance Journal, « Fitch Lowers Berkshire Hathaway's ‘AAA' Rating to ‘AA+' » (13 mars 2009)",
+    "url": "https://www.insurancejournal.com/news/international/2009/03/13/98668.htm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-sap-pigment-licorne-francaise-3-milliards",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.3522,
+     48.8566
+    ]
+   },
+   {
+    "name": "Walldorf, Allemagne",
+    "label": "Allemagne",
+    "coords": [
+     8.643,
+     49.3064
+    ]
+   }
+  ],
+  "title": "Une nouvelle pépite française de l'IA part à l'étranger : l'allemand SAP veut acheter Pigment pour environ 3 milliards de dollars",
+  "summary": "SAP, premier éditeur de logiciels d'Europe, est entré mardi 22 décembre en négociations exclusives pour racheter Pigment. Cette entreprise parisienne aide les groupes à prévoir leurs budgets avec l'intelligence artificielle. Le prix n'est pas officiel : environ 3 milliards de dollars, selon la chaîne CNBC [1][2][3].",
+  "points": [
+   "CNBC cite une personne proche du dossier. Le Financial Times parle plutôt de 3 milliards d'euros, soit 3,2 milliards de dollars [4].",
+   "C'est environ 30 % de plus que la valeur de Pigment lors de sa dernière levée de fonds, en octobre : 2,3 milliards de dollars [5].",
+   "Les cofondateurs, Éléonore Crespo et Romain Niccoli, resteraient à la tête de l'activité [1].",
+   "SAP veut faire de Pigment son outil principal de planification et le relier à Joule, son assistant d'IA [1].",
+   "Rien n'est signé pour de bon : il faut consulter les représentants du personnel et obtenir l'accord des autorités. La fin de l'opération est espérée au premier semestre 2027 [2].",
+   "Le fonds Scaleup Europe, dernier investisseur entré au capital, soutient la vente [5].",
+   "L'action SAP cotait 201,36 dollars à New York. Elle a perdu environ 9 % depuis janvier [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : en deux jours, deux entreprises d'IA nées de Français trouvent un acheteur étranger. Après Hugging Face, courtisée par l'américain Nvidia, voici Pigment. Mais cette fois, l'acheteur est européen.",
+   "Pigment remplace les immenses tableaux Excel des directions financières. Une entreprise y teste des scénarios : que se passe-t-il si le pétrole monte, si un client part, si on embauche ? SAP, lui, gère déjà la comptabilité et les stocks de milliers de grands groupes. Réunir les deux, c'est passer de « ce qui s'est passé » à « ce qui va se passer » (lecture Geonomix).",
+   "SAP a aussi besoin de rassurer. Beaucoup d'investisseurs craignent que l'IA rende les logiciels classiques inutiles. Acheter une jeune entreprise qui l'utilise déjà est plus rapide que tout inventer soi-même (lecture Geonomix).",
+   "Pour la France, le bilan est partagé. Les fondateurs et salariés actionnaires gagnent beaucoup, et réinvestissent souvent ailleurs. Mais une entreprise de plus ne deviendra pas un géant indépendant coté à Paris (lecture Geonomix)."
+  ],
+  "forMe": "Si tu étudies la finance ou l'informatique, retiens ces outils : prévoir un budget avec l'IA devient un vrai métier. Et si une jeune entreprise te propose des actions en plus du salaire, un rachat comme celui-ci est le moment où elles prennent de la valeur.",
+  "figures": [
+   {
+    "value": "3 Md$",
+    "label": "environ, le prix évoqué par la presse",
+    "src": 3
+   },
+   {
+    "value": "+30 %",
+    "label": "par rapport à la valeur d'octobre, 2,3 milliards",
+    "src": 5
+   },
+   {
+    "value": "−9 %",
+    "label": "l'action SAP depuis le début de 2026, environ",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er semestre 2027",
+    "what": "Fin prévue de l'opération, si les autorités l'acceptent [2]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : les négociations exclusives",
+    "text": "Quand un vendeur a choisi son acheteur favori, il accepte de ne plus parler à personne d'autre pendant un temps : c'est l'exclusivité. L'acheteur peut alors vérifier les comptes, les contrats et les brevets sans craindre une surenchère. En France, cette étape est presque obligatoire : la loi impose de consulter le comité social et économique, qui représente les salariés, avant de signer un contrat définitif. L'annonce n'est donc pas encore une vente. Mais il est assez rare qu'un projet s'arrête à ce stade (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "SAP et ses gros achats",
+   "items": [
+    {
+     "when": "Novembre 2018",
+     "what": "SAP rachète l'américain Qualtrics, spécialiste des sondages de clients, pour 8 milliards de dollars [6].",
+     "lesson": "Le groupe l'a mis en Bourse un peu plus de deux ans plus tard : le mariage n'avait pas vraiment pris (lecture Geonomix)."
+    },
+    {
+     "when": "28 juin 2023",
+     "what": "SAP vend ses parts de Qualtrics au fonds Silver Lake et à un fonds de pension canadien, dans une opération qui valorise l'entreprise à 12,5 milliards de dollars [7].",
+     "lesson": "SAP récupère environ 7,7 milliards, à peu près sa mise de départ [6]. Acheter cher ne garantit pas de grandir."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "SAP",
+     "ticker": "SAP",
+     "move": "+1 %",
+     "why": "Le titre coté à New York gagnait environ 1 % avant l'ouverture, le jour de l'annonce [3]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la prime payée en deux mois, et ce que SAP a fait de ses achats passés.",
+   "graph": [
+    {
+     "sym": "SAP.DE",
+     "name": "SAP",
+     "bench": "^GDAXI",
+     "at": "2026-12-22"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 30 %",
+     "label": "de plus que la valeur d'octobre [5]"
+    },
+    {
+     "value": "3 à 3,2 Md$",
+     "label": "selon CNBC et le Financial Times, non confirmé [4]"
+    },
+    {
+     "value": "≈ 37 %",
+     "label": "du prix payé pour Qualtrics en 2018 (3 milliards contre 8) : calcul Geonomix [3][6]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "SAP",
+      "role": "l'acheteur",
+      "stance": "achat",
+      "what": "veut proposer une planification d'entreprise « autonome », pilotée par l'IA [1]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "neutre",
+      "what": "réagit peu, avec environ 1 % de hausse avant l'ouverture à New York [3]."
+     }
+    ],
+    "lecture": "Pour un groupe de la taille de SAP, 3 milliards restent digestes. Le marché attend surtout de voir si l'IA fait vendre plus de logiciels (lecture Geonomix) [3]."
+   },
+   "risques": [
+    "L'accord n'est pas définitif : consultation du personnel et feu vert des autorités [2].",
+    "Les fondateurs restent aux commandes, mais leur départ ferait perdre une partie de ce qui est acheté (lecture Geonomix) [1]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "SAP",
+    "name": "SAP, « SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning » (22 décembre 2026)",
+    "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+   },
+   {
+    "short": "Tech.eu",
+    "name": "Tech.eu, « SAP enters exclusive talks to acquire French enterprise planning company Pigment » (22 décembre 2026)",
+    "url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/"
+   },
+   {
+    "short": "StockAnalysis",
+    "name": "StockAnalysis, « SAP in exclusive talks to buy AI planning startup Pigment at reported $3B price » (décembre 2026)",
+    "url": "https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/"
+   },
+   {
+    "short": "The Next Web",
+    "name": "The Next Web, « SAP moves to buy French AI planning startup Pigment in a reported €3bn deal » (décembre 2026)",
+    "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+   },
+   {
+    "short": "TFN",
+    "name": "Tech Funding News, « SAP in exclusive talks to buy French AI planning startup Pigment, valued at $2.3B in October » (décembre 2026)",
+    "url": "https://techfundingnews.com/sap-in-exclusive-talks-to-buy-french-ai-planning-startup-pigment-valued-at-2-3b-in-october/"
+   },
+   {
+    "short": "TechTarget",
+    "name": "TechTarget, « SAP agrees to sell Qualtrics stake for $7.7B » (2023)",
+    "url": "https://www.techtarget.com/enterprise-software/news/365532612/SAP-agrees-to-sell-Qualtrics-stake-for-77B?amp=1"
+   },
+   {
+    "short": "SAP",
+    "name": "SAP, « SAP Completes Sale of Its Stake in Qualtrics » (28 juin 2023)",
+    "url": "https://news.sap.com/2023/06/sap-completes-sale-of-its-stake-in-qualtrics-as-silver-lake-and-cpp-investments-complete-qualtrics-acquisition/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-sfr-vendu-20-35-milliards-bouygues-free-orange",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.28,
+     48.833
+    ]
+   }
+  ],
+  "title": "SFR : le contrat est signé à 20,35 milliards d'euros, la France se prépare à passer de quatre opérateurs à trois",
+  "summary": "Bouygues Telecom, Free et Orange ont signé samedi 19 décembre l'accord ferme pour racheter SFR à Altice, le groupe de Patrick Drahi, et le découper entre eux. Ils versent 750 millions d'euros tout de suite. Mais le gendarme de la concurrence peut encore tout bloquer, et sa réponse prendra du temps [1][2].",
+  "points": [
+   "Bouygues paiera environ 42 % du total, Free 31 % et Orange 27 % [2].",
+   "Les 750 millions servent d'acompte sur le prix, ou d'indemnité si l'opération échoue dans certains cas [1].",
+   "La veille, un accord social a été signé avec les syndicats Unsa, CFDT et CFTC [3]. Un emploi est promis aux 8 000 salariés concernés, et 5 000 recevront une offre de CDI chez l'un des trois acheteurs [4][1].",
+   "Les clients de la marque RED iraient chez Free, ceux de Prixtel chez Bouygues Telecom, si les autorités acceptent [5].",
+   "Bruxelles a confié le dossier à l'Autorité de la concurrence française, qui prévoit au moins 18 mois d'examen à partir de juillet 2026 [6].",
+   "La vente n'aboutirait donc pas avant fin 2027. Il faudrait ensuite 30 mois pour déplacer tous les abonnés, soit jusqu'en 2030 [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : c'est la fin annoncée d'une époque. Depuis l'arrivée de Free dans le mobile, en 2012, la France a quatre opérateurs et des forfaits parmi les moins chers d'Europe. Il en resterait trois.",
+   "Pourquoi SFR est-il à vendre ? Son propriétaire, Altice, a grandi en empruntant énormément. Quand les taux ont monté, cette dette est devenue trop lourde. Vendre SFR est le moyen de rembourser les prêteurs (lecture Geonomix).",
+   "D'où vient l'argent ? Des trois rivaux, chacun payant pour la part qu'il récupère : clients, antennes ou fréquences. Aucun n'aurait eu le droit d'acheter SFR seul, car il serait devenu trop dominant. Se le partager est leur réponse au problème (lecture Geonomix).",
+   "Le gendarme de la concurrence devra choisir entre deux risques. Avec trois opérateurs, chacun a moins de raisons de baisser ses prix. Avec un quatrième trop endetté, le réseau de millions de clients pourrait vieillir faute d'investissement. Il peut accepter en imposant des conditions (lecture Geonomix)."
+  ],
+  "forMe": "Si tu es chez SFR, rien ne change pour l'instant : ton contrat, ton numéro et ton prix restent les mêmes. Tu n'as aucune démarche à faire. Méfie-toi surtout des appels qui te demandent de « transférer ta ligne » en urgence : ce sont des arnaques.",
+  "figures": [
+   {
+    "value": "20,35 Md€",
+    "label": "la valeur de SFR dans le contrat signé",
+    "src": 2
+   },
+   {
+    "value": "42 %, 31 %, 27 %",
+    "label": "la part de Bouygues, de Free et d'Orange",
+    "src": 2
+   },
+   {
+    "value": "750 M€",
+    "label": "versés dès la signature",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "Fin 2027 au plus tôt",
+    "what": "Décision de l'Autorité de la concurrence et fin possible de la vente [6]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : la valeur d'entreprise",
+    "text": "« 20,35 milliards de valeur d'entreprise » ne veut pas dire que le vendeur touchera cette somme. La valeur d'entreprise, c'est le prix de l'activité entière, dettes comprises. Imagine une maison vendue 300 000 euros, avec un crédit de 200 000 euros encore à rembourser : le propriétaire ne garde que 100 000 euros. Ici, c'est pareil : on prend le prix, on enlève les dettes, on ajoute l'argent en caisse. De plus, le contrat prévoit des ajustements. Si SFR perd beaucoup de clients d'ici à 2027, la somme finale pourra changer (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "SFR et les mariages des télécoms français",
+   "items": [
+    {
+     "when": "Avril 2014",
+     "what": "Vivendi vend SFR à Numericable, la filiale câble d'Altice, dans une offre d'environ 17 milliards d'euros, dont 13,5 milliards en argent et 20 % du nouveau groupe [7].",
+     "lesson": "Bouygues Telecom était déjà candidat et avait perdu. Douze ans plus tard, il récupère la plus grosse part (lecture Geonomix)."
+    },
+    {
+     "when": "1er avril 2016",
+     "what": "Orange et Bouygues Telecom abandonnent leur projet de mariage après des mois de discussions [8].",
+     "lesson": "Le lundi suivant, les actions des télécoms ont chuté à Paris : le marché craignait une nouvelle guerre des prix [8]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Bouygues",
+     "ticker": "EN",
+     "why": "Il prend la plus grosse part, environ 42 %, soit près de 8,5 milliards d'euros (calcul Geonomix) [2]."
+    },
+    {
+     "name": "Orange",
+     "ticker": "ORA",
+     "why": "Il prend environ 27 %, soit près de 5,5 milliards (calcul Geonomix) [2]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la facture de chacun, et le temps que l'argent restera bloqué avant de rapporter.",
+   "graph": [
+    {
+     "sym": "EN.PA",
+     "name": "Bouygues",
+     "bench": "^FCHI",
+     "at": "2026-12-21"
+    },
+    {
+     "sym": "ORA.PA",
+     "name": "Orange",
+     "bench": "^FCHI",
+     "at": "2026-12-21"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 8,5 Md€",
+     "label": "la part de Bouygues (42 % de 20,35 milliards) : calcul Geonomix [2]"
+    },
+    {
+     "value": "≈ 6,3 Md€",
+     "label": "celle de Free (31 %) : calcul Geonomix [2]"
+    },
+    {
+     "value": "≈ 5,5 Md€",
+     "label": "celle d'Orange (27 %) : calcul Geonomix [2]"
+    },
+    {
+     "value": "+20 %",
+     "label": "environ, par rapport aux 17 milliards de 2014, sans compter l'inflation : calcul Geonomix [2][7]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Les trois acheteurs",
+      "role": "Bouygues, Free, Orange",
+      "stance": "achat",
+      "what": "s'engagent fermement et versent 750 millions sans attendre les autorités [1]."
+     },
+     {
+      "who": "XTB",
+      "role": "courtier",
+      "stance": "neutre",
+      "what": "rappelle qu'il faut encore l'accord des autorités de la concurrence [2]."
+     }
+    ],
+    "lecture": "Le marché aime les secteurs avec moins de concurrents, car les prix y résistent mieux. Le gendarme de la concurrence existe précisément pour l'empêcher (lecture Geonomix) [6]."
+   },
+   "risques": [
+    "Un refus, ou des conditions trop dures, de l'Autorité de la concurrence [6].",
+    "La fuite des abonnés de SFR pendant deux ans d'attente (lecture Geonomix) [6]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance France, « Bouygues, Free et Orange signent un accord pour racheter SFR pour 20,35 milliards € » (19 décembre 2026)",
+    "url": "https://fr.finance.yahoo.com/actualites/bouygues-free-orange-signent-accord-120933652.html"
+   },
+   {
+    "short": "XTB",
+    "name": "XTB, « Action Bouygues : rachat de SFR à 20,35 Md€ signé avec Orange et Free » (décembre 2026)",
+    "url": "https://www.xtb.com/fr/analyses-marches/action-bouygues-rachat-sfr-20-milliards"
+   },
+   {
+    "short": "TechPi",
+    "name": "TechPi, « Rachat de SFR signé : ce qui change pour les abonnés » (décembre 2026)",
+    "url": "https://techpi.fr/rachat-sfr-bouygues-free-orange-signature-abonnes/"
+   },
+   {
+    "short": "Clubic",
+    "name": "Clubic, « Orange, Free et Bouygues Telecom signent enfin pour racheter SFR, et promettent un emploi à 8 000 salariés » (décembre 2026)",
+    "url": "https://www.clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html"
+   },
+   {
+    "short": "Journal du Geek",
+    "name": "Journal du Geek, « Rachat de SFR : la vente est officiellement signée, mais les abonnés vont devoir patienter » (21 décembre 2026)",
+    "url": "https://journaldugeek.com/2026/12/21/rachat-de-sfr-la-vente-est-officiellement-signee-mais-les-abonnes-vont-devoir-patienter"
+   },
+   {
+    "short": "JeChange",
+    "name": "JeChange, « Rachat de SFR : fin 2027 au plus tôt, puis 30 mois de transition, la migration des abonnés pourrait durer jusqu'en 2030 » (2026)",
+    "url": "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-fin-2027-30-mois-transition-migration-abonnes-2030"
+   },
+   {
+    "short": "Telecoms.com",
+    "name": "Telecoms.com, « Vivendi accepts Altice's offer for SFR » (avril 2014)",
+    "url": "https://www.telecoms.com/enterprise-telecoms/vivendi-accepts-altice-s-offer-for-sfr"
+   },
+   {
+    "short": "Mobile World Live",
+    "name": "Mobile World Live, « Orange et Bouygues renoncent à l'union » (avril 2016)",
+    "url": "https://www.mobileworldlive.com/french/orange-et-bouygues-renoncent-a-lunion/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-amgen-souffle-7-1-milliards-arn",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Thousand Oaks, Californie, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -118.8376,
+     34.1706
+    ]
+   }
+  ],
+  "title": "« 7,1 milliards de dollars » pour des médicaments qui n'existent pas encore : l'accord Amgen-Soufflé décortiqué",
+  "summary": "Le géant américain Amgen s'allie à Soufflé Therapeutics, une jeune société qui veut éteindre les gènes malades, cellule par cellule. L'accord est présenté comme valant 7,1 milliards de dollars. En réalité, seuls 500 millions sont versés tout de suite : le reste dépend de découvertes à venir [1][2].",
+  "points": [
+   "L'annonce date de lundi 21 décembre. Elle porte sur plusieurs années de recherche commune [1].",
+   "Amgen verse 500 millions de dollars à la signature. Il promet aussi d'acheter pour 150 à 200 millions d'actions de Soufflé, sous conditions [1].",
+   "Le plus gros morceau, jusqu'à 6,35 milliards, ne sera payé que si des étapes sont franchies : essais réussis, autorisations, ventes [1].",
+   "Amgen peut quitter l'accord avec un préavis de 90 jours, relève le site The Inference, qui a lu le document remis aux autorités boursières [2].",
+   "La technique s'appelle ARN interférent. Aujourd'hui, elle atteint surtout le foie. Soufflé affirme savoir viser d'autres cellules du corps [3].",
+   "Soufflé garde pour elle ses recherches sur le cœur et les muscles, exclues de l'accord [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : dans la pharmacie, le chiffre du titre est un maximum, rarement un chèque. Ici, l'argent presque certain représente moins d'un dixième du total.",
+   "Pourquoi payer 500 millions sans médicament ? Parce que les brevets ne durent pas. Un traitement vedette perd ses ventes quand les copies arrivent. Un laboratoire doit donc acheter en permanence les idées qui le feront vivre dans dix ans (lecture Geonomix).",
+   "L'ARN interférent est prometteur : au lieu de corriger une protéine déjà fabriquée, il détruit le message qui ordonne de la fabriquer. Le problème, c'est l'adresse. Le foie filtre le sang et capte ces molécules facilement. Atteindre un autre organe, sans toucher le reste, est bien plus difficile (lecture Geonomix).",
+   "La formule répartit le risque. Soufflé reçoit de quoi travailler longtemps sans se vendre. Amgen limite sa perte si la science échoue. Le vrai verdict viendra des premiers essais chez l'humain, dans plusieurs années (lecture Geonomix)."
+  ],
+  "forMe": "Quand tu lis « accord à 7 milliards » en biotechnologie, cherche le mot « upfront », le paiement initial : c'est le seul argent sûr. Et ne prends pas cette annonce pour un traitement proche : entre le laboratoire et la pharmacie, il faut souvent plus de dix ans.",
+  "figures": [
+   {
+    "value": "500 M$",
+    "label": "versés tout de suite, sur 7,1 milliards annoncés",
+    "src": 1
+   },
+   {
+    "value": "6,35 Md$",
+    "label": "qui dépendent de succès futurs",
+    "src": 1
+   },
+   {
+    "value": "90 jours",
+    "label": "de préavis suffisent à Amgen pour partir",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : le paiement par étapes",
+    "text": "Un accord de recherche ressemble à un chantier payé par morceaux. Il y a d'abord l'acompte, versé à la signature. Viennent ensuite les « étapes » : une somme si un candidat médicament entre en essai, une autre s'il est autorisé, d'autres encore si les ventes dépassent un seuil. Enfin, une part des ventes, appelée redevance. On additionne tous les paiements possibles pour obtenir le chiffre du titre. Comme la plupart des projets échouent en route, le total n'est presque jamais atteint (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Quand les laboratoires misent sur l'ARN",
+   "items": [
+    {
+     "when": "18 novembre 2021",
+     "what": "Le danois Novo Nordisk rachète Dicerna pour 3,3 milliards de dollars, 80 % au-dessus de son cours de Bourse [4].",
+     "lesson": "Les deux travaillaient ensemble depuis 2019 [4]. Un partenariat est souvent un essai avant le mariage."
+    },
+    {
+     "when": "26 octobre 2025",
+     "what": "Novartis achète Avidity environ 12 milliards de dollars, pour amener l'ARN dans les muscles, avec une prime de 46 % [5].",
+     "lesson": "Le titre d'Avidity s'est envolé, celui de Novartis a un peu baissé [6] : c'est l'acheteur qui prend le risque."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Amgen",
+     "ticker": "AMGN",
+     "move": "−0,8 %",
+     "why": "L'action a cédé 0,78 % le jour de l'annonce [7]. Un acompte de 500 millions pèse peu pour un groupe de cette taille."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la différence entre l'argent sûr et l'argent promis.",
+   "graph": [
+    {
+     "sym": "AMGN",
+     "name": "Amgen",
+     "bench": "^GSPC",
+     "at": "2026-12-21"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 7 %",
+     "label": "du total est versé à la signature (500 millions sur 7,1 milliards) : calcul Geonomix [1]"
+    },
+    {
+     "value": "650 à 700 M$",
+     "label": "en comptant l'achat prévu d'actions : calcul Geonomix [1]"
+    },
+    {
+     "value": "≈ 89 %",
+     "label": "dépend d'étapes futures (6,35 sur 7,1 milliards) : calcul Geonomix [1]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Amgen",
+      "role": "l'acheteur",
+      "stance": "achat",
+      "what": "présente un accord stratégique large, sur plusieurs années [1]."
+     },
+     {
+      "who": "The Inference",
+      "role": "site d'analyse",
+      "stance": "neutre",
+      "what": "estime que seuls 650 millions environ sont presque certains [2]."
+     },
+     {
+      "who": "FirstWord Pharma",
+      "role": "presse spécialisée",
+      "stance": "neutre",
+      "what": "rappelle que l'expérience d'Amgen dans l'ARN interférent reste limitée [8]."
+     }
+    ],
+    "lecture": "Les avis portent sur la même question : la technique de Soufflé marchera-t-elle hors du foie ? Personne ne le sait encore (lecture Geonomix) [2][8]."
+   },
+   "risques": [
+    "L'échec scientifique, le plus fréquent dans ce métier (lecture Geonomix) [2].",
+    "Le droit d'Amgen d'arrêter en 90 jours, qui fragilise surtout Soufflé [2]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Amgen",
+    "name": "Amgen, « Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines » (21 décembre 2026)",
+    "url": "https://www.amgen.com/newsroom/press-releases/2026/12/amgen-and-souffl-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines"
+   },
+   {
+    "short": "The Inference",
+    "name": "The Inference, « Amgen signed a $7.1 billion RNAi deal. The filing says only about $650 million is close to certain » (décembre 2026)",
+    "url": "https://theinference.org/article/amgen-signed-a-7-1-billion-rnai-deal-the-filing-says-only-about-650-million-is-close-to-certain"
+   },
+   {
+    "short": "Pharmaphorum",
+    "name": "Pharmaphorum, « Amgen mixes up a $7.1bn R&D alliance with Soufflé » (décembre 2026)",
+    "url": "https://pharmaphorum.com/news/amgen-mixes-71bn-rd-alliance-souffle"
+   },
+   {
+    "short": "BioPharma Dive",
+    "name": "BioPharma Dive, « Novo Nordisk to acquire Dicerna » (18 novembre 2021)",
+    "url": "https://www.biopharmadive.com/news/novo-dicerna-rnai-acquire-deal/610254/"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Novartis Agrees to Buy Avidity in $12 Billion Biotech Deal » (26 octobre 2025)",
+    "url": "https://www.bloomberg.com/news/articles/2025-10-26/novartis-agrees-to-buy-avidity-biosciences-for-72-per-share"
+   },
+   {
+    "short": "CTV News",
+    "name": "CTV News, « Novartis shares slip, Avidity soars after $12 billion biotech deal » (octobre 2025)",
+    "url": "https://www.ctvnews.ca/business/article/novartis-shares-slip-avidity-soars-after-12-billion-biotech-deal/"
+   },
+   {
+    "short": "HDFC Sky",
+    "name": "HDFC Sky, « Amgen Falls 0.78% on $7.1B Deal » (22 décembre 2026)",
+    "url": "https://hdfcsky.com/news/amgen-falls-0-78percent-on-7-1b-deal-trane-dupont-decline-after-acquisitions-sana-surges-30-65percent-dec-22-2026"
+   },
+   {
+    "short": "FirstWord Pharma",
+    "name": "FirstWord Pharma, « Amgen bets up to $7.1B on Soufflé's cell-targeted siRNAs » (décembre 2026)",
+    "url": "https://firstwordpharma.com/story/8593144"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-chubb-assa-panama-assurance-1-2-milliard",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "Panama, Panama",
+    "label": "Panama",
+    "coords": [
+     -79.5199,
+     8.9824
+    ]
+   }
+  ],
+  "title": "L'assureur Chubb s'offre l'Amérique centrale : 1,2 milliard de dollars en liquide pour le panaméen ASSA",
+  "summary": "Chubb, l'un des plus grands assureurs du monde, rachète ASSA Seguros, premier assureur privé d'Amérique centrale, pour 1,2 milliard de dollars en liquide. D'un seul coup, il s'installe dans six pays, du Guatemala au Panama. L'opération, annoncée mardi 22 décembre, doit se terminer en 2027 [1][2][3].",
+  "points": [
+   "ASSA Seguros a été fondée en 1937 à Panama. Elle travaille aussi au Costa Rica, au Nicaragua, au Guatemala, au Honduras et au Salvador [1].",
+   "Elle encaisse environ 1 milliard de dollars de primes par an, soit 11,8 % du marché de la région [2].",
+   "Le lot comprend aussi deux sociétés de réassurance, aux Bermudes et aux îles Caïmans, et un courtier [3].",
+   "Le vendeur, Grupo ASSA, garde ses autres investissements [1].",
+   "Evan Greenberg, patron de Chubb, parle d'un « prolongement naturel » de sa stratégie en Amérique latine [2].",
+   "Chubb affirme que l'achat augmentera tout de suite son bénéfice par action [2]. Son titre n'a pris qu'environ 1 % [4].",
+   "Il faut encore l'accord des autorités de chaque pays [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : pour un assureur, la croissance se trouve là où les gens s'assurent encore peu. L'Amérique centrale en fait partie.",
+   "Un assureur vit de deux choses : les primes encaissées, et l'argent gagné en les plaçant avant de payer les sinistres. Avec des taux américains autour de 5 %, ces placements rapportent bien. Chaque milliard de primes en plus devient donc plus intéressant (lecture Geonomix).",
+   "Pourquoi acheter plutôt que s'installer ? Il faut des licences dans six pays, des agences, des courtiers et une réputation. ASSA a mis près de 90 ans à construire tout cela (lecture Geonomix).",
+   "Le revers, c'est le climat et la terre. La région connaît ouragans, séismes et inondations. Chubb parie que sa taille mondiale lui permet d'absorber ces chocs mieux qu'un acteur local : une mauvaise année au Honduras est compensée par une bonne ailleurs. C'est le principe même de l'assurance (lecture Geonomix)."
+  ],
+  "forMe": "Ton assurance habitation suit la même logique : ta prime dépend des risques de toute une région, pas seulement de ta maison. Quand les catastrophes coûtent plus cher, tout le monde paie un peu plus. Compare les contrats une fois par an.",
+  "figures": [
+   {
+    "value": "1,2 Md$",
+    "label": "payés en liquide par Chubb",
+    "src": 1
+   },
+   {
+    "value": "11,8 %",
+    "label": "la part de marché d'ASSA en Amérique centrale",
+    "src": 2
+   },
+   {
+    "value": "6 pays",
+    "label": "gagnés d'un seul coup",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "2027",
+    "what": "Fin prévue de l'opération, après l'accord des autorités [2]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : un achat « relutif »",
+    "text": "Chubb dit que l'achat augmentera tout de suite son bénéfice par action. Les financiers appellent cela une opération « relutive ». Le calcul est simple. On prend ce que l'entreprise achetée gagne chaque année. On enlève ce que l'argent dépensé aurait rapporté s'il était resté placé. Si le résultat est positif, chaque actionnaire de Chubb a droit à une part de bénéfice un peu plus grosse. Comme Chubb paie en liquide, il ne crée pas de nouvelles actions : le gâteau grossit, mais le nombre de parts ne change pas. Cela ne dit pas si le prix payé est bon (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Chubb s'est construit en rachetant",
+   "items": [
+    {
+     "when": "1er juillet 2015",
+     "what": "L'assureur ACE achète Chubb pour 28,3 milliards de dollars, 30 % au-dessus de son cours de Bourse, puis prend son nom [5].",
+     "lesson": "L'acheteur a gardé le nom de l'acheté, plus connu : dans l'assurance, la réputation est un actif (lecture Geonomix)."
+    },
+    {
+     "when": "1er juillet 2022",
+     "what": "Chubb boucle l'achat des activités asiatiques de Cigna, dans six marchés dont la Corée et Taïwan, pour 5,36 milliards de dollars [6].",
+     "lesson": "Même recette qu'aujourd'hui : acheter d'un coup une présence dans toute une région. Le prix final avait baissé, à cause des taux et des monnaies [7]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Chubb",
+     "ticker": "CB",
+     "move": "+1 %",
+     "why": "L'action a gagné environ 1 % après l'annonce : l'achat est petit à l'échelle du groupe [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : le prix comparé aux primes encaissées.",
+   "graph": [
+    {
+     "sym": "CB",
+     "name": "Chubb",
+     "bench": "^GSPC",
+     "at": "2026-12-22"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 1,2 ×",
+     "label": "le prix rapporté aux primes annuelles (1,2 milliard pour 1 milliard) : calcul Geonomix [2]"
+    },
+    {
+     "value": "11,8 %",
+     "label": "de part de marché régionale [2]"
+    },
+    {
+     "value": "≈ 4 %",
+     "label": "du prix payé pour Chubb en 2015 (1,2 contre 28,3 milliards) : calcul Geonomix [1][5]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Evan Greenberg",
+      "role": "patron de Chubb",
+      "stance": "achat",
+      "what": "y voit un prolongement naturel de sa stratégie en Amérique latine [2]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "neutre",
+      "what": "a peu réagi, avec environ 1 % de hausse [4]."
+     }
+    ],
+    "lecture": "Une petite réaction est logique : l'achat élargit la carte de Chubb plus que ses bénéfices (lecture Geonomix) [4]."
+   },
+   "risques": [
+    "Les catastrophes naturelles, fréquentes dans la région (lecture Geonomix) [2].",
+    "Six pays, donc six autorités à convaincre (lecture Geonomix) [2]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Reuters (MarketScreener)",
+    "name": "MarketScreener (Reuters), « Chubb to Buy Central American Insurer ASSA Seguros for $1.2 Billion » (22 décembre 2026)",
+    "url": "https://www.marketscreener.com/news/chubb-to-buy-central-american-insurer-assa-seguros-for-1-2-billion-ce7850d3d081f226"
+   },
+   {
+    "short": "Insurance Journal",
+    "name": "Insurance Journal, « Chubb to Acquire Top Privately Held Central American Insurer for $1.2 Billion » (22 décembre 2026)",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/22/896814.htm"
+   },
+   {
+    "short": "LatinFinance",
+    "name": "LatinFinance, « Chubb to buy ASSA Seguros » (22 décembre 2026)",
+    "url": "https://latinfinance.com/daily-brief/2026/12/22/chubb-to-buy-assa-seguros"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Chubb to buy ASSA Seguros for $1.2B to grow in C. America » (22 décembre 2026)",
+    "url": "https://www.investing.com/news/company-news/chubb-to-buy-assa-seguros-for-12b-to-grow-in-c-america-93CH-5100673"
+   },
+   {
+    "short": "Insurance Journal",
+    "name": "Insurance Journal, « ACE to Acquire Chubb in $28.3 Billion Deal » (1er juillet 2015)",
+    "url": "https://www.insurancejournal.com/news/national/2015/07/01/373637.htm"
+   },
+   {
+    "short": "Chubb",
+    "name": "Chubb, « Chubb Completes Acquisition of Cigna's Personal Accident, Supplemental Health and Life Insurance Business in Asia Pacific » (1er juillet 2022)",
+    "url": "https://news.chubb.com/2022-07-01-Chubb-Completes-Acquisition-of-Cignas-Personal-Accident,-Supplemental-Health-and-Life-Insurance-Business-in-Asia-Pacific"
+   },
+   {
+    "short": "Chubb (SEC)",
+    "name": "Chubb, rapport trimestriel 10-Q déposé à la SEC (30 septembre 2022)",
+    "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615922000014/cb-20220930.htm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-shell-vend-solaire-silicon-ranch-apollo",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Nashville, Tennessee, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -86.7816,
+     36.1627
+    ]
+   },
+   {
+    "name": "Londres, Royaume-Uni",
+    "label": "Royaume-Uni",
+    "coords": [
+     -0.12,
+     51.503
+    ]
+   }
+  ],
+  "title": "Shell tourne le dos au soleil : le géant pétrolier vend ses fermes solaires américaines au fonds Apollo pour 1,46 milliard de dollars",
+  "summary": "Shell cède toute sa part dans Silicon Ranch, un grand exploitant de fermes solaires aux États-Unis, à des fonds gérés par Apollo. Le prix : 1,46 milliard de dollars. L'annonce, mardi 22 décembre, suit de trois semaines la vente de ses parcs européens à TotalEnergies [1][2][3].",
+  "points": [
+   "Shell était entré au capital en 2018 [1]. Sa part était d'environ 31 % fin 2025, selon la presse spécialisée [3].",
+   "Le groupe espère encaisser environ 1,28 milliard de dollars net, une fois les ajustements déduits [1].",
+   "Silicon Ranch exploite 4,5 gigawatts de panneaux solaires, et 4 autres gigawatts sont signés ou en chantier [1].",
+   "Apollo, géant américain de l'investissement, deviendra le premier actionnaire [1].",
+   "Shell parle d'une « gestion active » de ses activités : l'argent ira là où il pense avoir un avantage sur ses concurrents [2].",
+   "La vente doit se conclure au premier semestre 2027, si les autorités l'acceptent [2].",
+   "Le 1er décembre, Shell avait déjà cédé à TotalEnergies ses énergies renouvelables terrestres en Europe : environ 500 mégawatts, plus 3,5 gigawatts de projets [3][4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le soleil intéresse toujours les investisseurs, mais plus les mêmes. Les pétroliers se retirent, les fonds et TotalEnergies achètent.",
+   "La raison est une affaire de rendement. Une ferme solaire rapporte peu, mais de façon régulière pendant des décennies. Un gisement de pétrole rapporte bien plus, avec plus de risques. Avec un baril à plus de 90 dollars, les actionnaires de Shell préfèrent le pétrole et le gaz (lecture Geonomix).",
+   "Apollo raisonne à l'envers. Il gère l'argent de retraités et d'assureurs, qui cherchent des revenus stables et prévisibles. Vendre de l'électricité pendant vingt ans, avec des contrats signés, lui convient parfaitement. Et les centres de données de l'IA en réclament toujours plus (lecture Geonomix).",
+   "Shell ne quitte pas tout : il garde le négoce d'électricité, les centrales souples et le stockage [4]. Mais son passage par les renouvelables lui a coûté cher, à commencer par un parc éolien en mer abandonné au large du New Jersey."
+  ],
+  "forMe": "Ce choix des pétroliers ne veut pas dire que le solaire est un échec : d'autres rachètent aussitôt. Si un placement « vert » t'intéresse, regarde ce qu'il contient vraiment : certains fonds climat détiennent encore de grandes compagnies pétrolières.",
+  "figures": [
+   {
+    "value": "1,46 Md$",
+    "label": "le prix payé par les fonds d'Apollo",
+    "src": 1
+   },
+   {
+    "value": "4,5 GW",
+    "label": "de panneaux solaires en service chez Silicon Ranch",
+    "src": 1
+   },
+   {
+    "value": "31 %",
+    "label": "environ, la part vendue par Shell",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er semestre 2027",
+    "what": "Fin prévue de la vente [2]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi vendre une activité qui gagne de l'argent",
+    "text": "Une grande entreprise ne demande pas seulement « est-ce rentable ? », mais « est-ce plus rentable que mes autres idées ? ». C'est ce qu'on appelle allouer son capital. Imagine que tu aies 100 euros : un livret à 3 % est une bonne chose, sauf si tu connais un placement à 12 %. Shell applique ce calcul. Il vend l'activité à ceux qui se contentent d'un gain plus faible mais plus sûr, puis place l'argent ailleurs ou le rend à ses actionnaires. Les deux camps peuvent y gagner, car ils ne cherchent pas la même chose (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Shell et les énergies vertes, une histoire coûteuse",
+   "items": [
+    {
+     "when": "Janvier 2025",
+     "what": "Shell se retire d'Atlantic Shores, un projet d'éoliennes en mer près du New Jersey, et inscrit une perte de 996 millions de dollars [4].",
+     "lesson": "Son associé EDF a perdu à son tour environ 980 millions de dollars sur le même projet [5] : l'éolien en mer américain a déçu tout le monde."
+    },
+    {
+     "when": "Décembre 2026",
+     "what": "Shell finalise la vente de ses renouvelables terrestres européens à TotalEnergies [3].",
+     "lesson": "Deux pétroliers, deux paris opposés : le français achète ce que le britannique vend (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Shell",
+     "ticker": "SHEL",
+     "why": "Le groupe attend environ 1,28 milliard de dollars net de la vente [1]."
+    },
+    {
+     "name": "TotalEnergies",
+     "ticker": "TTE",
+     "why": "Il vient d'acheter les renouvelables terrestres européens de Shell [3]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : ce que vaut vraiment un gigawatt de soleil.",
+   "graph": [
+    {
+     "sym": "SHEL.L",
+     "name": "Shell",
+     "bench": "^STOXX",
+     "at": "2026-12-22"
+    },
+    {
+     "sym": "APO",
+     "name": "Apollo",
+     "bench": "^GSPC",
+     "at": "2026-12-22"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 4,7 Md$",
+     "label": "la valeur implicite de toute l'entreprise (1,46 milliard pour 31 %) : calcul Geonomix, hors dette [1][3]"
+    },
+    {
+     "value": "≈ 1 Md$",
+     "label": "par gigawatt en service (4,7 milliards pour 4,5 GW), hors dette : calcul Geonomix [1][3]"
+    },
+    {
+     "value": "88 %",
+     "label": "du prix reste à Shell après ajustements (1,28 sur 1,46 milliard) : calcul Geonomix [1]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Shell",
+      "role": "le vendeur",
+      "stance": "vente",
+      "what": "préfère placer l'argent là où il pense avoir un avantage [2]."
+     },
+     {
+      "who": "Apollo",
+      "role": "l'acheteur",
+      "stance": "achat",
+      "what": "devient le premier actionnaire de Silicon Ranch [1]."
+     }
+    ],
+    "lecture": "Vendeur et acheteur peuvent avoir raison tous les deux : l'un cherche un rendement élevé, l'autre un revenu régulier (lecture Geonomix) [1][2]."
+   },
+   "risques": [
+    "Le feu vert des autorités, attendu en 2027 [2].",
+    "Pour Shell, dépendre davantage du pétrole si les prix retombent (lecture Geonomix) [4]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "The Company Chronicle",
+    "name": "The Company Chronicle, « Shell sells its stake in solar developer Silicon Ranch to Apollo for $1.46 billion » (22 décembre 2026)",
+    "url": "https://thecompanychronicle.com/story/shell-silicon-ranch-stake-apollo-1-46-billion-december-22-2026"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « Shell to sell Silicon Ranch stake to Apollo for $1.46 billion » (22 décembre 2026)",
+    "url": "https://qz.com/shell-silicon-ranch-stake-apollo-sale-122226"
+   },
+   {
+    "short": "OilPrice",
+    "name": "OilPrice, « Shell Ditches More Renewable Energy Assets » (décembre 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html"
+   },
+   {
+    "short": "Enki AI",
+    "name": "Enki AI, « Shell Wind 2026, $1B Charge and TotalEnergies Deal » (2026)",
+    "url": "https://enkiai.com/shell-offshore-wind-initiatives-for-2025-key-projects-strategies-and-partnerships/"
+   },
+   {
+    "short": "Utility Dive",
+    "name": "Utility Dive, « EDF Renewables books $980M impairment from Atlantic Shores Offshore Wind » (2025)",
+    "url": "https://www.utilitydive.com/news/edf-renewables-impairment-shell-atlantic-shores-offshore-wind/740861/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-italie-budget-2027-chambre-210-voix",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Rome, Italie",
+    "label": "Italie",
+    "coords": [
+     12.4964,
+     41.9028
+    ]
+   }
+  ],
+  "title": "Italie : les députés adoptent le budget 2027, avec moins d'impôt sur le revenu et la fin de la vignette auto",
+  "summary": "La Chambre des députés italienne a adopté mardi 22 décembre le budget 2027 du gouvernement de Giorgia Meloni, par 210 voix contre 139. Il pèse environ 26 milliards d'euros. Le Sénat doit le voter avant la fin de l'année [1][2].",
+  "points": [
+   "La veille, le gouvernement avait posé la question de confiance, pour éviter tout changement : 216 voix pour, 134 contre et 4 abstentions [3].",
+   "Le texte étend la baisse de l'impôt sur le revenu et supprime la taxe annuelle sur les voitures. En échange, les pensions augmenteront moins vite que prévu [2].",
+   "Les entreprises reçoivent 10,5 milliards d'euros, entre énergie, aides au Sud et déductions pour leurs machines. La santé gagne 2,4 milliards [2].",
+   "Elly Schlein, cheffe du Parti démocrate, dénonce 10 milliards de mesures sans lendemain [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Rome boucle son budget sans crise, avec une majorité stable, pendant que Paris a dû passer par le 49.3. Il y a dix ans, c'était l'inverse.",
+   "L'Italie porte pourtant l'une des plus lourdes dettes d'Europe. Baisser les impôts plaît aux électeurs, mais chaque milliard perdu devra être trouvé ailleurs si la croissance faiblit (lecture Geonomix)."
+  ],
+  "forMe": "L'Italie est l'un des premiers clients de la France, et partage sa monnaie. Quand ses comptes tiennent, les taux d'intérêt de toute la zone restent plus calmes, y compris celui de ton futur crédit.",
+  "figures": [
+   {
+    "value": "210 contre 139",
+    "label": "le vote final des députés",
+    "src": 1
+   },
+   {
+    "value": "26 Md€",
+    "label": "le poids du budget 2027, environ",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "28 au 30 décembre",
+    "what": "Vote définitif attendu au Sénat [4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "QuiFinanza",
+    "name": "QuiFinanza, « La Manovra 2027 è stata approvata alla Camera » (22 décembre 2026)",
+    "url": "https://quifinanza.it/politica/manovra-2027-voto-finale-camera/1029061/"
+   },
+   {
+    "short": "TGCom24",
+    "name": "TGCom24, « Manovra 2027, via libera della Camera: ecco tutte le norme » (décembre 2026)",
+    "url": "https://www.tgcom24.mediaset.it/scheda/manovra-2027-via-libera-camera-misure_120415868-202602k.shtml"
+   },
+   {
+    "short": "Sky TG24",
+    "name": "Sky TG24, « Manovra 2027, la Camera dei Deputati approva la fiducia: 216 sì » (21 décembre 2026)",
+    "url": "https://tg24.sky.it/politica/2026/12/21/manovra-camera-fiducia-ultime-notizie"
+   },
+   {
+    "short": "Il Politico Web",
+    "name": "Il Politico Web, « Manovra 2027, fiducia il 21 e voto finale il 22 dicembre » (décembre 2026)",
+    "url": "https://www.ilpoliticoweb.it/manovra-2027-camera-fiducia-voto-finale-22-dicembre/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-pologne-veto-nawrocki-sanctions-russie",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "geo",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Varsovie, Pologne",
+    "label": "Pologne",
+    "coords": [
+     21.0122,
+     52.2297
+    ]
+   }
+  ],
+  "title": "Pologne : le président bloque une loi qui punissait plus durement ceux qui contournent les sanctions contre la Russie",
+  "summary": "Le président polonais Karol Nawrocki a mis son veto, mardi 22 décembre, à une loi prévoyant jusqu'à 12 ans de prison pour les contournements de sanctions contre la Russie. Il y voit une menace pour la liberté d'expression. Le Premier ministre Donald Tusk dénonce un cadeau à Moscou [1][2].",
+  "points": [
+   "Le texte avait été voté par les députés le 3 décembre [1].",
+   "Le président refuse surtout un point : le ministre de l'Intérieur aurait pu punir financièrement des organisations qui diffusent des informations, avant tout passage devant un juge [1].",
+   "Selon lui, seuls 13 des 95 articles appliquaient vraiment le droit européen [1].",
+   "Pour le ministre de l'Intérieur, Marcin Kierwiński, le président s'est rangé du côté de « ceux qui soutiennent illégalement la Russie » [1].",
+   "C'est son 59e veto depuis août 2025, plus qu'aucun président avant lui depuis la fin du communisme [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Pologne a deux têtes. Un gouvernement pro-européen vote des lois, un président conservateur les bloque. Même face à la Russie, ils ne s'entendent plus.",
+   "Les sanctions déjà en place restent valables. Mais sans peines claires, il est plus facile de faire passer des marchandises interdites par la frontière biélorusse (lecture Geonomix)."
+  ],
+  "forMe": "Les sanctions européennes ne valent que par leur maillon le plus faible. Si un pays punit mal la fraude, tout le système fuit, et l'effort payé par les Européens depuis 2022 sert moins.",
+  "figures": [
+   {
+    "value": "59 vetos",
+    "label": "du président Nawrocki depuis août 2025",
+    "src": 2
+   },
+   {
+    "value": "12 ans",
+    "label": "de prison au maximum prévus par la loi bloquée",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Notes from Poland",
+    "name": "Notes from Poland, « Polish president vetoes bill on Russia sanctions citing threat to free speech » (22 décembre 2026)",
+    "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+   },
+   {
+    "short": "The Insider",
+    "name": "The Insider, « Poland's president vetoes bill to toughen penalties for evading Russia sanctions over free speech concerns » (décembre 2026)",
+    "url": "https://theins.press/en/news/300970"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-turquie-salaire-minimum-30-pour-cent",
+  "date": "2026-12-23",
+  "region": "Moyen-Orient",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Moyen-Orient",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Ankara, Turquie",
+    "label": "Turquie",
+    "coords": [
+     32.8597,
+     39.9334
+    ]
+   }
+  ],
+  "title": "Turquie : le salaire minimum augmente de 30 % en 2027, tout juste de quoi suivre les prix",
+  "summary": "Le ministre turc du Travail, Vedat Işıkhan, a annoncé mardi 22 décembre un salaire minimum net de 36 521 livres par mois à partir du 1er janvier, soit environ 710 dollars. La hausse atteint 30 %, à peu près autant que l'inflation officielle [1][2].",
+  "points": [
+   "Le salaire actuel est de 28 075 livres [2]. L'an dernier, la hausse avait été de 27 % [2].",
+   "La décision est tombée à la troisième réunion de la commission qui réunit l'État, les patrons et les syndicats, à Ankara [2].",
+   "Pour aider les entreprises, l'aide versée par l'État pour chaque salarié passe de 24,70 à 44,10 dollars par mois, soit près de 79 % de plus [2].",
+   "Environ 5 millions de personnes touchent ce salaire, plus de 40 % des employés déclarés [3]. En France, c'est une minorité."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une hausse de 30 % paraît énorme, mais elle rattrape le passé. Si les prix ont monté de 30 % aussi, on n'achète rien de plus.",
+   "Le gouvernement marche sur un fil. Trop peu, et les ménages s'appauvrissent. Trop, et les entreprises augmentent leurs prix pour payer les salaires. La banque centrale espère ramener l'inflation à 21 % fin 2027 [4] : cette hausse, versée en une fois, sera grignotée au fil de l'année (lecture Geonomix)."
+  ],
+  "forMe": "La Turquie fabrique une partie des vêtements, de l'électroménager et des voitures vendus en France. Des salaires plus élevés peuvent renchérir ces produits, sauf si la livre turque baisse encore. Pour tes vacances, les prix sur place vont continuer à grimper.",
+  "figures": [
+   {
+    "value": "+30 %",
+    "label": "la hausse du salaire minimum au 1er janvier",
+    "src": 1
+   },
+   {
+    "value": "5 millions",
+    "label": "de Turcs payés au minimum, environ",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Entrée en vigueur du nouveau salaire minimum [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Reuters (MarketScreener)",
+    "name": "MarketScreener (Reuters), « Turkey raises monthly minimum wage by 30% for 2027 » (décembre 2026)",
+    "url": "https://www.marketscreener.com/news/turkey-raises-monthly-minimum-wage-by-30-for-2027-ce7959dad981f620"
+   },
+   {
+    "short": "Trend",
+    "name": "Trend, « Türkiye to increase minimum wage by 30% from January 2027 » (décembre 2026)",
+    "url": "https://www.trend.az/world/turkey/4260650.html"
+   },
+   {
+    "short": "Qazinform",
+    "name": "Qazinform, « Türkiye announces 30% minimum wage increase for 2027 » (décembre 2026)",
+    "url": "https://qazinform.com/news/trkiye-announces-30-minimum-wage-increase-for-2027-c47bc4"
+   },
+   {
+    "short": "Business Upturn",
+    "name": "Business Upturn, « Turkey announces 30% hike in 2027 minimum wage amid cost-of-living pressures » (décembre 2026)",
+    "url": "https://businessupturn.com/asia/middle-east-asia/turkey/turkey-announces-30-hike-in-2027-minimum-wage-amid-cost-of-living-pressures/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-serbie-maire-belgrade-sapic-villa-trieste",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "geo",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Belgrade, Serbie",
+    "label": "Serbie",
+    "coords": [
+     20.4489,
+     44.7866
+    ]
+   }
+  ],
+  "title": "Serbie : après l'ex-Premier ministre, le maire de Belgrade arrêté pour une villa en Italie jamais déclarée",
+  "summary": "Le maire de Belgrade, Aleksandar Šapić, a été placé en garde à vue mardi 22 décembre. Il est soupçonné d'avoir caché une partie de son patrimoine, dont une villa à Trieste. C'est la deuxième figure de l'ancien pouvoir arrêtée en deux jours, avant la présidentielle de dimanche [1][2].",
+  "points": [
+   "La villa fait 399 mètres carrés et a coûté 820 000 euros. Dans sa déclaration de 2022, le maire n'aurait mentionné qu'un appartement de 150 mètres carrés [2].",
+   "Il aurait aussi oublié un garage, des parts dans un chemin et un bois, de l'argent liquide et des comptes en banque, en Serbie et à l'étranger [2].",
+   "Il peut être retenu 48 heures. Il conteste les accusations [2].",
+   "La veille, l'ancien Premier ministre Miloš Vučević avait été arrêté dans une autre affaire [1].",
+   "Plusieurs partis réclament la démission du maire et de nouvelles élections à Belgrade [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : depuis le changement de majorité d'octobre, la justice serbe s'attaque à des intouchables d'hier. À cinq jours d'un vote, chaque arrestation devient aussi un argument de campagne.",
+   "Les deux camps ont intérêt à la prudence. Si les dossiers sont solides, la Serbie se rapproche des règles européennes. S'ils s'effondrent après l'élection, l'idée d'une justice aux ordres s'installera (lecture Geonomix)."
+  ],
+  "forMe": "La Serbie est candidate à l'Union européenne, qui la finance déjà. Des élus obligés de déclarer honnêtement leurs biens, c'est aussi une garantie sur l'usage de cet argent.",
+  "figures": [
+   {
+    "value": "820 000 €",
+    "label": "le prix de la villa de Trieste non déclarée",
+    "src": 2
+   },
+   {
+    "value": "2 arrestations",
+    "label": "de figures de l'ancien pouvoir en deux jours",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 décembre",
+    "what": "Élection présidentielle anticipée en Serbie [3]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Euronews (Newswav)",
+    "name": "Euronews (Newswav), « Belgrade mayor Aleksandar Šapić detained over undeclared assets, prosecutors say » (décembre 2026)",
+    "url": "https://newswav.com/article/belgrade-mayor-aleksandar-%C5%A0api%C4%87-detained-over-undeclared-assets-prosecutors-A2612_nVlYc2"
+   },
+   {
+    "short": "Balkan Insight",
+    "name": "Balkan Insight, « Serbian Capital's Mayor Detained Over Undeclared Assets » (22 décembre 2026)",
+    "url": "https://balkaninsight.com/2026/12/22/serbian-capitals-mayor-detained-over-undeclared-assets/bi/"
+   },
+   {
+    "short": "AP (Washington Post)",
+    "name": "The Washington Post (AP), « Serbia sets presidential election for Dec. 27 after students won parliamentary vote » (26 novembre 2026)",
+    "url": "https://www.washingtonpost.com/world/2026/11/26/serbia-presidential-election-students-vucic/8ef5a16c-e990-11f1-8db0-6f1e3c389e7c_story.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-soudan-mine-or-karkara-35-morts",
+  "date": "2026-12-23",
+  "region": "Afrique",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Nahr Atbara, État de Kassala, Soudan",
+    "label": "Soudan",
+    "coords": [
+     35.6,
+     15.8
+    ]
+   }
+  ],
+  "title": "Soudan : 35 morts dans l'effondrement d'une mine d'or artisanale, l'autre visage de l'or à prix élevé",
+  "summary": "Un puits s'est effondré lundi 21 décembre dans la mine d'or de Karkara, dans l'État de Kassala, à l'est du Soudan. Au moins 35 mineurs sont morts et neuf ont été blessés, selon la compagnie minière soudanaise. C'est le deuxième accident mortel en moins de deux mois dans la région [1][2].",
+  "points": [
+   "D'après la compagnie, une échelle s'est cassée à l'intérieur du puits, ce qui a provoqué l'effondrement [1].",
+   "Deux responsables avaient d'abord parlé à Reuters de plus de 30 morts [3].",
+   "Un témoin explique que le bilan est difficile à établir : des dizaines d'hommes étaient au fond [2].",
+   "En octobre, une autre mine s'était effondrée dans l'État voisin de Gedaref [2].",
+   "La Turquie a présenté ses condoléances mardi [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ces hommes ne sont pas employés par une grande entreprise. Ils creusent à la main, sans casque ni étais, parce que la guerre a détruit les autres métiers.",
+   "Le Soudan est l'un des grands producteurs d'or d'Afrique [3]. Depuis avril 2023, l'armée et les paramilitaires se battent, et l'or aide à payer les armes. Personne n'a donc intérêt à fermer les puits dangereux (lecture Geonomix)."
+  ],
+  "forMe": "L'or des bijoux et des téléphones peut venir de mines comme celle-ci, après être passé par plusieurs pays. Demander un or recyclé ou certifié reste le geste le plus simple pour ne pas y participer.",
+  "figures": [
+   {
+    "value": "35 morts",
+    "label": "et 9 blessés dans la mine de Karkara",
+    "src": 1
+   },
+   {
+    "value": "2 accidents",
+    "label": "mortels en moins de deux mois dans l'est du pays",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Sudan Tribune",
+    "name": "Sudan Tribune, « 35 miners killed in Kassala gold mine collapse » (décembre 2026)",
+    "url": "https://sudantribune.com/article/322603"
+   },
+   {
+    "short": "The Sudan Times",
+    "name": "The Sudan Times, « Dozens killed in Kassala gold mine collapse, company says » (décembre 2026)",
+    "url": "https://thesudantimes.com/sudan/at-least-35-miners-killed-in-kassala-gold-mine-collapse/"
+   },
+   {
+    "short": "Reuters (US News)",
+    "name": "US News (Reuters), « More Than 30 Gold Miners Killed by Collapse in Eastern Sudan » (21 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-21/more-than-30-killed-in-gold-mine-collapse-in-sudan-two-government-officials-say"
+   },
+   {
+    "short": "Agence Anadolu",
+    "name": "Agence Anadolu, « Türkiye offers condolences after deadly mine collapse in Sudan » (décembre 2026)",
+    "url": "https://aa.com.tr/en/turkiye/turkiye-offers-condolences-after-deadly-mine-collapse-in-sudan/4167808"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-allemagne-merz-retraites-reforme-2027",
+  "date": "2026-12-23",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Berlin, Allemagne",
+    "label": "Allemagne",
+    "coords": [
+     13.405,
+     52.52
+    ]
+   }
+  ],
+  "title": "Allemagne : Merz reconnaît avoir « perdu trop de temps » sur les retraites, la grande réforme glisse à 2027",
+  "summary": "Le chancelier Friedrich Merz admet que son gouvernement a trop attendu pour réformer les retraites. Il voulait un projet de loi avant Noël ; sa coalition l'a repoussé à 2027. Deux sujets explosifs sont sur la table : l'âge de départ et une retraite par capitalisation [1][2].",
+  "points": [
+   "Dans le podcast « Machtwechsel », le chancelier regrette de ne pas avoir profité de l'élan de l'été, quand une commission d'experts a rendu ses propositions [1].",
+   "Il parle du dossier intérieur le plus important de son gouvernement [1].",
+   "La commission propose de lier l'âge de la retraite à l'espérance de vie et de supprimer le départ sans perte après 45 ans de cotisations [3].",
+   "Le retard vient de la partie placée en Bourse, jugée « compliquée » par Matthias Miersch, chef des députés sociaux-démocrates [4]. Elle doit démarrer le 1er janvier 2028 [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Allemagne a le même problème que la France. De moins en moins d'actifs paient pour de plus en plus de retraités, et aucun parti ne veut porter seul la mauvaise nouvelle.",
+   "Placer une partie des cotisations en Bourse peut rapporter plus à long terme, mais expose aux krachs et prend des décennies. Cela ne règle donc pas le trou des prochaines années (lecture Geonomix)."
+  ],
+  "forMe": "À quelques mois de la présidentielle, les retraites reviendront aussi dans le débat français. Ce que décide Berlin servira d'argument aux deux camps. Regarde-le de près si on te parle de « capitalisation ».",
+  "figures": [
+   {
+    "value": "45 ans",
+    "label": "de cotisations : le départ sans perte que des experts veulent supprimer",
+    "src": 3
+   },
+   {
+    "value": "2028",
+    "label": "l'année où doit démarrer la retraite par capitalisation",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Reuters (MarketScreener)",
+    "name": "MarketScreener (Reuters), « Merz: Haben nach Vorschlägen der Rentenkommission zu viel Zeit verloren » (décembre 2026)",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/merz-haben-nach-vorschlaegen-der-rentenkommission-zu-viel-zeit-verloren-ce7850d3de8ef123"
+   },
+   {
+    "short": "ZDF",
+    "name": "ZDFheute, « Rente: Schwarz-rote Koalition verschiebt Rentenreform auf 2027 » (décembre 2026)",
+    "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html"
+   },
+   {
+    "short": "Berliner Zeitung",
+    "name": "Berliner Zeitung, « Rentenreform auf 2027 verschoben: Merz scheitert mit Zeitplan » (décembre 2026)",
+    "url": "https://www.berliner-zeitung.de/article/rentenreform-2027-merz-kapitalrente-rente-mit-63-10677561"
+   },
+   {
+    "short": "dpa-AFX (Investing.com)",
+    "name": "Investing.com (dpa-AFX), « Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027 » (décembre 2026)",
+    "url": "https://de.investing.com/news/general-news/roundup-koalition-kippt-merzzeitplan-zur-rente--reform-erst-2027-3803001"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-canada-voitures-constructeurs-dans-le-flou",
+  "date": "2026-12-23",
+  "region": "Amériques",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Windsor, Ontario, Canada",
+    "label": "Canada",
+    "coords": [
+     -83.0364,
+     42.3149
+    ]
+   },
+   {
+    "name": "Detroit, États-Unis",
+    "label": "Detroit",
+    "coords": [
+     -83.0458,
+     42.3314
+    ]
+   }
+  ],
+  "title": "Voitures canadiennes : à neuf jours des droits de douane de 50 %, les constructeurs n'ont reçu aucune consigne",
+  "summary": "La menace de Donald Trump de taxer à 50 % les voitures canadiennes doit devenir réalité le 1er janvier. Pourtant, quatre grands constructeurs disent n'avoir reçu aucun texte de Washington. L'ambassadeur américain à Ottawa évoque un possible report [1][2].",
+  "points": [
+   "La menace remonte à un message publié le 24 août sur un réseau social. Aucun décret n'a été signé depuis [1].",
+   "Sans règle écrite à neuf jours de l'échéance, les constructeurs espèrent un report ou un abandon [1].",
+   "L'ambassadeur Pete Hoekstra juge un délai possible si les négociations avancent, mais demande au Canada de prendre la menace au sérieux. « La décision finale reviendra au président », dit-il [2].",
+   "Le Premier ministre Mark Carney affirme que l'accord est « presque là » [3]. Aujourd'hui, les voitures canadiennes paient en moyenne environ 7 % à la frontière [1].",
+   "27 000 emplois canadiens seraient menacés [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'incertitude coûte déjà de l'argent. Une usine ne sait pas s'il faut produire, stocker ou s'arrêter.",
+   "Les usines de Windsor et de Detroit se font face, séparées par une rivière. Une même pièce peut passer la frontière plusieurs fois avant de finir dans une voiture. Une taxe de 50 % frapperait donc aussi les constructeurs américains (lecture Geonomix)."
+  ],
+  "forMe": "Si le Canada est taxé, ses pièces et ses voitures chercheront d'autres clients, dont l'Europe. Et la méthode vaut leçon : l'Union européenne peut recevoir le même genre de menace, par un simple message.",
+  "figures": [
+   {
+    "value": "50 %",
+    "label": "la taxe annoncée au 1er janvier, contre environ 7 % aujourd'hui",
+    "src": 1
+   },
+   {
+    "value": "27 000",
+    "label": "emplois canadiens menacés",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Entrée en vigueur prévue des droits de 50 % [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "CPA Practice Advisor",
+    "name": "CPA Practice Advisor (The Detroit News), « Autos in the Dark on Potential 50% Tariffs on Canada, Hoping for Delay » (22 décembre 2026)",
+    "url": "https://www.cpapracticeadvisor.com/2026/12/22/autos-in-the-dark-on-potential-50-tariffs-on-canada-hoping-for-delay/196601/"
+   },
+   {
+    "short": "AP (ABC News)",
+    "name": "AP (ABC News), « Trump could delay 50% tariffs on Canadian vehicles, US ambassador says » (décembre 2026)",
+    "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826"
+   },
+   {
+    "short": "Yahoo Finance Canada",
+    "name": "Yahoo Finance Canada, « Carney says Canada-U.S. trade deal is 'almost there' as Trump's 50% auto tariff threatens 27,000 Canadian jobs » (décembre 2026)",
+    "url": "https://ca.finance.yahoo.com/news/carney-says-canada-u-trade-113000492.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23-australie-immobilier-500-milliards-envoles",
+  "date": "2026-12-23",
+  "region": "Asie",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Océanie"
+  ],
+  "geo": [
+   {
+    "name": "Sydney, Australie",
+    "label": "Australie",
+    "coords": [
+     151.2093,
+     -33.8688
+    ]
+   }
+  ],
+  "title": "Australie : 500 milliards de dollars australiens envolés, l'immobilier vit sa plus forte chute mensuelle en 40 ans",
+  "summary": "Les logements australiens ont perdu ensemble environ 500 milliards de dollars australiens de valeur en un an, selon la société Cotality. Les prix ont reculé de 1,7 % rien qu'en novembre, la plus forte baisse mensuelle depuis au moins 40 ans. Sydney est la ville la plus touchée [1][2].",
+  "points": [
+   "Le parc immobilier vaut 11 700 milliards de dollars australiens, contre 12 200 milliards un an plus tôt [1].",
+   "Les prix sont 8,5 % sous leur sommet, et 5,8 % plus bas qu'il y a un an [1]. À Sydney, la chute atteint 11,7 % en un an [1].",
+   "Ce n'est pas fini : une baisse supplémentaire de 5 à 9 % est possible dans les prochains mois [2].",
+   "La banque centrale a relevé ses taux cinq fois en un an, jusqu'à 4,85 %, avant une pause début décembre [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : quand le crédit devient cher, les acheteurs peuvent emprunter moins, donc offrir moins. Les prix finissent par suivre.",
+   "En Australie, beaucoup de prêts ont un taux variable. La mensualité grimpe donc très vite après chaque hausse, et certains propriétaires doivent vendre. S'ils se sentent plus pauvres, les ménages dépensent moins, et toute l'économie ralentit (lecture Geonomix)."
+  ],
+  "forMe": "En France, la plupart des crédits immobiliers sont à taux fixe : ta mensualité ne bouge pas si les taux montent. C'est une protection précieuse. Vérifie toujours ce point avant de signer un prêt.",
+  "figures": [
+   {
+    "value": "−1,7 %",
+    "label": "en novembre, la plus forte baisse en un mois depuis 40 ans",
+    "src": 1
+   },
+   {
+    "value": "−11,7 %",
+    "label": "à Sydney en un an",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "9 février 2027",
+    "what": "Prochaine décision de la banque centrale australienne [4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Cotality",
+    "name": "Cotality, « Monthly Housing Chart Pack - December 2026 » (décembre 2026)",
+    "url": "https://www.cotality.com/au/insights/articles/monthly-housing-chart-pack-december-2026"
+   },
+   {
+    "short": "ABC News (Australie)",
+    "name": "ABC News, « House prices see biggest slide in at least 40 years, with further falls ahead » (1er décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+   },
+   {
+    "short": "RBA",
+    "name": "Reserve Bank of Australia, « Statement by the Monetary Policy Board: Monetary Policy Decision » (8 décembre 2026)",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+   },
+   {
+    "short": "Macrosetup",
+    "name": "Macrosetup, « Central bank meeting dates 2027: FOMC, ECB, BoE MPC, RBA »",
+    "url": "https://www.macrosetup.com/central-bank-meeting-dates-2027"
+   }
+  ]
+ },
+ {
   "id": "2026-12-22-etats-unis-congres-puces-ia-chine-331-0",
+  "updated": "21:55",
   "date": "2026-12-22",
   "region": "Amériques",
   "theme": "mix",
@@ -53,6 +3014,7 @@ window.GEOCO.news = [
    "credit": "Photo : Chambre des représentants des États-Unis, domaine public, via Wikimedia Commons"
   },
   "points": [
+   "Mise à jour, 21 h 55 : mardi 22 décembre, le ministère chinois du Commerce a promis des contre-mesures si Washington va au bout, sans dire lesquelles. Il accuse les États-Unis d'étirer la notion de « sécurité nationale » et prévient que la loi pénalisera aussi les entreprises américaines de puces, de cloud et de logiciels [11][12]. À Wall Street, l'action Nvidia perdait environ 4 % à la mi-séance, et celle de Marvell environ 9 % [13]. Donald Trump n'a pas encore dit s'il signerait [11].",
    "Le texte, l'Export Controls Modernization Act, a passé le Sénat sans opposition dans la nuit de samedi à dimanche 20 décembre, puis la Chambre lundi après-midi [1][2].",
    "Il réunit trois lois. L'AI Overwatch Act bloque les puces d'IA les plus avancées, celles de Nvidia comme celles de son rival AMD, vers la Chine et d'autres pays jugés dangereux, pour au moins 18 mois [2][3].",
    "Le Chip Security Act impose un système de localisation dans les puces, pour repérer celles qui seraient revendues en cachette à des pays interdits [1][2].",
@@ -169,6 +3131,21 @@ window.GEOCO.news = [
     "short": "MoneyCheck",
     "name": "MoneyCheck, « Nvidia (NVDA) Stock Holds Near $142 as House Votes on Senate Chip Curbs » (21 décembre 2026)",
     "url": "https://moneycheck.com/nvidia-nvda-stock-holds-near-142-as-house-votes-on-senate-chip-curbs/"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « China threatens countermeasures after Congress passes AI chip export bill » (22 décembre 2026)",
+    "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226"
+   },
+   {
+    "short": "StockAnalysis",
+    "name": "StockAnalysis, « China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry » (22 décembre 2026)",
+    "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+   },
+   {
+    "short": "Motley Fool",
+    "name": "The Motley Fool, « Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street » (22 décembre 2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
    }
   ]
  },
@@ -927,6 +3904,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-12-22-malaisie-umno-quitte-anwar-ringgit",
+  "updated": "21:55",
   "date": "2026-12-22",
   "region": "Asie",
   "theme": "mix",
@@ -952,6 +3930,7 @@ window.GEOCO.news = [
    "credit": "Photo : Cabinet Public Relations Office (Japon), CC BY 4.0, via Wikimedia Commons"
   },
   "points": [
+   "Mise à jour, 21 h 55 : mardi 22 décembre, Anwar Ibrahim a refusé de dissoudre le Parlement, comme le réclame l'UMNO, et dit vouloir gouverner jusqu'au bout de son mandat de cinq ans [9][10].",
    "L'étincelle : Anwar a remplacé son vice-Premier ministre Ahmad Zahid Hamidi, président de l'UMNO, par Mohamed Khaled Nordin, un autre dirigeant du même parti [4][5].",
    "Dans la nuit, le conseil suprême de l'UMNO a confirmé la rupture à l'unanimité et refusé tous les postes offerts, y compris celui de Khaled [5]. Le parti veut des élections anticipées.",
    "Anwar a déjà refait son équipe : il prend l'Intérieur et confie les Finances, qu'il gérait lui-même, à Johan Mahmood Merican, haut fonctionnaire du Trésor [4].",
@@ -1028,6 +4007,16 @@ window.GEOCO.news = [
     "short": "Reuters (Malay Mail)",
     "name": "Malay Mail (Reuters), « Suddenly, Malaysia turns investment safe haven » (22 août 2024)",
     "url": "https://www.malaymail.com/amp/news/money/2024/08/22/suddenly-malaysia-turns-investment-safe-haven-as-thailand-indonesia-in-political-flux/147882"
+   },
+   {
+    "short": "GMA News",
+    "name": "GMA News, « Malaysia PM Anwar rejects calls to dissolve parliament » (22 décembre 2026)",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1013423/malaysia-pm-anwar-rejects-calls-to-dissolve-parliament/story/"
+   },
+   {
+    "short": "The Daily Star",
+    "name": "The Daily Star, « Malaysia PM Anwar rejects calls to dissolve parliament » (22 décembre 2026)",
+    "url": "https://www.thedailystar.net/business/global-economy/south-east-asia/news/malaysia-pm-anwar-rejects-calls-dissolve-parliament-4367071"
    }
   ]
  },
@@ -2923,6 +5912,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-12-22-roumanie-budget-2027-gouvernement-engage-sa-responsabilite",
+  "updated": "21:55",
   "date": "2026-12-22",
   "region": "Europe",
   "theme": "eco",
@@ -2941,12 +5931,12 @@ window.GEOCO.news = [
    }
   ],
   "title": "Roumanie : le gouvernement joue sa survie pour faire passer le budget 2027 avant Noël",
-  "summary": "Le Premier ministre roumain Luca Niculescu veut engager la responsabilité de son gouvernement sur le budget 2027, mardi 22 ou mercredi 23 décembre. Le texte passerait sans vote, mais l'opposition pourrait déposer une motion de censure dans les trois jours [1][2][3].",
+  "summary": "Le Premier ministre roumain Luca Niculescu veut engager la responsabilité de son gouvernement sur le budget 2027, mercredi 23 décembre. Le texte passerait sans vote, mais l'opposition pourrait déposer une motion de censure dans les trois jours ; mardi soir, elle n'avait pas les signatures [1][2][6][7].",
   "points": [
+   "Mise à jour, 21 h 55 : le rendez-vous est fixé à mercredi 23 décembre [6]. La menace s'éloigne : mardi, le parti d'extrême droite AUR a reconnu ne pas avoir réuni assez de signatures pour déposer une motion de censure [7]. Les libéraux du PNL jugent le budget « médiocre », mais ne comptent pas soutenir une motion [8].",
    "Le budget vise un déficit de 5,3 % du PIB en 2027, contre environ 5,8 % cette année, et une croissance de 1,9 % [4].",
    "Le gouvernement promet de ne pas créer de nouveaux impôts [5].",
-   "Sorin Grindeanu, chef du Parti social-démocrate, veut commencer l'année avec un budget adopté, et non provisoire comme en 2026 [2].",
-   "La date exacte dépend encore des derniers avis obligatoires sur le texte [1][3]."
+   "Sorin Grindeanu, chef du Parti social-démocrate, veut commencer l'année avec un budget adopté, et non provisoire comme en 2026 [2]."
   ],
   "why": [
    "Ce qu'il faut retenir : c'est la version roumaine du 49.3 français, utilisé lui aussi ce mois-ci à Paris pour le budget. On gagne du temps, mais on met son poste en jeu.",
@@ -2971,8 +5961,8 @@ window.GEOCO.news = [
   "culture": [],
   "next": [
    {
-    "when": "22 ou 23 décembre",
-    "what": "Le Premier ministre engage la responsabilité du gouvernement devant le Parlement [2][3]."
+    "when": "23 décembre",
+    "what": "Le Premier ministre engage la responsabilité du gouvernement devant le Parlement [2][6]."
    }
   ],
   "sources": [
@@ -3000,6 +5990,21 @@ window.GEOCO.news = [
     "short": "Universul.net",
     "name": "Universul.net, « Romania's Government Approves 2027 Budget, Pledges No New Taxes and Continued Deficit Reduction » (décembre 2026)",
     "url": "https://universul.net/romanias-government-approves-2027-budget-pledges-no-new-taxes-and-continued-deficit-reduction/"
+   },
+   {
+    "short": "Atlas News",
+    "name": "Atlas News, « Guvernul își angajează miercuri răspunderea în Parlament pentru bugetul pe 2027 » (décembre 2026)",
+    "url": "https://www.atlasnews.ro/bugetul-pe-2027-angajarea-raspunderii-motiune-aur/"
+   },
+   {
+    "short": "Gazeta de Sud",
+    "name": "Gazeta de Sud, « AUR nu a reușit să strângă semnăturile necesare pentru o moțiune de cenzură împotriva bugetului pe 2027 » (22 décembre 2026)",
+    "url": "https://www.gds.ro/politica/2026-12-22/aur-nu-a-reusit-sa-stranga-semnaturile-necesare-pentru-o-motiune-de-cenzura-impotriva-bugetului-pe-2027/"
+   },
+   {
+    "short": "HotNews",
+    "name": "HotNews.ro, « „Buget mediocru, de avarie”. Decizia PNL în privința susținerii moțiunii de cenzură… » (décembre 2026)",
+    "url": "https://hotnews.ro/buget-mediocru-de-avarie-decizia-pnl-in-privinta-sustinerii-motiunii-de-cenzura-impotriva-guvernului-niculescu-dupa-asumarea-raspunderii-pe-buget-2439314"
    }
   ]
  },
@@ -3456,6 +6461,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-12-21-arabie-saoudite-houthis-sanaa-jeddah-jazan",
+  "updated": "21:55",
   "date": "2026-12-21",
   "region": "Moyen-Orient",
   "theme": "mix",
@@ -3486,6 +6492,7 @@ window.GEOCO.news = [
   "title": "Arabie saoudite contre Houthis : frappes sur Sanaa, drone sur un site gazier de Jeddah, un ouvrier tué au port de Jazan",
   "summary": "Samedi 19 décembre, des frappes saoudiennes ont tué 10 personnes près de Sanaa, selon les Houthis. Ceux-ci ont riposté : un drone a touché le site de Khazeen Gas à Jeddah le 20 décembre, et un projectile a tué un ouvrier au port de Jazan. Le pétrole Brent tourne autour de 90 $ le baril [1][2][4][10].",
   "points": [
+   "Mise à jour, 21 h 55 : mardi 22 décembre, la coalition menée par Riyad a annoncé avoir détruit en vol un missile balistique houthi tiré vers l'est de l'Arabie saoudite et deux drones lancés vers la région de Riyad, sans signaler ni victime ni dégât [13]. Elle dit avoir aussi bombardé des positions houthies à Taëz, au Yémen ; selon la chaîne saoudienne Al Arabiya, un troisième drone visait l'ouest du royaume [14].",
    "Selon le ministère de la Santé houthi, cité par l'agence houthie Saba, des avions saoudiens ont frappé samedi une route principale et une station-service au nord de Sanaa : 10 morts et 33 blessés. Ce bilan n'a pas été vérifié de façon indépendante [1][6].",
    "La coalition menée par l'Arabie saoudite ne mentionne aucune frappe sur Sanaa. Elle dit avoir visé des dépôts houthis au port pétrolier de Ras Isa, sur la mer Rouge, et agi contre 3 navires accusés de contrebande vers ce port [1][7].",
    "Les Houthis disent avoir riposté contre 3 centrales électriques de la région de Jazan. Le ministère saoudien de l'Énergie ne parle que d'un poste électrique touché à Al-Madaya : un transformateur a brûlé, courant coupé un temps pour quelques clients, sans blessés [7].",
@@ -3582,6 +6589,16 @@ window.GEOCO.news = [
     "short": "Al-Monitor",
     "name": "Al-Monitor, « Suez Canal revenue jumps 94% despite Houthi Red Sea threats » (novembre 2026)",
     "url": "https://www.al-monitor.com/originals/2026/11/suez-canal-revenue-jumps-94-despite-houthi-red-sea-threats"
+   },
+   {
+    "short": "Xinhua",
+    "name": "Xinhua, « Saudi-led coalition intercepts ballistic missile, 2 drones launched by Houthis » (22 décembre 2026)",
+    "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html"
+   },
+   {
+    "short": "Al Arabiya",
+    "name": "Al Arabiya, « Saudi-led coalition strikes Houthi positions in Taiz, intercepts missile and 3 drones » (22 décembre 2026)",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/22/saudiled-coalition-strikes-houthi-positions-in-taiz-intercepts-missile-and-drones"
    }
   ],
   "image": {
@@ -4201,6 +7218,7 @@ window.GEOCO.news = [
  },
  {
   "id": "2026-12-21-crimee-pont-kertch-missiles-flamingo",
+  "updated": "21:55",
   "date": "2026-12-21",
   "region": "Europe",
   "theme": "geo",
@@ -4220,6 +7238,7 @@ window.GEOCO.news = [
   "title": "Pont de Crimée : des missiles ukrainiens Flamingo coupent la voie ferrée qui relie la Russie à la péninsule",
   "summary": "Dans la nuit du 19 au 20 décembre, l'Ukraine a frappé le tronçon ferroviaire du pont de Kertch, qui relie la Russie à la Crimée occupée. Kyiv revendique plus de 20 impacts, dont des missiles Flamingo. Les trains ont été suspendus ; lundi 21, Moscou annonce une reprise que des sources ukrainiennes contredisent [1][2][4][5].",
   "points": [
+   "Mise à jour, 21 h 55 : mardi 22 décembre, Volodymyr Zelensky a annoncé la première frappe réussie d'un missile balistique de fabrication ukrainienne, le FP-7, contre une cible militaire russe. L'agence AP n'a pas pu le vérifier de façon indépendante et Moscou n'avait pas réagi dans l'immédiat [11]. Le fabricant, Fire Point, situe la cible dans la région de Kherson [12].",
    "Selon l'état-major ukrainien, une attaque combinée de drones et de missiles a touché plus de 20 fois la partie ferroviaire du pont. Des missiles ukrainiens FP-5 « Flamingo » auraient frappé la jonction entre une arche et un pilier, l'un des points les plus fragiles de l'ouvrage [6][9][10].",
    "Kyiv décrit son mode opératoire : un essaim de drones occupe d'abord la défense antiaérienne, puis les missiles frappent l'arche, le pilier et la voie. L'Ukraine affirme n'avoir utilisé que des armes de sa fabrication et avoir touché des systèmes antiaériens russes Pantsir et S-400 [6][10].",
    "Sergueï Aksionov, le dirigeant de la Crimée installé par Moscou, parle de plus de 200 drones et missiles et d'une suspension complète des trains, y compris ceux de banlieue [1][5].",
@@ -4305,6 +7324,16 @@ window.GEOCO.news = [
     "short": "Censor.net",
     "name": "Censor.net, « Defence forces struck railway section of Kerch Bridge: over 20 hits were recorded, - General Staff » (20 décembre 2026)",
     "url": "https://censor.net/en/news/4039652/defence-forces-struck-railway-section-of-kerch-bridge-over-20-hits-were-recorded-general-staff"
+   },
+   {
+    "short": "AP (Washington Times)",
+    "name": "The Washington Times (AP), « Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile » (22 décembre 2026)",
+    "url": "https://www.washingtontimes.com/news/2026/dec/22/zelenskyy-claims-1st-successful-strike-russian-target-using-ukrainian/"
+   },
+   {
+    "short": "Fox News",
+    "name": "Fox News, « Ukraine's FP-7 ballistic missile hits Russian target, Zelenskyy says » (22 décembre 2026)",
+    "url": "https://foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops"
    }
   ],
   "image": {
