@@ -22,13 +22,13 @@ window.GEOCO.indicators = {
     },
     {
       "group": "Économie",
-      "value": "90,61 $",
+      "value": "93,90 $",
       "label": "Le baril de pétrole Brent",
-      "date": "clôture du 21 décembre 2026",
-      "link": "#/actu/2026-12-22-trump-eisenkot-mar-a-lago-iran-ormuz",
+      "date": "clôture du 22 décembre 2026",
+      "link": "#/actu/2026-12-23-iran-koweit-ali-al-salem-ormuz-petroliers",
       "source": {
-        "short": "Prix du baril",
-        "url": "https://prixdubaril.com/"
+        "short": "The Nation",
+        "url": "https://www.nationthailand.com/news/world/40074950"
       }
     },
     {
