@@ -1760,5 +1760,120 @@ window.GEOCO.resultats = [
     "url": "https://finance.yahoo.com/calendar/earnings?from=2026-12-22&to=2027-01-20&day=2027-01-14"
    }
   ]
+ },
+ {
+  "id": "citigroup-t4-2026",
+  "company": "Citigroup",
+  "ticker": "C",
+  "country": "US",
+  "sector": "Banque",
+  "date": "2027-01-14",
+  "time": "open",
+  "period": "T4 2026 (octobre-décembre 2026)",
+  "lines": [
+   {
+    "label": "Bénéfice par action",
+    "unit": "$",
+    "exp": 2.34,
+    "src": 1
+   }
+  ],
+  "summary": "La plus internationale des grandes banques américaines publie le même matin que JPMorgan : un bon test pour le crédit hors des États-Unis [2].",
+  "points": [
+   "Résultats attendus le jeudi 14 janvier avant l'ouverture de Wall Street [2].",
+   "Le bénéfice attendu varie selon les calendriers : 2,34 dollars par action selon Investing.com, 2,23 selon ETA Investing [1][3]."
+  ],
+  "sources": [
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Stocks with strong January 2027 catalysts: earnings, FDA dates and more » (décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/stocks-with-strong-january-2027-catalysts-earnings-fda-dates-and-more-93CH-5067934"
+   },
+   {
+    "short": "CM Elite Group",
+    "name": "CM Elite Group, « Earnings Season Explained: Dates, Bank Kickoff and Beat Rates »",
+    "url": "https://www.cmelitegroup.com/knowledge-hub/earnings-season/"
+   },
+   {
+    "short": "ETA Investing",
+    "name": "ETA Investing, calendrier des résultats",
+    "url": "https://etainv.com/earnings"
+   }
+  ]
+ },
+ {
+  "id": "wells-fargo-t4-2026",
+  "company": "Wells Fargo",
+  "ticker": "WFC",
+  "country": "US",
+  "sector": "Banque",
+  "date": "2027-01-14",
+  "time": "open",
+  "period": "T4 2026 (octobre-décembre 2026)",
+  "lines": [
+   {
+    "label": "Bénéfice par action",
+    "unit": "$",
+    "exp": 1.86,
+    "src": 1
+   }
+  ],
+  "summary": "Wells Fargo prête surtout aux ménages américains : ses comptes montreront si les crédits immobiliers et les cartes de paiement sont toujours remboursés [2].",
+  "points": [
+   "Résultats attendus le jeudi 14 janvier avant l'ouverture de Wall Street [2].",
+   "Les analystes attendent 1,86 dollar par action selon Investing.com [1]."
+  ],
+  "sources": [
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Stocks with strong January 2027 catalysts: earnings, FDA dates and more » (décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/stocks-with-strong-january-2027-catalysts-earnings-fda-dates-and-more-93CH-5067934"
+   },
+   {
+    "short": "CM Elite Group",
+    "name": "CM Elite Group, « Earnings Season Explained: Dates, Bank Kickoff and Beat Rates »",
+    "url": "https://www.cmelitegroup.com/knowledge-hub/earnings-season/"
+   }
+  ]
+ },
+ {
+  "id": "bank-of-america-t4-2026",
+  "company": "Bank of America",
+  "ticker": "BAC",
+  "country": "US",
+  "sector": "Banque",
+  "date": "2027-01-15",
+  "time": "open",
+  "period": "T4 2026 (octobre-décembre 2026)",
+  "lines": [
+   {
+    "label": "Bénéfice par action",
+    "unit": "$",
+    "exp": 1.12,
+    "src": 1
+   }
+  ],
+  "summary": "La deuxième banque américaine publie un jour après ses rivales : on verra ce que lui rapportent des taux élevés [2].",
+  "points": [
+   "Résultats attendus le vendredi 15 janvier [2].",
+   "Le bénéfice attendu est de 1,12 dollar par action selon Investing.com et de 1,11 selon ETA Investing [1][3]."
+  ],
+  "sources": [
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Stocks with strong January 2027 catalysts: earnings, FDA dates and more » (décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/stocks-with-strong-january-2027-catalysts-earnings-fda-dates-and-more-93CH-5067934"
+   },
+   {
+    "short": "CM Elite Group",
+    "name": "CM Elite Group, « Earnings Season Explained: Dates, Bank Kickoff and Beat Rates »",
+    "url": "https://www.cmelitegroup.com/knowledge-hub/earnings-season/"
+   },
+   {
+    "short": "ETA Investing",
+    "name": "ETA Investing, calendrier des résultats",
+    "url": "https://etainv.com/earnings"
+   }
+  ]
  }
 ];

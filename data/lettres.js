@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-24",
+    "file": "lettres/2026-12-24.pdf",
+    "titles": [
+      "États-Unis et Chine se donnent six mois de plus : la trêve commerciale court jusqu'au 10 juillet, Pékin reste vague sur la date",
+      "Un troisième navire de gaz qatari frappé en deux semaines : Doha accuse l'Iran, l'Europe entre en hiver avec des réserves au plus bas",
+      "Ukraine : au moins 20 morts sous les missiles russes, puis le silence. La trêve de Noël a commencé dans la nuit"
+    ],
+    "fileDark": "lettres/2026-12-24-sombre.pdf"
+  },
+  {
     "date": "2026-12-23",
     "file": "lettres/2026-12-23.pdf",
     "titles": [

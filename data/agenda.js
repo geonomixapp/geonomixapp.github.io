@@ -8,169 +8,91 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-23-thailande-banque-centrale",
-    "date": "2026-12-23",
-    "theme": "fin",
-    "region": "Asie",
-    "place": "Bangkok, Thaïlande",
-    "title": "Thaïlande : dernière décision de taux de l'année",
-    "why": "Le comité de politique monétaire de la Banque de Thaïlande se réunit le 23 décembre, sa sixième et dernière réunion de 2026 [1]. Il a maintenu son taux à 1 % le 28 octobre pour la quatrième fois de suite [2], et ses membres jugent la croissance inférieure à son potentiel en 2026-2027 [3] : une baisse soutiendrait l'économie mais affaiblirait le baht.",
-    "sources": [
-      {
-        "short": "Banque de Thaïlande",
-        "name": "Bank of Thailand, « MPC Meeting » (calendrier des réunions)",
-        "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
-      },
-      {
-        "short": "Trading Economics",
-        "name": "Trading Economics, « Bank of Thailand Holds Rates Steady »",
-        "url": "https://tradingeconomics.com/thailand/interest-rate/news/465453"
-      },
-      {
-        "short": "The Nation",
-        "name": "The Nation Thailand, « Thailand faces below-potential growth in 2026–2027, MPC minutes show »",
-        "url": "https://www.nationthailand.com/business/economy/40060796"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-23-espagne-constitution-cortes",
-    "date": "2026-12-23",
-    "theme": "geo",
-    "region": "Europe",
-    "place": "Madrid",
-    "title": "Espagne : date limite pour l'installation du nouveau Parlement",
-    "why": "La Constitution impose de convoquer le nouveau Congrès des députés dans les 25 jours qui suivent les élections [2] : selon l’agence EFE, le Congrès et le Sénat issus du scrutin du 29 novembre doivent donc être constitués au plus tard ce jour-là [1]. C’est le point de départ de l’investiture : le débat pour élire Feijóo pourrait se tenir les 4 et 5 janvier, ou les 7 et 8 janvier [1].",
-    "sources": [
-      {
-        "short": "Infobae / EFE",
-        "name": "Infobae (EFE), « El 29N abre la puerta a una posible investidura de Feijóo como presidente en torno a Reyes » (29 novembre 2026)",
-        "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-29n-abre-la-puerta-a-una-posible-investidura-de-feijoo-como-presidente-en-torno-a-reyes/"
-      },
-      {
-        "short": "BOE",
-        "name": "Bulletin officiel de l’État (BOE), Constitution espagnole, article 68",
-        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-23-roumanie-budget-responsabilite",
-    "date": "2026-12-23",
-    "theme": "eco",
-    "region": "Europe",
-    "place": "Bucarest, Roumanie",
-    "title": "Roumanie : le gouvernement joue sa place sur le budget 2027",
-    "why": "Le Premier ministre Luca Niculescu engage sa responsabilité devant le Parlement mercredi 23 décembre [1][3]. Mardi, le parti AUR n'avait pas réuni assez de signatures pour une motion de censure [4]. Si une motion passait malgré tout, le pays commencerait l'année sans gouvernement stable ni budget, et emprunterait plus cher.",
-    "news": "2026-12-22-roumanie-budget-2027-gouvernement-engage-sa-responsabilite",
-    "sources": [
-      {
-        "short": "Toute l'Europe",
-        "name": "Toute l'Europe, « L'agenda européen : les principaux événements prévus du 21 au 27 décembre 2026 »",
-        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/l-agenda-europeen-les-principaux-evenements-prevus-du-21-au-27-decembre-2026/"
-      },
-      {
-        "short": "Romania Journal",
-        "name": "The Romania Journal, « Grindeanu: Cabinet to Assume Responsibility for 2027 Budget! » (décembre 2026)",
-        "url": "https://www.romaniajournal.ro/politics/grindeanu-cabinet-to-assume-responsibility-for-2027-budget/"
-      },
-      {
-        "short": "Atlas News",
-        "name": "Atlas News, « Guvernul își angajează miercuri răspunderea în Parlament pentru bugetul pe 2027 » (décembre 2026)",
-        "url": "https://www.atlasnews.ro/bugetul-pe-2027-angajarea-raspunderii-motiune-aur/"
-      },
-      {
-        "short": "Gazeta de Sud",
-        "name": "Gazeta de Sud, « AUR nu a reușit să strângă semnăturile necesare pentru o moțiune de cenzură împotriva bugetului pe 2027 » (22 décembre 2026)",
-        "url": "https://www.gds.ro/politica/2026-12-22/aur-nu-a-reusit-sa-stranga-semnaturile-necesare-pentru-o-motiune-de-cenzura-impotriva-bugetului-pe-2027/"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-23-etats-unis-pib-inflation-pce",
-    "date": "2026-12-23",
-    "theme": "fin",
-    "region": "Amériques",
-    "place": "Washington, États-Unis",
-    "title": "États-Unis : croissance de l'été et inflation de novembre",
-    "why": "La croissance du 3e trimestre est publiée à 8 h 30, heure de Washington [1]. L'inflation PCE, l'indice préféré de la Fed, est attendue à 3,7 % sur un an [2] : au-dessus, le taux à 10 ans pourrait encore grimper, et les crédits avec lui.",
-    "news": "2026-12-22-wall-street-quatrieme-hausse-taux-5-pour-cent",
-    "sources": [
-      {
-        "short": "BEA",
-        "name": "Bureau of Economic Analysis, calendrier des publications",
-        "url": "https://www.bea.gov/news/schedule"
-      },
-      {
-        "short": "Plus500",
-        "name": "Plus500, « 21 Dec Week Ahead: PCE Inflation, US GDP & a Near-5% Treasury Yield » (décembre 2026)",
-        "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields"
-      }
-    ]
-  },
-  {
     "id": "2026-12-24-imperial-altria-offre-ferme",
     "date": "2026-12-24",
     "theme": "fin",
     "region": "Europe",
     "place": "Londres, Royaume-Uni",
     "title": "Tabac : dernier jour pour racheter Imperial Brands",
-    "why": "Altria et Japan Tobacco ont jusqu'à 17 heures (Londres) pour déposer une offre ferme sur Imperial Brands ou y renoncer, après quatre refus [1][2]. Un accord créerait un partage mondial du tabac ; un abandon ferait sans doute retomber l'action.",
-    "news": "2026-12-22-imperial-brands-quatrieme-offre-altria-japan-tobacco",
+    "why": "Altria et Japan Tobacco ont jusqu'à 17 heures, heure de Londres, pour déposer une offre ferme ou renoncer [1]. Leur prix « final » est de 40 livres par action, environ 30 milliards de livres au total [2]. Sans accord ni délai, l'action pourrait perdre une bonne part de sa hausse.",
+    "news": "2026-12-24-imperial-brands-40-livres-offre-finale",
     "sources": [
       {
-        "short": "Altria",
-        "name": "Altria (communiqué), « Altria Announces Further Improved Possible Offer for Imperial Brands plc » (21 décembre 2026)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/altria-announces-further-improved-possible-071100097.html"
+        "short": "Quartz",
+        "name": "Quartz, « Altria and Japan Tobacco raise Imperial Brands bid to £40 a share and call it final » (23 décembre 2026)",
+        "url": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
       },
       {
-        "short": "Japan Times",
-        "name": "The Japan Times, « Imperial Brands rejects latest bid by Altria Group and Japan Tobacco » (22 décembre 2026)",
-        "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/"
+        "short": "Altria (Business Wire)",
+        "name": "Altria, communiqué « Altria Announces Best and Final Offer for Imperial Brands plc » (23 décembre 2026)",
+        "url": "https://www.businesswire.com/news/home/20261223382530/en/Altria-Announces-Best-and-Final-Offer-for-Imperial-Brands-plc"
       }
     ]
   },
   {
     "id": "2026-12-24-ukraine-treve-de-noel",
     "date": "2026-12-24",
-    "end": "2026-12-26",
+    "end": "2026-12-25",
     "theme": "geo",
     "region": "Europe",
     "place": "Ukraine et Russie",
-    "title": "Ukraine : trêve de Noël annoncée par Moscou",
-    "why": "La Russie dit suspendre ses attaques du 24 au 26 décembre si l'Ukraine fait de même [1]. Un test avant la reprise des discussions à trois, espérée après les fêtes [2].",
-    "news": "2026-12-22-ukraine-canada-3-milliards-budget-2027-treve-noel",
+    "title": "Ukraine : première des trois trêves de fin d'année",
+    "why": "Le cessez-le-feu de 48 heures court jusqu'au vendredi 25 décembre au soir [1]. S'il tient, deux autres pauses doivent suivre, au Nouvel An puis du 6 au 8 janvier [2]. S'il casse, les discussions pour un arrêt plus long perdent leur crédit.",
+    "news": "2026-12-24-ukraine-frappes-treve-de-noel-commence",
     "sources": [
       {
-        "short": "Nacionale",
-        "name": "Nacionale, « Is there a Christmas ceasefire in Ukraine? » (décembre 2026)",
-        "url": "https://www.nacionale.com/en/articles/is-there-a-christmas-ceasefire-in-ukraine-december-24-26-russia-truce-dates"
+        "short": "Gulf News",
+        "name": "Gulf News, « Ukraine and Russia Begin Fragile Christmas Truce Amid Escalating Tensions » (24 décembre 2026)",
+        "url": "https://gulfnews.com/world/europe/ukraine-truce-starts-after-day-of-massive-russian-attacks-1.500794507"
       },
       {
-        "short": "Free Press Journal",
-        "name": "The Free Press Journal, « Russia Welcomes US Mediation, Eyes Fresh Trilateral Ukraine Peace Talks After Christmas & New Year » (décembre 2026)",
-        "url": "https://www.freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires"
+        "short": "AOL",
+        "name": "AOL, « Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say » (23 décembre 2026)",
+        "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-063842000.html"
       }
     ]
   },
   {
-    "id": "2026-12-24-fidji-dissolution-parlement",
-    "date": "2026-12-24",
-    "theme": "geo",
+    "id": "2026-12-25-japon-budget-2027",
+    "date": "2026-12-25",
+    "theme": "eco",
     "region": "Asie",
-    "place": "Suva, Fidji",
-    "title": "Fidji : le Parlement est dissous avant les élections",
-    "why": "Le Premier ministre Sitiveni Rabuka met fin à la législature le 24 décembre [1]. Le vote est annoncé pour le 3 février, avec un référendum sur la Constitution [2], dans un archipel que la Chine et l'Australie courtisent.",
+    "place": "Tokyo, Japon",
+    "title": "Japon : le gouvernement approuve son budget record",
+    "why": "Le budget 2027 doit atteindre 151 700 milliards de yens [1], dont 34 700 milliards pour payer la dette [2]. Une mauvaise surprise sur les emprunts ferait monter les taux japonais, et les taux du monde entier avec eux.",
+    "news": "2026-12-24-japon-budget-2027-record-151-700-milliards",
     "sources": [
       {
-        "short": "PINA",
-        "name": "PINA, « Fiji PM confirms 24 December dissolution of Parliament » (10 décembre 2026)",
-        "url": "https://pina.com.fj/2026/12/10/fiji-pm-confirms-24-december-dissolution-of-parliament/"
+        "short": "Investing.com",
+        "name": "Investing.com, « Japan unveils record 151.7 trillion yen budget for fiscal 2027 » (23 décembre 2026)",
+        "url": "https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951"
       },
       {
-        "short": "RNZ",
-        "name": "RNZ, « Fiji finally sets a date for general election, referendum »",
-        "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum"
+        "short": "Reuters (Yahoo Finance)",
+        "name": "Yahoo Finance (Reuters), « Japan eyes record $938 billion budget, limits borrowing on strong tax revenue » (23 décembre 2026)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/japan-eyes-record-938-billion-095956786.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-bangladesh-retour-hasina",
+    "date": "2026-12-26",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Benapole, Bangladesh",
+    "title": "Bangladesh : Sheikh Hasina annonce son retour d'Inde par la route",
+    "why": "Condamnée à mort, l'ex-Première ministre veut passer la frontière à Benapole [1]. Le gouvernement promet de l'arrêter et a renforcé la frontière [2]. Des violences pourraient bloquer un pays qui habille une partie de l'Europe.",
+    "news": "2026-12-24-bangladesh-hasina-retour-samedi-benapole",
+    "sources": [
+      {
+        "short": "AFP (The Sun)",
+        "name": "The Sun Malaysia (AFP), « Hasina to return to Bangladesh by land Saturday, says aide » (décembre 2026)",
+        "url": "https://thesun.my/news/hasina-to-return-to-bangladesh-by-land-saturday-says-aide/"
+      },
+      {
+        "short": "Reuters (KFGO)",
+        "name": "KFGO (Reuters), « Bangladesh tightens security ahead of Hasina's possible return » (20 décembre 2026)",
+        "url": "https://kfgo.com/2026/12/20/bangladesh-tightens-security-ahead-of-hasinas-possible-return/"
       }
     ]
   },
@@ -219,6 +141,51 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-28-espagne-consultations-roi",
+    "date": "2026-12-28",
+    "end": "2026-12-29",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Madrid, Espagne",
+    "title": "Espagne : le roi reçoit les partis pour choisir un candidat au gouvernement",
+    "why": "Felipe VI consulte les partis les 28 et 29 décembre [1]. Il devrait désigner Alberto Núñez Feijóo, qui espère être élu la semaine du 11 janvier avec les voix de Vox [2]. L'Espagne changerait alors de cap sur les impôts, le climat et l'immigration.",
+    "news": "2026-12-24-espagne-congres-alvarez-de-toledo-186-voix",
+    "sources": [
+      {
+        "short": "El Progreso",
+        "name": "El Progreso, direct sur la constitution du Congrès et du Sénat (23 décembre 2026)",
+        "url": "https://www.elprogreso.es/espana/directo-arranca-xvi-legislatura-constitucion-congreso-senado/202612230831162022775.html"
+      },
+      {
+        "short": "The Objective",
+        "name": "The Objective, direct sur la constitution des nouvelles Cortes (23 décembre 2026)",
+        "url": "https://theobjective.com/espana/politica/2026-12-23/constitucion-nuevas-cortes-pp-vox/directo/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-chili-los-bronces-fin-suspension",
+    "date": "2026-12-29",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Santiago, Chili",
+    "title": "Chili : fin de l'arrêt forcé de la mine Los Bronces",
+    "why": "La mine de cuivre d'Anglo American est arrêtée pour dix jours depuis le 19 décembre, après avoir pollué la rivière de Santiago [1]. Une prolongation, ou la perte du permis, réduirait l'offre d'un métal très demandé [2].",
+    "news": "2026-12-24-chili-los-bronces-anglo-american-mapocho",
+    "sources": [
+      {
+        "short": "The Clinic",
+        "name": "The Clinic, « Gobierno decreta alerta sanitaria tras nuevo derrame de Anglo American » (19 décembre 2026)",
+        "url": "https://www.theclinic.cl/2026/12/19/gobierno-decreta-alerta-sanitaria-tras-nuevo-derrame-de-anglo-american-y-descarta-riesgo-inminente-de-racionamiento-de-agua"
+      },
+      {
+        "short": "MarketScreener",
+        "name": "MarketScreener, « Anglo American Shares Fall After Chile Files Criminal Complaint Over Mine Spills » (décembre 2026)",
+        "url": "https://www.marketscreener.com/news/anglo-american-shares-fall-after-chile-files-criminal-complaint-over-mine-spills-ce7959dad98eff2c"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-onu-fin-mandat-guterres",
     "date": "2026-12-31",
     "theme": "geo",
@@ -253,23 +220,6 @@ window.GEOCO.agenda = [
         "short": "CNews",
         "name": "CNews, « Emmanuel Macron est arrivé au Liban » (21 décembre 2026)",
         "url": "https://www.cnews.fr/monde/2026-12-21/pourquoi-emmanuel-macron-se-rend-il-aupres-des-troupes-francaises-ce-lundi-au"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-31-bangladesh-retour-hasina",
-    "date": "2026-12-31",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Dacca, Bangladesh",
-    "title": "Bangladesh : la date limite que s'est fixée Sheikh Hasina pour rentrer",
-    "why": "L'ex-Première ministre, condamnée à mort, a promis de rentrer d'Inde d'ici le 31 décembre [1]. Son arrivée pourrait embraser le pays, grand fournisseur de vêtements de l'Europe.",
-    "news": "2026-12-22-bangladesh-hasina-retour-affrontements-gopalganj",
-    "sources": [
-      {
-        "short": "Reuters (US News)",
-        "name": "US News (Reuters), « Six Killed in Bangladesh as Supporters of Former PM Hasina Clash With Security Forces » (19 décembre 2026)",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports"
       }
     ]
   },
@@ -335,6 +285,28 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2027-01-01-etats-unis-loi-puces-delai-trump",
+    "date": "2027-01-01",
+    "theme": "mix",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "Puces d'IA : vers la fin du délai pour signer ou bloquer la loi contre la Chine",
+    "why": "Donald Trump a dix jours, dimanches exclus, pour décider : selon les sources, le délai s'arrête le 1er ou le 2 janvier [1][2]. S'il signe, Pékin promet des contre-mesures ; s'il refuse, Nvidia garde une partie de son marché chinois.",
+    "news": "2026-12-24-etats-unis-chine-treve-prolongee-10-juillet",
+    "sources": [
+      {
+        "short": "Radar Digital",
+        "name": "Radar Digital, « S.6088: Trump has until January 1 to sign or veto » (décembre 2026)",
+        "url": "https://www.radardigital.ai/en/articles/s6088-trump-deadline-january-1-pocket-veto/"
+      },
+      {
+        "short": "NBC News",
+        "name": "NBC News, « New export controls put global AI chip industry on edge, rattling markets » (décembre 2026)",
+        "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+      }
+    ]
+  },
+  {
     "id": "2027-01-03-etats-unis-chambre-president",
     "date": "2027-01-03",
     "theme": "geo",
@@ -378,6 +350,24 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2027-01-06-france-soldes-hiver",
+    "date": "2027-01-06",
+    "end": "2027-02-09",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "France",
+    "title": "France : début des soldes d'hiver, allongés à cinq semaines",
+    "why": "Les soldes vont du 6 janvier au 9 février, une semaine de plus que d'habitude [1]. Pour les boutiques privées de clients par les manifestations d'automne, c'est la dernière chance d'écouler les stocks.",
+    "news": "2026-12-24-france-soldes-hiver-cinq-semaines",
+    "sources": [
+      {
+        "short": "Service-public.gouv.fr",
+        "name": "Service-public.gouv.fr, dates des soldes d'hiver 2027",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952?lang=en"
+      }
+    ]
+  },
+  {
     "id": "2027-01-08-etats-unis-emploi-decembre",
     "date": "2027-01-08",
     "theme": "fin",
@@ -417,28 +407,6 @@ window.GEOCO.agenda = [
         "short": "iProfesional",
         "name": "iProfesional, « Caputo reveló cómo pagará el vencimiento de deuda de enero » (2026)",
         "url": "https://www.iprofesional.com/finanzas/470053-deuda-us4400-millones-como-hara-gobierno-pagar-sin-usar-reservas-central-noviembre-2026"
-      }
-    ]
-  },
-  {
-    "id": "2027-01-10-etats-unis-chine-fin-treve",
-    "date": "2027-01-10",
-    "theme": "mix",
-    "region": "Asie",
-    "place": "Washington et Pékin",
-    "title": "Fin de la trêve commerciale entre les États-Unis et la Chine",
-    "why": "Sans prolongation, les droits de douane et les restrictions chinoises sur les terres rares pourraient revenir [2]. Les deux pays disent travailler à un nouveau délai [1], mais la loi américaine sur les puces complique les choses.",
-    "news": "2026-12-22-etats-unis-congres-puces-ia-chine-331-0",
-    "sources": [
-      {
-        "short": "Fortune",
-        "name": "Fortune, « China confirms U.S. trade truce extension talks ahead of Jan. 10 tariff deadline » (18 décembre 2026)",
-        "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
-      },
-      {
-        "short": "Nacionale",
-        "name": "Nacionale, « Will Trump and Xi extend the trade truce? » (décembre 2026)",
-        "url": "https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers"
       }
     ]
   },
@@ -590,6 +558,50 @@ window.GEOCO.agenda = [
         "short": "Upside24",
         "name": "Upside24, « Nexans ne demande plus que 1,5Md€ à ses actionnaires pour racheter Viakable » (décembre 2026)",
         "url": "https://www.upside24.com/articles/nexans-reduit-augmentation-capital-xignux-actionnaire"
+      }
+    ]
+  },
+  {
+    "id": "2027-02-03-fidji-elections-referendum",
+    "date": "2027-02-03",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Suva, Fidji",
+    "title": "Fidji : élections et référendum sur la Constitution le même jour",
+    "why": "Les électeurs choisissent leur Parlement et disent s'ils remplacent la Constitution de 2013 [1]. Le résultat comptera dans la rivalité entre l'Australie et la Chine dans le Pacifique.",
+    "news": "2026-12-24-fidji-elections-referendum-3-fevrier",
+    "sources": [
+      {
+        "short": "Fiji Sun",
+        "name": "Fiji Sun, « General Election and referendum set for February 3 » (décembre 2026)",
+        "url": "https://fijisun.com.fj/news/nation/general-election-and-referendum-set-for-february-3"
+      },
+      {
+        "short": "RNZ",
+        "name": "RNZ, « Fiji finally sets a date for general election, referendum »",
+        "url": "https://www.rnz.co.nz/news/pacific/3294952/fiji-finally-sets-a-date-for-general-election-referendum"
+      }
+    ]
+  },
+  {
+    "id": "2027-02-04-commerzbank-assemblee-unicredit",
+    "date": "2027-02-04",
+    "theme": "fin",
+    "region": "Europe",
+    "place": "Francfort, Allemagne",
+    "title": "Commerzbank : les actionnaires votent la prise de contrôle par UniCredit",
+    "why": "UniCredit veut remplacer neuf des dix représentants des actionnaires au conseil de surveillance [1]. Avec environ la moitié des voix, il a de grandes chances de gagner. Suivrait un plan de 7 000 suppressions de postes [2].",
+    "news": "2026-12-24-commerzbank-orlopp-depart-unicredit",
+    "sources": [
+      {
+        "short": "Nau.ch",
+        "name": "Nau.ch, « Commerzbank-Vorstände beugen sich dem Druck von Unicredit » (décembre 2026)",
+        "url": "https://www.nau.ch/news/wirtschaft/commerzbank-vorstande-beugen-sich-dem-druck-von-unicredit-67218759"
+      },
+      {
+        "short": "Börse Global",
+        "name": "Börse Global, « Commerzbank Aktie: UniCredit will kräftig Stellen abbauen » (décembre 2026)",
+        "url": "https://www.boerse-global.de/commerzbank-aktie-unicredit-will-kraeftig-stellen-abbauen/846684"
       }
     ]
   },
