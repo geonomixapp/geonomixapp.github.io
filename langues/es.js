@@ -215,6 +215,26 @@ reading: [
       {l:'Le dialogue avec les adolescents plutôt que la surveillance', k:['hablar','conversacion','dialog','explicar','entiendan']}], need:2,
       model:'Que las plataformas diseñen sus aplicaciones pensando en el bienestar y, sobre todo, hablar con los adolescentes para que entiendan cómo funcionan las redes.'},
     {t:'perso', q:'¿Qué le dirías a un adolescente que pasa seis horas al día en redes? Usa «para que» o «me preocupa que».', min:35}
+  ]},
+{ id:'es-r11', level:'C2', genre:'Ensayo', title:'Elogio de la lentitud', theme:'Essai : la vitesse, la productivité et le droit de ralentir.', tn:['pormucho','deahi','sicond','conect'], paras:[
+  'Vivimos [[instalados en|installés dans]] la prisa. Respondemos correos mientras comemos, escuchamos pódcasts a doble velocidad y medimos el éxito de un día por el número de tareas tachadas. [[Por mucho que|On a beau (+ subjonctif)]] nos prometan que la tecnología nos ahorra tiempo, la sensación de no llegar a todo no hace sino crecer.',
+  'El movimiento slow, nacido en Italia en los años ochenta como reacción a la comida rápida, propone justo lo contrario: hacer menos cosas, pero hacerlas mejor. No se trata de [[hacer el vago|paresser]], sino de recuperar el control sobre el propio ritmo. [[Cabe preguntarse|On peut se demander]] si no hemos confundido estar ocupados con ser productivos.',
+  'Los críticos [[tachan|qualifient (péjoratif)]] esta filosofía de privilegio: solo puede permitirse ir despacio quien no tiene que encadenar dos empleos para pagar el alquiler. La objeción es pertinente, [[de ahí que|d’où le fait que (+ subjonctif)]] los defensores más lúcidos del movimiento insistan en su dimensión colectiva: jornadas laborales razonables, derecho a la desconexión, ciudades pensadas para caminar.',
+  '[[Si dedicáramos|Si nous consacrions (subj. imparfait)]] a pensar una parte del tiempo que dedicamos a reaccionar, quizá descubriríamos que lo urgente rara vez coincide con lo importante. La lentitud no es un lujo: es, [[a todas luces|de toute évidence]], una forma de lucidez.'],
+  questions:[
+    {t:'mcq', q:'¿Qué paradoja señala el primer párrafo?', o:['La tecnología promete ahorrarnos tiempo, pero sentimos que tenemos cada vez menos','Trabajamos menos que antes pero ganamos más','Los pódcasts nos hacen más lentos','Comemos más despacio que nuestros abuelos'], a:0, why:'« Por mucho que nos prometan que la tecnología nos ahorra tiempo, la sensación de no llegar a todo no hace sino crecer. »'},
+    {t:'tf', q:'El movimiento slow defiende la pereza.', a:false, quote:'No se trata de hacer el vago'},
+    {t:'open', q:'¿Cuál es la crítica principal al movimiento slow?', ideas:[
+      {l:'C’est un privilège', k:['privilegio','privilegiad','ricos','no todo el mundo','no todos','lujo']},
+      {l:'Ceux qui cumulent les emplois ne peuvent pas ralentir', k:['empleo','trabajo','alquiler','dinero','pagar']}], need:2,
+      model:'Que es una filosofía de privilegiados: quien tiene que encadenar dos empleos para pagar el alquiler no puede permitirse ir despacio.'},
+    {t:'find', q:'Trouve l’expression qui signifie « ne fait que croître ».', a:['no hace sino crecer']},
+    {t:'open', q:'¿Cómo responden los defensores más lúcidos a esa crítica?', ideas:[
+      {l:'Insister sur la dimension collective', k:['colectiv','todos','sociedad','politic','derecho']},
+      {l:'Journées raisonnables, déconnexion, villes à pied', k:['jornada','desconexion','ciudad','caminar']}], need:2,
+      model:'Insisten en su dimensión colectiva: jornadas laborales razonables, derecho a la desconexión y ciudades pensadas para caminar.'},
+    {t:'mcq', q:'«Lo urgente rara vez coincide con lo importante» significa que…', o:['Lo que nos presiona no suele ser lo que más importa','Nunca hay que hacer nada urgente','Lo importante siempre es urgente','Hay que hacerlo todo deprisa'], a:0, why:'Distinction classique entre urgence et importance : la précipitation nous détourne de l’essentiel.'},
+    {t:'perso', q:'¿Vives con prisa? Responde usando «por mucho que» o «si + subjuntivo imperfecto».', min:40}
   ]}
 ],
 
@@ -526,7 +546,16 @@ writing: [
     {fr:'Il est devenu très nerveux pendant l’entretien.', a:['Se puso muy nervioso {durante|en} la entrevista']},
     {fr:'Elle vit toujours chez ses parents.', a:['Sigue viviendo {con sus padres|en casa de sus padres}']},
     {fr:'J’ai arrêté de fumer il y a un an.', a:['Dejé de fumar hace un año','He dejado de fumar hace un año','Hace un año que dejé de fumar']}
-  ]}
+  ]},
+{ id:'es-w11', level:'C2', genre:'Disertación', title:'¿Debe el Estado decidir por nosotros?', theme:'Dissertation C2 : liberté individuelle et paternalisme de l’État.', tn:['sicond','pormucho','deahi','conect'],
+  free:{prompt:'«El Estado no debería decidir lo que es bueno para nosotros.» Discute esta afirmación.', min:250, max:350,
+    steps:[
+      {t:'Introducción', h:'Accroche avec un exemple concret (taxe sur le tabac ou le sucre, ceinture obligatoire), définis le paternalisme, problématique, annonce du plan.', ph:'Cada vez que se sube el impuesto sobre el tabaco…'},
+      {t:'Primera parte: en defensa de la libertad individual', h:'Chacun est le mieux placé pour juger de son bien ; risque d’un État moralisateur ; respect de l’autonomie.', ph:'Si bien es cierto que…, no lo es menos que…'},
+      {t:'Segunda parte: los límites de esa libertad', h:'Coûts collectifs (santé publique), information imparfaite, protection des plus vulnérables, « nudges ».', ph:'Sin embargo, por mucho que…'},
+      {t:'Conclusión', h:'Réponse nuancée : où placer la limite ? Ouvre sur une question actuelle (données, écrans, alimentation).', ph:'A fin de cuentas,…'}],
+    bank:[['Cabe preguntarse si…','On peut se demander si…'],['Si bien es cierto que…, no lo es menos que…','S’il est vrai que…, il n’en est pas moins vrai que…'],['Lejos de + infinitif','Loin de…'],['Dicho de otro modo,…','Autrement dit,…'],['No es de extrañar que + subj.','Il n’est pas étonnant que…'],['En aras de…','Au nom de…'],['A fin de cuentas,…','Au bout du compte,…']],
+    extra:[{l:'Concesión', r:'\\b(si bien|bien es cierto|es cierto que|hay que reconocer|cabe admitir)\\b'},{l:'Conclusión', r:'\\b(en conclusion|en definitiva|a fin de cuentas|para concluir|en resumidas cuentas)\\b'}]}}
 ],
 
 /* ==================== SPEAKING ==================== */
@@ -561,5 +590,57 @@ speaking: [
 { id:'es-s10', level:'B2', genre:'Anécdota', title:'Un viaje que salió mal', theme:'Raconter une anecdote avec rythme.', tn:['relato','cambio','comosi'],
   shadow:['Estábamos en el aeropuerto cuando, de repente, anunciaron que el vuelo estaba cancelado.','Me quedé sin palabras.','Al final, fue el mejor viaje de mi vida.'],
   prompt:{q:'Cuenta un viaje o una salida en la que todo salió mal. ¿Cómo terminó?', hint:'Imparfait pour le décor, passé simple pour les actions, une chute.'}}
+],
+
+/* ==================== VOCABULARY (cartes) ==================== */
+vocabulary: [
+{ id:'es-v1', level:'C2', genre:'Cartas', title:'Matices y juicio', theme:'Des mots soutenus pour nuancer, juger et argumenter avec finesse.', cards:[
+  {w:'soslayar', pos:'verbe', fr:'éluder, contourner', def:'evitar tratar una dificultad', ex:'El informe soslaya el problema de fondo.', s:{fr:'Le gouvernement élude la question.', a:['El gobierno soslaya {la cuestión|el tema|el asunto}']}},
+  {w:'paliar', pos:'verbe', fr:'pallier, atténuer', def:'mitigar los efectos de algo negativo', ex:'Se aprobaron medidas para paliar la crisis.', s:{fr:'Ces aides atténuent à peine la crise.', a:['Estas ayudas apenas palían la crisis']}},
+  {w:'ningunear', pos:'verbe', fr:'mépriser, traiter comme quantité négligeable', def:'no tener en cuenta a alguien, despreciarlo', ex:'Se sintió ninguneada en la reunión.', s:{fr:'Il s’est senti méprisé par ses collègues.', a:['Se sintió ninguneado por sus {compañeros|colegas}']}},
+  {w:'a regañadientes', pos:'expression', fr:'à contrecœur', def:'de mala gana, sin querer', ex:'Aceptó la propuesta a regañadientes.', s:{fr:'Elle a accepté à contrecœur.', a:['{Aceptó|Ha aceptado} a regañadientes']}},
+  {w:'una perogrullada', pos:'nom', fr:'une lapalissade, une évidence', def:'una verdad tan evidente que resulta tonto decirla', ex:'Decir que el agua moja es una perogrullada.', s:{fr:'C’est une lapalissade.', a:['Es una perogrullada']}},
+  {w:'desdeñar', pos:'verbe', fr:'dédaigner, mépriser', def:'despreciar algo por considerarlo poco valioso', ex:'No conviene desdeñar la experiencia de los mayores.', s:{fr:'Il ne faut pas dédaigner cette offre.', a:['No hay que desdeñar esta oferta','No {se debe|debemos|debes} desdeñar esta oferta']}},
+  {w:'ineludible', pos:'adjectif', fr:'inévitable, incontournable', def:'que no se puede evitar', ex:'Es una reforma ineludible.', s:{fr:'C’est une étape incontournable.', a:['Es {un paso|una etapa} ineludible']}},
+  {w:'a todas luces', pos:'expression', fr:'de toute évidence', def:'claramente, sin ninguna duda', ex:'La medida es, a todas luces, insuficiente.', s:{fr:'C’est de toute évidence une erreur.', a:['Es a todas luces un error','A todas luces[,] es un error']}},
+  {w:'sopesar', pos:'verbe', fr:'peser, évaluer (le pour et le contre)', def:'examinar con atención las ventajas y los inconvenientes', ex:'Hay que sopesar bien cada opción.', s:{fr:'Nous devons peser le pour et le contre.', a:['{Debemos|Tenemos que|Hay que} sopesar {los pros y los contras|las ventajas y los inconvenientes}']}},
+  {w:'dar pie a', pos:'expression', fr:'donner lieu à, prêter à', def:'ofrecer ocasión o motivo para algo', ex:'Sus palabras dieron pie a malentendidos.', s:{fr:'Ses propos ont donné lieu à une polémique.', a:['Sus {palabras|declaraciones|comentarios} {dieron|han dado} pie a una polémica']}}
+]},
+{ id:'es-v2', level:'C2', genre:'Cartas', title:'Conectores para argumentar', theme:'Les connecteurs et formules qui font une dissertation de haut niveau.', cards:[
+  {w:'no obstante', pos:'connecteur', fr:'néanmoins, toutefois', def:'sin embargo', ex:'Es caro; no obstante, merece la pena.', s:{fr:'Néanmoins, le projet reste viable.', a:['No obstante[,] el proyecto sigue siendo viable']}},
+  {w:'cabe destacar', pos:'expression', fr:'il convient de souligner', def:'es oportuno subrayar', ex:'Cabe destacar el papel de los voluntarios.', s:{fr:'Il convient de souligner que la situation s’améliore.', a:['Cabe destacar que la situación {mejora|está mejorando|va mejorando}']}},
+  {w:'en aras de', pos:'locution', fr:'au nom de, dans l’intérêt de', def:'con el fin de, en favor de', ex:'Renunció a ciertos privilegios en aras de la paz.', s:{fr:'Au nom de la transparence, il a tout publié.', a:['En aras de la transparencia[,] {lo publicó todo|publicó todo|lo ha publicado todo}']}},
+  {w:'dicho sea de paso', pos:'expression', fr:'soit dit en passant', def:'se dice para añadir un comentario secundario', ex:'Dicho sea de paso, nadie lo sabía.', s:{fr:'Soit dit en passant, il avait raison.', a:['Dicho sea de paso[,] tenía razón']}},
+  {w:'a raíz de', pos:'locution', fr:'à la suite de', def:'como consecuencia de', ex:'A raíz del accidente, cambiaron las normas.', s:{fr:'À la suite de ce scandale, le ministre a démissionné.', a:['A raíz {de este|de ese|del} escándalo[,] el ministro {dimitió|ha dimitido|renunció}']}},
+  {w:'desmentir', pos:'verbe', fr:'démentir', def:'negar la verdad de algo que se ha dicho', ex:'La empresa desmintió los rumores.', s:{fr:'Le ministère a démenti l’information.', a:['El ministerio {desmintió|ha desmentido} la {información|noticia}']}},
+  {w:'poner de manifiesto', pos:'expression', fr:'mettre en évidence', def:'mostrar algo con claridad', ex:'La crisis puso de manifiesto nuestras debilidades.', s:{fr:'Cette étude met en évidence les inégalités.', a:['Este estudio pone de manifiesto las desigualdades']}},
+  {w:'con creces', pos:'expression', fr:'largement, amplement', def:'más de lo necesario o esperado', ex:'Cumplió con creces su objetivo.', s:{fr:'Il a largement dépassé les objectifs.', a:['{Superó|Ha superado} con creces los objetivos']}},
+  {w:'huelga decir', pos:'expression', fr:'inutile de dire', def:'no hace falta decir', ex:'Huelga decir que la situación es grave.', s:{fr:'Inutile de dire que nous sommes déçus.', a:['Huelga decir que estamos decepcionados']}},
+  {w:'en definitiva', pos:'connecteur', fr:'en définitive, en somme', def:'en conclusión', ex:'En definitiva, todo depende de la voluntad política.', s:{fr:'En définitive, tout dépend de nous.', a:['En definitiva[,] todo depende de nosotros']}}
+]},
+{ id:'es-v3', level:'C1', genre:'Cartas', title:'Trabajo y economía', theme:'Le vocabulaire du travail et de l’entreprise en Espagne.', cards:[
+  {w:'el despido', pos:'nom', fr:'le licenciement', def:'acción de echar a alguien de su trabajo', ex:'Hubo varios despidos tras la fusión.', s:{fr:'L’entreprise a annoncé des licenciements.', a:['La empresa {ha anunciado|anunció} despidos']}},
+  {w:'el paro', pos:'nom', fr:'le chômage', def:'situación de quien no tiene trabajo', ex:'Lleva un año en el paro.', s:{fr:'Le chômage des jeunes reste élevé.', a:['El paro juvenil sigue siendo {alto|elevado}']}},
+  {w:'la plantilla', pos:'nom', fr:'l’effectif, le personnel', def:'conjunto de trabajadores de una empresa', ex:'La plantilla ha crecido un veinte por ciento.', s:{fr:'L’entreprise a réduit son personnel.', a:['La empresa {ha reducido|redujo} {su|la} plantilla']}},
+  {w:'la precariedad', pos:'nom', fr:'la précarité', def:'falta de estabilidad en el empleo', ex:'La precariedad retrasa la emancipación.', s:{fr:'La précarité touche surtout les jeunes.', a:['La precariedad afecta {sobre todo|especialmente|principalmente} a los jóvenes']}},
+  {w:'teletrabajar', pos:'verbe', fr:'télétravailler', def:'trabajar a distancia desde casa', ex:'Teletrabaja tres días a la semana.', s:{fr:'Je télétravaille deux jours par semaine.', a:['{Teletrabajo|Hago teletrabajo} dos días {a la|por} semana']}},
+  {w:'ascender', pos:'verbe', fr:'obtenir une promotion, promouvoir', def:'pasar a un puesto superior', ex:'La ascendieron a directora.', s:{fr:'Elle a été promue l’an dernier.', a:['{La ascendieron|Ascendió|Fue ascendida} el año pasado']}},
+  {w:'el becario', pos:'nom', fr:'le stagiaire', def:'estudiante en prácticas en una empresa', ex:'El becario cobra muy poco.', s:{fr:'Le stagiaire fait tout le travail.', a:['El becario hace todo el trabajo']}},
+  {w:'la huelga', pos:'nom', fr:'la grève', def:'interrupción colectiva del trabajo para reivindicar algo', ex:'Convocaron una huelga general.', s:{fr:'Les médecins sont en grève.', a:['Los médicos están en huelga']}},
+  {w:'echar horas', pos:'expression', fr:'faire beaucoup d’heures', def:'trabajar muchas horas', ex:'En esa empresa se echan muchas horas.', s:{fr:'Il fait beaucoup d’heures supplémentaires.', a:['{Echa|Hace} muchas horas {extra|extras}']}},
+  {w:'estar quemado', pos:'expression', fr:'être épuisé, à bout (burn-out)', def:'estar agotado y desmotivado por el trabajo', ex:'Después de diez años, está quemado.', s:{fr:'Après dix ans, elle est complètement épuisée.', a:['Después de diez años[,] está {completamente|totalmente} quemada']}}
+]},
+{ id:'es-v4', level:'C2', genre:'Cartas', title:'Modismos de nativo', theme:'Les expressions idiomatiques qui font sonner ton espagnol naturel.', cards:[
+  {w:'no tener pelos en la lengua', pos:'expression', fr:'ne pas mâcher ses mots', def:'decir lo que se piensa sin rodeos', ex:'Mi jefa no tiene pelos en la lengua.', s:{fr:'Ma grand-mère ne mâche pas ses mots.', a:['Mi abuela no tiene pelos en la lengua']}},
+  {w:'estar en las nubes', pos:'expression', fr:'être dans la lune', def:'estar distraído', ex:'Perdona, estaba en las nubes.', s:{fr:'Tu es dans la lune aujourd’hui.', a:['Hoy estás en las nubes','Estás en las nubes hoy']}},
+  {w:'tirar la toalla', pos:'expression', fr:'jeter l’éponge', def:'rendirse, abandonar', ex:'Estuvo a punto de tirar la toalla.', s:{fr:'Ne jette pas l’éponge maintenant !', a:['¡No tires la toalla ahora!']}},
+  {w:'meter la pata', pos:'expression', fr:'faire une gaffe', def:'equivocarse de forma inoportuna', ex:'Metí la pata al mencionar a su ex.', s:{fr:'J’ai fait une gaffe pendant le dîner.', a:['{Metí|He metido} la pata {durante|en} la cena']}},
+  {w:'costar un ojo de la cara', pos:'expression', fr:'coûter les yeux de la tête', def:'ser muy caro', ex:'Las entradas cuestan un ojo de la cara.', s:{fr:'Cet appartement coûte les yeux de la tête.', a:['Este {piso|apartamento} cuesta un ojo de la cara']}},
+  {w:'dar en el clavo', pos:'expression', fr:'mettre dans le mille', def:'acertar plenamente', ex:'Con ese regalo diste en el clavo.', s:{fr:'Tu as mis dans le mille.', a:['{Has dado|Diste} en el clavo']}},
+  {w:'hacer la vista gorda', pos:'expression', fr:'fermer les yeux (sur quelque chose)', def:'fingir no ver algo', ex:'El árbitro hizo la vista gorda.', s:{fr:'Le professeur a fermé les yeux sur l’erreur.', a:['El profesor {hizo|ha hecho} la vista gorda {con|ante} el error']}},
+  {w:'ser pan comido', pos:'expression', fr:'être du gâteau', def:'ser muy fácil', ex:'Para ella, el examen fue pan comido.', s:{fr:'Cet examen, c’était du gâteau.', a:['{Este|El} examen {fue|era|ha sido} pan comido']}},
+  {w:'echar una mano', pos:'expression', fr:'donner un coup de main', def:'ayudar', ex:'¿Me echas una mano con la mudanza?', s:{fr:'Tu peux me donner un coup de main ?', a:['¿Me {echas|puedes echar} una mano?','¿Puedes echarme una mano?']}},
+  {w:'estar hasta las narices', pos:'expression', fr:'en avoir ras-le-bol', def:'estar harto de algo', ex:'Estoy hasta las narices de tanto ruido.', s:{fr:'J’en ai ras-le-bol de ce bruit.', a:['Estoy hasta las narices de {este|ese} ruido']}}
+]}
 ]
 };

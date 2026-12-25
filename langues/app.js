@@ -10,7 +10,8 @@ const SK = [
   {id:'reading', l:'r', n:'Reading', fr:'Compréhension écrite', what:'Articles, dissertations, nouvelles, lettres : vrai / faux justifié, repérage, questions ouvertes.'},
   {id:'listening', l:'l', n:'Listening', fr:'Compréhension orale', what:'Dialogues, flashs info, débats, cours et conférences TED : trous à compléter et questions.'},
   {id:'writing', l:'w', n:'Writing', fr:'Expression écrite', what:'Sujets de dissertation guidés pas à pas, et phrases utiles à traduire.'},
-  {id:'speaking', l:'s', n:'Speaking', fr:'Expression orale', what:'Répéter après le modèle, puis prise de parole : opinion, débat, jeu de rôle, récit.'}
+  {id:'speaking', l:'s', n:'Speaking', fr:'Expression orale', what:'Répéter après le modèle, puis prise de parole : opinion, débat, jeu de rôle, récit.'},
+  {id:'vocabulary', l:'v', n:'Vocabulary', fr:'Vocabulaire avancé', what:'Cartes de vocabulaire C1 et C2 : retourne la carte, puis traduis une phrase du français.'}
 ];
 const IC = {
   reading:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1z"/><path d="M21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1z"/></svg>',
@@ -21,13 +22,14 @@ const IC = {
   stop:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
   spk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>',
   mic:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  vocabulary:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/></svg>',
   spark:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/></svg>'
 };
 
 /* ============ ÉTAT ============ */
 const KEY = 'tournures-v2';
-const DEF = {lang:'en', xp:0, done:{}, fb:{}, drafts:{}, days:[], combo:0, showT:false, rate:1, last:{}, lvl:'all'};
-let S, V = {view:'home'};
+const DEF = {lang:'en', xp:0, done:{}, fb:{}, drafts:{}, days:[], combo:0, showT:false, rate:1, last:{}, lvl:'all', card:{}, known:{}};
+let S, V = {view:'home'}, flipped = {};
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -171,6 +173,7 @@ function items(ex) {
   if (ex.free) out.push(p + 'f');
   (ex.shadow || []).forEach((_, i) => out.push(p + 's' + i));
   if (ex.prompt) out.push(p + 'p');
+  (ex.cards || []).forEach((_, i) => out.push(p + 'c' + i));
   return out;
 }
 const passed = id => S.done[id] === 'perfect' || S.done[id] === 'good';
@@ -264,8 +267,8 @@ function parse() {
   const h = location.hash.slice(1);
   let m;
   if ((m = h.match(/^(en|es)$/))) return {view:'home', lang:m[1]};
-  if ((m = h.match(/^(en|es)-(reading|listening|writing|speaking)$/))) return {view:'list', lang:m[1], sk:m[2]};
-  if ((m = h.match(/^(en|es)-[rlws]\d+$/)) && findEx(h)) return {view:'ex', lang:m[1], id:h};
+  if ((m = h.match(/^(en|es)-(reading|listening|writing|speaking|vocabulary)$/))) return {view:'list', lang:m[1], sk:m[2]};
+  if ((m = h.match(/^(en|es)-[rlwsv]\d+$/)) && findEx(h)) return {view:'ex', lang:m[1], id:h};
   return {view:'home', lang:S.lang};
 }
 function go(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
@@ -292,7 +295,7 @@ const LEGEND = `<div class="legend"><span class="w-typo">frappe<sup> ok</sup></s
 function renderHome() {
   const L = S.lang, last = S.last[L] && findEx(S.last[L]);
   $('top').innerHTML = `<div class="hero"><h1>${L === 'en' ? 'Anglais' : 'Espagnol'} : choisis ton activité</h1>
-      <p>Quatre activités, comme en cours de langue, avec dix exercices au choix dans chacune. Chaque exercice travaille quelques tournures à réutiliser à l’écrit comme à l’oral.</p>
+      <p>Les quatre activités des cours de langue, plus des cartes de vocabulaire avancé, avec une dizaine d’exercices au choix dans chacune, du B1 au C2. Chaque exercice travaille quelques tournures à réutiliser à l’écrit comme à l’oral.</p>
       ${last ? `<a class="resume" href="#${last.id}">Reprendre : ${esc(last.title)}</a>` : ''}</div>
     <nav class="skills" aria-label="Activités">${SK.map(s => {
       const list = C[L][s.id], done = list.filter(e => pct(e) === 100).length, p = skillPct(L, s.id);
@@ -308,7 +311,7 @@ function renderHome() {
 
 function exCard(e) {
   const p = pct(e), n = items(e).length;
-  const meta = e.ted ? `TED · ${esc(e.ted.dur)}` : e.free ? `${e.free.min}–${e.free.max} mots` : `${n} items`;
+  const meta = e.ted ? `TED · ${esc(e.ted.dur)}` : e.cards ? `${e.cards.length} cartes` : e.free ? `${e.free.min}–${e.free.max} mots` : `${n} items`;
   return `<a class="ex${p === 100 ? ' done' : ''}" href="#${e.id}"><span class="tags"><span class="lvl">${esc(e.level)}</span><span class="tag${e.ted ? ' ted' : ''}">${esc(e.genre)}</span></span>
     <h3>${esc(e.title)}</h3><p>${esc(e.theme)}</p><span class="foot"><span>${meta}</span><span class="pg"><i style="width:${p}%"></i></span><span>${p} %</span></span></a>`;
 }
@@ -430,16 +433,35 @@ function renderSpeaking(ex) {
       <div class="row"><button class="btn" data-act="check" data-id="${id}">Évaluer</button>${aiBtn(id, 'talk')}</div>
       ${fbOf(id)}${aiBox(id)}</div>`;
 }
+function renderVocab(ex) {
+  const n = ex.cards.length, i = Math.min(S.card[ex.id] || 0, n - 1), c = ex.cards[i], id = ex.id + '-c' + i, open = flipped[id];
+  const dots = ex.cards.map((_, k) => { const kid = ex.id + '-c' + k; return `<button class="dot${k === i ? ' cur' : ''}${passed(kid) ? ' ok' : S.known[kid] === 0 ? ' rev' : ''}" data-act="card" data-v="${k}" aria-label="Carte ${k + 1}"></button>`; }).join('');
+  const review = ex.cards.map((x, k) => [x, ex.id + '-c' + k]).filter(([x, kid]) => S.known[kid] === 0 || (S.done[kid] && !passed(kid)));
+  return `<p class="intro">Essaie de te souvenir du sens avant de retourner la carte. Dis honnêtement si tu le savais, puis traduis la phrase : c’est en réutilisant le mot qu’on le retient.</p>
+    <div class="row" style="justify-content:space-between"><b>Carte ${i + 1} / ${n}</b><div class="dots" role="group" aria-label="Cartes">${dots}</div></div>
+    <div class="flash${open ? ' open' : ''}">
+      <div class="face"><span class="pos">${esc(c.pos)}</span><span class="word">${esc(c.w)}</span>
+        <div class="row">${canTTS() ? `<button class="btn soft icon" data-act="say" data-play="${id}-w" data-icon="spk" data-t="${esc(c.w.replace(/^(to|a|an|the|el|la|los|las|un|una) /i, ''))}" aria-label="Écouter le mot"><span class="ic">${IC.spk}</span></button>` : ''}
+        ${open ? '' : `<button class="btn" data-act="flip" data-id="${id}">Retourner la carte</button>`}</div></div>
+      ${open ? `<div class="back"><p class="mean">${esc(c.fr)}</p><p class="def">${esc(c.def)}</p>
+        <p class="ex2">${canTTS() ? `<button class="btn soft icon" data-act="say" data-play="${id}-e" data-icon="spk" data-t="${esc(c.ex)}" aria-label="Écouter l’exemple"><span class="ic">${IC.spk}</span></button>` : ''}<span>${esc(c.ex)}</span></p>
+        <div class="row"><button class="btn ghost" data-act="known" data-id="${id}" data-v="1" aria-pressed="${S.known[id] === 1}">Je savais</button><button class="btn ghost" data-act="known" data-id="${id}" data-v="0" aria-pressed="${S.known[id] === 0}">À revoir</button></div></div>` : ''}
+    </div>
+    <div class="${cardCls(id)}"><p class="q">Traduis en ${LANG[S.lang].name}, avec « ${esc(c.w)} ».</p><p class="src">${esc(c.s.fr)}</p>${inp(id, 'Ta traduction')}
+      <div class="row"><button class="btn" data-act="check" data-id="${id}">Vérifier</button></div>${fbOf(id)}</div>
+    <div class="pager">${i > 0 ? `<button class="btn soft" data-act="card" data-v="${i - 1}">‹ Carte précédente</button>` : '<span></span>'}${i < n - 1 ? `<button class="btn" data-act="card" data-v="${i + 1}">Carte suivante ›</button>` : ''}</div>
+    ${review.length ? `<h3 class="sub">À revoir</h3><div class="vocab">${review.map(([x]) => `<span><b>${esc(x.w)}</b> : ${esc(x.fr)}</span>`).join('')}</div>` : ''}`;
+}
 function renderEx() {
   const ex = findEx(V.id), s = skillOf(ex.id), L = S.lang, list = C[L][s.id], i = list.indexOf(ex);
   S.last[L] = ex.id; save();
   const lib = C[L].lib;
   $('top').innerHTML = `<div class="crumb"><a href="#${L}">Menu</a><span>›</span><a href="#${L}-${s.id}">${s.n}</a><span>›</span><span>${i + 1} / ${list.length}</span></div>
     <div class="hero"><span class="tags"><span class="lvl">${esc(ex.level)}</span><span class="tag">${esc(ex.genre)}</span>${ex.ted ? '<span class="tag">TED</span>' : ''}</span><h1>${esc(ex.title)}</h1><p>${esc(ex.theme)}</p></div>`;
-  const body = {reading:renderReading, listening:renderListening, writing:renderWriting, speaking:renderSpeaking}[s.id](ex);
+  const body = {reading:renderReading, listening:renderListening, writing:renderWriting, speaking:renderSpeaking, vocabulary:renderVocab}[s.id](ex);
   const prev = list[i - 1], next = list[i + 1];
   $('body').innerHTML = `<div class="main"><aside>
-      <h2>Tournures de l’exercice</h2>${(ex.tn || []).map(k => tnCard(lib[k], k)).join('')}
+      ${ex.cards ? `<h2>Les mots de la série</h2><div class="vocab">${ex.cards.map(c => `<span><b>${esc(c.w)}</b></span>`).join('')}</div><p class="note">Coche « À revoir » pour les mots inconnus : ils s’affichent sous la carte.</p>` : `<h2>Tournures de l’exercice</h2>${(ex.tn || []).map(k => tnCard(lib[k], k)).join('')}`}
       <h2 style="margin-top:10px">Correction</h2><p class="note">Accents et fautes de frappe signalés sans compter comme fautes. Une erreur isolée dans une phrase longue reste acceptée.</p>${LEGEND}
     </aside><section class="act" aria-live="polite">${body}
       <div class="pager">${prev ? `<a class="btn soft" href="#${prev.id}">‹ ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="btn" href="#${next.id}">${esc(next.title)} ›</a>` : `<a class="btn" href="#${L}-${s.id}">Retour à la liste</a>`}</div>
@@ -454,8 +476,8 @@ function soft() { const y = window.scrollY; render(); window.scrollTo(0, y); }
 
 /* ============ VÉRIFICATIONS ============ */
 function itemOf(id) {
-  const m = id.match(/^((?:en|es)-[rlws]\d+)-([a-z])(\d*)$/), ex = findEx(m[1]), k = m[2], i = +m[3];
-  return {ex, k, i, q: k === 'q' ? ex.questions[i] : k === 'g' ? ex.gaps[i] : k === 'd' ? ex.drills[i] : k === 's' ? ex.shadow[i] : k === 'f' ? ex.free : ex.prompt};
+  const m = id.match(/^((?:en|es)-[rlwsv]\d+)-([a-z])(\d*)$/), ex = findEx(m[1]), k = m[2], i = +m[3];
+  return {ex, k, i, q: k === 'q' ? ex.questions[i] : k === 'g' ? ex.gaps[i] : k === 'd' ? ex.drills[i] : k === 's' ? ex.shadow[i] : k === 'c' ? ex.cards[i] : k === 'f' ? ex.free : ex.prompt};
 }
 function check(id) {
   const {ex, k, q} = itemOf(id), lang = S.lang, val = (S.drafts[id] || '').trim(), L = LANG[lang];
@@ -492,6 +514,14 @@ function check(id) {
     const answers = k === 'q' ? q.a : q.a;
     const r = grade(val, answers, lang, k === 'q');
     record(id, r.v, phraseFB(r, answers));
+  } else if (k === 'c') {
+    if (!val) { toast('Écris d’abord ta traduction.'); return; }
+    const r = grade(val, q.s.a, lang, false);
+    const STOP = new Set(['to','the','one','one\'s','a','an','of','el','la','los','las','un','una','de','en','no','ser','estar','dar','con','por','que','have']);
+    const keys = toks(q.w, lang).map(strip).filter(w => w.length >= 3 && !STOP.has(w));
+    const missKey = r.ops.some(o => (o.k === 'bad' || o.k === 'miss') && keys.some(k => strip(o.t).startsWith(k.slice(0, Math.max(4, k.length - 3)))));
+    if (missKey && r.v === 'good') r.v = 'close';
+    record(id, r.v, (missKey ? `<p class="note" style="margin-bottom:6px">Le mot de la carte (« ${esc(q.w)} ») doit apparaître dans ta phrase.</p>` : '') + phraseFB(r, q.s.a));
   } else if (k === 's') {
     if (!val) { toast(canMic() ? 'Touche le micro et répète la phrase.' : 'Tape d’abord la phrase.'); return; }
     const r = grade(val, [q], lang, false);
@@ -600,6 +630,9 @@ document.addEventListener('click', e => {
   if (a === 'gloss') { $('glbox').textContent = b.textContent + ' : ' + b.dataset.g; return; }
   if (a === 'pick') { S.drafts[b.dataset.id] = b.dataset.v; save(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
   if (a === 'check') { check(b.dataset.id); return; }
+  if (a === 'flip') { flipped[b.dataset.id] = 1; soft(); return; }
+  if (a === 'known') { S.known[b.dataset.id] = +b.dataset.v; save(); soft(); return; }
+  if (a === 'card') { stopAudio(); S.card[V.id] = +b.dataset.v; save(); soft(); return; }
   if (a === 'gaps') { checkGaps(); return; }
   if (a === 'ai') { askClaude(b.dataset.id, b.dataset.kind, b); return; }
   if (a === 'bank') {

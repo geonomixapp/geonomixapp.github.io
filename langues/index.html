@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tournures</title>
-<meta name="claude:search" content="Application pour apprendre l’anglais et l’espagnol à un niveau avancé, construite sur les quatre activités des cours de langue : reading, listening, writing et speaking. Un menu principal mène à dix exercices par activité : articles, dissertations, nouvelles, lettres, conférences TED, dialogues, sujets de rédaction guidés et phrases à traduire, avec une correction souple qui tolère accents et fautes de frappe. Bandeau bleu cobalt, tuiles d’activités, points d’expérience et série de jours, dans l’esprit d’une appli d’apprentissage des langues.">
+<meta name="claude:search" content="Application pour apprendre l’anglais et l’espagnol à un niveau avancé, construite sur les quatre activités des cours de langue : reading, listening, writing et speaking, plus des cartes de vocabulaire avancé. Un menu principal mène à une dizaine d’exercices par activité, du niveau B1 au C2 : articles, dissertations, nouvelles, lettres, conférences TED, dialogues, sujets de rédaction guidés et phrases à traduire, avec une correction souple qui tolère accents et fautes de frappe. Bandeau bleu cobalt, tuiles d’activités, points d’expérience et série de jours, dans l’esprit d’une appli d’apprentissage des langues.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -50,7 +50,7 @@ button{cursor:pointer}
 .tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 
 /* menu principal */
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.skills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
 .sk{text-align:left;text-decoration:none;background:rgba(255,255,255,.1);color:#fff;border-radius:16px;padding:18px 16px 14px;display:flex;flex-direction:column;gap:6px;min-height:200px}
 .sk:hover{background:rgba(255,255,255,.17)}
 .sk b{font:800 1.45rem var(--f1)}
@@ -59,7 +59,7 @@ button{cursor:pointer}
 .sk .meta{margin-top:auto;font-size:.86rem;font-weight:700}
 .pg{height:6px;border-radius:9px;background:rgba(255,255,255,.22);overflow:hidden}
 .pg i{display:block;height:100%;background:var(--sun);border-radius:9px}
-@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.sk{min-height:160px}}
+@media(max-width:1100px){.skills{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.sk{min-height:160px}}
 .resume{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:var(--sun);color:#12142b;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;min-height:44px;align-self:flex-start}
 
 /* listes */
@@ -154,6 +154,25 @@ input[type=text]:focus,textarea:focus{border-color:var(--co);outline:none}
 .gap.bad{border-color:var(--bad);background:var(--badsoft)}
 .gapline{line-height:2.3}
 .fix{color:var(--ok);font-weight:700;margin-left:4px}
+
+/* cartes de vocabulaire */
+.flash{background:var(--band);color:#fff;border-radius:18px;padding:clamp(20px,4vw,36px);display:grid;gap:18px;min-height:220px}
+.flash .face{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.flash .pos{font-size:.9rem;opacity:.8}
+.flash .word{font:800 clamp(1.9rem,5vw,3rem)/1.05 var(--f1);letter-spacing:-.01em}
+.flash .btn{background:#fff;color:#1c2696}
+.flash .btn.soft{background:rgba(255,255,255,.16);color:#fff}
+.flash .btn.ghost{background:none;color:#fff;border-color:rgba(255,255,255,.6)}
+.flash .btn[aria-pressed=true]{background:var(--sun);color:#12142b;border-color:var(--sun)}
+.flash .back{border-top:1.5px solid rgba(255,255,255,.3);padding-top:16px;display:flex;flex-direction:column;gap:10px}
+.flash .mean{font:800 1.35rem var(--f1);color:var(--sun)}
+.flash .def{opacity:.9}
+.flash .ex2{display:flex;gap:8px;align-items:center;font-style:italic}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);background:var(--bg);padding:0}
+.dot.ok{background:var(--ok);border-color:var(--ok)}
+.dot.rev{background:var(--sun);border-color:var(--mid)}
+.dot.cur{outline:3px solid var(--co);outline-offset:1px}
 
 /* rédaction guidée */
 .step{display:flex;flex-direction:column;gap:6px}
