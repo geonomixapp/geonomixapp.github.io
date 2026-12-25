@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tournures : fiche de révision</title>
+<meta name="claude:search" content="Fiche de révision complète pour l’anglais et l’espagnol avancés : vocabulaire C1–C2, tournures clés, phrases utiles pour rédiger et expressions des textes, avec mode auto-test et impression.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b0e22);--ink:light-dark(#12142b,#eef0ff);--mut:light-dark(#575c7c,#a9aed3);
+  --card:light-dark(#f3f4fb,#141938);--line:light-dark(#d9dcef,#2a3060);
+  --band:light-dark(#2b3fe0,#1c2696);--co:light-dark(#2b3fe0,#93a0ff);--sun:#ffd84a;
+  --f1:"Archivo","Helvetica Neue",Arial,sans-serif;--f2:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f2)}
+h1,h2,h3{font-family:var(--f1);margin:0;line-height:1.1}
+p{margin:0}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{background:var(--band);color:#fff;padding-block:18px 28px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.brand{font:800 1.2rem var(--f1);text-decoration:none}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin-top:22px}
+.lead{max-width:62ch;margin-top:10px;opacity:.92}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.seg{display:inline-flex;background:rgba(255,255,255,.14);border-radius:999px;padding:4px}
+.seg button{border:0;background:none;color:#fff;padding:8px 14px;border-radius:999px;min-height:40px;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#1c2696}
+.tbtn{border:1.5px solid rgba(255,255,255,.6);background:none;color:#fff;border-radius:999px;padding:8px 14px;min-height:44px;font-weight:700;cursor:pointer}
+.tbtn[aria-pressed=true]{background:var(--sun);color:#12142b;border-color:var(--sun)}
+.search{flex:1 1 220px;max-width:340px;border:0;border-radius:999px;padding:10px 16px;min-height:44px;background:#fff;color:#12142b}
+.toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-weight:700}
+.toc a{color:#fff}
+main{padding-block:28px 60px}
+.lang{margin-top:12px}
+.lang>h2{font-size:clamp(1.7rem,4vw,2.4rem);padding-bottom:10px;border-bottom:3px solid var(--co);margin-top:30px}
+.part{margin-top:34px}
+.part>h3{font-size:1.4rem}
+.part>.note{color:var(--mut);margin-top:6px;max-width:70ch}
+.deck{margin-top:22px}
+.deck h4{font:800 1.05rem var(--f1);margin:0 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lvl{background:var(--sun);color:#12142b;border-radius:6px;padding:1px 7px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th{text-align:left;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);padding:6px 10px;border-bottom:2px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.w{font-weight:700;width:24%}
+td.w small{display:block;font-weight:400;color:var(--mut)}
+.ex{font-style:italic;color:var(--mut);display:block;margin-top:3px}
+.tr{display:block;margin-top:6px}
+.tr b{font-weight:700}
+.sol{color:var(--co);display:block}
+.hide{cursor:pointer}
+.quiz .hide{background:var(--card);color:transparent;border-radius:6px;user-select:none}
+.quiz .hide *{color:transparent!important}
+.quiz .hide.shown{background:none;color:inherit}
+.quiz .hide.shown *{color:revert!important}
+.quiz .hide.shown .sol{color:var(--co)!important}
+.quiz .hide.shown .ex{color:var(--mut)!important}
+.tn{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px}
+.tn div{background:var(--card);border-radius:12px;padding:14px}
+.tn b{display:block;font-family:var(--f1);color:var(--co);font-size:1.02rem}
+.tn p{margin-top:6px}
+.tn i{display:block;margin-top:6px}
+.tn small{display:block;color:var(--mut);margin-top:2px}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 28px;margin-top:10px}
+.pairs div{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.pairs div span:first-child{font-weight:700}
+.src{font-size:.85rem;color:var(--mut);font-weight:700;margin-top:16px}
+.empty{color:var(--mut);margin-top:16px}
+@media(max-width:640px){table,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:3px 0}td.w{width:auto}}
+@media print{
+  :root{color-scheme:light}
+  .band{background:none;color:#000;padding:0}.tools,.toc,.bar{display:none}
+  h1{margin-top:0;font-size:1.8rem}.lead{opacity:1}
+  body{font-size:11pt}.part{break-inside:auto}.deck,.tn div,.pairs div{break-inside:avoid}
+  .quiz .hide{background:none;border-bottom:1px solid #999}
+}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="bar"><a class="brand" href="index.html">‹ Tournures</a></div>
+  <h1>Fiche de révision</h1>
+  <p class="lead">Tout ce que l’application te fait travailler, au même endroit : le vocabulaire des cartes avec sa phrase à traduire, les tournures clés, les phrases utiles pour rédiger, et les expressions des textes et des écoutes.</p>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Langue">
+      <button data-l="en" aria-pressed="true">Anglais</button><button data-l="es" aria-pressed="false">Espagnol</button><button data-l="both" aria-pressed="false">Les deux</button>
+    </div>
+    <button class="tbtn" id="quiz" aria-pressed="false">Mode auto-test</button>
+    <input class="search" id="q" type="search" placeholder="Chercher un mot…" aria-label="Chercher un mot">
+    <button class="tbtn" id="print">Imprimer</button>
+  </div>
+  <nav class="toc" aria-label="Sommaire"><a href="#p-v">Vocabulaire</a><a href="#p-t">Tournures</a><a href="#p-b">Phrases pour rédiger</a><a href="#p-g">Expressions des textes</a></nav>
+</div></header>
+<main class="wrap" id="out"></main>
+<script src="en.js"></script>
+<script src="es.js"></script>
+<script>
+{
+const C = {en:window.CONTENT_EN, es:window.CONTENT_ES}, NAME = {en:'Anglais', es:'Espagnol'};
+const SK = [['reading','Reading'],['listening','Listening'],['writing','Writing'],['speaking','Speaking']];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// première formulation acceptée, lisible
+function first(a) {
+  let s = a;
+  while (/\{[^{}]*\}/.test(s)) s = s.replace(/\{([^{}|]*)(?:\|[^{}]*)?\}/, '$1');
+  s = s.replace(/\[([^\]]*)\]/g, (m, x) => /^[,;:.!?]$/.test(x) ? x : '');
+  s = s.replace(/\s+([,.!?])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  return s.charAt(0).toUpperCase() + s.slice(1) + (/[.!?]$/.test(s) ? '' : '.');
+}
+let st = {l:'en', quiz:false, q:''};
+try { Object.assign(st, JSON.parse(localStorage.getItem('tournures-fiche') || '{}')); } catch (e) {}
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const hit = (...xs) => !st.q || xs.some(x => norm(x).includes(norm(st.q)));
+const H = s => `<span class="hide">${s}</span>`;
+
+function lang(L) {
+  const c = C[L];
+  const decks = c.vocabulary.map(d => {
+    const rows = d.cards.filter(k => hit(k.w, k.fr, k.def, k.ex, k.s.fr)).map(k => `<tr>
+      <td class="w">${esc(k.w)}<small>${esc(k.pos)}</small></td>
+      <td>${H(`${esc(k.fr)}<span class="ex">${esc(k.def)}</span>`)}</td>
+      <td><span class="ex" style="margin-top:0">${esc(k.ex)}</span><span class="tr"><b>À traduire :</b> ${esc(k.s.fr)}</span>${H(`<span class="sol">${esc(first(k.s.a[0]))}</span>`)}</td></tr>`).join('');
+    return rows ? `<div class="deck"><h4><span class="lvl">${esc(d.level)}</span>${esc(d.title)}</h4><table><thead><tr><th>Mot</th><th>Sens</th><th>Exemple et phrase à traduire</th></tr></thead><tbody>${rows}</tbody></table></div>` : '';
+  }).join('');
+  const tn = Object.values(c.lib).filter(t => hit(t.f, t.fr, t.ex, t.tr)).map(t =>
+    `<div><b>${esc(t.f)}</b><p>${esc(t.fr)}</p><i>${esc(t.ex)}</i>${H(`<small>${esc(t.tr)}</small>`)}</div>`).join('');
+  const seen = new Set(), bank = [];
+  c.writing.forEach(e => (e.free && e.free.bank || []).forEach(([a, b]) => { const k = norm(a); if (!seen.has(k)) { seen.add(k); bank.push([a, b]); } }));
+  const bankH = bank.filter(p => hit(...p)).map(([a, b]) => `<div><span>${esc(a)}</span>${H(esc(b))}</div>`).join('');
+  const gl = SK.map(([s, n]) => c[s].map(e => {
+    const ps = [], seenE = new Set();
+    JSON.stringify(e).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, (m, a, b) => { const k = norm(a); if (!seenE.has(k)) { seenE.add(k); ps.push([a, b]); } return m; });
+    (e.vocab || []).forEach(([a, b]) => { const k = norm(a); if (!seenE.has(k)) { seenE.add(k); ps.push([a, b]); } });
+    const f = ps.filter(p => hit(...p));
+    return f.length ? `<p class="src">${n} · ${esc(e.title)}</p><div class="pairs">${f.map(([a, b]) => `<div><span>${esc(a)}</span>${H(esc(b))}</div>`).join('')}</div>` : '';
+  }).join('')).join('');
+  const none = '<p class="empty">Rien ne correspond à ta recherche.</p>';
+  const id = p => (st.l === 'both' ? L + '-' : '') + p;
+  return `<section class="lang"><h2>${NAME[L]}</h2>
+    <section class="part" id="${id('p-v')}"><h3>Vocabulaire avancé</h3><p class="note">Les ${c.vocabulary.reduce((n, d) => n + d.cards.length, 0)} mots des cartes, avec la phrase à traduire et son corrigé (une formulation parmi celles acceptées).</p>${decks || none}</section>
+    <section class="part" id="${id('p-t')}"><h3>Tournures clés</h3><p class="note">Les structures à placer à l’écrit et à l’oral.</p>${tn ? `<div class="tn">${tn}</div>` : none}</section>
+    <section class="part" id="${id('p-b')}"><h3>Phrases utiles pour rédiger</h3><p class="note">Les banques de phrases des sujets de rédaction, sans doublons.</p>${bankH ? `<div class="pairs">${bankH}</div>` : none}</section>
+    <section class="part" id="${id('p-g')}"><h3>Expressions des textes et des écoutes</h3><p class="note">Les expressions expliquées dans les exercices, rangées par exercice.</p>${gl || none}</section></section>`;
+}
+function render() {
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === st.l));
+  document.getElementById('quiz').setAttribute('aria-pressed', st.quiz);
+  document.getElementById('quiz').textContent = st.quiz ? 'Mode auto-test : clique pour révéler' : 'Mode auto-test';
+  const out = document.getElementById('out');
+  out.classList.toggle('quiz', st.quiz);
+  out.innerHTML = (st.l === 'both' ? ['en', 'es'] : [st.l]).map(lang).join('');
+  document.querySelectorAll('.toc a').forEach(a => a.href = '#' + (st.l === 'both' ? 'en-' : '') + a.getAttribute('href').replace(/^#(en-)?/, ''));
+  localStorage.setItem('tournures-fiche', JSON.stringify({l:st.l, quiz:st.quiz}));
+}
+document.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.l = b.dataset.l; render(); } });
+document.getElementById('quiz').addEventListener('click', () => { st.quiz = !st.quiz; render(); });
+document.getElementById('print').addEventListener('click', () => print());
+document.getElementById('q').addEventListener('input', e => { st.q = e.target.value.trim(); render(); });
+document.getElementById('out').addEventListener('click', e => { const h = e.target.closest('.hide'); if (h && st.quiz) h.classList.toggle('shown'); });
+document.getElementById('q').value = '';
+render();
+}
+</script>
+</body>
+</html>

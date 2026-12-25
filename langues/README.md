@@ -13,6 +13,7 @@ Apprendre l'anglais et l'espagnol à un niveau avancé (B1 → C2), sur le modè
 ## Fichiers
 
 - `index.html` : la page et son apparence
+- `fiche.html` : fiche de révision générée à partir du contenu (vocabulaire des cartes avec corrigés, tournures, phrases pour rédiger, expressions des textes), avec recherche, mode auto-test et impression
 - `app.js` : navigation, correction, audio, micro
 - `en.js`, `es.js` : tout le contenu (tournures, textes, questions, sujets). Dans les réponses : `[mot]` = facultatif, `{a|b}` = au choix. Dans les textes : `[[expression|explication]]`.
 

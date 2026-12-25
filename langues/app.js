@@ -296,7 +296,7 @@ function renderHome() {
   const L = S.lang, last = S.last[L] && findEx(S.last[L]);
   $('top').innerHTML = `<div class="hero"><h1>${L === 'en' ? 'Anglais' : 'Espagnol'} : choisis ton activité</h1>
       <p>Les quatre activités des cours de langue, plus des cartes de vocabulaire avancé, avec une dizaine d’exercices au choix dans chacune, du B1 au C2. Chaque exercice travaille quelques tournures à réutiliser à l’écrit comme à l’oral.</p>
-      ${last ? `<a class="resume" href="#${last.id}">Reprendre : ${esc(last.title)}</a>` : ''}</div>
+      <div class="row" style="margin-top:18px">${last ? `<a class="resume" style="margin-top:0" href="#${last.id}">Reprendre : ${esc(last.title)}</a>` : ''}<a class="resume" style="margin-top:0;background:#fff;color:#1c2696" href="fiche.html">Fiche de révision : tout le vocabulaire</a></div></div>
     <nav class="skills" aria-label="Activités">${SK.map(s => {
       const list = C[L][s.id], done = list.filter(e => pct(e) === 100).length, p = skillPct(L, s.id);
       return `<a class="sk" href="#${L}-${s.id}">${IC[s.id]}<b>${s.n}</b><small>${s.fr}</small><span class="what">${s.what}</span>
