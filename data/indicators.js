@@ -22,13 +22,13 @@ window.GEOCO.indicators = {
     },
     {
       "group": "Économie",
-      "value": "90,65 $",
+      "value": "90,80 $",
       "label": "Le baril de pétrole Brent",
-      "date": "clôture du 23 décembre 2026",
-      "link": "#/actu/2026-12-24-petrole-brent-90-65-wall-street-dow-50000",
+      "date": "clôture du 24 décembre 2026",
+      "link": "#/actu/2026-12-25-oman-petrolier-frappe-marins-indiens-disparus-ormuz",
       "source": {
-        "short": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html"
+        "short": "Global Oil Shock",
+        "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
       }
     },
     {

@@ -17,6 +17,3428 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-25-trump-signera-loi-puces-chine-terres-rares",
+  "date": "2026-12-25",
+  "region": "Asie",
+  "theme": "mix",
+  "zones": [
+   "Asie",
+   "Amérique du Nord",
+   "Europe"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "name": "Pékin, Chine",
+    "label": "Chine",
+    "coords": [
+     116.4074,
+     39.9042
+    ]
+   },
+   {
+    "name": "Washington, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -77.0369,
+     38.9072
+    ]
+   }
+  ],
+  "title": "Puces : Trump va signer la loi qui vise la Chine, Pékin réfléchit à couper les terres rares",
+  "summary": "Jeudi 24 décembre, Donald Trump a annoncé à la chaîne NBC qu'il signera la loi qui prive la Chine des puces les plus puissantes. La veille, l'agence Reuters révélait que Pékin étudie une riposte très lourde : de nouvelles limites sur les terres rares, voire une interdiction totale d'en vendre [1][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/RE_mine_in_Baiyun_Ebo%2C_Inner_Mongolia.jpg/1280px-RE_mine_in_Baiyun_Ebo%2C_Inner_Mongolia.jpg",
+   "alt": "La mine de terres rares de Bayan Obo vue par satellite",
+   "caption": "La mine de Bayan Obo, en Mongolie-Intérieure, dans le nord de la Chine, l'un des plus grands sites de terres rares du monde, vue par satellite le 30 juin 2006",
+   "credit": "Photo : NASA/METI (satellite Terra), domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "« Je pense que cette loi peut causer beaucoup de problèmes, mais je vais la signer », a dit le président au téléphone. Il ajoute : « Je ne mettrai pas de veto » [1].",
+   "Deux jours plus tôt, il répondait seulement « on verra ». Il avait même prévenu que ce texte pouvait déclencher « une guerre commerciale à grande échelle » [2][1].",
+   "La loi a été votée sans une seule voix contre : unanimité au Sénat, 331 voix à 0 à la Chambre [4].",
+   "Donald Trump garde une marge : « beaucoup de détails dépendent du président », dit-il [5].",
+   "Selon deux personnes informées, citées par Reuters, la Chine envisage des limites très larges sur ses terres rares, jusqu'à l'embargo. L'agence n'a pas pu établir si une décision est prise [3].",
+   "Pékin réfléchit aussi à contrôler des machines fabriquées à l'étranger, dès qu'elles contiennent des terres rares chinoises [6].",
+   "Dans le même temps, le ministère chinois du Commerce a confirmé jeudi la trêve commerciale jusqu'au 10 juillet 2027. Les règles d'application seront publiées plus tard [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la trêve et la loi se contredisent. Les deux pays promettent de ne plus se frapper, et l'un des deux s'apprête à signer un texte que l'autre considère comme un coup.",
+   "Les terres rares sont 17 métaux utilisés dans les aimants, les moteurs électriques, les éoliennes et les missiles. Aujourd'hui, la Chine exige déjà une autorisation pour en exporter sept [3]. Passer à dix-sept, ou à zéro vente, ce serait changer d'échelle.",
+   "L'Europe est prise au milieu. Le néerlandais ASML fabrique les machines qui gravent les puces, avec des pièces qui contiennent ces métaux. Le Premier ministre des Pays-Bas, Rob Jetten, dit avoir expliqué à Donald Trump que c'était « une mauvaise, mauvaise loi » [8].",
+   "Pourquoi Pékin laisse-t-il fuiter cette menace maintenant ? Sans doute pour peser sur la façon dont la loi sera appliquée, puisque le président américain garde la main sur les détails (lecture Geonomix)."
+  ],
+  "forMe": "Une voiture, un aspirateur ou un téléphone contiennent des aimants à terres rares. En cas de coupure, les usines européennes tourneraient d'abord sur leurs stocks, puis les délais et les prix monteraient. Rien ne bouge tant que la loi n'est pas signée et que Pékin n'a rien annoncé.",
+  "figures": [
+   {
+    "value": "331 contre 0",
+    "label": "le vote de la loi sur les puces à la Chambre américaine",
+    "src": 4
+   },
+   {
+    "value": "7 sur 17",
+    "label": "terres rares déjà soumises à une autorisation chinoise",
+    "src": 3
+   },
+   {
+    "value": "10 juillet 2027",
+    "label": "la fin de la trêve commerciale, confirmée par Pékin",
+    "src": 7
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Vers le 1er janvier 2027",
+    "what": "Fin du délai laissé à Donald Trump pour signer la loi, reçue le 21 décembre [4]."
+   },
+   {
+    "when": "10 juillet 2027",
+    "what": "Fin de la trêve commerciale entre les deux pays [7]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "UPI",
+    "name": "UPI, « Trump says he will sign AI chip export control bill into law » (24 décembre 2026)",
+    "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+   },
+   {
+    "short": "ABC News",
+    "name": "ABC News, « Trump says he'll sign chip export control bill that Congress passed unanimously » (24 décembre 2026)",
+    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+   },
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say » (23 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+   },
+   {
+    "short": "Canadian Mining Report",
+    "name": "Canadian Mining Report, « House Chip Export Vote and China's Countermeasure Warning » (décembre 2026)",
+    "url": "https://www.canadianminingreport.com/blog/house-passes-chip-export-controls-331-0-what-china-s-commerce-ministry-said-on-countermeasures-and-which-critical-mineral-controls-are-paused-until-january-2027"
+   },
+   {
+    "short": "The Hill",
+    "name": "The Hill, « Trump says he'll sign chip export bill, but 'details' are up to him » (24 décembre 2026)",
+    "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+   },
+   {
+    "short": "Tech Times",
+    "name": "Tech Times, « China Weighs Rare Earth Curbs Reaching Foreign-Made Chip Tools Over US Bill » (24 décembre 2026)",
+    "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+   },
+   {
+    "short": "Asia Times",
+    "name": "Asia Times, « US-China trade truce extension dispels fears of rare earth ban » (décembre 2026)",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+   },
+   {
+    "short": "Reuters (CTV News)",
+    "name": "CTV News (Reuters), « China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say » (décembre 2026)",
+    "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-oman-petrolier-frappe-marins-indiens-disparus-ormuz",
+  "date": "2026-12-25",
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Asie",
+   "Europe"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "name": "Sohar, Oman",
+    "label": "Oman",
+    "coords": [
+     56.7,
+     24.5
+    ]
+   },
+   {
+    "name": "Détroit d'Ormuz",
+    "label": "Détroit d'Ormuz",
+    "coords": [
+     56.3,
+     26.6
+    ]
+   }
+  ],
+  "title": "Au large d'Oman, un pétrolier frappé à l'ancre : deux marins indiens disparus, et le baril ne bouge presque plus",
+  "summary": "Un projectile a touché jeudi 24 décembre le MT Al Tarf, un pétrolier à l'ancre dans le golfe d'Oman. Treize Indiens étaient à bord : trois sont blessés, deux sont portés disparus. Le même jour, l'Iran a affirmé que quatre autres pétroliers avaient sauté sur des mines à Ormuz [1][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/US_Navy_040322-N-2060K-004_Motor_Vessel_Everton_ablaze_off_the_coast_of_Oman.jpg/1280px-US_Navy_040322-N-2060K-004_Motor_Vessel_Everton_ablaze_off_the_coast_of_Oman.jpg",
+   "alt": "Un navire en feu au large d'Oman, en 2004",
+   "caption": "Photo d'archives : le navire Everton en feu au large d'Oman, le 22 mars 2004, bien avant la guerre actuelle",
+   "credit": "Photo : U.S. Navy, domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "Le navire bat pavillon du Nicaragua. Huit marins indiens et un Bangladais ont été secourus. Les garde-côtes omanais cherchent encore les deux disparus [2].",
+   "L'agence maritime britannique UKMTO a d'abord signalé deux pétroliers touchés, l'un près de Shinas, l'autre à 22 milles nautiques au nord de Sohar. Elle a ensuite précisé qu'à Shinas, c'est un remorqueur attaché au navire qui a été atteint [1][4].",
+   "Une autre attaque a été signalée dans l'après-midi, à 19 milles au nord-est de Khasab. L'équipage est sain et sauf [5].",
+   "L'armée iranienne dit que les quatre pétroliers en feu traversaient une « zone interdite ». Cela porterait à 11 le nombre de navires touchés en deux jours, selon Téhéran, sans confirmation indépendante [3].",
+   "L'Inde condamne l'attaque et demande la fin des tirs sur les navires de commerce [2].",
+   "Le baril de Brent s'échangeait jeudi autour de 90,6 dollars, presque stable, après une chute de 3,25 dollars la veille [6][7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les navires brûlent, et le pétrole ne monte pas. Le marché écoute Donald Trump, qui dit n'avoir « aucun plan immédiat » contre l'Iran, plus que les explosions [6].",
+   "La chaîne concrète commence avec les équipages. Au 27 octobre, l'Organisation maritime internationale comptait déjà 121 attaques et 24 marins tués dans la zone depuis le début de la guerre [8]. Beaucoup de ces marins viennent d'Inde ou des Philippines.",
+   "Un bateau à l'ancre qui se fait toucher, c'est nouveau dans les têtes : attendre devant le détroit n'est plus une façon d'être à l'abri. Les armateurs demanderont plus cher, ou iront charger ailleurs (lecture Geonomix).",
+   "Le gaz raconte la même détente fragile. En Europe, il valait environ 68 euros le mégawattheure mercredi, 20 % de moins qu'au début du mois [9], mais il était monté près de 104 euros fin octobre [10]. Il suffit d'un navire de gaz visé pour repartir dans l'autre sens (lecture Geonomix)."
+  ],
+  "forMe": "À la pompe et sur la facture de gaz, l'effet est limité pour l'instant : les prix ont baissé cette semaine. Mais ils tiennent à une phrase de Donald Trump. Si les attaques touchent un port ou un grand navire de gaz, la hausse serait rapide.",
+  "figures": [
+   {
+    "value": "2 disparus",
+    "label": "parmi les 13 marins indiens du MT Al Tarf",
+    "src": 1
+   },
+   {
+    "value": "11 navires",
+    "label": "touchés par des mines en deux jours, selon l'Iran",
+    "src": 3
+   },
+   {
+    "value": "90,6 $",
+    "label": "le baril de Brent jeudi, presque stable",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "L'Iran veut fermer Ormuz aux navires passés par des ports israéliens [11]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Two Indian crew missing after tankers struck off Oman coast » (24 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+   },
+   {
+    "short": "The Tribune",
+    "name": "The Tribune (Inde), « Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman » (décembre 2026)",
+    "url": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-projectile-attack-on-oil-tanker-in-gulf-of-oman-sonowal"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz » (24 décembre 2026)",
+    "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+   },
+   {
+    "short": "gCaptain",
+    "name": "gCaptain, « Two Tankers Attacked Off Oman, UKMTO Says » (24 décembre 2026)",
+    "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+   },
+   {
+    "short": "APA",
+    "name": "APA, « UKMTO reports another tanker attack in Strait of Hormuz » (24 décembre 2026)",
+    "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Oil steadies as Trump eases Iran fears amid tanker attacks » (24 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+   },
+   {
+    "short": "Admiral Markets",
+    "name": "Admiral Markets, « Oil Price 24 December 2026: Brent Near $90 After 3.5% Drop » (24 décembre 2026)",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+   },
+   {
+    "short": "Seatrade Maritime",
+    "name": "Seatrade Maritime, « Iran war 8 months on: 121 vessels attacked, 24 seafarers killed » (automne 2026)",
+    "url": "https://www.seatrade-maritime.com/security/iran-war-8-months-on-121-vessels-attacked-24-seafarers-killed"
+   },
+   {
+    "short": "Econostrum",
+    "name": "Econostrum, « Gaz : les prix dégringolent en Europe » (23 décembre 2026)",
+    "url": "https://econostrum.info/belgique/gaz-les-prix-degringolent-en-europe/"
+   },
+   {
+    "short": "La DH",
+    "name": "La DH, « Le prix du gaz européen passe sous 70 euros le MWh » (16 décembre 2026)",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/16/prix-de-lenergie-le-prix-du-gaz-europeen-passe-sous-70-euros-le-mwh-RR25JQYSXZD6RFBBRML3HJ4AFE/"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Iran's 24-month Hormuz ban on ships visiting Israeli ports: What we know » (11 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-cuba-trump-decision-deux-semaines-frappes",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "mix",
+  "zones": [
+   "Amérique latine",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "La Havane, Cuba",
+    "label": "Cuba",
+    "coords": [
+     -82.3666,
+     23.1136
+    ]
+   }
+  ],
+  "title": "Attaquer Cuba ou non : Trump se donne deux semaines, l'île passe Noël sans courant ni médicaments",
+  "summary": "Jeudi 24 décembre, Donald Trump a déclaré à NBC News que son gouvernement décidera « dans les deux prochaines semaines » s'il utilise la force contre Cuba. Le Pentagone met ses plans à jour. Sur l'île, le blocus américain du carburant a déjà fait s'effondrer l'économie [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/1280px-AvMalecon-LaHabanaCuba-04735.jpg",
+   "alt": "L'avenue du Malecón, au bord de la mer, à La Havane",
+   "caption": "L'avenue du Malecón, le front de mer de La Havane, à Cuba, en janvier 2017",
+   "credit": "Photo : Ezarate, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "« Nous ne savons pas, mais dans les deux prochaines semaines nous trancherons », a dit le président. Selon lui, il faut d'abord savoir si Cuba fabrique des armes [1][4].",
+   "De hauts responsables du Pentagone se sont réunis cette semaine pour revoir les plans. L'un d'eux précise que ce n'est pas le signe d'une attaque imminente [2].",
+   "Parmi les options : frapper la flotte de drones cubaine et la défense aérienne. Des centaines de Marines et de forces spéciales sont envoyés à la base de Guantánamo, à l'est de l'île [5].",
+   "Le Wall Street Journal rapporte que plusieurs proches conseillers du président demandent la prudence [6].",
+   "Le président cubain Miguel Díaz-Canel promet une défense acharnée, mais se dit ouvert à un « dialogue sérieux et responsable » [7].",
+   "La Chine prévient qu'elle prendra « toutes les mesures nécessaires » pour protéger Cuba [8]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'arme économique est déjà utilisée. Depuis janvier 2026, après la capture du Vénézuélien Nicolás Maduro, Washington bloque le carburant destiné à Cuba, qui vivait surtout du pétrole du Venezuela [9].",
+   "Le résultat se mesure. L'économie cubaine devrait reculer de plus de 11 % en 2026, selon la commission économique de l'ONU pour l'Amérique latine. Les coupures de courant ont dépassé 30 heures, les compagnies aériennes sont parties [3].",
+   "Dans la vie de tous les jours : 80 % des médicaments manquent, plus de 100 000 malades attendent une opération et 2,5 millions d'habitants n'ont pas l'eau courante [3].",
+   "Donald Trump reconnaît lui-même que l'île n'offre pas la même récompense que le Venezuela : « Cuba n'a pas de pétrole » [10]. L'enjeu est donc surtout politique, tout près de la Floride, avec un risque réel : une vague de départs par la mer (lecture Geonomix)."
+  ],
+  "forMe": "Si tu pensais à un voyage à Cuba, c'est le moment de regarder les conseils aux voyageurs du ministère des Affaires étrangères : le carburant manque et beaucoup de vols sont supprimés. Pour ton portefeuille, l'effet direct est faible, l'île pèse peu dans le commerce mondial.",
+  "figures": [
+   {
+    "value": "2 semaines",
+    "label": "le délai que Donald Trump se donne pour décider",
+    "src": 1
+   },
+   {
+    "value": "−11 %",
+    "label": "l'économie cubaine en 2026, selon une commission de l'ONU",
+    "src": 3
+   },
+   {
+    "value": "80 %",
+    "label": "des médicaments introuvables sur l'île",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Vers le 7 janvier 2027",
+    "what": "Fin du délai de deux semaines évoqué par Donald Trump [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Voz",
+    "name": "Voz, « 'We don't know': Trump will evaluate a possible military intervention in Cuba in the coming weeks » (25 décembre 2026)",
+    "url": "https://voz.us/en/politics/261225/1001590/we-don-t-know-trump-will-assess-the-possibility-of-military-intervention-in-cuba-in-the-co.html"
+   },
+   {
+    "short": "ABC News",
+    "name": "ABC News, « Pentagon ramps up military planning for potential operation targeting Cuba: US officials » (décembre 2026)",
+    "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+   },
+   {
+    "short": "AP (ABC News)",
+    "name": "ABC News (AP), « Cubans find little to celebrate this holiday season as hardships mount » (24 décembre 2026)",
+    "url": "https://abcnews.com/International/wireStory/cubans-find-celebrate-holiday-season-hardships-mount-sanctions-139173970"
+   },
+   {
+    "short": "Nacionale",
+    "name": "Nacionale, « What did Trump say about Cuba on Christmas Eve? » (24 décembre 2026)",
+    "url": "https://www.nacionale.com/en/articles/what-did-trump-say-about-cuba-christmas-eve-military-action-decision-couple-of-weeks"
+   },
+   {
+    "short": "The Seattle Times",
+    "name": "The Seattle Times, « U.S. ramps up planning for possible strikes on Cuba » (décembre 2026)",
+    "url": "https://www.seattletimes.com/nation-world/u-s-ramps-up-planning-for-possible-strikes-on-cuba/"
+   },
+   {
+    "short": "Wall Street Journal (To Vima)",
+    "name": "To Vima (Wall Street Journal), « Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution » (décembre 2026)",
+    "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
+   },
+   {
+    "short": "Common Dreams",
+    "name": "Common Dreams, « 'Cuba Is Not a Threat to Anyone': Invasion Fears Grow as Pentagon Conducts Training Exercises » (décembre 2026)",
+    "url": "https://www.commondreams.org/news/cuba-military-exercises"
+   },
+   {
+    "short": "Yahoo News",
+    "name": "Yahoo News, « China warns US it will take 'all necessary measures' to protect Cuba » (décembre 2026)",
+    "url": "https://www.yahoo.com/news/world/articles/china-warns-us-necessary-measures-173841120.html"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Is Trump planning to invade Cuba? What we know » (23 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+   },
+   {
+    "short": "CiberCuba",
+    "name": "CiberCuba, « Trump explains to The Wall Street Journal a difference between Cuba and Venezuela: 'Cuba doesn't have oil' » (24 décembre 2026)",
+    "url": "https://en.cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349058-trump-explica-diferencia-cuba-venezuela-cuba-tiene"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-macron-pezeshkian-actions-hostiles-frigos",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe",
+   "Moyen-Orient"
+  ],
+  "geo": [
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.3522,
+     48.8566
+    ]
+   },
+   {
+    "name": "Téhéran, Iran",
+    "label": "Iran",
+    "coords": [
+     51.389,
+     35.6892
+    ]
+   }
+  ],
+  "title": "Frigos piratés : Macron appelle le président iranien et exige la fin des « actions hostiles » contre la France",
+  "summary": "Emmanuel Macron a téléphoné jeudi 24 décembre à son homologue iranien Massoud Pezeshkian. Il lui a demandé de faire cesser « impérativement » les « actions hostiles » contre la France. Paris accuse Téhéran d'avoir saboté à distance les réfrigérateurs d'environ 700 magasins en octobre. L'Iran dément [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/14040616_Masoud_Pezeshkian.jpg/1280px-14040616_Masoud_Pezeshkian.jpg",
+   "alt": "Le président iranien Massoud Pezeshkian",
+   "caption": "Le président iranien Massoud Pezeshkian lors d'une réunion du gouvernement avec le guide suprême, le 7 septembre 2025",
+   "credit": "Photo : khamenei.ir, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Dans son message sur le réseau X, le président condamne des actes « contraires aux règles élémentaires des relations entre États ». Il ne précise pas lesquels [2][4].",
+   "Massoud Pezeshkian a nié toute implication de son pays dans des cyberattaques contre la France [1].",
+   "Le contexte : dans la nuit du 11 au 12 octobre, des pirates ont pris la main sur les systèmes de froid de supermarchés. La température est montée, une quinzaine de départs de feu ont suivi [1].",
+   "Les enseignes touchées sont notamment Système U, Intermarché et E.Leclerc [3]. Les pertes se comptent en dizaines de millions d'euros, selon le ministère des Affaires étrangères [5].",
+   "Le 9 novembre, le ministre Jean-Noël Barrot a accusé les Gardiens de la révolution, l'armée d'élite iranienne, et convoqué l'ambassadeur [6].",
+   "Le parquet de Paris a ouvert une information judiciaire. Elle vise une unité spécialisée dans les attaques informatiques [7].",
+   "Les deux présidents ont aussi parlé d'Ormuz et du retour des inspecteurs du nucléaire [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : on peut détruire des stocks de nourriture sans envoyer un seul missile. Il suffit d'un boîtier de réglage relié à internet et mal protégé.",
+   "Ces boîtiers permettent au réparateur de surveiller les frigos à distance. C'est pratique, c'est moins cher, et c'est une porte d'entrée. Les magasins ne sont pas les seuls concernés : hôpitaux, entrepôts et usines utilisent le même genre d'outils (lecture Geonomix).",
+   "Pourquoi appeler, au lieu de rompre ? Parce que Paris a besoin de Téhéran sur deux dossiers : la liberté de passer par le détroit d'Ormuz, et la reprise des contrôles de l'agence de l'énergie atomique [1]. Emmanuel Macron hausse le ton sans fermer la porte.",
+   "La vraie réponse se jouera en Europe. Jean-Noël Barrot a promis des sanctions européennes contre les responsables [6]. Il faut pour cela l'accord des Vingt-Sept (lecture Geonomix)."
+  ],
+  "forMe": "Si ton magasin a vidé ses rayons frais en octobre, tu as déjà vu cette crise de près. La leçon vaut aussi à la maison : une caméra, un thermostat ou un frigo connecté se protège avec un vrai mot de passe et des mises à jour.",
+  "figures": [
+   {
+    "value": "700 magasins",
+    "label": "environ, visés par la cyberattaque d'octobre",
+    "src": 1
+   },
+   {
+    "value": "15 départs de feu",
+    "label": "environ, causés par des frigos déréglés",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "France 24",
+    "name": "France 24, « Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France » (24 décembre 2026)",
+    "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
+   },
+   {
+    "short": "Franceinfo",
+    "name": "Franceinfo, « Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" » (24 décembre 2026)",
+    "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html"
+   },
+   {
+    "short": "France 24",
+    "name": "France 24, « Cyberattaques contre des frigos de supermarchés : la France accuse l'Iran » (9 novembre 2026)",
+    "url": "https://www.france24.com/fr/europe/20261109-cyberattaques-r%C3%A9frig%C3%A9rateurs-supermarch%C3%A9s-france-pointe-doigt-iran"
+   },
+   {
+    "short": "Sud Radio",
+    "name": "Sud Radio, « Macron Iran : Paris réclame la fin des actions hostiles » (24 décembre 2026)",
+    "url": "https://www.sudradio.fr/societe/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « France says Iran behind cyberattacks on supermarket fridges » (9 novembre 2026)",
+    "url": "https://www.euronews.com/2026/11/09/france-says-iran-behind-cyberattacks-on-supermarket-fridges"
+   },
+   {
+    "short": "Europe 1",
+    "name": "Europe 1, « Cyberattaque dans les supermarchés : l'Iran est \"responsable\", assure Jean-Noël Barrot » (novembre 2026)",
+    "url": "https://www.europe1.fr/police-justice/cyberattaque-dans-les-supermarches-liran-est-responsable-assure-jean-noel-barrot-des-responsables-du-groupe-iranien-shahid-kaveh-vises-1220516"
+   },
+   {
+    "short": "ICI",
+    "name": "ICI, « Cyberattaque contre des frigos de supermarchés : la France accuse l'Iran d'être responsable, une enquête ouverte » (novembre 2026)",
+    "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-contre-des-frigos-de-supermarches-la-justice-soupconne-l-Iran-une-information-judiciaire-ouverte-1328699"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-bhv-marais-fermeture-definitive-27-decembre",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "BHV Marais, Paris, France",
+    "label": "France",
+    "coords": [
+     2.3533,
+     48.8575
+    ]
+   }
+  ],
+  "title": "Le BHV baisse le rideau dimanche : 170 ans d'histoire et environ 650 emplois emportés",
+  "summary": "La direction du BHV l'a annoncé jeudi 24 décembre à l'AFP : le grand magasin du Marais, face à l'Hôtel de Ville de Paris, fermera pour toujours dimanche 27 décembre à 19 heures. Celui de Parly 2, dans les Yvelines, aussi. Aucun repreneur n'a été retenu [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
+   "alt": "Le grand magasin BHV vu depuis le parvis de l'Hôtel de Ville de Paris",
+   "caption": "Le BHV, vu depuis le parvis de l'Hôtel de Ville de Paris, en mars 2012",
+   "credit": "Photo : Marianne Casamance, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Le magasin devait rester ouvert jusqu'au 11 janvier, jour où le tribunal rendra sa décision. La fermeture arrive donc deux semaines plus tôt que prévu [1].",
+   "Environ 650 salariés vont perdre leur emploi [2]. D'autres décomptes parlent de 660 personnes [3].",
+   "Les offres de reprise ont été examinées le 18 décembre. Aucune ne remplissait les conditions pour continuer l'activité [1].",
+   "La direction, menée par Karl-Stéphane Cottendin, accuse le manque de trésorerie. Elle l'explique par un conflit avec Brookfield, le fonds canadien propriétaire des murs [4][2].",
+   "Brookfield conteste devoir de l'argent au BHV. Il reproche au magasin de ne pas avoir mis ses locaux aux normes [2].",
+   "Le magasin avait rouvert le 5 décembre seulement, après presque un mois de fermeture lié à un problème d'assurance [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le BHV n'est pas mort d'un seul coup. Il a changé deux fois de mains en trois ans, et chaque changement a coûté de l'argent et de la confiance.",
+   "En 2023, les Galeries Lafayette le cèdent à la Société des Grands Magasins de Frédéric Merlin [6]. Fin 2025, ce dernier fait entrer Shein, le géant chinois de la mode à bas prix, ce qui déclenche une vive polémique. En juin 2026, il revend à perte à des dirigeants de l'entreprise [2][7].",
+   "Le détail qui compte, c'est la séparation entre le magasin et ses murs. Quand le vendeur n'est pas propriétaire, il paie un loyer même les mauvais mois. Au moindre conflit avec le propriétaire, l'argent se bloque et les fournisseurs prennent peur (lecture Geonomix).",
+   "Le BHV vendait du bricolage, de la décoration et de la mode en plein centre. Ce modèle souffre partout : on commande en ligne ou on va en périphérie. Reste une question pour Paris : que faire d'un immeuble géant face à la mairie (lecture Geonomix) ?"
+  ],
+  "forMe": "Tu as une carte cadeau, un avoir ou une commande au BHV ? Utilise-les avant dimanche soir. Après la liquidation, il faudra déclarer ta créance auprès du liquidateur, et les clients passent en général loin derrière les salariés et l'État (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "27 décembre",
+    "label": "à 19 heures, la fermeture définitive",
+    "src": 1
+   },
+   {
+    "value": "650 emplois",
+    "label": "environ, supprimés avec les deux magasins",
+    "src": 2
+   },
+   {
+    "value": "3 ans",
+    "label": "entre la vente par les Galeries Lafayette et la fin",
+    "src": 6
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "11 janvier 2027",
+    "what": "Le tribunal des activités économiques de Paris rend sa décision sur la liquidation [1][8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Sud Radio (AFP)",
+    "name": "Sud Radio (avec AFP), « BHV Marais ferme définitivement dimanche à 19 heures » (24 décembre 2026)",
+    "url": "https://www.sudradio.fr/societe/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-2"
+   },
+   {
+    "short": "Franceinfo (Shango Media)",
+    "name": "Shango Media (Franceinfo), « Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir » (24 décembre 2026)",
+    "url": "https://www.shango.media/france-info-le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir-12178994"
+   },
+   {
+    "short": "Faire.fr",
+    "name": "Faire.fr, « Liquidation annoncée du BHV à Paris : quel avenir pour les 660 salariés ? » (décembre 2026)",
+    "url": "https://www.faire.fr/liquidation-annoncee-du-bhv-a-paris-quel-avenir-pour-les-660-salaries"
+   },
+   {
+    "short": "Retail Insight Network",
+    "name": "Retail Insight Network, « BHV Marais moves into liquidation after Brookfield negotiations collapse » (décembre 2026)",
+    "url": "https://www.retail-insight-network.com/news/bhv-marais-moves-liquidation/"
+   },
+   {
+    "short": "L'Express Franchise",
+    "name": "L'Express Franchise, « Le BHV Marais rouvre ce samedi 5 décembre 2026 » (décembre 2026)",
+    "url": "https://lexpress-franchise.com/actualites/bhv-marais-reouverture-2-decembre-2026/"
+   },
+   {
+    "short": "Wikipédia",
+    "name": "Wikipedia, « BHV (department store) », consulté le 25 décembre 2026",
+    "url": "https://en.wikipedia.org/wiki/BHV_(department_store)"
+   },
+   {
+    "short": "Entrevue",
+    "name": "Entrevue, « Après 170 ans d'histoire, le BHV (Marais et Parly 2) ferme définitivement ses portes » (24 décembre 2026)",
+    "url": "https://entrevue.fr/economie/apres-170-ans-dhistoire-le-bhv-marais-et-parly-2-ferme-definitivement/"
+   },
+   {
+    "short": "Europe Business News",
+    "name": "Europe Business News, « Fermeture BHV : aucune reprise, liquidation le 11 janvier » (21 décembre 2026)",
+    "url": "https://europe-business-news.com/21/12/2026/fermeture-bhv-liquidation-judiciaire-tribunal/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-presidentielle-2027-avancee-11-25-avril",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Palais de l'Élysée, Paris, France",
+    "label": "France",
+    "coords": [
+     2.3167,
+     48.8704
+    ]
+   }
+  ],
+  "title": "C'est officiel : la présidentielle est avancée d'une semaine, premier tour le 11 avril, second tour le 25",
+  "summary": "L'Élysée a annoncé mercredi 23 décembre que les Français voteront les dimanches 11 et 25 avril 2027, et non plus les 18 avril et 2 mai. Le but : éviter un second tour au lendemain des défilés du 1er mai. Plusieurs candidats crient à l'improvisation [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Palais_%C3%89lys%C3%A9e_-_Paris_VIII_%28FR75%29_-_2021-08-23_-_1.jpg/1280px-Palais_%C3%89lys%C3%A9e_-_Paris_VIII_%28FR75%29_-_2021-08-23_-_1.jpg",
+   "alt": "Le palais de l'Élysée, à Paris",
+   "caption": "Le palais de l'Élysée, résidence du président de la République, à Paris, le 23 août 2021",
+   "credit": "Photo : Chabe01, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Les premières dates avaient été fixées en Conseil des ministres le 1er juillet 2026. L'Élysée parle d'« une nouvelle consultation des forces politiques » pour expliquer le changement [1][3].",
+   "Une partie des électeurs votera un samedi, les 10 et 24 avril : Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française. C'est à cause du décalage horaire [4].",
+   "Jean-Luc Mélenchon (LFI) dénonce une situation « insupportable » [5]. Marine Tondelier (Les Écologistes) réagit : « Quelle plaisanterie » [3].",
+   "Au Rassemblement national, le député Yoann Gillet critique « l'amateurisme » de l'exécutif, mais juge que l'essentiel est que tout redevienne normal [6].",
+   "À droite, Bruno Retailleau se contente d'un « mieux vaut tard que jamais » [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une semaine paraît peu, mais tout le calendrier avance avec elle, des 500 signatures de maires au dépôt des comptes de campagne (lecture Geonomix).",
+   "Il n'y avait presque pas de choix. La Constitution impose de voter entre 20 et 35 jours avant la fin du mandat, qui tombe le 13 mai 2027. Avec deux semaines entre les tours, seuls deux couples de dates étaient possibles : 11 et 25 avril, ou 18 avril et 2 mai [7].",
+   "Pourquoi le 1er mai posait-il problème ? Un second tour le 2 mai aurait placé les grands défilés syndicaux la veille du vote, un jour où la campagne est interdite. Après les manifestations de décembre contre la vie chère, le risque de tension était dans toutes les têtes (lecture Geonomix).",
+   "Pour l'économie, l'enjeu est ailleurs. Le prochain président héritera d'un déficit visé à 5 % du PIB en 2027 [8] et d'une croissance que le gouvernement ne voit qu'à 0,5 % [9]. Les prêteurs regarderont donc les programmes de près, et une semaine plus tôt."
+  ],
+  "forMe": "Note les 11 et 25 avril, et vérifie si tu es en vacances ces jours-là. Si tu dois donner une procuration, fais-le dès que possible. Pour t'inscrire sur les listes électorales, passe par le site officiel service-public.fr, qui affiche la date limite.",
+  "figures": [
+   {
+    "value": "11 avril",
+    "label": "le premier tour, au lieu du 18",
+    "src": 1
+   },
+   {
+    "value": "25 avril",
+    "label": "le second tour, au lieu du 2 mai",
+    "src": 1
+   },
+   {
+    "value": "13 mai 2027",
+    "label": "la fin du mandat d'Emmanuel Macron",
+    "src": 7
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "11 avril 2027",
+    "what": "Premier tour de l'élection présidentielle, le 10 avril dans une partie de l'outre-mer [1][4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "LCP",
+    "name": "LCP, « Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée » (décembre 2026)",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+   },
+   {
+    "short": "info.gouv.fr",
+    "name": "Gouvernement (info.gouv.fr), « Présidentielle 2027 : les dates officielles » (décembre 2026)",
+    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+   },
+   {
+    "short": "Franceinfo",
+    "name": "Franceinfo, direct sur les réactions au changement de dates de la présidentielle (décembre 2026)",
+    "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html"
+   },
+   {
+    "short": "Outre-mer La 1ère",
+    "name": "Outre-mer La 1ère, « Le premier tour de la présidentielle 2027 avancé aux 10 et 11 avril » (décembre 2026)",
+    "url": "https://la1ere.franceinfo.fr/martinique/le-premier-tour-de-la-presidentielle-2027-avance-aux-10-et-11-avril-le-second-tour-aux-24-et-25-avril-annonce-l-elysee-1768442.html"
+   },
+   {
+    "short": "Le JDD",
+    "name": "Le JDD, « Présidentielle 2027 : Mélenchon et Tondelier vent debout contre les nouvelles dates » (décembre 2026)",
+    "url": "https://www.lejdd.fr/politique/presidentielle-2027-melenchon-et-tondelier-vent-debout-contre-les-nouvelles-dates-192126"
+   },
+   {
+    "short": "Yahoo Actualités",
+    "name": "Yahoo Actualités, « Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ? » (décembre 2026)",
+    "url": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-candidats-r%C3%A9agissent-au-173507738.html"
+   },
+   {
+    "short": "Blog Landot & associés",
+    "name": "Blog du cabinet Landot, « Dates de la présidentielle : […] ce sera 11 ou 18 avril et rien d'autre » (9 décembre 2026)",
+    "url": "https://blog.landot-avocats.net/2026/12/09/dates-de-la-presidentielle-le-gouvernement-rouvre-le-dossier-mais-ce-sera-11-ou-18-avril-et-rien-dautre-sauf-demission/"
+   },
+   {
+    "short": "CNews",
+    "name": "CNews, « Assemblée : le budget de l'État 2027 définitivement adopté » (18 décembre 2026)",
+    "url": "https://www.cnews.fr/france/2026-12-18/assemblee-le-budget-de-letat-2027-definitivement-adopte-apres-celui-de-la"
+   },
+   {
+    "short": "AFP (Bourse Direct)",
+    "name": "Bourse Direct (AFP), « Le gouvernement abaisse sa prévision de croissance à 0,2 % en 2026 et 0,5 % en 2027 » (décembre 2026)",
+    "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/le-gouvernement-abaisse-sa-prevision-de-croissance-a-0-2-en-2026-et-0-5-en-2027-lescure-afp-b514406918b31b9379ca7eadcf79fb329a8c21fb"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-ukraine-treve-de-noel-violations-prolongation",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Kiev, Ukraine",
+    "label": "Ukraine",
+    "coords": [
+     30.5234,
+     50.4501
+    ]
+   }
+  ],
+  "title": "Trêve de Noël en Ukraine : 346 violations selon Moscou, plus de 100 selon Kiev, mais les missiles se sont tus",
+  "summary": "Le cessez-le-feu de 48 heures entre la Russie et l'Ukraine a commencé dans la nuit du 23 au 24 décembre. Chaque camp accuse l'autre de le violer près du front. Mais les frappes à longue distance ont cessé, reconnaît Volodymyr Zelensky, qui veut une trêve continue jusqu'en janvier [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Christmas_trees_in_Kyiv_2023_%2816%29.jpg/1280px-Christmas_trees_in_Kyiv_2023_%2816%29.jpg",
+   "alt": "Le grand sapin de Noël de la place Sainte-Sophie, à Kiev",
+   "caption": "Le grand sapin de Noël de la place Sainte-Sophie, à Kiev, en décembre 2023, déjà en pleine guerre",
+   "credit": "Photo : Mairie de Kiev (КМДА), CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Le ministère russe de la Défense dit avoir compté 346 violations ukrainiennes, surtout dans le sud. L'armée ukrainienne en compte plus de 100 du côté russe [1].",
+   "Vladimir Poutine parle d'incidents mineurs et estime que la trêve est globalement respectée [1].",
+   "Volodymyr Zelensky confirme que Moscou a suspendu ses frappes lointaines. Il demande de ne pas s'arrêter entre les trois pauses prévues [2].",
+   "Les dernières heures avant la trêve ont été meurtrières : au moins 23 morts dans tout le pays [3].",
+   "Un drone a touché le siège du Comité international de la Croix-Rouge à Kiev mercredi. Un employé a été légèrement blessé. Le bâtiment était signalé et sa position connue, rappelle l'organisation [4].",
+   "« Cela ne peut pas continuer », proteste le CICR, qui a perdu l'usage d'une partie de ses bureaux [4][5].",
+   "Les États-Unis, qui ont négocié l'accord, surveillent le respect de la trêve [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une trêve imparfaite vaut mieux que pas de trêve. Les tirs près du front continuent, mais les villes dorment, et c'est là que vivent la plupart des civils.",
+   "Compter les violations est aussi une arme. Celui qui veut reprendre la guerre a besoin de montrer que l'autre a triché. Si Poutine minimise, c'est peut-être qu'il ne cherche pas la rupture tout de suite (lecture Geonomix).",
+   "Le calendrier est serré. Deux autres pauses sont prévues : du 31 décembre au 2 janvier, puis du 6 au 8 janvier, pour le Noël orthodoxe [6]. Entre les deux, rien n'interdit les bombardements. C'est ce trou que Kiev veut boucher.",
+   "L'entourage d'Emmanuel Macron espère aller au-delà du 8 janvier, vers un armistice et de vraies négociations [7]. Le chancelier allemand Friedrich Merz et d'autres dirigeants européens soutiennent aussi une prolongation [8]."
+  ],
+  "forMe": "Une trêve qui dure pèserait sur les prix que tu paies : le gaz et les céréales réagissent vite aux nouvelles d'Ukraine. À l'inverse, si les missiles repartent après le 25 au soir, l'espoir d'un accord en janvier s'éloignera.",
+  "figures": [
+   {
+    "value": "346 contre 100",
+    "label": "violations comptées par Moscou et par Kiev, plus de 100 pour ce dernier",
+    "src": 1
+   },
+   {
+    "value": "23 morts",
+    "label": "au moins, dans les frappes juste avant la trêve",
+    "src": 3
+   },
+   {
+    "value": "3 pauses",
+    "label": "de 48 heures prévues d'ici au 8 janvier",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "Vendredi 25 décembre au soir",
+    "what": "Fin de la première trêve de 48 heures [1]."
+   },
+   {
+    "when": "31 décembre",
+    "what": "Début de la deuxième trêve, jusqu'au 2 janvier [6]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Ukraine and Russia accuse each other of violating Christmas ceasefire » (24 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+   },
+   {
+    "short": "NPR",
+    "name": "NPR, « Russia and Ukraine accuse each other of violating Christmas ceasefire » (24 décembre 2026)",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+   },
+   {
+    "short": "AP (ABC7)",
+    "name": "ABC7 (AP), « Ukraine, Russia both allege Christmas ceasefire violations as truce begins » (24 décembre 2026)",
+    "url": "https://abc7.com/story/ukraine-russia-both-allege-christmas-ceasefire-violations-truce-begins/20193196/"
+   },
+   {
+    "short": "Free Malaysia Today",
+    "name": "Free Malaysia Today, « ICRC 'strongly condemns' drone strike on Kyiv HQ » (24 décembre 2026)",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/icrc-strongly-condemns-drone-strike-on-kyiv-hq"
+   },
+   {
+    "short": "Kyiv Post",
+    "name": "Kyiv Post, « 'This Cannot Continue': ICRC Condemns Drone Strike on Kyiv Headquarters » (décembre 2026)",
+    "url": "https://www.kyivpost.com/post/93793"
+   },
+   {
+    "short": "Yahoo Actualités",
+    "name": "Yahoo Actualités, « En Ukraine, Moscou prêt à deux courtes trêves et un échange important de prisonniers » (décembre 2026)",
+    "url": "https://fr.news.yahoo.com/sport/ukraine-moscou-pr%C3%AAt-%C3%A0-deux-204207780.html"
+   },
+   {
+    "short": "La Libre",
+    "name": "La Libre, « La trêve entre l'Ukraine et la Russie a débuté » (23 décembre 2026)",
+    "url": "https://lalibre.be/international/europe/guerre-ukraine-russie/2026/12/23/zelensky-promet-de-repondre-a-toute-violation-de-la-treve-de-noel-par-la-russie-YCIZYRKLOBFUJBRKGNORISMTDY"
+   },
+   {
+    "short": "Deutschland Kompakt",
+    "name": "Deutschland Kompakt, « Nachrichten vom 24. Dezember 2026 » (24 décembre 2026)",
+    "url": "https://blog.muenzkauf.de/Deutschland-Kompakt-Nachrichten-vom-24-Dezember-2026-24122026"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-pays-bas-justice-interdit-lunettes-meta",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Amsterdam, Pays-Bas",
+    "label": "Pays-Bas",
+    "coords": [
+     4.9041,
+     52.3676
+    ]
+   }
+  ],
+  "title": "Lunettes à caméra : la justice néerlandaise interdit à Meta de les vendre, une première dans un pays",
+  "summary": "Le tribunal d'Amsterdam a ordonné jeudi 24 décembre à Meta d'arrêter tout de suite la vente de ses lunettes à caméra aux Pays-Bas. Selon les juges, elles servent aussi à filmer des gens qui ne le savent pas. Meta va faire appel, et son action a quand même monté [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Camera_of_Meta_Glasses.jpg/1280px-Camera_of_Meta_Glasses.jpg",
+   "alt": "Gros plan sur la caméra d'une paire de lunettes Meta",
+   "caption": "La caméra logée dans la monture des lunettes Meta, dans un magasin de Nagoya, au Japon, le 8 octobre 2026",
+   "credit": "Photo : Kyu3a, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "L'interdiction vise les modèles Ray-Ban, Oakley et Meta cités dans le dossier, y compris quand ils sont vendus par d'autres magasins [2].",
+   "Meta n'a plus le droit d'utiliser les images d'habitants des Pays-Bas pour entraîner ses intelligences artificielles [1].",
+   "À partir du 18 janvier 2027, chaque jour de retard coûterait 100 000 euros, avec un plafond annoncé à 10 millions [4][5].",
+   "L'affaire a été lancée par deux fondations, Offlimits et The Firewall [2].",
+   "Les demandes contre EssilorLuxottica, le groupe franco-italien qui fabrique les lunettes avec Meta, ont été rejetées [4].",
+   "Meta juge que la décision repose sur « une mauvaise compréhension » de ses produits et de ses protections [1].",
+   "Ceux qui possèdent déjà ces lunettes peuvent les garder et s'en servir [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce n'est pas l'objet qui est jugé, c'est le regard des autres. Celui qui porte les lunettes a accepté les règles. Celui qui passe devant n'a rien signé.",
+   "Le tribunal estime que le risque est « à grande échelle et structurel » [2]. Une petite lumière s'allume quand on filme. En août, Meta a modifié l'appareil pour que cacher la lumière coupe la caméra [6]. Les juges n'ont pas trouvé cela suffisant.",
+   "L'enjeu dépasse les Pays-Bas. Les règles européennes sur les données sont les mêmes partout. Une fondation allemande, belge ou française peut reprendre le même raisonnement devant son propre juge (lecture Geonomix). Déjà en octobre, l'opticien néerlandais Hans Anders avait retiré ces lunettes de ses rayons [6].",
+   "Pour EssilorLuxottica, c'est une alerte. La banque Barclays estime que le groupe tient 60 % du marché des lunettes connectées [6]. Il échappe à la condamnation, mais il fabrique un produit qu'un pays vient d'interdire."
+  ],
+  "forMe": "En France, ces lunettes restent en vente. Si quelqu'un te filme avec, tu peux demander l'effacement des images, comme pour un téléphone. Si tu en portes, préviens les gens autour de toi : la loi protège leur image, même dans la rue.",
+  "figures": [
+   {
+    "value": "100 000 €",
+    "label": "par jour de retard à partir du 18 janvier",
+    "src": 4
+   },
+   {
+    "value": "60 %",
+    "label": "du marché des lunettes connectées pour EssilorLuxottica, selon Barclays",
+    "src": 6
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "18 janvier 2027",
+    "what": "Début des amendes si Meta vend encore ses lunettes aux Pays-Bas [4]."
+   }
+  ],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Meta",
+     "ticker": "META",
+     "why": "L'action a atteint son plus haut depuis deux mois pendant la séance de jeudi, malgré le jugement [3]."
+    },
+    {
+     "name": "EssilorLuxottica",
+     "ticker": "EL",
+     "why": "Le partenaire industriel de Meta a été mis hors de cause par le tribunal [4]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "AP (ABC News)",
+    "name": "ABC News (AP), « Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns » (24 décembre 2026)",
+    "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+   },
+   {
+    "short": "The Next Web",
+    "name": "The Next Web, « Dutch court bans Meta from selling its smart glasses over privacy » (décembre 2026)",
+    "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+   },
+   {
+    "short": "Benzinga",
+    "name": "Benzinga, « Meta Stock Continues to Climb Despite Dutch Smart Glasses Ruling » (décembre 2026)",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64436877/meta-stock-continues-to-climb-despite-dutch-smart-glasses-ruling"
+   },
+   {
+    "short": "Next Reality",
+    "name": "Next Reality, « Meta Smart Glasses Ban Explained: Dutch Court's Ruling » (décembre 2026)",
+    "url": "https://virtual.reality.news/news/meta-smart-glasses-ban-explained-dutch-courts-ruling/"
+   },
+   {
+    "short": "PetaPixel",
+    "name": "PetaPixel, « Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears » (24 décembre 2026)",
+    "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/"
+   },
+   {
+    "short": "Shattered",
+    "name": "Shattered, « Smart Glasses Privacy Pushback Grows, Shipments Up 212% » (29 novembre 2026)",
+    "url": "https://shattered.io/smart-glasses-privacy-pushback-worldwide-shipments-212-percent-nov-29/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-kinshasa-inondations-115-morts",
+  "date": "2026-12-25",
+  "region": "Afrique",
+  "theme": "mix",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Kinshasa, République démocratique du Congo",
+    "label": "RD Congo",
+    "coords": [
+     15.3136,
+     -4.3317
+    ]
+   }
+  ],
+  "title": "Kinshasa sous l'eau : au moins 115 morts en quelques jours dans une ville bâtie trop vite",
+  "summary": "Des pluies diluviennes ont tué au moins 115 personnes cette semaine à Kinshasa, la capitale de la République démocratique du Congo. Douze autres sont portées disparues. La nuit du 23 au 24 décembre a été la pire : 81 morts à elle seule, selon les autorités provinciales [1][2][3].",
+  "points": [
+   "Le bilan vient d'un rapport des services de santé de la province, consulté par l'agence Reuters et par AP [1][2].",
+   "Le gouverneur Daniel Bumba cite des murs qui s'effondrent, des glissements de terrain et des rivières sorties de leur lit. Certaines victimes ont été noyées, d'autres électrocutées [1][2].",
+   "Au moins 5 600 foyers sont touchés, surtout le long des rivières N'djili, Funa et Lukunga [2][4].",
+   "Un premier relevé, le 22 décembre, comptait déjà 3 867 maisons inondées et 1 046 détruites, dans 21 communes [5].",
+   "Au moins dix établissements de santé sont abîmés, ainsi que des puits et des latrines [1].",
+   "Le rapport demande d'agir vite pour éviter une épidémie de choléra [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la pluie tue surtout là où la ville a poussé sans égouts. Le même scénario s'était produit en décembre 2022, avec au moins 120 morts à Kinshasa [6].",
+   "Des familles s'installent au bord des rivières et sur les pentes parce que c'est là que le terrain est abordable. Quand l'eau monte, il n'y a ni canal pour l'évacuer, ni arbre pour tenir la terre. Le drainage est jugé insuffisant depuis des années [2].",
+   "L'eau sale est la deuxième vague. Quand les puits et les latrines débordent ensemble, le choléra peut suivre en quelques jours. Or les centres de santé sont eux-mêmes sous l'eau (lecture Geonomix).",
+   "Tout cela tombe sur un État déjà débordé. À l'est du pays, il se bat contre des groupes armés et contre une épidémie d'Ebola qui avait fait 6 800 morts au dernier décompte que nous avons publié [7]. Chaque crise prend l'argent et les médecins de l'autre (lecture Geonomix)."
+  ],
+  "forMe": "La RD Congo fournit une grande partie du cobalt des batteries de nos téléphones et voitures. Les mines sont loin de Kinshasa et ne sont pas touchées. Mais un pays riche en métaux dont la capitale n'a pas d'égouts, cela dit où va, ou ne va pas, l'argent des mines.",
+  "figures": [
+   {
+    "value": "115 morts",
+    "label": "au moins à Kinshasa, et 12 disparus",
+    "src": 1
+   },
+   {
+    "value": "81 morts",
+    "label": "dans la seule nuit du 23 au 24 décembre",
+    "src": 3
+   },
+   {
+    "value": "5 600 foyers",
+    "label": "touchés par les inondations",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Reuters (US News)",
+    "name": "US News (Reuters), « Floods Kill 115 in Congo's Capital This Week, Health Ministry Report Shows » (24 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-24/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows"
+   },
+   {
+    "short": "AP (US News)",
+    "name": "US News (AP), « At Least 115 People Killed in Congo During Days of Flooding in the Capital Kinshasa » (24 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
+   },
+   {
+    "short": "Mbote",
+    "name": "Mbote, « Inondations à Kinshasa : le bilan s'alourdit à 115 morts et 12 disparus » (décembre 2026)",
+    "url": "https://mbote.cd/buzz/inondations-a-kinshasa-le-bilan-salourdit-a-115-morts-et-12-disparus/210988/"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « Les inondations à Kinshasa ont tué au moins 115 personnes, 12 portées disparues » (24 décembre 2026)",
+    "url": "https://fr.qz.com/flooding-congo-kinshasa-115-killed-12-missing-122426"
+   },
+   {
+    "short": "ONU (ReliefWeb)",
+    "name": "ReliefWeb (ONU), « Les inondations dans la ville de Kinshasa en République démocratique du Congo » (22 décembre 2026)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22"
+   },
+   {
+    "short": "Inquirer",
+    "name": "Inquirer, « Floods kill at least 120 in Congolese capital » (décembre 2022)",
+    "url": "https://newsinfo.inquirer.net/1705005/floods-kill-at-least-120-in-congolese-capital"
+   },
+   {
+    "short": "AP (Washington Times)",
+    "name": "The Washington Times (AP), « WHO chief tells AP violence means Congo's Ebola outbreak could last at least until vaccine is ready » (21 décembre 2026)",
+    "url": "https://www.washingtontimes.com/news/2026/dec/21/who-chief-tells-ap-violence-means-ebola-outbreak-congo-could-last/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-bangladesh-20-chasseurs-chinois-j10",
+  "date": "2026-12-25",
+  "region": "Asie",
+  "theme": "mix",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Dacca, Bangladesh",
+    "label": "Bangladesh",
+    "coords": [
+     90.4125,
+     23.8103
+    ]
+   },
+   {
+    "name": "Pékin, Chine",
+    "label": "Chine",
+    "coords": [
+     116.4074,
+     39.9042
+    ]
+   }
+  ],
+  "title": "Le Bangladesh achète 20 avions de chasse chinois pour 2,3 milliards de dollars, l'Inde se crispe",
+  "summary": "L'armée de l'air du Bangladesh a signé jeudi 24 décembre à Dacca l'achat de 20 chasseurs chinois J-10CE. L'ensemble est estimé à environ 2,3 milliards de dollars, avec la formation et l'entretien. C'est le même avion que celui du Pakistan, le grand rival de l'Inde [1][2][3].",
+  "points": [
+   "Le contrat est signé d'État à État, avec le groupe public chinois CATIC. Son président, Zhong Sijun, a fait le déplacement [1].",
+   "Le chef de l'armée de l'air, Hasan Mahmud Khan, y voit « un pas décisif » vers la modernisation de ses forces [1].",
+   "Les paiements pourraient s'étaler jusqu'à l'exercice 2035-2036 [2].",
+   "Le Premier ministre Tarique Rahman avait relancé le dossier en juin, lors d'une visite à Pékin où il a rencontré Xi Jinping [4].",
+   "Des experts indiens craignent des liens plus étroits entre Pékin, Islamabad et Dacca. Ils s'attendent à plus de surveillance sur la frontière est de l'Inde [5].",
+   "D'autres relativisent : vingt appareils ne changent pas le rapport de force avec une armée bien plus grande [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un avion de chasse, c'est un mariage de trente ans. Pièces, missiles, logiciels, instructeurs : pendant tout ce temps, le Bangladesh aura besoin de la Chine (lecture Geonomix).",
+   "Le J-10 a gagné sa réputation en mai 2025, pendant le bref affrontement entre l'Inde et le Pakistan [6]. Depuis, Pékin s'en sert comme vitrine face aux avions français et américains (lecture Geonomix).",
+   "Le pari est délicat, car le Bangladesh vit de ses ventes de vêtements à l'Occident. Un accord commercial signé en février avec Washington contient des clauses qui limitent ses achats d'armes à des pays comme la Chine, selon plusieurs analyses. Il ne les interdit pas clairement [7].",
+   "Le moment est explosif. L'ancienne Première ministre Sheikh Hasina, condamnée à mort par contumace et réfugiée en Inde, promet de rentrer ce week-end. Un responsable de son parti parle maintenant d'un vol le 27 décembre [8]. Dacca et New Delhi n'avaient pas besoin d'un sujet de dispute de plus."
+  ],
+  "forMe": "Regarde l'étiquette de tes T-shirts : beaucoup viennent du Bangladesh. Si Washington décidait de punir cet achat par des droits de douane, les usines de Dacca perdraient des commandes. Pour l'Europe, l'effet serait d'abord indirect.",
+  "figures": [
+   {
+    "value": "20 avions",
+    "label": "J-10CE commandés à la Chine",
+    "src": 1
+   },
+   {
+    "value": "2,3 Md$",
+    "label": "le coût estimé, formation et entretien compris",
+    "src": 2
+   },
+   {
+    "value": "2035-2036",
+    "label": "la fin possible des paiements",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 ou 28 décembre",
+    "what": "Retour annoncé de Sheikh Hasina, par avion ou par la route [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "The Daily Star",
+    "name": "The Daily Star (Bangladesh), « Bangladesh signs deal with China to buy 20 J-10CE fighter jets » (décembre 2026)",
+    "url": "https://www.thedailystar.net/news/news/bangladesh-signs-deal-china-buy-20-j-10ce-fighter-jets-4368501"
+   },
+   {
+    "short": "The Pioneer",
+    "name": "The Pioneer, « Bangladesh signs $2.3 billion deal with China to buy 20 J-10CE fighter jets » (décembre 2026)",
+    "url": "https://dailypioneer.com/world/bangladesh-signs-23-billion-deal-with-china-to-buy-20-j-10ce-fighter-jets"
+   },
+   {
+    "short": "The Print",
+    "name": "The Print, « After Pakistan, Bangladesh Air Force to fly China's J-10CE as it signs $2.3-bn deal for 20 jets » (décembre 2026)",
+    "url": "https://theprint.in/defence/after-pakistan-bangladesh-air-force-to-fly-chinas-j-10ce-as-it-signs-2-3-bn-deal-for-20-jets/3135322/"
+   },
+   {
+    "short": "Dhaka Stream",
+    "name": "Dhaka Stream, « PM's China visit gives fresh momentum to fighter jet talks » (juin 2026)",
+    "url": "https://www.dhakastream.net/economy/pms-china-visit-gives-fresh-momentum-fighter-jet-talks-196262"
+   },
+   {
+    "short": "Deccan Herald",
+    "name": "Deccan Herald, « As Hasina eyes Dec 27 return, Bangladesh's fighter jet deal with China puts India on edge » (décembre 2026)",
+    "url": "https://www.deccanherald.com/world/asia/as-hasina-eyes-dec-27-return-bangladeshs-fighter-jet-deal-with-china-puts-india-on-edge-4267061"
+   },
+   {
+    "short": "Defense News",
+    "name": "Defense News, « Bangladesh air force gets nod to spend billions on multirole fighters » (7 octobre 2025)",
+    "url": "https://www.defensenews.com/global/asia-pacific/2025/10/07/bangladesh-air-force-gets-nod-to-spend-billions-on-multirole-fighters/"
+   },
+   {
+    "short": "The Hawk",
+    "name": "The Hawk, « Dhaka's China pact will test resilience of its US treaty, reshape South Asia's strategic balance » (juin 2026)",
+    "url": "https://www.thehawk.in/news/world/dhakas-china-pact-will-test-resilience-of-its-us-treaty-reshape-south-asias-strategic-balance"
+   },
+   {
+    "short": "India TV",
+    "name": "India TV (PTI), « Sheikh Hasina may return to Bangladesh on December 27 via flight; land route is Plan B » (25 décembre 2026)",
+    "url": "https://www.indiatvnews.com/news/world/sheikh-hasina-may-return-to-bangladesh-on-december-27-flight-route-likely-land-route-is-plan-b-2026-12-25-1062793"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-nigeria-atiku-candidature-cour-appel",
+  "date": "2026-12-25",
+  "region": "Afrique",
+  "theme": "geo",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Abuja, Nigeria",
+    "label": "Nigeria",
+    "coords": [
+     7.3986,
+     9.0765
+    ]
+   }
+  ],
+  "title": "Nigeria : à trois semaines de la présidentielle, le principal opposant ne sait plus s'il est candidat",
+  "summary": "La cour d'appel d'Abuja a confirmé mercredi 23 décembre un jugement qui annule la direction du parti ADC et le processus qui a désigné Atiku Abubakar comme candidat. Son parti jure qu'il reste en course. Le vote a lieu le 16 janvier, dans le pays le plus peuplé d'Afrique [1][2][3].",
+  "points": [
+   "Les trois juges ont été unanimes. Ils confirment une décision du 5 novembre de la Haute Cour fédérale [2].",
+   "Le parti ADC lit la décision autrement : la cour aurait refusé d'annuler explicitement la candidature de qui que ce soit [3].",
+   "Le nom d'Atiku Abubakar figure toujours sur le site de la commission électorale, en attendant une décision définitive [4].",
+   "L'ADC va saisir la Cour suprême [3]. Une autre plainte sur le même dossier doit être examinée le 29 janvier, soit après le vote [5].",
+   "Une coalition d'opposition menace d'organiser des manifestations dans tout le pays et des actions de désobéissance civile non violente [6].",
+   "Le parti du président Bola Tinubu, l'APC, se dit prêt à affronter tous ses rivaux, dont Peter Obi, le 16 janvier [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : au Nigeria, l'élection se joue aussi devant les juges. Un candidat peut faire campagne, imprimer ses affiches, puis perdre son nom sur le bulletin à cause d'une querelle interne au parti.",
+   "L'enjeu est concret pour le président sortant. Bloomberg Economics a imaginé trois scénarios. Dans l'un d'eux, Atiku Abubakar l'emporte, s'il reste sur le bulletin et si la participation augmente [7]. Sans lui, l'opposition perd son poids lourd ou se regroupe derrière Peter Obi (lecture Geonomix).",
+   "Le débat de fond porte sur le coût de la vie. Atiku Abubakar promet de remettre une aide publique sur l'essence pour faire baisser les prix [8]. Le camp de Bola Tinubu répond que ni lui ni Peter Obi n'ont de chemin vers la victoire [7].",
+   "Le pire scénario serait un vote contesté des deux côtés : des électeurs qui choisissent un candidat annulé ensuite, ou un président élu contre un adversaire écarté. Dans les deux cas, la rue peut s'en mêler (lecture Geonomix)."
+  ],
+  "forMe": "Le Nigeria exporte du pétrole et du gaz, notamment vers l'Europe, qui en a besoin cet hiver. Une crise politique longue pourrait gêner ces livraisons. Si tu as de la famille là-bas, évite les rassemblements autour du 16 janvier.",
+  "figures": [
+   {
+    "value": "16 janvier",
+    "label": "l'élection présidentielle et les législatives",
+    "src": 7
+   },
+   {
+    "value": "3 contre 0",
+    "label": "le vote des juges de la cour d'appel",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "16 janvier 2027",
+    "what": "Élection présidentielle et législatives au Nigeria [7]."
+   },
+   {
+    "when": "29 janvier 2027",
+    "what": "Une autre plainte sur la direction de l'ADC revient devant la justice [5]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Nigeria Info FM",
+    "name": "Nigeria Info FM, « Appeal Court Upholds Decision Nullifying Atiku's ADC Presidential Ticket » (décembre 2026)",
+    "url": "https://www.nigeriainfo.fm/news/2027-elections/appeal-court-upholds-decision-nullifying-atikus-adc-presidential-ticket/"
+   },
+   {
+    "short": "First Daily",
+    "name": "First Daily News, « Appeal Court Upholds Ruling Nullifying Atiku's ADC Candidacy » (décembre 2026)",
+    "url": "https://firstdaily.ng/appeal-court-upholds-ruling-nullifying-atikus-adc-candidacy/"
+   },
+   {
+    "short": "P.M. News",
+    "name": "P.M. News, « 2027: ADC insists Atiku still in presidential race despite appeal court judgment » (24 décembre 2026)",
+    "url": "https://pmnewsnigeria.com/2026/12/24/2027-adc-insists-atiku-still-in-presidential-race-despite-appeal-court-judgment/"
+   },
+   {
+    "short": "News Ghana",
+    "name": "News Ghana, « Appeal court backs ruling that voids Atiku's ADC ticket » (décembre 2026)",
+    "url": "https://newsghana.com.gh/atiku-adc-nomination-appeal-court/"
+   },
+   {
+    "short": "Africa Briefing",
+    "name": "Africa Briefing, « Nigeria's 2027 election caught in court » (décembre 2026)",
+    "url": "https://africabriefing.com/nigerias-2027-election-caught-in-court/"
+   },
+   {
+    "short": "Opinion Nigeria",
+    "name": "Opinion Nigeria, « Atiku: Opposition coalition vows nationwide protests, civil disobedience » (décembre 2026)",
+    "url": "https://www.opinionnigeria.com/atiku-opposition-coalition-vows-nationwide-protests-civil-disobedience-over-2027-election-concerns/"
+   },
+   {
+    "short": "allAfrica",
+    "name": "allAfrica, « APC Campaign Faults Bloomberg Report, Says Atiku, Obi Have No Path to Victory » (21 décembre 2026)",
+    "url": "https://allafrica.com/stories/202612210265.html"
+   },
+   {
+    "short": "Vanguard",
+    "name": "Vanguard, « 2027 Election: Atiku will defeat Tinubu outright — Kenneth Okonkwo » (décembre 2026)",
+    "url": "https://www.vanguardngr.com/2026/12/2027-election-atiku-will-defeat-tinubu-outright-kenneth-okonkwo/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-syrie-damas-taxi-piege-mezzeh",
+  "date": "2026-12-25",
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient"
+  ],
+  "geo": [
+   {
+    "name": "Damas, Syrie",
+    "label": "Syrie",
+    "coords": [
+     36.2765,
+     33.5138
+    ]
+   }
+  ],
+  "title": "Damas : un taxi explose dans le quartier des ambassades, trois morts deux ans après la chute d'Assad",
+  "summary": "Un taxi a explosé jeudi 24 décembre dans le quartier de Mezzeh, à Damas, tout près d'un point de contrôle de la police. Trois personnes sont mortes, dont une femme, et sept sont blessées, selon le ministère de la Santé. Personne n'a revendiqué l'attaque [1][2][3].",
+  "points": [
+   "L'explosion a eu lieu place al-Houda, dans un quartier qui abrite des ambassades et des bureaux de l'ONU [1][4].",
+   "Une source de sécurité a dit à l'AFP qu'une bombe était cachée dans le coffre du taxi. Le ministère de l'Intérieur ne l'a pas confirmé et a ouvert une enquête [2][3].",
+   "L'un des blessés est dans un état critique [1].",
+   "L'Arabie saoudite, la Jordanie et l'Égypte ont condamné l'attaque [1].",
+   "C'est la dernière d'une longue série. En juillet, une bombe dans un café de Damas avait tué dix personnes [3].",
+   "Le même mois, des explosions pendant la visite d'Emmanuel Macron avaient fait un mort et des dizaines de blessés. Les autorités avaient accusé une cellule liée au groupe État islamique [3].",
+   "En novembre, une voiture piégée a tué deux personnes, dont un enfant, à Jaramana, en banlieue [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le nouveau pouvoir syrien a gagné la guerre, pas encore la sécurité. Des bombes qui reviennent régulièrement dans la capitale suffisent à faire hésiter ceux qui voudraient revenir ou investir.",
+   "Le lieu n'est pas choisi au hasard. Mezzeh est l'adresse des diplomates et de l'ONU. Frapper là, c'est parler aux étrangers : vous n'êtes pas à l'abri ici (lecture Geonomix).",
+   "La Syrie cherche justement à attirer ces étrangers. Depuis la chute de Bachar al-Assad en décembre 2024, elle doit reconstruire ses villes, son réseau électrique et ses routes. Assureurs et banques regardent chaque attentat avant de s'engager (lecture Geonomix).",
+   "L'attaque tombe aussi pendant une discussion délicate. Donald Trump pousse Israël à réduire ses opérations en Syrie et à chercher un accord de sécurité avec Damas. Aucun calendrier n'est fixé [5]. Un pouvoir qui paraît fragile négocie moins bien (lecture Geonomix)."
+  ],
+  "forMe": "Des Syriens installés en France et en Allemagne se demandent s'ils peuvent rentrer. Chaque attentat repousse ces retours. Pour les voyageurs, la règle ne change pas : consulte les conseils du ministère des Affaires étrangères avant tout projet dans la région.",
+  "figures": [
+   {
+    "value": "3 morts",
+    "label": "et sept blessés dans l'explosion du taxi",
+    "src": 1
+   },
+   {
+    "value": "10 morts",
+    "label": "dans l'attentat d'un café de Damas en juillet",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Three killed, seven injured in car explosion in Syria's Damascus » (24 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Three dead, seven injured in Damascus taxi explosion » (24 décembre 2026)",
+    "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion"
+   },
+   {
+    "short": "The New Arab",
+    "name": "The New Arab, « Three killed after car explodes in Syrian capital Damascus » (décembre 2026)",
+    "url": "https://www.newarab.com/news/three-killed-after-car-explodes-syrian-capital-damascus"
+   },
+   {
+    "short": "Rudaw",
+    "name": "Rudaw, « Three killed, seven injured in taxi explosion in Damascus: Health ministry » (décembre 2026)",
+    "url": "https://www.rudaw.net/english/categories/syria/1080761/three-killed-seven-injured-in-taxi-explosion-in-damascus-health-ministry"
+   },
+   {
+    "short": "Al-Monitor",
+    "name": "Al-Monitor, « Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op » (décembre 2026)",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-colombie-salaire-minimum-hausse-10-accord",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "Bogota, Colombie",
+    "label": "Colombie",
+    "coords": [
+     -74.0721,
+     4.711
+    ]
+   }
+  ],
+  "title": "Colombie : le salaire minimum grimpe de 10,1 %, et pour une fois patrons et syndicats sont d'accord",
+  "summary": "Le gouvernement d'Abelardo de la Espriella a signé le 23 décembre le décret qui fixe le salaire minimum 2027 : 1 927 746 pesos par mois, soit 10,1 % de plus. C'est la première fois depuis trois ans que le montant vient d'un accord entre l'État, les entreprises et les syndicats [1][2].",
+  "points": [
+   "Le salaire passe de 1 750 905 à 1 927 746 pesos au 1er janvier [1].",
+   "L'aide au transport monte encore plus vite, de 18,1 %, à 294 254 pesos. Avec elle, un salarié au minimum touchera 2 222 000 pesos par mois [3].",
+   "L'accord a été trouvé le 15 décembre. Le décret, qui porte le numéro 1985, l'a rendu officiel huit jours plus tard [4][5].",
+   "Pour 2024, 2025 et 2026, faute d'entente, le gouvernement avait décidé seul [6].",
+   "La dernière hausse, d'environ 23 %, avait fini devant les juges : le Conseil d'État l'avait suspendue provisoirement en février [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le chiffre compte moins que la méthode. Une hausse négociée est plus solide, parce que personne n'a envie de l'attaquer en justice le lendemain.",
+   "Le souvenir de l'an dernier est encore frais. Le gouvernement précédent avait imposé une hausse d'environ 23 %, contestée jusqu'au Conseil d'État [7]. Pour une petite entreprise, ne pas savoir quel salaire payer en janvier, c'est le pire des casse-têtes.",
+   "Une hausse de 10 % n'est pas neutre pour autant. Si les prix montent moins vite, le salarié gagne vraiment du pouvoir d'achat. Mais un petit patron qui ne peut pas suivre embauche au noir ou n'embauche plus, un problème ancien en Colombie (lecture Geonomix).",
+   "Pour Abelardo de la Espriella, c'est aussi un calcul politique. Dans la nuit du 20 au 21 décembre, le Congrès a voté des hausses d'impôts et une coupe de 20 % des dépenses de personnel de l'État en 2028 [8]. Un salaire minimum relevé avec l'accord des syndicats adoucit la potion (lecture Geonomix)."
+  ],
+  "forMe": "Compare avec la France : le Smic y est relevé selon une formule automatique, liée aux prix et aux salaires. En Colombie, on négocie chaque année autour d'une table. Si tu achètes des fleurs, du café ou des bananes de Colombie, le coût du travail entre dans leur prix.",
+  "figures": [
+   {
+    "value": "+10,1 %",
+    "label": "le salaire minimum colombien au 1er janvier 2027",
+    "src": 1
+   },
+   {
+    "value": "+18,1 %",
+    "label": "l'aide mensuelle au transport",
+    "src": 3
+   },
+   {
+    "value": "3 ans",
+    "label": "sans accord entre patrons et syndicats, avant celui-ci",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Le nouveau salaire minimum entre en vigueur [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Présidence de Colombie",
+    "name": "Présidence de la Colombie, décret n° 1985 du 23 décembre 2026 (salaire minimum 2027) (.gov.co)",
+    "url": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+   },
+   {
+    "short": "El Tiempo",
+    "name": "El Tiempo, « Gobierno de De La Espriella expidió decreto que oficializa aumento del salario mínimo para 2027 » (décembre 2026)",
+    "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671"
+   },
+   {
+    "short": "ABC Economía",
+    "name": "ABC Economía, « Salario mínimo 2027 queda en $2.222.000 » (24 décembre 2026)",
+    "url": "https://abceconomia.co/2026/12/24/salario-minimo-2027-colombia-decretos/"
+   },
+   {
+    "short": "Bloomberg Línea",
+    "name": "Bloomberg Línea, « Salario mínimo en Colombia subirá 10,1% en 2027 » (décembre 2026)",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/"
+   },
+   {
+    "short": "CW+",
+    "name": "CW+, « Salario mínimo 2027: el decreto ya es oficial y sube 10,10 % » (24 décembre 2026)",
+    "url": "https://cwmas.com.co/poder/2026/12/24/salario-minimo-2027-decreto/"
+   },
+   {
+    "short": "Actualícese",
+    "name": "Actualícese, « Gobierno, empresarios y sindicatos acuerdan alza del 10,1 % en el salario mínimo para 2027 » (décembre 2026)",
+    "url": "https://actualicese.com/gobierno-empresarios-y-sindicatos-acuerdan-alza-del-101-en-el-salario-minimo-para-2027/"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Consejo de Estado de Colombia suspende provisionalmente decreto de aumento de 23% del salario mínimo » (13 février 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-02-13/tribunal-colombia-suspende-decreto-aumento-de-23-salario-minimo"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « Congreso aprobó la Ley de Rescate Económico: qué quedó aprobado, qué cambió y qué medidas se eliminaron » (21 décembre 2026)",
+    "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-nouvelle-zelande-sans-gouvernement-a-noel",
+  "date": "2026-12-25",
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Océanie"
+  ],
+  "geo": [
+   {
+    "name": "Wellington, Nouvelle-Zélande",
+    "label": "Nouvelle-Zélande",
+    "coords": [
+     174.7762,
+     -41.2865
+    ]
+   }
+  ],
+  "title": "Nouvelle-Zélande : sept semaines après le vote, toujours pas de gouvernement, et tout tient à un siège",
+  "summary": "Le Premier ministre sortant Christopher Luxon l'a reconnu jeudi 24 décembre : il n'y aura pas d'accord de coalition avant Noël. Les élections du 7 novembre l'ont laissé à un siège de la majorité. Il dépend d'un petit parti qui refuse de voir Winston Peters aux Affaires étrangères [1][2][3].",
+  "points": [
+   "Le résultat final donne 65 sièges sur 130 à l'ancienne coalition : 40 pour National, 13 pour ACT et 12 pour New Zealand First. Il en faut 66 [2].",
+   "Le parti centriste Opportunity, avec sept élus, est donc l'arbitre. Avec lui, la coalition monterait à 72 sièges [2].",
+   "Sa cheffe, Qiulae Wong, ne soutiendra pas un gouvernement où Winston Peters, le patron de New Zealand First, dirige la diplomatie. Les deux partis ne se sont même pas parlé [3].",
+   "Christopher Luxon assure que près de 600 engagements ont déjà été passés en revue [4].",
+   "David Seymour, le chef d'ACT, parle lui aussi de points « importants » et « difficiles » encore ouverts [1].",
+   "Les travaillistes de Chris Hipkins (36 sièges) ne participent pas aux discussions et reconnaissent ne pas pouvoir gouverner [2][3].",
+   "Les négociations reprennent le 27 décembre. Le Parlement doit s'ouvrir avant le 14 janvier [4][3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : dans un Parlement coupé en deux, sept élus pèsent plus que quarante. Le plus petit parti choisit presque le ministre des autres.",
+   "Le pays n'est pas à l'arrêt pour autant. L'équipe sortante expédie les affaires courantes, mais elle ne peut ni lancer de grandes dépenses ni nommer aux postes importants [3]. Les entreprises, elles, attendent : la confiance a reculé en décembre [5].",
+   "L'économie n'aide pas à patienter. La croissance n'a été que de 0,3 % au troisième trimestre, contre 0,5 % attendu [6]. Dans le même temps, la banque centrale vient de relever son taux d'un quart de point pour calmer les prix [7].",
+   "La diplomatie est au cœur du blocage, et ce n'est pas un détail. La Nouvelle-Zélande vend surtout à la Chine et se protège avec l'Australie et les États-Unis. Le choix du ministre des Affaires étrangères dit de quel côté le pays va pencher (lecture Geonomix)."
+  ],
+  "forMe": "Beurre, agneau, kiwis : la Nouvelle-Zélande est un petit pays, mais un grand vendeur de nourriture. Un gouvernement qui tarde n'y change rien tout de suite. L'épisode ressemble à ce que vivent la France ou l'Espagne : gouverner sans majorité devient la règle.",
+  "figures": [
+   {
+    "value": "65 sièges sur 130",
+    "label": "pour l'ancienne coalition, à un siège de la majorité",
+    "src": 2
+   },
+   {
+    "value": "7 élus",
+    "label": "pour Opportunity, le parti arbitre",
+    "src": 2
+   },
+   {
+    "value": "600 mesures",
+    "label": "environ, déjà étudiées dans les négociations",
+    "src": 4
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 décembre",
+    "what": "Reprise des négociations entre les quatre partis [4]."
+   },
+   {
+    "when": "14 janvier 2027",
+    "what": "Date limite pour l'ouverture du nouveau Parlement [3]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "1News",
+    "name": "1News, « No govt by Xmas: Luxon, Seymour say 'important', 'difficult' issues remain » (24 décembre 2026)",
+    "url": "https://1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain"
+   },
+   {
+    "short": "ABC (Australie)",
+    "name": "ABC News (Australie), « New Zealand's incumbent government fails to secure majority from election result » (27 novembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326"
+   },
+   {
+    "short": "News Wire",
+    "name": "News Wire, « No coalition deal before Christmas, Luxon says » (décembre 2026)",
+    "url": "https://newswire.co.nz/2026/12/no-coalition-deal-before-christmas-luxon-new-zealand-government-talks-resume/"
+   },
+   {
+    "short": "Otago Daily Times",
+    "name": "Otago Daily Times, « 'Real progress' but no coalition deal before Christmas — Luxon » (décembre 2026)",
+    "url": "https://odt.co.nz/news/national/real-progress-but-no-coalition-deal-before-christmas-luxon-qb7g25z5"
+   },
+   {
+    "short": "Trading Economics",
+    "name": "Trading Economics, actualités économiques de la Nouvelle-Zélande (décembre 2026)",
+    "url": "https://tradingeconomics.com/new-zealand/news"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « New Zealand GDP Misses Estimates as Spending, Investment Slow » (16 décembre 2026)",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-zealand-economy-grew-less-than-forecast-on-soft-spending"
+   },
+   {
+    "short": "ANZ",
+    "name": "ANZ, « ANZ Data Wrap » (décembre 2026)",
+    "url": "https://www.anz.co.nz/about-us/economic-markets-research/data-wrap/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-imperial-brands-conseil-pret-a-dire-oui",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe",
+   "Amérique du Nord",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Bristol, Royaume-Uni",
+    "label": "Royaume-Uni",
+    "coords": [
+     -2.5879,
+     51.4545
+    ]
+   },
+   {
+    "name": "Tokyo, Japon",
+    "label": "Japon",
+    "coords": [
+     139.7454,
+     35.6654
+    ]
+   }
+  ],
+  "title": "Imperial Brands prêt à dire oui à 40 livres : les acheteurs gagnent trois semaines pour boucler 30 milliards",
+  "summary": "Le conseil d'Imperial Brands s'est dit jeudi 24 décembre « disposé à recommander » l'offre finale d'Altria et de Japan Tobacco : 40 livres par action, soit 30,2 milliards de livres. L'arbitre britannique des rachats repousse la date limite au 15 janvier. L'accord n'est pas encore ferme [1][2].",
+  "points": [
+   "C'est un renversement : le conseil avait refusé quatre offres de suite, à 36,40, 37,40, 38 et 38,50 livres [1].",
+   "Le délai a été demandé par Imperial lui-même. Sans lui, Altria et Japan Tobacco devaient s'engager ou partir jeudi à 17 heures [1].",
+   "Le conseil veut des garanties solides sur deux points : les autorisations des autorités et la capacité d'aller au bout [1].",
+   "L'action a fini la séance autour de 38,35 livres, contre 36,57 la veille [3].",
+   "Le plan : Altria prendrait tout hors des États-Unis, Japan Tobacco la partie américaine [4].",
+   "L'entreprise prévient qu'il n'y a aucune certitude qu'une offre ferme soit déposée [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : regarde l'écart. Mercredi, il manquait 3,43 livres entre le cours et l'offre. Jeudi, il n'en manque plus que 1,65 (calcul Geonomix [3]). Le doute a été divisé par deux en une séance.",
+   "« Disposé à recommander » n'est pas « d'accord ». En droit britannique, le conseil dit : si vous venez avec un dossier solide, je dirai oui à mes actionnaires. Il garde une porte de sortie si les autorités font peur (lecture Geonomix).",
+   "Le découpage sert justement à rassurer ces autorités. Altria vend déjà Marlboro aux États-Unis. S'il reprenait aussi les cigarettes américaines d'Imperial, il deviendrait trop gros dans son pays. Japan Tobacco prend donc ce morceau (lecture Geonomix) [4].",
+   "Pourquoi se battre pour un produit que l'on fume de moins en moins ? Parce que le tabac rapporte encore beaucoup d'argent liquide, et que grossir permet de supprimer des coûts en double (lecture Geonomix)."
+  ],
+  "forMe": "Un fonds de retraite ou une assurance-vie en actions européennes peut contenir un peu d'Imperial sans que tu le saches. Pour le fumeur, le prix du paquet dépend d'abord des taxes. Pour les salariés, un rachat suivi d'un découpage annonce souvent des doublons à supprimer.",
+  "figures": [
+   {
+    "value": "40 £",
+    "label": "par action, l'offre finale que le conseil est prêt à soutenir",
+    "src": 1
+   },
+   {
+    "value": "38,35 £",
+    "label": "le cours jeudi : l'écart avec l'offre se referme",
+    "src": 3
+   },
+   {
+    "value": "15 janvier",
+    "label": "la nouvelle date limite",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "15 janvier 2027, 17 heures à Londres",
+    "what": "Offre ferme ou retrait d'Altria et de Japan Tobacco [1]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'écart entre le cours et l'offre",
+    "text": "Quand une offre est annoncée, l'action monte vers le prix proposé, mais rarement jusqu'au bout. L'écart paie deux choses : l'attente, car l'argent n'arrive que des mois plus tard, et le risque que tout s'arrête. Des fonds spécialisés achètent l'action pour empocher cet écart. S'il est petit, le marché croit à l'accord. S'il s'élargit d'un coup, quelqu'un a pris peur (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Quand les cigarettiers se marient",
+   "items": [
+    {
+     "when": "Janvier 2017",
+     "what": "British American Tobacco rachète les 57,8 % de Reynolds American qu'il ne possède pas, à 59,64 dollars par action, pour environ 49,4 milliards de dollars [5].",
+     "lesson": "Le but annoncé était d'économiser au moins 400 millions de dollars par an avant la fin de la troisième année [5]."
+    },
+    {
+     "when": "Avant 2017",
+     "what": "Reynolds avait lui-même avalé son rival Lorillard et sa marque Newport pour 27,4 milliards de dollars [6].",
+     "lesson": "Dans le tabac, la proie d'aujourd'hui est souvent l'acheteur d'hier (lecture Geonomix)."
+    },
+    {
+     "when": "Septembre 2022",
+     "what": "Le fonds Thoma Bravo renonce à racheter le britannique Darktrace : l'action perd 33 % en début de séance [7].",
+     "lesson": "Tant que l'offre n'est pas ferme, le cours peut retomber (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Imperial Brands",
+     "ticker": "IMB",
+     "move": "+4,9 %",
+     "why": "L'action est passée de 36,57 à 38,35 livres jeudi, soit +4,9 % (calcul Geonomix) [3]."
+    },
+    {
+     "name": "Altria",
+     "ticker": "MO",
+     "why": "Le fabricant de Marlboro reprendrait Imperial hors des États-Unis [4]."
+    },
+    {
+     "name": "Japan Tobacco",
+     "ticker": "2914",
+     "why": "Le japonais, propriétaire de Camel, prendrait la partie américaine [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : l'écart entre le cours et l'offre, qui mesure le risque restant.",
+   "cours": {
+    "name": "Imperial Brands",
+    "unit": "£",
+    "points": [
+     {
+      "d": "23 déc.",
+      "v": 36.57,
+      "src": 3
+     },
+     {
+      "d": "24 déc.",
+      "v": 38.35,
+      "src": 3
+     }
+    ],
+    "ref": {
+     "label": "Offre finale",
+     "v": 40,
+     "src": 1
+    },
+    "note": "Cours de clôture relevés sur le site de la Bourse de Londres."
+   },
+   "graph": [
+    {
+     "sym": "IMB.L",
+     "name": "Imperial Brands",
+     "bench": "^FTSE",
+     "at": "2026-12-24"
+    }
+   ],
+   "valo": [
+    {
+     "value": "30,2 Md£",
+     "label": "la valeur d'Imperial à 40 livres par action [1]"
+    },
+    {
+     "value": "4,3 %",
+     "label": "ce qui manque entre le cours de jeudi et l'offre (calcul Geonomix) [3]"
+    },
+    {
+     "value": "38,5 Md$",
+     "label": "le montant de l'offre en dollars, selon Reuters [2]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Le conseil d'Imperial",
+      "stance": "achat",
+      "rating": "40 £ par action",
+      "what": "est prêt, à l'unanimité, à recommander l'offre si elle devient ferme et réalisable [1]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "neutre",
+      "what": "laisse encore 4,3 % entre le cours et l'offre : le risque n'a pas disparu [3]."
+     }
+    ],
+    "lecture": "Le conseil parle du prix, le marché parle du calendrier et des autorités. Les deux peuvent avoir raison en même temps (lecture Geonomix) [1][3]."
+   },
+   "risques": [
+    "Les autorités de la concurrence peuvent bloquer ou retarder l'opération [1].",
+    "L'offre reste sans engagement : elle peut ne jamais devenir ferme [2].",
+    "Altria et Japan Tobacco se sont interdit de monter leur prix, sauf concurrent [8]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Imperial Brands",
+    "name": "Imperial Brands, communiqué « Response to Statement from Altria, acting together with Japan Tobacco, and PUSU extension » (24 décembre 2026)",
+    "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+   },
+   {
+    "short": "Reuters (MarketScreener)",
+    "name": "MarketScreener (Reuters), « Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer » (24 décembre 2026)",
+    "url": "https://www.marketscreener.com/news/imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco-ce7959dbd98af720"
+   },
+   {
+    "short": "Bourse de Londres",
+    "name": "London Stock Exchange, cours d'Imperial Brands (24 décembre 2026)",
+    "url": "https://www.londonstockexchange.com/en/quote/equity/IMB/imperial-brands-plc"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « Imperial Brands is inclined to back £30.2 billion Altria bid » (24 décembre 2026)",
+    "url": "https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+   },
+   {
+    "short": "BAT",
+    "name": "British American Tobacco, « BAT announces agreement to acquire Reynolds » (17 janvier 2017)",
+    "url": "https://www.bat.com/media/press-releases/_2017/january/Jan_17_BAT_announces_agreement_to_acquire_Reynolds"
+   },
+   {
+    "short": "The Christian Science Monitor",
+    "name": "The Christian Science Monitor, « Tobacco companies announce $49-billion merger – will others follow? » (17 janvier 2017)",
+    "url": "https://www.csmonitor.com/Business/2017/0117/Tobacco-companies-announce-49-billion-merger-will-others-follow"
+   },
+   {
+    "short": "Yahoo Finance UK",
+    "name": "Yahoo Finance UK, « FTSE: Darktrace shares plummet after failed takeover bid » (2022)",
+    "url": "https://uk.finance.yahoo.com/news/ftse-darktrace-shares-failed-takeover-bid-123759004.html"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « Altria and Japan Tobacco raise Imperial Brands bid to £40 a share and call it final » (23 décembre 2026)",
+    "url": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-wall-street-paris-rallye-de-noel",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "New York, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -74.0113,
+     40.7069
+    ]
+   },
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.3522,
+     48.8566
+    ]
+   }
+  ],
+  "title": "Le Père Noël passe à Wall Street et à Paris : +0,9 % pour le Dow Jones, mais l'État américain emprunte à 5 %",
+  "summary": "Pour sa séance raccourcie du 24 décembre, le Dow Jones a gagné 0,86 % à 50 539 points et le S&P 500 0,71 % à 7 431 points. À Paris, le CAC 40 a pris 2,79 % en quatre jours. La trêve commerciale avec la Chine rassure, les taux d'intérêt beaucoup moins [1][2].",
+  "points": [
+   "Le Nasdaq, l'indice des valeurs technologiques, a gagné 0,63 % à 25 187 points [1].",
+   "Sur la semaine, le S&P 500 prend 1,8 % et le Dow Jones 1,9 % [3].",
+   "Il y avait peu de monde : 10,42 milliards d'actions échangées, contre 18,6 milliards en moyenne [4].",
+   "Le CAC 40 a terminé à 8 382 points, en hausse de 0,32 %. Moins de 700 millions d'euros ont été échangés [2][5].",
+   "Depuis janvier, l'indice parisien n'a pris que 2,86 %, contre 8,04 % pour l'Euro Stoxx 50 et 10,22 % pour Londres [5].",
+   "Le taux à dix ans de l'État américain est monté à 5,03 % [6].",
+   "Le marché voit environ 85 % de chances que la Fed relève encore son taux le 27 janvier [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : cette hausse tient sur peu d'acheteurs. Quand les grands investisseurs sont en vacances, il faut peu d'argent pour faire bouger les prix, dans un sens comme dans l'autre.",
+   "Le vrai sujet est le taux à 5 %. Prêter à l'État américain, sans risque ou presque, rapporte autant que beaucoup d'actions espèrent gagner. Plus ce taux monte, plus les entreprises doivent promettre de bénéfices pour rester attirantes (lecture Geonomix).",
+   "L'inflation explique ce niveau. Les prix américains ont augmenté de 3,8 % sur un an en novembre, et de 3,4 % sans l'énergie ni l'alimentation [7]. La Fed vise 2 %. Elle n'a donc pas de raison de baisser la garde (lecture Geonomix).",
+   "Pour Paris, le retard sur Londres et sur le reste de la zone euro raconte autre chose : une France en récession technique, un déficit élevé et une présidentielle dans moins de quatre mois (lecture Geonomix)."
+  ],
+  "forMe": "Si tu as un plan d'épargne en actions, décembre a rattrapé une partie de l'année. Ne tire pas de leçon d'une séance de quatre heures. Regarde plutôt le taux à dix ans : s'il reste à 5 %, les crédits du monde entier, y compris le tien, resteront chers.",
+  "figures": [
+   {
+    "value": "50 539",
+    "label": "points pour le Dow Jones, +0,86 % jeudi",
+    "src": 1
+   },
+   {
+    "value": "+2,79 %",
+    "label": "le CAC 40 sur la semaine de Noël",
+    "src": 2
+   },
+   {
+    "value": "5,03 %",
+    "label": "le taux d'emprunt de l'État américain à dix ans",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "inflation-taux",
+   "morale-marches"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 janvier 2027",
+    "what": "Décision de la Fed ; le marché attend une hausse d'un quart de point, vers 4,25 à 4,50 % [7]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : le « rallye de Noël »",
+    "text": "À Wall Street, on appelle « Santa Claus rally » les cinq dernières séances de décembre et les deux premières de janvier. En moyenne, le S&P 500 y gagne 1,3 % depuis 1950 [8]. Les explications : peu de vendeurs, des primes de fin d'année à placer, des gérants qui embellissent leurs comptes. Mais une moyenne n'est pas une promesse : le rallye n'est pas venu les trois dernières années [1]."
+   }
+  },
+  "past": {
+   "title": "Le Père Noël ne vient pas toujours",
+   "items": [
+    {
+     "when": "Depuis 1950",
+     "what": "La période du rallye de Noël a rapporté 1,3 % en moyenne au S&P 500 [8].",
+     "lesson": "C'est un petit avantage, pas un placement : les frais et un mauvais jour suffisent à l'effacer (lecture Geonomix)."
+    },
+    {
+     "when": "Fin 2024",
+     "what": "Entre le 24 décembre 2024 et le 3 janvier 2025, le S&P 500 perd plus de 1,5 % [9].",
+     "lesson": "Le trimestre suivant a été mauvais aussi, avec une baisse de 4,6 % [10]."
+    },
+    {
+     "when": "2023, 2024 et 2025",
+     "what": "Trois années de suite, le rallye n'est pas au rendez-vous [1].",
+     "lesson": "Une habitude de marché que tout le monde connaît finit souvent par s'user (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Meta",
+     "ticker": "META",
+     "why": "Avec Alphabet, l'action a tiré le secteur de la communication, en hausse de 1,2 % [4]."
+    },
+    {
+     "name": "Anthropic",
+     "ticker": "ANT",
+     "move": "+2,7 %",
+     "why": "L'action a fini en hausse de 2,7 %, après un nouveau record en début de séance [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la hausse des actions face au taux sans risque.",
+   "cours": {
+    "name": "S&P 500",
+    "unit": "pts",
+    "points": [
+     {
+      "d": "23 déc.",
+      "v": 7378.5,
+      "src": 1
+     },
+     {
+      "d": "24 déc.",
+      "v": 7430.93,
+      "src": 1
+     }
+    ],
+    "note": "Le niveau du 23 décembre est recalculé à partir de la hausse de 0,71 % (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "^GSPC",
+     "name": "S&P 500",
+     "bench": "^FCHI",
+     "at": "2026-12-24"
+    },
+    {
+     "sym": "^TNX",
+     "kind": "rate",
+     "name": "Taux de l'État américain à 10 ans",
+     "why": "il sert de point de comparaison à tous les placements (lecture Geonomix)"
+    }
+   ],
+   "valo": [
+    {
+     "value": "5,03 %",
+     "label": "ce que rapporte un prêt de dix ans à l'État américain [6]"
+    },
+    {
+     "value": "−44 %",
+     "label": "le volume d'échanges de jeudi face à la moyenne (calcul Geonomix) [4]"
+    },
+    {
+     "value": "+2,86 %",
+     "label": "le CAC 40 depuis le 1er janvier, loin derrière Londres [5]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Les acheteurs",
+      "stance": "achat",
+      "what": "saluent la trêve commerciale prolongée avec la Chine [4]."
+     },
+     {
+      "who": "Le marché des taux",
+      "stance": "vente",
+      "what": "parie à environ 85 % sur une nouvelle hausse de la Fed en janvier [7]."
+     }
+    ],
+    "lecture": "Les actions regardent la trêve, les obligations regardent l'inflation. En général, les deux ne peuvent pas avoir raison longtemps (lecture Geonomix) [4][7]."
+   },
+   "risques": [
+    "Une hausse de taux surprise ou plus forte que prévu en janvier [7].",
+    "Une riposte chinoise sur les terres rares si la loi sur les puces est signée [11].",
+    "Des échanges très faibles, qui grossissent chaque mouvement [4]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "CNBC",
+    "name": "CNBC, « Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end » (24 décembre 2026)",
+    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+   },
+   {
+    "short": "Boursorama (AFP)",
+    "name": "Boursorama (AFP), « La Bourse de Paris termine en hausse avant de prendre congé pour Noël » (24 décembre 2026)",
+    "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec"
+   },
+   {
+    "short": "The Bay Area Brief",
+    "name": "The Bay Area Brief, « Wall Street closes higher on Christmas Eve as Dow tops 50,539 » (24 décembre 2026)",
+    "url": "https://thebayareabrief.com/articles/wall-street-christmas-eve-close-dow-50539-sp500-7430-santa-claus-rally-dec-2026"
+   },
+   {
+    "short": "Reuters (Kitco)",
+    "name": "Kitco (Reuters), « Wall Street ends higher on Christmas Eve on trade optimism, megacap gains » (24 décembre 2026)",
+    "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+   },
+   {
+    "short": "MoneyVox",
+    "name": "MoneyVox, « Rallye de Noël pour le CAC 40 : le Journal de la bourse du jeudi 24 décembre 2026 » (24 décembre 2026)",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111897/rallye-de-noel-pour-le-cac-40-le-journal-de-la-bourse-du-jeudi-24-decembre-2026"
+   },
+   {
+    "short": "The Motley Fool",
+    "name": "The Motley Fool, « Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally » (24 décembre 2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   },
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance, « Wall Street is Betting On a January Fed Rate Hike » (décembre 2026)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/wall-street-betting-january-fed-142826297.html"
+   },
+   {
+    "short": "CNBC",
+    "name": "CNBC, « What a Santa Claus rally means for investors » (9 décembre 2022)",
+    "url": "https://www.cnbc.com/2022/12/09/what-a-santa-claus-rally-means-for-investors.html"
+   },
+   {
+    "short": "Fidelity",
+    "name": "Fidelity, « What happened to the Santa Claus rally this year? » (2025)",
+    "url": "https://fidelity.com/insights/markets-economy/santa-claus-rally"
+   },
+   {
+    "short": "The Motley Fool (AOL)",
+    "name": "AOL (The Motley Fool), « I'm Watching the Santa Claus Rally Closely » (décembre 2025)",
+    "url": "https://www.aol.com/finance/im-watching-santa-claus-rally-130547729.html"
+   },
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say » (23 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-xplr-ares-rachat-energie-verte-double",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Juno Beach, Floride, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -80.0534,
+     26.8798
+    ]
+   }
+  ],
+  "title": "Éolien et solaire : le fonds Ares paie le double du cours pour XPLR, l'enfant malade du géant NextEra",
+  "summary": "Le fonds américain Ares a annoncé jeudi 24 décembre le rachat de XPLR Infrastructure, propriétaire de parcs éoliens et solaires, à 11 dollars par part. La veille, la part valait 5,51 dollars. L'opération coûte environ 1 milliard de dollars et sert surtout à éteindre une dette très lourde [1][2].",
+  "points": [
+   "La prime est d'environ 100 %. En séance, la part a bondi de 97 % [1][3].",
+   "Ares détiendra environ 70 % de la société qui possède les parcs. Les 30 % restants reviennent à NextEra Energy, le fondateur [1].",
+   "D'où vient l'argent ? 1,5 milliard de dollars apporté par Ares, et 1,9 milliard emprunté [1].",
+   "Où va-t-il ? 3,3 milliards serviront à rembourser des investisseurs qui avaient prêté en échange d'un droit de devenir propriétaires [1].",
+   "NextEra continue de gérer les parcs au quotidien [1].",
+   "NextEra a promis ses votes. La fin de l'opération est attendue au deuxième trimestre 2027, et aucun dividende ne sera versé d'ici là [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : payer le double ne veut pas dire que c'est cher. Le cours était écrasé par la peur de la dette. Celui qui apporte l'argent pour l'effacer peut offrir beaucoup et faire quand même une bonne affaire (lecture Geonomix).",
+   "XPLR s'appelait NextEra Energy Partners. Son principe était simple : acheter des parcs, distribuer presque tout l'argent gagné [4]. Quand les taux ont monté, emprunter pour acheter de nouveaux parcs est devenu trop coûteux (lecture Geonomix).",
+   "En janvier 2025, l'entreprise a arrêté de verser ses dividendes. Ce jour-là, la part avait perdu environ 30 % [4]. Ceux qui l'avaient achetée pour toucher un revenu régulier sont partis.",
+   "Le timing dit quelque chose du secteur. Mercredi encore, nous racontions que Shell vendait ses fermes solaires américaines au fonds Apollo. Les industriels sortent, les fonds entrent : l'électricité rapporte, mais il faut de l'argent patient (lecture Geonomix)."
+  ],
+  "forMe": "Un placement qui promet un gros revenu régulier cache parfois une dette. Avant d'acheter, demande-toi d'où vient l'argent distribué : des bénéfices, ou de nouveaux emprunts ? Ceux qui ont gardé XPLR depuis 2025 récupèrent une partie de leur mise, pas forcément tout.",
+  "figures": [
+   {
+    "value": "+100 %",
+    "label": "environ, la prime offerte sur le cours de la veille",
+    "src": 1
+   },
+   {
+    "value": "11 $",
+    "label": "par part, contre 5,51 dollars la veille",
+    "src": 1
+   },
+   {
+    "value": "3,3 Md$",
+    "label": "de financements anciens à rembourser",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Deuxième trimestre 2027",
+    "what": "Fin prévue du rachat, puis sortie de la Bourse de New York [1][2]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : la « yieldco »",
+    "text": "Une « yieldco » est une société créée pour distribuer un revenu. Une grande entreprise d'énergie construit des parcs, puis les vend à cette petite sœur cotée en Bourse. La petite sœur encaisse le prix de l'électricité, fixé par contrat pour des années, et le reverse. Pour grandir, elle doit sans cesse trouver de l'argent neuf. Si son cours baisse ou si les taux montent, la machine se grippe (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Les machines à dividendes qui se sont enrayées",
+   "items": [
+    {
+     "when": "Janvier 2025",
+     "what": "XPLR suspend ses versements pour une durée indéterminée : la part plonge d'environ 30 % [4].",
+     "lesson": "Supprimer un revenu fait fuir ceux qui étaient venus pour lui (lecture Geonomix)."
+    },
+    {
+     "when": "Avril 2016",
+     "what": "Le géant solaire SunEdison fait faillite. Ses deux yieldcos, TerraForm, n'en font pas partie. En juillet, leurs cours ont repris plus de 40 % [5].",
+     "lesson": "Les parcs continuent de produire, même quand la maison mère tombe (lecture Geonomix)."
+    },
+    {
+     "when": "Mars 2017",
+     "what": "Le canadien Brookfield investit 622 millions de dollars dans TerraForm Power et passe de 12,1 à 51 % du capital, à 11,46 dollars l'action [6].",
+     "lesson": "Déjà, un investisseur patient ramassait des parcs solides au milieu d'une crise de dette (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "XPLR Infrastructure",
+     "ticker": "XIFR",
+     "move": "+97 %",
+     "why": "La part a bondi jusqu'à 97,1 % jeudi, tout près du prix offert [3]."
+    },
+    {
+     "name": "NextEra Energy",
+     "ticker": "NEE",
+     "why": "Le fondateur garde environ 30 % et la gestion des parcs [1]."
+    },
+    {
+     "name": "Ares Management",
+     "ticker": "ARES",
+     "why": "Son fonds d'infrastructures apporte 1,5 milliard de dollars [1]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : moins le prix par part que la dette effacée derrière.",
+   "cours": {
+    "name": "XPLR Infrastructure",
+    "unit": "$",
+    "points": [
+     {
+      "d": "23 déc.",
+      "v": 5.51,
+      "src": 1
+     },
+     {
+      "d": "24 déc. (plus haut)",
+      "v": 10.86,
+      "src": 3
+     }
+    ],
+    "ref": {
+     "label": "Offre d'Ares",
+     "v": 11,
+     "src": 1
+    },
+    "note": "Le plus haut du 24 décembre est recalculé à partir de la hausse de 97,1 % (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "XIFR",
+     "name": "XPLR Infrastructure",
+     "bench": "^GSPC",
+     "at": "2026-12-24"
+    }
+   ],
+   "valo": [
+    {
+     "value": "≈ 1 Md$",
+     "label": "le prix de toutes les parts cotées [2]"
+    },
+    {
+     "value": "3,4 Md$",
+     "label": "l'argent réuni : 1,5 d'Ares et 1,9 d'emprunt (addition Geonomix) [1]"
+    },
+    {
+     "value": "70 / 30",
+     "label": "le partage final entre Ares et NextEra, en % [1]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Le conseil de XPLR",
+      "stance": "achat",
+      "rating": "11 $ par part",
+      "what": "a approuvé l'offre, avec l'accord de NextEra qui votera pour [1]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "neutre",
+      "what": "a porté la part juste sous 11 dollars : il croit à l'accord et n'attend pas de surenchère [3]."
+     }
+    ],
+    "lecture": "L'écart est minuscule parce que l'actionnaire clé a déjà dit oui (lecture Geonomix) [1][3]."
+   },
+   "risques": [
+    "Les autorités et les actionnaires doivent encore donner leur feu vert [1].",
+    "1,9 milliard de dollars de dette nouvelle, alors que les taux sont élevés [1].",
+    "Aucun dividende d'ici à la fin de l'opération [1]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "XPLR (PR Newswire)",
+    "name": "PR Newswire, communiqué « XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash » (24 décembre 2026)",
+    "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion » (24 décembre 2026)",
+    "url": "https://bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion"
+   },
+   {
+    "short": "Nasdaq",
+    "name": "Nasdaq, « Why XPLR Infrastructure Stock Nearly Doubled Today » (24 décembre 2026)",
+    "url": "https://www.nasdaq.com/articles/why-xplr-infrastructure-stock-nearly-doubled-today"
+   },
+   {
+    "short": "Reuters (StreetInsider)",
+    "name": "StreetInsider (Reuters), « XPLR Infrastructure shares tank on distribution suspension » (28 janvier 2025)",
+    "url": "https://www.streetinsider.com/Reuters/XPLR+Infrastructure+shares+tank+on+distribution+suspension/24256303.html"
+   },
+   {
+    "short": "Recharge",
+    "name": "Recharge, « SunEdison's TerraForm Power opts for poison pill to fend off Brookfield » (juillet 2016)",
+    "url": "https://www.rechargenews.com/solar/1183117/sunedisons-terraform-power-opts-for-poison-pill-to-fend-off-brookfield"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « SunEdison to Sell Stakes in TerraForm Yieldcos to Brookfield » (7 mars 2017)",
+    "url": "https://www.bloomberg.com/news/articles/2017-03-07/brookfield-renewable-to-buy-controlling-stake-in-terraform-power"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-terres-rares-actions-critical-metals-mp-materials",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Mountain Pass, Californie, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -115.532,
+     35.478
+    ]
+   }
+  ],
+  "title": "Terres rares : +36 %, puis +14 %, l'action Critical Metals fait le yoyo sur une seule information venue de Pékin",
+  "summary": "Mercredi 23 décembre, l'agence Reuters écrit que la Chine envisage de bloquer ses terres rares. À New York, Critical Metals s'envole de près de 36 %, USA Rare Earth de 19 %. Quelques heures plus tard, l'essentiel est effacé. Jeudi, tout repart. Leçon de prudence en trois actes [1][2].",
+  "points": [
+   "Acte 1, mercredi après-midi : Critical Metals +35,9 %, USA Rare Earth +19,1 %, MP Materials +7,4 % [1].",
+   "Acte 2, mercredi à la clôture : Critical Metals ne garde que 14,3 %, USA Rare Earth 4,3 %, et MP Materials finit en baisse de 1,8 % [2].",
+   "Entre les deux, Washington et Pékin ont annoncé six mois de trêve en plus, ce qui éloigne la menace [3].",
+   "Acte 3, jeudi : les actions ouvrent en baisse, puis remontent. MP Materials gagne 3,69 % à 41,56 dollars [4]. USA Rare Earth prend 4,73 % à 6,10 dollars [5].",
+   "Le déclic de jeudi : Donald Trump promet de signer la loi sur les puces, ce qui rend une riposte chinoise plus probable [2].",
+   "Malgré ces secousses, MP Materials a perdu environ 20 % en 2026 [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ces entreprises ne valent presque pas ce qu'elles vendent aujourd'hui, mais ce qu'elles vendraient si la Chine fermait le robinet. Leur cours est un thermomètre de la peur (lecture Geonomix).",
+   "MP Materials exploite la mine de Mountain Pass, en Californie. Les deux autres développent surtout des projets. Une entreprise qui vend peu a une valeur très sensible à la moindre nouvelle, bonne ou mauvaise (lecture Geonomix).",
+   "L'histoire incite à la prudence. En 2010, la Chine avait réduit ses ventes et les prix s'étaient envolés. L'américain Molycorp avait tout misé sur cette hausse. Cinq ans plus tard, les prix étaient retombés et il était en faillite [7].",
+   "La différence avec 2010, c'est que les États soutiennent maintenant ces mines pour des raisons militaires. Cela met un plancher sous le secteur, pas sous chaque action (lecture Geonomix)."
+  ],
+  "forMe": "Si une action gagne 36 % en une après-midi, demande-toi qui vend à ce prix. Celui qui a acheté Critical Metals au plus haut mercredi perdait déjà environ 16 % le soir (calcul Geonomix). Une bonne histoire géopolitique ne fait pas toujours un bon prix d'achat.",
+  "figures": [
+   {
+    "value": "+35,9 %",
+    "label": "Critical Metals mercredi en séance",
+    "src": 1
+   },
+   {
+    "value": "+14,3 %",
+    "label": "la même action à la clôture",
+    "src": 2
+   },
+   {
+    "value": "−20 %",
+    "label": "environ, MP Materials en 2026",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane",
+   "semi-conducteurs"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Vers le 1er janvier 2027",
+    "what": "Signature attendue de la loi sur les puces, puis réponse éventuelle de Pékin [2]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'action qui dépend d'une décision politique",
+    "text": "Le cours d'une action additionne des scénarios. Imagine une mine qui vaut 5 dollars si la Chine vend normalement, et 20 dollars si elle bloque tout. Si le marché croit au blocage à 10 %, l'action vaut 6,50 dollars. S'il y croit à 30 %, elle vaut 9,50. La mine n'a pas changé, seule la probabilité a bougé. C'est pour cela qu'une phrase suffit à faire bondir le cours (exemple Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Quand la Chine serre, puis desserre",
+   "items": [
+    {
+     "when": "2010",
+     "what": "Après un incident naval près d'îles disputées, la Chine est accusée de couper ses ventes au Japon. Elle réduit aussi ses quotas et les prix flambent [8].",
+     "lesson": "Le Japon a signé dès novembre 2010 avec l'australien Lynas, qui lui fournit environ 30 % de ses besoins [8]."
+    },
+    {
+     "when": "Juin 2015",
+     "what": "La Chine a levé ses quotas, les prix sont retombés : l'américain Molycorp fait faillite, avec 1,7 milliard de dollars de dette [7].",
+     "lesson": "Son usine a ensuite été vendue 20,5 millions de dollars [7]. Celui qui produit cher ne survit pas quand la Chine baisse ses prix (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Critical Metals",
+     "ticker": "CRML",
+     "move": "+14,3 %",
+     "why": "Hausse de mercredi à la clôture, après +35,9 % en séance [1][2]."
+    },
+    {
+     "name": "USA Rare Earth",
+     "ticker": "USAR",
+     "move": "+4,73 %",
+     "why": "L'action a fini à 6,10 dollars jeudi [5]."
+    },
+    {
+     "name": "MP Materials",
+     "ticker": "MP",
+     "move": "+3,69 %",
+     "why": "L'action a fini à 41,56 dollars jeudi [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : l'écart entre le plus haut du jour et la clôture.",
+   "cours": {
+    "name": "MP Materials",
+    "unit": "$",
+    "points": [
+     {
+      "d": "22 déc.",
+      "v": 40.81,
+      "src": 2
+     },
+     {
+      "d": "23 déc.",
+      "v": 40.08,
+      "src": 4
+     },
+     {
+      "d": "24 déc.",
+      "v": 41.56,
+      "src": 4
+     }
+    ],
+    "note": "Les cours des 22 et 23 décembre sont recalculés à partir des variations de −1,8 % et +3,69 % (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "MP",
+     "name": "MP Materials",
+     "bench": "^GSPC",
+     "at": "2026-12-23"
+    },
+    {
+     "sym": "CRML",
+     "name": "Critical Metals",
+     "bench": "^GSPC",
+     "at": "2026-12-23"
+    }
+   ],
+   "valo": [
+    {
+     "value": "−16 %",
+     "label": "entre le plus haut signalé et la clôture de Critical Metals mercredi (calcul Geonomix) [1][2]"
+    },
+    {
+     "value": "7 sur 17",
+     "label": "terres rares déjà soumises à autorisation en Chine [9]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Un analyste cité par 24/7 Wall St.",
+      "stance": "achat",
+      "rating": "+55 % attendu pour MP Materials",
+      "what": "pense que les terres rares vont rebondir [6]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "neutre",
+      "what": "a rendu l'essentiel des gains en quelques heures mercredi [2]."
+     }
+    ],
+    "lecture": "L'analyste parie sur la rareté, le marché se méfie des annonces qui ne durent qu'un jour (lecture Geonomix) [2][6]."
+   },
+   "risques": [
+    "Pékin peut ne rien faire : Reuters n'a pas pu confirmer de décision [9].",
+    "La trêve jusqu'au 10 juillet réduit la probabilité d'un blocage [3].",
+    "Des prix qui retombent, comme entre 2010 et 2015 [7]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Reuters (Yahoo Finance)",
+    "name": "Yahoo Finance (Reuters), « US rare earth miners rally after Reuters report on China export curbs » (23 décembre 2026)",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/us-rare-earth-miners-rally-184423567.html"
+   },
+   {
+    "short": "Conservative Daily News",
+    "name": "Conservative Daily News, « Rare Earth Stocks Rally, Then Fade on China Export Threat » (décembre 2026)",
+    "url": "https://conservativedailynews.com/2026/12/rare-earth-stocks-rally-then-fade-as-china-weighs-export-curbs-in-showdown-over-chip-bill/"
+   },
+   {
+    "short": "Asia Times",
+    "name": "Asia Times, « US-China trade truce extension dispels fears of rare earth ban » (décembre 2026)",
+    "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+   },
+   {
+    "short": "The Company Chronicle",
+    "name": "The Company Chronicle, « Rare earth stocks sank on the China truce, then closed higher. MP ended up 3.7% » (24 décembre 2026)",
+    "url": "https://thecompanychronicle.com/story/rare-earth-stocks-fall-then-close-higher-december-24-2026"
+   },
+   {
+    "short": "The Motley Fool",
+    "name": "The Motley Fool, « Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus » (24 décembre 2026)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/"
+   },
+   {
+    "short": "24/7 Wall St.",
+    "name": "24/7 Wall St., « MP Materials Shed 20% in 2026: This Analyst Says Rare Earths Will Rebound » (24 décembre 2026)",
+    "url": "https://247wallst.com/investing/2026/12/24/mp-materials-shed-20-in-2026-this-analyst-says-rare-earths-will-rebound-and-mp-shares-will-gain-55/"
+   },
+   {
+    "short": "FPRI",
+    "name": "Foreign Policy Research Institute, « China's Monopoly on Rare Earth Elements—and Why We Should Care » (octobre 2020)",
+    "url": "https://www.fpri.org/article/2020/10/chinas-monopoly-on-rare-earth-elements-and-why-we-should-care"
+   },
+   {
+    "short": "Wharton",
+    "name": "Knowledge at Wharton, « Catch-22: Rare Earths Trade Poses Challenges for China and Japan »",
+    "url": "https://knowledge.wharton.upenn.edu/article/catch-22-rare-earths-trade-poses-challenges-for-china-and-japan/"
+   },
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say » (23 décembre 2026)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-yen-161-intervention-budget-dette-3-9",
+  "date": "2026-12-25",
+  "region": "Asie",
+  "theme": "fin",
+  "zones": [
+   "Asie",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Tokyo, Japon",
+    "label": "Japon",
+    "coords": [
+     139.6917,
+     35.6895
+    ]
+   }
+  ],
+  "title": "Yen à 161 pour un dollar : Tokyo menace d'intervenir, pendant que sa dette lui coûte de plus en plus cher",
+  "summary": "Le yen vaut à peine mieux que son plus bas depuis quarante ans : il fallait 161,75 yens pour un dollar jeudi 24 décembre. Le gouvernement japonais promet une « action décisive ». Le lendemain, il a adopté un budget où la dette coûtera un montant record de 34 700 milliards de yens [1][2].",
+  "points": [
+   "Le plus bas date de fin juillet : 163,99 yens pour un dollar. Tokyo avait alors dépensé 15 400 milliards de yens, soit 95 milliards de dollars, pour défendre sa monnaie [3].",
+   "La ministre des Finances Satsuki Katayama et le principal responsable des changes répètent qu'ils agiront contre des mouvements trop brusques [1].",
+   "À Tokyo, les prix hors produits frais ont augmenté de 3,1 % sur un an en décembre, le rythme le plus vif depuis un an et demi [4].",
+   "La banque centrale a pourtant relevé son taux à 1,5 % le 18 décembre, un sommet depuis 31 ans. Le yen n'a pas suivi [5].",
+   "Le budget 2027 atteint 151 700 milliards de yens. Il suppose un taux d'intérêt de 3,9 % sur la dette [2].",
+   "La Bourse de Tokyo cédait environ 0,3 % vendredi matin [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : on emprunte là où l'argent est bon marché et on place là où il rapporte. À 1,5 % au Japon contre plus de 4 % aux États-Unis, l'argent quitte le yen (lecture Geonomix).",
+   "Tokyo est coincé. Pour soutenir le yen, il faudrait monter les taux plus vite. Mais chaque hausse alourdit la facture de la dette publique, déjà record : 34 700 milliards de yens en 2027, contre 31 300 cette année [2].",
+   "Reste l'intervention : l'État vend ses dollars et achète des yens. Cela fait mal aux spéculateurs, surtout pendant les fêtes, quand il y a peu d'échanges. L'agence Reuters souligne que ce risque augmente justement entre Noël et le Nouvel An [3].",
+   "Koji Hamada, de Daiwa Securities, juge très optimiste la prévision de recettes fiscales du gouvernement [2]. Si l'argent des impôts manque, il faudra emprunter davantage, et le yen pourrait souffrir encore (lecture Geonomix)."
+  ],
+  "forMe": "Un voyage au Japon n'a presque jamais été aussi abordable pour un Européen. En revanche, si Tokyo achète des yens d'un coup, ton hôtel peut coûter plusieurs pour cent de plus en une nuit. Tu peux payer une partie du séjour à l'avance pour bloquer le prix.",
+  "figures": [
+   {
+    "value": "161,75",
+    "label": "yens pour un dollar jeudi",
+    "src": 1
+   },
+   {
+    "value": "95 Md$",
+    "label": "dépensés en juillet pour défendre le yen",
+    "src": 3
+   },
+   {
+    "value": "34 700 Md¥",
+    "label": "le coût de la dette japonaise en 2027, un record",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "dollar",
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "22 janvier 2027",
+    "what": "Première décision de taux de l'année à la Banque du Japon ; le marché attend une hausse avec environ 85 % de probabilité [5]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : défendre sa monnaie",
+    "text": "Un pays garde des réserves, surtout en dollars. Quand sa monnaie tombe trop, il vend ces dollars et achète sa propre monnaie : la demande monte, le cours aussi. Mais ses réserves sont limitées, alors que le marché des changes est immense. L'intervention donne donc du temps. Elle ne change pas la cause, c'est-à-dire l'écart entre les taux d'intérêt des deux pays (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Tokyo contre le marché, trois manches",
+   "items": [
+    {
+     "when": "Automne 2022",
+     "what": "Le Japon dépense environ 9 200 milliards de yens en septembre et octobre [6].",
+     "lesson": "C'étaient ses plus grosses opérations de soutien avant 2024 (lecture Geonomix)."
+    },
+    {
+     "when": "Avril-mai 2024",
+     "what": "Nouveau record : 9 788 milliards de yens, soit 62 milliards de dollars, en un mois [7].",
+     "lesson": "L'effet n'a pas duré : le yen est vite revenu près de 160 pour un dollar [6]."
+    },
+    {
+     "when": "Fin juillet 2026",
+     "what": "À 163,99 yens pour un dollar, Tokyo met 15 400 milliards de yens sur la table [3].",
+     "lesson": "Cinq mois plus tard, le yen est revenu à 161,75 : l'argent a acheté du temps, pas une solution (lecture Geonomix) [1]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Exportateurs japonais (Toyota, Sony)",
+     "why": "Un yen faible gonfle leurs ventes à l'étranger une fois converties, mais renchérit l'énergie importée (lecture Geonomix)."
+    },
+    {
+     "name": "Nikkei 225",
+     "ticker": "N225",
+     "move": "−0,3 %",
+     "why": "L'indice cédait environ 0,3 % vendredi matin, pesé par les valeurs des puces [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la distance entre le cours et le seuil où Tokyo est intervenu.",
+   "cours": {
+    "name": "Yens pour un dollar",
+    "unit": "¥",
+    "points": [
+     {
+      "d": "fin juil.",
+      "v": 163.99,
+      "src": 3
+     },
+     {
+      "d": "24 déc.",
+      "v": 161.75,
+      "src": 1
+     }
+    ],
+    "ref": {
+     "label": "Seuil surveillé",
+     "v": 164,
+     "src": 5
+    },
+    "note": "Plus le chiffre est haut, plus le yen est faible."
+   },
+   "graph": [
+    {
+     "sym": "JPY=X",
+     "name": "Dollar en yens",
+     "at": "2026-12-24"
+    }
+   ],
+   "valo": [
+    {
+     "value": "1,4 %",
+     "label": "ce qui sépare le cours de jeudi du plus bas de juillet (calcul Geonomix) [1][3]"
+    },
+    {
+     "value": "3,9 %",
+     "label": "le taux d'intérêt supposé dans le budget 2027 [2]"
+    },
+    {
+     "value": "+11 %",
+     "label": "la hausse du coût de la dette sur un an (calcul Geonomix) [2]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Le ministère japonais des Finances",
+      "stance": "achat",
+      "what": "promet une « action décisive » contre les mouvements excessifs [1]."
+     },
+     {
+      "who": "Koji Hamada",
+      "role": "Daiwa Securities",
+      "stance": "vente",
+      "what": "juge les prévisions de recettes de l'État très optimistes [2]."
+     },
+     {
+      "who": "Les économistes",
+      "stance": "neutre",
+      "what": "voient le taux du Japon à 1,75 % d'ici à fin mars [5]."
+     }
+    ],
+    "lecture": "Une hausse des taux aide le yen, mais fait peur pour la dette. C'est ce qui départage les avis (lecture Geonomix) [2][5]."
+   },
+   "risques": [
+    "Une intervention surprise pendant les fêtes [3].",
+    "Une hausse de la Fed fin janvier, qui renforcerait le dollar [5].",
+    "Des recettes fiscales plus faibles que prévu [2]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "FinScans",
+    "name": "FinScans, « USD/JPY Slips to 161.75 as Japan Officials Warn Against Yen Volatility » (24 décembre 2026)",
+    "url": "https://finscans.com/news/2026/12/24/usdjpy-slips-to-16175-as-japan-officials-warn-against-yen"
+   },
+   {
+    "short": "Reuters (Yahoo Finance)",
+    "name": "Yahoo Finance (Reuters), « Japan's cabinet approves record budget, raising sustainability questions » (25 décembre 2026)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html"
+   },
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « Explainer-Japan's yen intervention dilemma: When to act, and will it work? » (décembre 2026)",
+    "url": "https://www.investing.com/news/economy-news/explainerjapans-yen-intervention-dilemma-when-to-act-and-will-it-work-5091557"
+   },
+   {
+    "short": "Kaohoon International",
+    "name": "Kaohoon International, « Japan's Nikkei Slips as Tokyo Inflation Accelerates, Shanghai Gains in Christmas Trading » (25 décembre 2026)",
+    "url": "https://www.kaohooninternational.com/markets/597173"
+   },
+   {
+    "short": "FXStreet",
+    "name": "FXStreet, « Japanese Yen weakens as BoJ lifts rates to 31-year high » (21 décembre 2026)",
+    "url": "https://www.fxstreet.com/news/japanese-yen-weakens-as-boj-lifts-rates-to-31-year-high-202612210152"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Japan Spent Record $62 Billion to Prop Up Yen in Past Month » (31 mai 2024)",
+    "url": "https://www.bloomberg.com/news/articles/2024-05-31/japan-spent-record-62-billion-in-past-month-on-yen-intervention"
+   },
+   {
+    "short": "Ministère japonais des Finances",
+    "name": "Ministère japonais des Finances, opérations de change d'avril à juin 2024",
+    "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/quarter/2024_2Qe.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-hub-group-auditeur-ey-part-action-chute",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Oak Brook, Illinois, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -87.9289,
+     41.8328
+    ]
+   }
+  ],
+  "title": "Quand le gardien des comptes s'en va : Hub Group perd jusqu'à 19 % après le départ de son auditeur EY",
+  "summary": "Le transporteur américain Hub Group a révélé le 22 décembre que son auditeur, Ernst & Young (EY), ne veut plus contrôler ses comptes. EY met en doute l'indépendance de nouveaux administrateurs. Mercredi, l'action a chuté jusqu'à 19 %, à 16,60 dollars, avant de limiter la casse [1][2].",
+  "points": [
+   "EY a prévenu l'entreprise le 17 décembre. Ses trois reproches : une enquête comptable en cours, le renvoi des administrateurs indépendants qui la suivaient et des corrections trop lentes [2][3].",
+   "L'affaire a commencé en février, avec une erreur de 77 millions de dollars. Depuis, Hub Group doit refaire ses comptes de 2023 et 2024 [2].",
+   "À la clôture de mercredi, la baisse était ramenée à près de 12 % [4].",
+   "La banque Raymond James a retiré son conseil d'achat [4].",
+   "Hub Group a choisi BDO pour remplacer EY, mais le cabinet n'a pas encore confirmé [3].",
+   "Le Nasdaq peut exclure l'action si les comptes en retard n'arrivent pas à temps. L'entreprise demande un délai jusqu'au 26 février [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un auditeur est payé par l'entreprise pour vérifier ses comptes. Quand il renonce à ce client, il dit au marché : je ne veux plus mettre mon nom sur ces chiffres (lecture Geonomix).",
+   "Hub Group organise le transport de marchandises par train et par camion aux États-Unis. L'activité continue. Ce qui a disparu, c'est la confiance dans les nombres : personne ne peut calculer la valeur d'une entreprise dont les bénéfices passés vont changer (lecture Geonomix).",
+   "Le détail le plus grave n'est pas l'erreur de 77 millions. C'est le départ des administrateurs indépendants, ceux qui surveillaient l'enquête. EY doute que les nouveaux soient assez libres face à la direction [2].",
+   "Pour les autres entreprises de taille moyenne, c'est un avertissement. Avec des taux élevés, les banques prêtent moins facilement à celles dont les comptes sont en retard (lecture Geonomix)."
+  ],
+  "forMe": "Avant de mettre ton argent dans une action, tape son nom avec « auditeur » ou « comptes en retard ». Un changement d'auditeur ne prouve pas une fraude. Mais un départ au milieu d'une enquête, avec des reproches écrits, est l'un des signaux les plus sérieux qui existent.",
+  "figures": [
+   {
+    "value": "−19 %",
+    "label": "au plus bas mercredi, à 16,60 dollars",
+    "src": 1
+   },
+   {
+    "value": "77 M$",
+    "label": "l'erreur comptable révélée en février",
+    "src": 2
+   },
+   {
+    "value": "3 ans",
+    "label": "de comptes à revoir par EY, de 2023 à 2025",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "morale-marches"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "31 décembre 2026",
+    "what": "Date limite fixée par le Nasdaq pour rendre les comptes en retard ; l'entreprise demande jusqu'au 26 février 2027 [5]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : le rôle de l'auditeur",
+    "text": "Une entreprise cotée écrit elle-même ses comptes. Un cabinet extérieur, l'auditeur, les vérifie : il compte les stocks, interroge les banques, teste les factures. Puis il signe. Sans signature, pas de comptes valables. Et sans comptes valables, la Bourse peut exclure l'action et les banques peuvent réclamer leur argent. C'est pour cela que son départ fait plus peur qu'une mauvaise année (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Quand EY ferme la porte",
+   "items": [
+    {
+     "when": "30 octobre 2024",
+     "what": "EY démissionne chez Super Micro, fabricant américain de serveurs : l'action perd 33 % dans la journée, à 33,07 dollars [6].",
+     "lesson": "Le lendemain, elle recule encore de 16 % [7]. La première chute n'est pas toujours la dernière (lecture Geonomix)."
+    },
+    {
+     "when": "18 juin 2020",
+     "what": "EY refuse de signer les comptes de l'allemand Wirecard : 1,9 milliard d'euros sont introuvables. L'action perd plus de 60 % [8].",
+     "lesson": "Une semaine plus tard, le 25 juin, Wirecard dépose le bilan. L'argent n'avait jamais existé [9]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Hub Group",
+     "ticker": "HUBG",
+     "move": "−12 %",
+     "why": "L'action a fini mercredi en baisse de près de 12 %, après avoir perdu jusqu'à 19 % [1][4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la date des comptes, avant tout calcul de valeur.",
+   "cours": {
+    "name": "Hub Group",
+    "unit": "$",
+    "points": [
+     {
+      "d": "22 déc.",
+      "v": 20.54,
+      "src": 1
+     },
+     {
+      "d": "23 déc. (plus bas)",
+      "v": 16.6,
+      "src": 1
+     }
+    ],
+    "note": "Le cours du 22 décembre est recalculé à partir de la baisse de 3,94 dollars (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "HUBG",
+     "name": "Hub Group",
+     "bench": "^GSPC",
+     "at": "2026-12-23"
+    }
+   ],
+   "valo": [
+    {
+     "value": "Aucun multiple fiable",
+     "label": "les bénéfices de 2023 et 2024 vont être corrigés [2]"
+    },
+    {
+     "value": "12 mars 2027",
+     "label": "la limite absolue que le Nasdaq peut accorder [5]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Raymond James",
+      "stance": "neutre",
+      "rating": "conseil abaissé à « performance de marché »",
+      "what": "ne recommande plus d'acheter l'action [4]."
+     },
+     {
+      "who": "EY",
+      "stance": "vente",
+      "what": "refuse de continuer après cette année, à cause de l'enquête et du conseil d'administration [2]."
+     }
+    ],
+    "lecture": "L'un juge l'action, l'autre juge la maison. Quand l'auditeur s'inquiète, l'avis de l'analyste passe au second plan (lecture Geonomix) [2][4]."
+   },
+   "risques": [
+    "Une exclusion du Nasdaq si le délai n'est pas accordé [5].",
+    "De nouvelles erreurs découvertes dans les anciens comptes [2].",
+    "BDO qui refuserait finalement la mission [3]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Seeking Alpha",
+    "name": "Seeking Alpha, « Hub Group slumps 19% amid auditor departure over accounting concerns » (23 décembre 2026)",
+    "url": "https://seekingalpha.com/news/4686229-hub-group-slumps-19-percent-amid-auditor-departure-over-accounting-concerns"
+   },
+   {
+    "short": "Startup Fortune",
+    "name": "Startup Fortune, « Hub Group stock sinks after EY quits as auditor over accounting probe » (décembre 2026)",
+    "url": "https://startupfortune.com/hub-group-stock-sinks-after-ey-quits-as-auditor-over-accounting-probe/"
+   },
+   {
+    "short": "Wiseek",
+    "name": "Wiseek, « EY Declines Hub Group Reappointment; BDO Approval Subject to Acceptance », d'après le document 8-K déposé à la SEC (décembre 2026)",
+    "url": "https://wiseek.ai/ticker/hubg/ey-declines-hub-group-reappointment-bdo-approval-subject-to-acceptance-company-revises-nasdaq-request-000119312526506924/"
+   },
+   {
+    "short": "The Motley Fool",
+    "name": "The Motley Fool, « Why Hub Group Stock Dived by Almost 12% Today » (23 décembre 2026)",
+    "url": "https://fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today"
+   },
+   {
+    "short": "GuruFocus",
+    "name": "GuruFocus, « Hub Group (HUBG) Misses Nasdaq Filing Deadline, Seeks Extension Amid Restatement » (décembre 2026)",
+    "url": "https://www.gurufocus.com/news/9252459/hub-group-hubg-misses-nasdaq-filing-deadline-seeks-extension-amid-restatement"
+   },
+   {
+    "short": "AP (ABC News)",
+    "name": "ABC News (AP), « Super Micro Computer's shares plunge 33% after server maker's accounting firm quits » (30 octobre 2024)",
+    "url": "https://abcnews.go.com/Business/wireStory/super-micro-computers-shares-plunge-after-accounting-firm-115309047"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « Super Micro Shares Turn Negative for 2024 After Auditor Resignation » (31 octobre 2024)",
+    "url": "https://www.bloomberg.com/news/articles/2024-10-31/super-micro-turns-negative-for-2024-after-auditor-resignation"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Wirecard shares punished as fintech searches for missing $2bn » (18 juin 2020)",
+    "url": "https://www.aljazeera.com/ajimpact/wirecard-shares-punished-fintech-searches-missing-2bn-200618140358039.html"
+   },
+   {
+    "short": "ANSA (AFP)",
+    "name": "ANSA (AFP), « Accused of 'elaborate' fraud, Wirecard files for insolvency » (25 juin 2020)",
+    "url": "https://www.ansa.it/nuova_europa/en/news/sections/news/2020/06/25/accused-of-elaborate-fraud-wirecard-files-for-insolvency_a4a1b0fc-056e-4976-881e-4cf0cd64eb7c.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-france-logements-sociaux-sru-sanctions-allegees",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.3522,
+     48.8566
+    ]
+   }
+  ],
+  "title": "Logement social : l'État demande aux préfets de punir moins fort les communes en retard",
+  "summary": "Le ministère du Logement a demandé aux préfets de limiter les sanctions contre les villes qui ne construisent pas assez de logements sociaux. L'amende serait majorée de 100 % au plus, alors que la loi permet d'aller jusqu'à 400 %. Une association juge la consigne illégale [1][2].",
+  "points": [
+   "La loi SRU oblige certaines communes à atteindre un quota de logements sociaux. Plus des deux tiers d'entre elles, 68 %, ont raté leur objectif pour 2023-2025 [1].",
+   "Les préfets doivent signer leurs décisions avant le 30 décembre [3].",
+   "Le ministère ne retirera pas non plus aux maires le droit de délivrer les permis de construire, une sanction pourtant prévue [1].",
+   "Manuel Domergue, de la Fondation pour le logement, parle de consignes « totalement illégales » [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une règle sans sanction devient un conseil. Pour une ville riche, payer une amende réduite peut coûter moins cher, politiquement, que construire (lecture Geonomix).",
+   "Le ministère défend une position équilibrée : être ferme avec les maires qui refusent, souple avec ceux qui essaient [3]. Beaucoup expliquent que les terrains manquent et que les chantiers coûtent trop cher (lecture Geonomix)."
+  ],
+  "forMe": "Si tu attends un logement social, la décision compte dans les communes les plus en retard, souvent proches des emplois. Tu peux demander à ta mairie si elle respecte son quota : le bilan est public.",
+  "figures": [
+   {
+    "value": "68 %",
+    "label": "des communes concernées ont raté leur objectif 2023-2025",
+    "src": 1
+   },
+   {
+    "value": "100 % au lieu de 400 %",
+    "label": "la majoration maximale de l'amende",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Boursorama (AFP)",
+    "name": "Boursorama (AFP), « Logements sociaux : le gouvernement demande aux préfets de limiter les sanctions » (24 décembre 2026)",
+    "url": "https://www.boursorama.com/immobilier/actualites/logements-sociaux-le-gouvernement-demande-aux-prefets-de-limiter-les-sanctions-a-l-encontre-des-communes-qui-ne-respectent-pas-la-loi-sru-9562b6de58fd06cbb10419568d5e93ec"
+   },
+   {
+    "short": "Libération (NewsAgent)",
+    "name": "NewsAgent (Libération), « Loi SRU : le ministère du Logement a demandé aux préfets de limiter les sanctions » (décembre 2026)",
+    "url": "https://newsagentdata.com/news/a/1484811178-loi-sru-le-minist-re-du-logement-a-demand-aux-pr-fets-de"
+   },
+   {
+    "short": "Zimo",
+    "name": "Zimo, « Loi SRU : le bilan triennal 2023-2025 entre dans sa phase décisive » (2026)",
+    "url": "https://www.zimo.fr/blog/immobilier/article/loi-sru-bilan-triennal-2023-2025-arretes-carence-decembre-2026-communes-deficitaires"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-allemagne-plafond-prix-carburant-6-janvier",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Berlin, Allemagne",
+    "label": "Allemagne",
+    "coords": [
+     13.405,
+     52.52
+    ]
+   }
+  ],
+  "title": "Allemagne : dès le 6 janvier, l'État fixera lui-même le prix maximum du litre d'essence",
+  "summary": "Dans douze jours, les stations-service allemandes ne pourront plus dépasser un prix fixé par l'État. Le Bundesrat, la chambre des régions, a validé la loi le 18 décembre. Le plafond remplace la baisse de taxe en place depuis octobre, qui s'arrête fin décembre [1][2].",
+  "points": [
+   "Il concerne le diesel, le Super E5 et le Super E10, dans toutes les stations ouvertes au public [1].",
+   "Une agence publique calculera le prix maximum chaque jour ouvré. La marge des stations sera limitée : 16,1 centimes par litre pour le diesel et 15,3 pour le Super E5 [2].",
+   "Sur l'autoroute, 35 centimes de plus par litre seront autorisés [2].",
+   "Le dispositif doit durer jusqu'à fin mars et peut être prolongé [1].",
+   "La fédération du secteur, en2x, répond que cela ne règle pas la cause : la crise du détroit d'Ormuz [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Allemagne, longtemps la première à défendre la liberté des prix, choisit le contrôle. C'est un signe de l'inquiétude politique autour du carburant (lecture Geonomix).",
+   "La France a pris un autre chemin, avec la vente à prix coûtant. Le risque du plafond est connu : si le prix permis passe sous le coût réel, des stations ferment ou se retrouvent à sec (lecture Geonomix)."
+  ],
+  "forMe": "Si tu habites près de la frontière ou si tu traverses l'Allemagne en janvier, compare les prix des deux côtés. Et fais le plein avant l'autoroute : la différence peut atteindre 35 centimes par litre.",
+  "figures": [
+   {
+    "value": "6 janvier",
+    "label": "premiers prix maximums dans les stations allemandes",
+    "src": 1
+   },
+   {
+    "value": "16,1 centimes",
+    "label": "la marge maximale par litre de diesel",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat",
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "6 janvier 2027",
+    "what": "Entrée en application des premiers prix plafonds [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Rhein-Ruhr aktuell",
+    "name": "Rhein-Ruhr aktuell, « Spritpreisbremse beschlossen: Bundesrat gibt grünes Licht » (décembre 2026)",
+    "url": "https://rheinruhraktuell.de/spritpreisbremse-beschlossen-bundesrat-gibt-gruenes-licht-fuer-hoechstpreise-an-tankstellen-bonpflicht-faellt-ab-2028/"
+   },
+   {
+    "short": "teltarif.de",
+    "name": "teltarif.de, « Spritpreisdeckel beschlossen: Diese Regeln gelten ab Januar 2027 » (décembre 2026)",
+    "url": "https://www.teltarif.de/spritpreisdeckel-2027-bundesregierung-spritpreise-tanken/news/107240.html"
+   },
+   {
+    "short": "Bundestag",
+    "name": "Bundestag, « Spritpreisdeckel ersetzt Tankrabatt » (décembre 2026)",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1246444"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-pologne-budget-2027-deficit-281-milliards",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Varsovie, Pologne",
+    "label": "Pologne",
+    "coords": [
+     21.0122,
+     52.2297
+    ]
+   }
+  ],
+  "title": "Pologne : le président signe à contrecœur un budget au déficit record de 281 milliards de zlotys",
+  "summary": "Le président polonais Karol Nawrocki a signé le 23 décembre le budget 2027 du gouvernement de Donald Tusk. Il prévoit 977,6 milliards de zlotys de dépenses pour 696,4 milliards de recettes. Son porte-parole précise que cette signature ne vaut pas approbation [1][2].",
+  "points": [
+   "Le déficit autorisé, 281,2 milliards de zlotys, dépasse de 9,5 milliards celui prévu par la loi de 2026 [2].",
+   "Le budget parie sur une croissance de 3 % et une inflation de 2,8 % [2].",
+   "La présidence rappelle que la Constitution polonaise ne permet pas de bloquer un budget par un veto [1].",
+   "Karol Nawrocki réclame un plan crédible pour redresser les comptes. Le ministre des Finances, Andrzej Domański, défend un budget « des gens, de la sécurité et du développement » [1][3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : pour 100 zlotys dépensés, l'État polonais n'en encaisse qu'environ 71 (calcul Geonomix à partir de [2]). Le reste est emprunté.",
+   "La Pologne paie cher sa sécurité face à la Russie, avec l'un des plus gros efforts militaires d'Europe. Tant que la croissance reste forte, les prêteurs suivent. Le bras de fer entre le président et Donald Tusk peut les rendre nerveux (lecture Geonomix)."
+  ],
+  "forMe": "La Pologne est devenue un grand fournisseur de l'Europe : électroménager, batteries, meubles. Une crise budgétaire y toucherait des usines qui travaillent pour nos magasins.",
+  "figures": [
+   {
+    "value": "281,2 Md PLN",
+    "label": "le déficit maximal prévu en 2027",
+    "src": 2
+   },
+   {
+    "value": "+9,5 Md PLN",
+    "label": "par rapport au déficit prévu pour 2026",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Polskie Radio 24",
+    "name": "Polskie Radio 24, « Nawrocki podpisał budżet na 2027 rok. Stawia rządowi warunek » (décembre 2026)",
+    "url": "https://polskieradio24.pl/polska/nawrocki-podpisal-budzet-na-2027-rok-stawia-rzadowi-warunek"
+   },
+   {
+    "short": "Bankier.pl",
+    "name": "Bankier.pl, « 281,2 mld zł deficytu i rekordowe wydatki. Budżet na 2027 r. z podpisem prezydenta » (décembre 2026)",
+    "url": "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html"
+   },
+   {
+    "short": "Wprost",
+    "name": "Wprost, « Nawrocki podpisał budżet na 2027 rok. Przedstawił swoje oczekiwania » (décembre 2026)",
+    "url": "https://www.wprost.pl/kraj/12541651/nawrocki-podpisal-budzet-na-2027-rok-przedstawil-swoje-oczekiwania.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-portugal-greves-fetes-ryanair-trains",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Lisbonne, Portugal",
+    "label": "Portugal",
+    "coords": [
+     -9.1393,
+     38.7223
+    ]
+   }
+  ],
+  "title": "Portugal : avions, trains, métro, courrier, les grèves s'enchaînent entre Noël et le Nouvel An",
+  "summary": "Les agents au sol qui travaillent pour Ryanair au Portugal cessent le travail les 27 et 28 décembre. Le gouvernement a imposé un service minimum de 86 vols, trop selon leur syndicat. Trains et métros sont aussi menacés jusqu'au réveillon [1][2][3].",
+  "points": [
+   "Le service minimum couvre les aéroports de Lisbonne, Porto, Faro et Funchal. Le syndicat Sitava estime qu'il représente plus de 30 % de l'activité de la compagnie ces jours-là [1].",
+   "Selon le syndicat, Ryanair propose au mieux 2 % d'augmentation, alors que l'inflation est estimée à 3,2 % pour 2026 [1].",
+   "Une grève des heures supplémentaires court du 25 décembre au 31 janvier [4].",
+   "Un arrêt de travail de 24 heures est annoncé au métro de Lisbonne le 31 décembre [3].",
+   "Le courrier, les ordures et le ménage dans les hôpitaux sont aussi touchés pendant les fêtes [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : partout la même demande, un salaire qui suit les prix. Une hausse de 2 % avec 3,2 % d'inflation, c'est une baisse déguisée.",
+   "Le moment est choisi pour peser. Le tourisme fait vivre une bonne partie du Portugal, et un avion cloué au sol le 27 décembre se remarque plus qu'en février (lecture Geonomix)."
+  ],
+  "forMe": "Tu voyages au Portugal dans les prochains jours ? Vérifie ton vol la veille et prends un bagage cabine : ce sont les agents au sol qui font grève. En Europe, un vol annulé donne droit à un remboursement ou à un autre trajet.",
+  "figures": [
+   {
+    "value": "86 vols",
+    "label": "protégés par le service minimum les 27 et 28 décembre",
+    "src": 1
+   },
+   {
+    "value": "2 % contre 3,2 %",
+    "label": "la hausse proposée face à l'inflation, selon le syndicat",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 et 28 décembre",
+    "what": "Grève totale des agents au sol de Ryanair [1]."
+   },
+   {
+    "when": "31 décembre",
+    "what": "Grève de 24 heures au métro de Lisbonne [3]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Renascença",
+    "name": "Renascença, « Sitava critica serviços mínimos definidos pelo Governo para greve da Ryanair » (24 décembre 2026)",
+    "url": "https://rr.pt/noticia/pais/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/498846/"
+   },
+   {
+    "short": "Diário de Notícias",
+    "name": "Diário de Notícias, « Quadra festiva em Portugal marcada por onda de greves » (décembre 2026)",
+    "url": "https://www.dn.pt/sociedade/quadra-festiva-em-portugal-marcada-por-onda-de-greves-nos-transportes-e-nos-servios-pblicos"
+   },
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Greves ameaçam viagens de Natal e Ano Novo » (21 décembre 2026)",
+    "url": "https://pt.euronews.com/2026/12/21/greves-ameacam-viagens-de-natal-e-ano-novo-saiba-com-o-que-pode-contar-em-portugal"
+   },
+   {
+    "short": "ECO",
+    "name": "ECO, « Ryanair e EasyJet obrigadas a fazer 204 voos na greve » (24 décembre 2026)",
+    "url": "https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-italie-ex-ilva-tarente-arvedi-jindal",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Tarente, Italie",
+    "label": "Italie",
+    "coords": [
+     17.247,
+     40.4644
+    ]
+   }
+  ],
+  "title": "Italie : à Tarente, l'aciérie géante cherche un sauveur, et les habitants descendent dans la rue",
+  "summary": "Une centaine d'habitants de Tarente ont manifesté le 23 décembre contre la vente de l'ancienne Ilva au groupe italien Arvedi. Ils veulent la dépollution du site avant de nouveaux fours. Rome négocie seulement avec Arvedi, mais l'indien Jindal vient de revenir avec une offre plus grosse [1][2].",
+  "points": [
+   "Le 16 décembre, le ministre Adolfo Urso a annoncé une négociation exclusive avec Arvedi. L'État veut vendre d'ici à juillet [3].",
+   "Le plan d'Arvedi garderait jusqu'à 5 200 salariés, contre environ 11 500 emplois directs aujourd'hui, selon les syndicats [3].",
+   "Jindal Steel International a répondu avec un plan de 7,5 milliards d'euros et 6 000 emplois [2].",
+   "La justice a aussi confirmé en octobre l'arrêt des installations à chaud les plus polluantes [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : quel que soit le gagnant, il restera environ la moitié des emplois. Le débat porte sur qui paie la dépollution et qui paie les départs.",
+   "L'acier est partout, des voitures aux ponts. L'Europe veut en produire sans charbon, avec des fours électriques. Tarente est le test : peut-on fermer l'ancien sans tuer la ville (lecture Geonomix) ?"
+  ],
+  "forMe": "L'acier italien entre dans des voitures et des appareils vendus en France. L'affaire rappelle aussi nos propres débats, à Dunkerque ou à Fos : garder l'usine, mais plus propre, et avec quel argent public ?",
+  "figures": [
+   {
+    "value": "5 200 sur 11 500",
+    "label": "emplois gardés avec le plan d'Arvedi, selon les syndicats",
+    "src": 3
+   },
+   {
+    "value": "7,5 Md€",
+    "label": "le plan proposé par l'indien Jindal",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Il Fatto Quotidiano",
+    "name": "Il Fatto Quotidiano, « Protesta ex Ilva Taranto: sit-in contro Arvedi e nuovi forni elettrici » (23 décembre 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/12/23/ex-ilva-taranto-protesta-arvedi-notizie/8611401/"
+   },
+   {
+    "short": "Primapagina News",
+    "name": "Primapagina News, « Ex Ilva, Arvedi tratta in esclusiva ma Jindal rilancia con 6mila posti » (décembre 2026)",
+    "url": "https://www.primapaginanews.it/economia/ex-ilva-arvedi-tratta-in-esclusiva-ma-jindal-rilancia-con-6mila-post-24680/"
+   },
+   {
+    "short": "Il Dubbio",
+    "name": "Il Dubbio, « Ex Ilva, cessione ad Arvedi entro luglio: i tagli » (décembre 2026)",
+    "url": "https://www.ildubbio.news/news/politica/53878/ex-ilva-arvedi-trattativa-esclusiva-taranto-sindacati.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-libye-tripoli-rejette-saddam-haftar",
+  "date": "2026-12-25",
+  "region": "Afrique",
+  "theme": "geo",
+  "level": 2,
+  "zones": [
+   "Afrique",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Tripoli, Libye",
+    "label": "Libye",
+    "coords": [
+     13.1913,
+     32.8872
+    ]
+   }
+  ],
+  "title": "Libye : Tripoli refuse Saddam Haftar comme chef de l'armée, Washington l'applaudit",
+  "summary": "Le Haut Conseil d'État, basé à Tripoli, a rejeté la nomination de Saddam Haftar à la tête de l'armée. Il dénonce un pouvoir militaire « héréditaire ». Les États-Unis, eux, saluent une chance d'unifier le pays. Le fils avait reçu le commandement de son père le 21 décembre [1][2].",
+  "points": [
+   "La décision vient du Parlement de l'est du pays, qui a suivi la proposition du maréchal Khalifa Haftar [3].",
+   "Le Haut Conseil d'État parle d'une mesure unilatérale qui aggrave les divisions [1].",
+   "Il demande à l'ONU et au Conseil de sécurité de ne pas la reconnaître [1].",
+   "Les forces armées égyptiennes, elles, ont envoyé leurs félicitations [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Libye a deux pouvoirs, l'un à l'est, l'autre à l'ouest. Nommer un chef unique sans l'accord de l'autre camp, c'est afficher une unité qui n'existe pas.",
+   "Washington voit en Saddam Haftar un interlocuteur capable de tenir les champs pétroliers. Le risque : si Tripoli se sent mis de côté, les vannes peuvent redevenir une arme, comme sur l'oléoduc rouvert cette semaine (lecture Geonomix)."
+  ],
+  "forMe": "La Libye vend du pétrole à l'Europe, et c'est aussi un point de départ de bateaux de migrants. Quand les deux camps se disputent, les deux sujets finissent par arriver sur nos côtes et à nos pompes.",
+  "figures": [
+   {
+    "value": "21 décembre",
+    "label": "le jour où Khalifa Haftar propose son fils",
+    "src": 3
+   },
+   {
+    "value": "2 pouvoirs",
+    "label": "se disputent le pays, à l'est et à l'ouest",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "The Libya Observer",
+    "name": "The Libya Observer, « HCS rejects Saddam Haftar's appointment, warns against hereditary military power » (décembre 2026)",
+    "url": "https://libyaobserver.ly/news/hcs-rejects-saddam-haftars-appointment-warns-against-hereditary-military-power"
+   },
+   {
+    "short": "Daily News Egypt",
+    "name": "Daily News Egypt, « US Welcomes Saddam Haftar's Appointment as Libya's Army Chief Amid Political Dispute » (décembre 2026)",
+    "url": "https://africa.dailynewsegypt.com/us-welcomes-saddam-haftars-appointment-as-libyas-army-chief-amid-political-dispute/"
+   },
+   {
+    "short": "The Express Gazette",
+    "name": "The Express Gazette, « Saddam Haftar named commander of eastern Libya's army as US pushes for unified force » (décembre 2026)",
+    "url": "https://www.express-gazette.com/world/saddam-haftar-named-commander-of-eastern-libya-s-army-as-us-pushes-for-unified-force-324198"
+   },
+   {
+    "short": "Germa",
+    "name": "Germa ltd, « Libya: News Highlights 2026 » (décembre 2026)",
+    "url": "https://germa2026.substack.com/p/libya-news-highlights-2026-419"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-canada-quebec-economie-croissance-nulle",
+  "date": "2026-12-25",
+  "region": "Amériques",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Québec, Canada",
+    "label": "Canada",
+    "coords": [
+     -71.2082,
+     46.8139
+    ]
+   }
+  ],
+  "title": "Canada : l'économie du Québec cale, au pire moment, juste avant l'échéance des droits de douane",
+  "summary": "L'économie du Québec n'a pas progressé du tout au troisième trimestre 2026, selon les chiffres publiés cette semaine par l'institut statistique de la province. Dans le même temps, le Canada a gagné 0,5 %. Et la fin du trimestre était encore moins bonne [1].",
+  "points": [
+   "Le recul s'est accentué : −0,1 % en août, puis −0,3 % en septembre [1].",
+   "Les ménages ont pourtant tenu bon, avec 0,5 % de dépenses en plus. Ce sont les entreprises qui ont vidé leurs stocks au lieu de produire [1].",
+   "Sur neuf mois, le Québec grandit de 0,4 %, contre 1 % pour tout le Canada [1].",
+   "La banque TD prévoit seulement 0,5 % de croissance pour la province en 2026, la plus faible du pays [2].",
+   "Le nouveau gouvernement québécois a baissé la taxe sur le carburant de 7 cents par litre depuis le 21 décembre [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une entreprise qui puise dans ses stocks attend de voir. Elle n'investit pas et n'embauche pas tant qu'elle ne sait pas ce que Washington décidera (lecture Geonomix).",
+   "Donald Trump menace de porter à 50 % les droits de douane sur les voitures canadiennes au 1er janvier [4]. L'Ontario serait le premier touché, mais le Québec fournit de l'aluminium et des pièces aux mêmes usines (lecture Geonomix)."
+  ],
+  "forMe": "Tu penses à un programme vacances-travail ou à des études à Montréal ? Le marché de l'emploi y ralentit. En revanche, un dollar canadien fragile rend le séjour moins cher pour quelqu'un payé en euros (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "0 %",
+    "label": "la croissance du Québec au troisième trimestre 2026",
+    "src": 1
+   },
+   {
+    "value": "+0,5 %",
+    "label": "celle du Canada sur la même période",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Hausse prévue à 50 % des droits américains sur les voitures canadiennes, sauf accord ou report [4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Canada News Media",
+    "name": "Canada News Media, « Quebec economy stalled in third quarter, trailing Canada » (décembre 2026)",
+    "url": "https://canadanewsmedia.ca/quebec-economy-stalled-third-quarter-gdp"
+   },
+   {
+    "short": "BNN Bloomberg",
+    "name": "BNN Bloomberg, « TD releases 2027 economic outlook for each province » (22 décembre 2026)",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/frosty-outlook-begins-to-thaw-td-releases-2027-economic-forecast-for-each-province/"
+   },
+   {
+    "short": "Gouvernement du Québec",
+    "name": "Gouvernement du Québec, « Update on Québec's Economic and Financial Situation » (décembre 2026)",
+    "url": "https://www.quebec.ca/en/news/actualites/detail/update-on-quebecs-economic-and-financial-situation-73466"
+   },
+   {
+    "short": "US News (Reuters)",
+    "name": "US News (Reuters), « Trump Could Delay 50% Tariffs on Canadian Vehicles, US Ambassador Says » (17 décembre 2026)",
+    "url": "https://www.usnews.com/news/us/articles/2026-12-17/trump-could-delay-50-tariffs-on-canadian-vehicles-us-ambassador-says"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-azerbaidjan-bilasuvar-plus-grande-centrale-solaire-caucase",
+  "date": "2026-12-25",
+  "region": "Europe",
+  "theme": "eco",
+  "level": 2,
+  "zones": [
+   "Europe",
+   "Moyen-Orient"
+  ],
+  "geo": [
+   {
+    "name": "Bilasuvar, Azerbaïdjan",
+    "label": "Azerbaïdjan",
+    "coords": [
+     48.54,
+     39.46
+    ]
+   }
+  ],
+  "title": "Azerbaïdjan : le pays du pétrole ouvre la plus grande centrale solaire du Caucase pour vendre plus de gaz",
+  "summary": "Le président Ilham Aliyev a inauguré jeudi 24 décembre la centrale solaire de Bilasuvar, dans le sud de l'Azerbaïdjan. Avec 445 mégawatts, c'est la plus grande du Caucase du Sud. Elle a été construite par l'émirati Masdar et le groupe pétrolier public SOCAR [1][2].",
+  "points": [
+   "Elle doit produire plus de 961 millions de kilowattheures par an, de quoi alimenter plus de 320 000 foyers [1][3].",
+   "Elle économisera environ 195 millions de mètres cubes de gaz chaque année [1].",
+   "Le financement vient notamment de la Berd, la banque européenne pour la reconstruction, et de deux banques de développement asiatiques. Il avait été bouclé à la COP29 de Bakou, en novembre 2024 [2].",
+   "Deux autres projets suivent : 315 mégawatts de solaire à Neftchala et 200 mégawatts d'éolien à Absheron [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un pays pétrolier n'installe pas du solaire seulement pour le climat. Chaque mètre cube de gaz qu'il ne brûle pas chez lui peut être vendu ailleurs (lecture Geonomix).",
+   "L'acheteur est tout trouvé. L'Europe cherche du gaz qui ne vienne ni de Russie ni d'Ormuz, et l'Azerbaïdjan lui en livre déjà par gazoduc. Le volume libéré par cette centrale reste toutefois modeste (lecture Geonomix)."
+  ],
+  "forMe": "Une petite partie du gaz qui chauffe l'Europe vient de la mer Caspienne. Plus Bakou produit d'électricité avec le soleil, plus il peut en envoyer. L'effet sur ta facture sera minuscule, mais il va dans le bon sens.",
+  "figures": [
+   {
+    "value": "445 MW",
+    "label": "la puissance de la centrale de Bilasuvar",
+    "src": 1
+   },
+   {
+    "value": "195 M m³",
+    "label": "de gaz économisés chaque année",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Masdar",
+    "name": "Masdar, « Masdar and SOCAR Green inaugurate Azerbaijan's largest solar plant » (24 décembre 2026)",
+    "url": "https://masdar.ae/en/news/newsroom/masdar-and-socar-green-inaugurate-azerbaijans-largest-solar-plant"
+   },
+   {
+    "short": "GCC Business News",
+    "name": "GCC Business News, « Masdar and SOCAR Green inaugurate Azerbaijan's largest solar plant » (décembre 2026)",
+    "url": "https://www.gccbusinessnews.com/masdar-socar-azerbaijan-solar-plant/"
+   },
+   {
+    "short": "Report",
+    "name": "Report (Azerbaïdjan), « Bilasuvar solar plant expected to generate enough power for more than 320,000 households » (24 décembre 2026)",
+    "url": "https://report.az/en/energy/bilasuvar-solar-plant-expected-to-generate-enough-power-for-more-than-320-000-households"
+   }
+  ]
+ },
+ {
   "id": "2026-12-24-etats-unis-chine-treve-prolongee-10-juillet",
   "date": "2026-12-24",
   "region": "Amériques",
@@ -4179,8 +7601,8 @@ window.GEOCO.news = [
     ]
    }
   ],
-  "title": "Pérou : une coulée de boue emporte deux autocars sur la route de l'Amazonie, au moins 23 morts",
-  "summary": "Dans la nuit de lundi à mardi, une coulée de boue a balayé la route Interocéanique à San Gabán, dans le sud du Pérou. Au moins 23 personnes sont mortes, dont cinq enfants. C'est le deuxième drame du genre en deux semaines, dans un pays frappé par un El Niño exceptionnel [1][2][3].",
+  "title": "Pérou : la coulée de boue sur la route de l'Amazonie a fait au moins 61 morts, 60 personnes manquent encore",
+  "summary": "Dans la nuit de lundi à mardi, une coulée de boue a balayé la route Interocéanique à San Gabán, dans le sud du Pérou. Le bilan est passé de 23 à au moins 61 morts, et 60 personnes sont portées disparues. C'est le deuxième drame du genre en deux semaines, en pleine année El Niño [8][9][3].",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Puerto_Maldonado_New_Interoceanic_Highway_Bridge.jpg/1280px-Puerto_Maldonado_New_Interoceanic_Highway_Bridge.jpg",
    "alt": "Le pont de la route Interocéanique à Puerto Maldonado",
@@ -4188,6 +7610,7 @@ window.GEOCO.news = [
    "credit": "Photo : USDA Forest Service Alaska Region, CC BY 2.0, via Wikimedia Commons"
   },
   "points": [
+   "Mise à jour, 5 h 30 : la défense civile compte désormais 61 morts et 60 disparus. Le district de San Gabán est placé en état d'urgence. Pompiers, policiers et militaires fouillent la boue avec les proches des victimes [8][9].",
    "La coulée est tombée lundi 21 décembre au soir, près du village de Chacaneque, dans la province de Carabaya, région de Puno [1].",
    "Elle a emporté deux autocars, trois minibus et une voiture, selon le représentant local de l'État. Les cars reliaient Puerto Maldonado, en Amazonie, à Juliaca, sur les hauts plateaux [1][4].",
    "Le bilan des blessés varie : environ 120 selon l'agence publique Andina, une centaine selon d'autres médias [2][3].",
@@ -4204,9 +7627,9 @@ window.GEOCO.news = [
   "forMe": "Le Pérou envoie en Europe des avocats, des myrtilles, du raisin et des asperges. De mauvaises récoltes peuvent se voir sur les étals cet hiver. Si tu voyages dans les Andes pendant la saison des pluies, évite les trajets de nuit en montagne.",
   "figures": [
    {
-    "value": "23 morts",
-    "label": "au moins, dont 5 enfants",
-    "src": 1
+    "value": "61 morts",
+    "label": "au moins, et 60 personnes disparues",
+    "src": 8
    },
    {
     "value": "2,4 km",
@@ -4256,8 +7679,19 @@ window.GEOCO.news = [
     "short": "BBVA Research",
     "name": "BBVA Research, « El Niño: Impacts in Peru » (2026)",
     "url": "https://www.bbvaresearch.com/en/publicaciones/el-nino-impacts-in-peru/"
+   },
+   {
+    "short": "RTS",
+    "name": "RTS, « Coulée de boue au Pérou : au moins 61 morts et 60 disparus » (décembre 2026)",
+    "url": "https://www.rts.ch/info/monde/2026/article/coulee-de-boue-au-perou-au-moins-61-morts-et-60-disparus-29458388.html"
+   },
+   {
+    "short": "La Presse",
+    "name": "La Presse, « Le bilan de la coulée de boue dans les Andes s'alourdit à 61 morts » (23 décembre 2026)",
+    "url": "https://www.lapresse.ca/international/amerique-latine/2026-12-23/perou/le-bilan-de-la-coulee-de-boue-dans-les-andes-s-alourdit-a-61-morts.php"
    }
-  ]
+  ],
+  "updated": "05:30"
  },
  {
   "id": "2026-12-23-ukraine-missile-fp7-treve-prisonniers",

@@ -8,28 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-24-imperial-altria-offre-ferme",
-    "date": "2026-12-24",
-    "theme": "fin",
-    "region": "Europe",
-    "place": "Londres, Royaume-Uni",
-    "title": "Tabac : dernier jour pour racheter Imperial Brands",
-    "why": "Altria et Japan Tobacco ont jusqu'à 17 heures, heure de Londres, pour déposer une offre ferme ou renoncer [1]. Leur prix « final » est de 40 livres par action, environ 30 milliards de livres au total [2]. Sans accord ni délai, l'action pourrait perdre une bonne part de sa hausse.",
-    "news": "2026-12-24-imperial-brands-40-livres-offre-finale",
-    "sources": [
-      {
-        "short": "Quartz",
-        "name": "Quartz, « Altria and Japan Tobacco raise Imperial Brands bid to £40 a share and call it final » (23 décembre 2026)",
-        "url": "https://qz.com/altria-japan-tobacco-imperial-brands-final-bid-122326"
-      },
-      {
-        "short": "Altria (Business Wire)",
-        "name": "Altria, communiqué « Altria Announces Best and Final Offer for Imperial Brands plc » (23 décembre 2026)",
-        "url": "https://www.businesswire.com/news/home/20261223382530/en/Altria-Announces-Best-and-Final-Offer-for-Imperial-Brands-plc"
-      }
-    ]
-  },
-  {
     "id": "2026-12-24-ukraine-treve-de-noel",
     "date": "2026-12-24",
     "end": "2026-12-25",
@@ -53,50 +31,6 @@ window.GEOCO.agenda = [
     ]
   },
   {
-    "id": "2026-12-25-japon-budget-2027",
-    "date": "2026-12-25",
-    "theme": "eco",
-    "region": "Asie",
-    "place": "Tokyo, Japon",
-    "title": "Japon : le gouvernement approuve son budget record",
-    "why": "Le budget 2027 doit atteindre 151 700 milliards de yens [1], dont 34 700 milliards pour payer la dette [2]. Une mauvaise surprise sur les emprunts ferait monter les taux japonais, et les taux du monde entier avec eux.",
-    "news": "2026-12-24-japon-budget-2027-record-151-700-milliards",
-    "sources": [
-      {
-        "short": "Investing.com",
-        "name": "Investing.com, « Japan unveils record 151.7 trillion yen budget for fiscal 2027 » (23 décembre 2026)",
-        "url": "https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951"
-      },
-      {
-        "short": "Reuters (Yahoo Finance)",
-        "name": "Yahoo Finance (Reuters), « Japan eyes record $938 billion budget, limits borrowing on strong tax revenue » (23 décembre 2026)",
-        "url": "https://finance.yahoo.com/economy/policy/articles/japan-eyes-record-938-billion-095956786.html"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-26-bangladesh-retour-hasina",
-    "date": "2026-12-26",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Benapole, Bangladesh",
-    "title": "Bangladesh : Sheikh Hasina annonce son retour d'Inde par la route",
-    "why": "Condamnée à mort, l'ex-Première ministre veut passer la frontière à Benapole [1]. Le gouvernement promet de l'arrêter et a renforcé la frontière [2]. Des violences pourraient bloquer un pays qui habille une partie de l'Europe.",
-    "news": "2026-12-24-bangladesh-hasina-retour-samedi-benapole",
-    "sources": [
-      {
-        "short": "AFP (The Sun)",
-        "name": "The Sun Malaysia (AFP), « Hasina to return to Bangladesh by land Saturday, says aide » (décembre 2026)",
-        "url": "https://thesun.my/news/hasina-to-return-to-bangladesh-by-land-saturday-says-aide/"
-      },
-      {
-        "short": "Reuters (KFGO)",
-        "name": "KFGO (Reuters), « Bangladesh tightens security ahead of Hasina's possible return » (20 décembre 2026)",
-        "url": "https://kfgo.com/2026/12/20/bangladesh-tightens-security-ahead-of-hasinas-possible-return/"
-      }
-    ]
-  },
-  {
     "id": "2026-12-27-serbie-presidentielle",
     "date": "2026-12-27",
     "theme": "geo",
@@ -114,6 +48,51 @@ window.GEOCO.agenda = [
         "short": "Anadolu",
         "name": "Anadolu Agency, « Serbia to hold early presidential election on Dec. 27 »",
         "url": "https://www.aa.com.tr/en/politics/serbia-to-hold-early-presidential-election-on-dec-27/4138670"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-bangladesh-hasina-vol-ou-route",
+    "date": "2026-12-27",
+    "end": "2026-12-28",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Dacca, Bangladesh",
+    "title": "Bangladesh : Sheikh Hasina annonce son retour, en avion ou par la route",
+    "why": "Condamnée à mort par contumace, l'ex-Première ministre envisage un vol le 27 décembre, ou un passage de la frontière le 28 [1]. Dacca refuse ce plan. Des violences pourraient bloquer un pays qui habille une partie de l'Europe.",
+    "news": "2026-12-25-bangladesh-20-chasseurs-chinois-j10",
+    "sources": [
+      {
+        "short": "India TV (PTI)",
+        "name": "India TV (PTI), « Sheikh Hasina may return to Bangladesh on December 27 via flight; land route is Plan B » (25 décembre 2026)",
+        "url": "https://www.indiatvnews.com/news/world/sheikh-hasina-may-return-to-bangladesh-on-december-27-flight-route-likely-land-route-is-plan-b-2026-12-25-1062793"
+      },
+      {
+        "short": "The Week (AFP)",
+        "name": "The Week (AFP), « Will Sheikh Hasina return to Bangladesh this weekend? » (24 décembre 2026)",
+        "url": "https://www.theweek.in/news/world/2026/12/24/sheikh-hasina-return-to-bangladesh-weekend.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-bhv-fermeture",
+    "date": "2026-12-27",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Paris, France",
+    "title": "Paris : dernier jour du BHV Marais",
+    "why": "Le grand magasin ferme pour toujours à 19 heures, et environ 650 emplois disparaissent [1][2]. La décision du tribunal sur la liquidation suivra le 11 janvier.",
+    "news": "2026-12-25-bhv-marais-fermeture-definitive-27-decembre",
+    "sources": [
+      {
+        "short": "Sud Radio (AFP)",
+        "name": "Sud Radio (avec AFP), « BHV Marais ferme définitivement dimanche à 19 heures » (24 décembre 2026)",
+        "url": "https://www.sudradio.fr/societe/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-2"
+      },
+      {
+        "short": "Franceinfo (Shango Media)",
+        "name": "Shango Media (Franceinfo), « Le BHV […] fermera définitivement ses portes le 27 décembre au soir » (24 décembre 2026)",
+        "url": "https://www.shango.media/france-info-le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir-12178994"
       }
     ]
   },
@@ -246,6 +225,29 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2026-12-31-ukraine-treve-nouvel-an",
+    "date": "2026-12-31",
+    "end": "2027-01-02",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Ukraine et Russie",
+    "title": "Ukraine : deuxième trêve, jusqu'au 2 janvier",
+    "why": "Un nouvel arrêt des combats de deux jours est prévu sur tout le front, avant un troisième du 6 au 8 janvier [1]. S'il tient, il donne du poids à ceux qui veulent une trêve continue.",
+    "news": "2026-12-25-ukraine-treve-de-noel-violations-prolongation",
+    "sources": [
+      {
+        "short": "Yahoo Actualités",
+        "name": "Yahoo Actualités, « En Ukraine, Moscou prêt à deux courtes trêves et un échange important de prisonniers » (décembre 2026)",
+        "url": "https://fr.news.yahoo.com/sport/ukraine-moscou-pr%C3%AAt-%C3%A0-deux-204207780.html"
+      },
+      {
+        "short": "Noovo",
+        "name": "Noovo Info, « Guerre en Ukraine: Poutine a accepté deux courtes trêves pour les fêtes, selon Trump » (décembre 2026)",
+        "url": "https://www.noovo.info/nouvelles/international/article/guerre-en-ukraine-trump-dit-que-poutine-a-accepte-deux-courtes-treves-pour-les-fetes/"
+      }
+    ]
+  },
+  {
     "id": "2027-01-01-canada-droits-auto-50",
     "date": "2027-01-01",
     "theme": "eco",
@@ -290,9 +292,9 @@ window.GEOCO.agenda = [
     "theme": "mix",
     "region": "Amériques",
     "place": "Washington, États-Unis",
-    "title": "Puces d'IA : vers la fin du délai pour signer ou bloquer la loi contre la Chine",
-    "why": "Donald Trump a dix jours, dimanches exclus, pour décider : selon les sources, le délai s'arrête le 1er ou le 2 janvier [1][2]. S'il signe, Pékin promet des contre-mesures ; s'il refuse, Nvidia garde une partie de son marché chinois.",
-    "news": "2026-12-24-etats-unis-chine-treve-prolongee-10-juillet",
+    "title": "Puces d'IA : Trump doit signer la loi contre la Chine",
+    "why": "Donald Trump a promis le 24 décembre de signer [3]. Le délai s'arrête le 1er ou le 2 janvier selon les sources [1][2]. Pékin promet des contre-mesures, peut-être sur les terres rares.",
+    "news": "2026-12-25-trump-signera-loi-puces-chine-terres-rares",
     "sources": [
       {
         "short": "Radar Digital",
@@ -303,6 +305,11 @@ window.GEOCO.agenda = [
         "short": "NBC News",
         "name": "NBC News, « New export controls put global AI chip industry on edge, rattling markets » (décembre 2026)",
         "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+      },
+      {
+        "short": "UPI",
+        "name": "UPI, « Trump says he will sign AI chip export control bill into law » (24 décembre 2026)",
+        "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
       }
     ]
   },
@@ -364,6 +371,50 @@ window.GEOCO.agenda = [
         "short": "Service-public.gouv.fr",
         "name": "Service-public.gouv.fr, dates des soldes d'hiver 2027",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952?lang=en"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-06-allemagne-prix-plafond-carburant",
+    "date": "2027-01-06",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Berlin, Allemagne",
+    "title": "Allemagne : premiers prix maximums à la pompe",
+    "why": "L'État fixera un plafond pour l'essence et le diesel, à la place de la baisse de taxe qui s'arrête fin décembre [1][2]. Si le prix permis est trop bas, des stations pourraient manquer de carburant.",
+    "news": "2026-12-25-allemagne-plafond-prix-carburant-6-janvier",
+    "sources": [
+      {
+        "short": "Rhein-Ruhr aktuell",
+        "name": "Rhein-Ruhr aktuell, « Spritpreisbremse beschlossen » (décembre 2026)",
+        "url": "https://rheinruhraktuell.de/spritpreisbremse-beschlossen-bundesrat-gibt-gruenes-licht-fuer-hoechstpreise-an-tankstellen-bonpflicht-faellt-ab-2028/"
+      },
+      {
+        "short": "Bundestag",
+        "name": "Bundestag, « Spritpreisdeckel ersetzt Tankrabatt » (décembre 2026)",
+        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1246444"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-07-cuba-decision-trump",
+    "date": "2027-01-07",
+    "theme": "geo",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "Cuba : fin du délai de deux semaines donné par Trump",
+    "why": "Le président américain dit qu'il tranchera d'ici là sur une action militaire contre l'île [1][2]. Une attaque provoquerait une crise avec la Chine et sans doute des départs par la mer.",
+    "news": "2026-12-25-cuba-trump-decision-deux-semaines-frappes",
+    "sources": [
+      {
+        "short": "Voz",
+        "name": "Voz, « 'We don't know': Trump will evaluate a possible military intervention in Cuba » (25 décembre 2026)",
+        "url": "https://voz.us/en/politics/261225/1001590/we-don-t-know-trump-will-assess-the-possibility-of-military-intervention-in-cuba-in-the-co.html"
+      },
+      {
+        "short": "Nacionale",
+        "name": "Nacionale, « What did Trump say about Cuba on Christmas Eve? » (24 décembre 2026)",
+        "url": "https://www.nacionale.com/en/articles/what-did-trump-say-about-cuba-christmas-eve-military-action-decision-couple-of-weeks"
       }
     ]
   },
@@ -453,6 +504,50 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2027-01-14-nouvelle-zelande-parlement",
+    "date": "2027-01-14",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Wellington, Nouvelle-Zélande",
+    "title": "Nouvelle-Zélande : date limite pour ouvrir le nouveau Parlement",
+    "why": "Sept semaines après les élections, il manque un siège à Christopher Luxon pour gouverner [1]. Sans accord d'ici là, l'équipe sortante continuerait sans pouvoir lancer de grandes dépenses [2].",
+    "news": "2026-12-25-nouvelle-zelande-sans-gouvernement-a-noel",
+    "sources": [
+      {
+        "short": "ABC (Australie)",
+        "name": "ABC News (Australie), « New Zealand's incumbent government fails to secure majority from election result » (27 novembre 2026)",
+        "url": "https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326"
+      },
+      {
+        "short": "News Wire",
+        "name": "News Wire, « No coalition deal before Christmas, Luxon says » (décembre 2026)",
+        "url": "https://newswire.co.nz/2026/12/no-coalition-deal-before-christmas-luxon-new-zealand-government-talks-resume/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-15-imperial-altria-offre-ferme",
+    "date": "2027-01-15",
+    "theme": "fin",
+    "region": "Europe",
+    "place": "Londres, Royaume-Uni",
+    "title": "Tabac : nouvelle date limite pour racheter Imperial Brands",
+    "why": "Altria et Japan Tobacco doivent déposer une offre ferme à 40 livres par action, ou renoncer [1]. Le conseil est prêt à dire oui. Un retrait ferait retomber l'action.",
+    "news": "2026-12-25-imperial-brands-conseil-pret-a-dire-oui",
+    "sources": [
+      {
+        "short": "Imperial Brands",
+        "name": "Imperial Brands, communiqué sur la prolongation du délai (24 décembre 2026)",
+        "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1"
+      },
+      {
+        "short": "Reuters (MarketScreener)",
+        "name": "MarketScreener (Reuters), « Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer » (24 décembre 2026)",
+        "url": "https://www.marketscreener.com/news/imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco-ce7959dbd98af720"
+      }
+    ]
+  },
+  {
     "id": "2027-01-16-nigeria-presidentielle",
     "date": "2027-01-16",
     "theme": "geo",
@@ -471,7 +566,8 @@ window.GEOCO.agenda = [
         "name": "allAfrica, « Africa: All of Africa Today » (22 décembre 2026)",
         "url": "https://allafrica.com/stories/202612220127.html"
       }
-    ]
+    ],
+    "news": "2026-12-25-nigeria-atiku-candidature-cour-appel"
   },
   {
     "id": "2027-01-18-forum-davos",
@@ -514,6 +610,27 @@ window.GEOCO.agenda = [
         "short": "Macrosetup",
         "name": "Macrosetup, « Central bank meeting dates 2027: FOMC, ECB, BoE MPC, RBA »",
         "url": "https://www.macrosetup.com/central-bank-meeting-dates-2027"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-25-ustr-auditions-surcapacites",
+    "date": "2027-01-25",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Washington, États-Unis",
+    "title": "Droits de douane : Washington ouvre ses auditions sur 14 économies",
+    "why": "Les entreprises viendront défendre ou attaquer de nouvelles taxes visant notamment l'Union européenne, la Chine et l'Inde [1][2]. Si elles sont adoptées, les exportateurs européens paieront plus cher l'accès au marché américain.",
+    "sources": [
+      {
+        "short": "Federal Register (.gov)",
+        "name": "Federal Register, avis sur l'enquête « Section 301 » visant l'Union européenne (3 décembre 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      {
+        "short": "BakerHostetler",
+        "name": "BakerHostetler, « USTR Proposes New Section 301 Tariffs on Imports from 14 Economies; Comments Due Jan. 5 » (décembre 2026)",
+        "url": "https://www.bakerlaw.com/insights/ustr-proposes-new-section-301-tariffs-on-imports-from-14-economies-comments-due-jan-5/"
       }
     ]
   },
@@ -602,32 +719,6 @@ window.GEOCO.agenda = [
         "short": "Börse Global",
         "name": "Börse Global, « Commerzbank Aktie: UniCredit will kräftig Stellen abbauen » (décembre 2026)",
         "url": "https://www.boerse-global.de/commerzbank-aktie-unicredit-will-kraeftig-stellen-abbauen/846684"
-      }
-    ]
-  },
-  {
-    "id": "2027-02-28-vietnam-enquete-301",
-    "date": "2027-02-28",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Washington",
-    "title": "Washington doit trancher sur l'enquête commerciale visant le Vietnam (propriété intellectuelle)",
-    "why": "Les États-Unis ont repoussé de trois mois, au 28 février 2027, leur décision dans l'enquête « section 301 » sur la propriété intellectuelle au Vietnam [1][2]. Le Vietnam est déjà visé par une autre procédure, annoncée le 25 novembre, qui propose jusqu'à 35 % de droits de douane supplémentaires [3] : la menace sur ses exportations vers les États-Unis grandit.",
-    "sources": [
-      {
-        "short": "Federal Register",
-        "name": "Federal Register, « Notice of Determination To Extend Section 301 Investigation of Vietnam's Acts, Policies, and Practices Related to Intellectual Property Protection and Enforcement » (10 nov. 2026)",
-        "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22868/notice-of-determination-to-extend-section-301-investigation-of-vietnams-acts-policies-and-practices"
-      },
-      {
-        "short": "EY",
-        "name": "EY Tax News, « USTR extends Section 301 investigation into Vietnam's intellectual property practices; determinations now due by 28 February 2027 »",
-        "url": "https://taxnews.ey.com/news/2026-2406-ustr-extends-section-301-investigation-into-vietnams-intellectual-property-practices-determinations-now-due-by-28-february-2027"
-      },
-      {
-        "short": "USTR",
-        "name": "USTR, « USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors » (25 nov. 2026)",
-        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
       }
     ]
   }

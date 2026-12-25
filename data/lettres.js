@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-25",
+    "file": "lettres/2026-12-25.pdf",
+    "titles": [
+      "Puces : Trump va signer la loi qui vise la Chine, Pékin réfléchit à couper les terres rares",
+      "Au large d'Oman, un pétrolier frappé à l'ancre : deux marins indiens disparus, et le baril ne bouge presque plus",
+      "Attaquer Cuba ou non : Trump se donne deux semaines, l'île passe Noël sans courant ni médicaments"
+    ],
+    "fileDark": "lettres/2026-12-25-sombre.pdf"
+  },
+  {
     "date": "2026-12-24",
     "file": "lettres/2026-12-24.pdf",
     "titles": [
