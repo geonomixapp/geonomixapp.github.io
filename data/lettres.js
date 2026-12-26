@@ -2,6 +2,16 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.lettres = [
   {
+    "date": "2026-12-26",
+    "file": "lettres/2026-12-26.pdf",
+    "titles": [
+      "La Finlande abat un missile de croisière très probablement russe, chargé d'explosifs, après 35 minutes de poursuite",
+      "Une heure après la fin de la trêve de Noël, des missiles russes frappent Kiev et font au moins 11 blessés",
+      "13 drones, 700 millions de dollars de pertes : l'Irak voit ses pétroliers attaqués et demande des comptes à l'Iran"
+    ],
+    "fileDark": "lettres/2026-12-26-sombre.pdf"
+  },
+  {
     "date": "2026-12-25",
     "file": "lettres/2026-12-25.pdf",
     "titles": [

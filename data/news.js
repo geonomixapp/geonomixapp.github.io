@@ -17,6 +17,3840 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.news = [
  {
+  "id": "2026-12-26-finlande-abat-missile-croisiere-russe-kh-101",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Helsinki, Finlande",
+    "label": "Finlande",
+    "coords": [
+     24.9384,
+     60.1699
+    ]
+   }
+  ],
+  "title": "La Finlande abat un missile de croisière très probablement russe, chargé d'explosifs, après 35 minutes de poursuite",
+  "summary": "Des avions de chasse finlandais ont abattu mercredi 23 décembre un engin venu de Russie. Vendredi, le président Alexander Stubb a annoncé qu'il s'agissait « très probablement » d'un missile Kh-101 armé. Helsinki a convoqué l'ambassadeur russe. L'OTAN et l'Union européenne dénoncent une violation grave [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg/1280px-Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_%289124238%29.jpg",
+   "alt": "Un avion de chasse F/A-18 Hornet finlandais",
+   "caption": "Un F/A-18 Hornet de l'armée de l'air finlandaise, le modèle qui a abattu le missile, pendant l'exercice Atlantic Trident, le 19 juin 2025",
+   "credit": "Photo : U.S. Air National Guard / Bridget Rossignol, domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "L'engin est resté environ 35 minutes dans le ciel finlandais, suivi par des F/A-18 Hornet, avant d'être abattu au-dessus d'une forêt du centre du pays. Personne n'a été blessé [2][4].",
+   "Selon le général Timo Herranen, il fallait le détruire : il se dirigeait vers un dépôt d'armes, à Haapajärvi [2].",
+   "La ministre des Affaires étrangères, Elina Valtonen, réclame des explications à Moscou sur une violation « grave et exceptionnelle » [1].",
+   "Alexander Stubb précise que rien ne prouve un acte délibéré contre la Finlande, et que le pays n'est pas sous une menace militaire directe [5][4].",
+   "Mark Rutte, le patron de l'OTAN, exprime sa « solidarité totale ». Kaja Kallas, cheffe de la diplomatie européenne, parle d'une « nouvelle provocation irresponsable » [3].",
+   "Moscou n'avait pas encore réagi officiellement vendredi, selon la RTS [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un pays de l'OTAN a dû détruire un missile russe armé au-dessus de son propre sol. Même si c'était une erreur de trajectoire, le résultat aurait pu être très grave si l'engin avait touché le dépôt d'armes.",
+   "Le jour compte. Mercredi 23 décembre, la Russie lançait une grande attaque de missiles contre l'Ukraine, juste avant la trêve. Un Kh-101 est tiré par avion et suit un trajet programmé. Une panne ou un brouillage peut le faire dévier, mais aucune explication n'est confirmée (lecture Geonomix).",
+   "La Finlande partage plus de 1 300 kilomètres de frontière avec la Russie et n'est dans l'OTAN que depuis 2023. Elle a choisi un ton ferme sans crier à la guerre. C'est un équilibre voulu : montrer que l'on tire, et laisser une porte de sortie (lecture Geonomix).",
+   "Pour l'Europe, l'incident pose une question d'argent. Suivre un seul missile a mobilisé des avions de chasse pendant plus d'une demi-heure. Surveiller en permanence toute la frontière orientale demande des radars, des intercepteurs et des milliards d'euros (lecture Geonomix)."
+  ],
+  "forMe": "Il n'y a pas de raison de paniquer : la Finlande elle-même dit ne pas être menacée directement. Mais la France est liée à elle par l'OTAN et l'Union européenne. Ce genre d'épisode pousse les budgets de défense vers le haut, donc pèse sur les autres dépenses.",
+  "figures": [
+   {
+    "value": "35 minutes",
+    "label": "de vol dans le ciel finlandais avant d'être abattu",
+    "src": 2
+   },
+   {
+    "value": "Kh-101",
+    "label": "le missile de croisière russe identifié « très probablement »",
+    "src": 1
+   },
+   {
+    "value": "0",
+    "label": "blessé au sol",
+    "src": 4
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "franceinfo",
+    "name": "franceinfo, « La Finlande convoque l'ambassadeur de la Russie après la “grave et exceptionnelle violation” de son espace aérien » (25 décembre 2026)",
+    "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html"
+   },
+   {
+    "short": "RTBF",
+    "name": "RTBF, « Finlande : l'engin volant abattu mercredi était “probablement” un missile russe chargé d'explosifs selon Helsinki » (25 décembre 2026)",
+    "url": "https://www.rtbf.be/article/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-charge-d-explosifs-selon-helsinki-11834756"
+   },
+   {
+    "short": "Yahoo Actualités (AFP)",
+    "name": "Yahoo Actualités, « L'UE et l'OTAN condamnent la violation de l'espace aérien finlandais par un probable missile russe » (25 décembre 2026)",
+    "url": "https://fr.news.yahoo.com/finlande-lengin-volant-abattu-mercredi-124559141.html"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Finland says it likely shot down an armed Russian cruise missile » (25 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+   },
+   {
+    "short": "RTS",
+    "name": "RTS, « Finlande : le missile abattu était “probablement” russe » (25 décembre 2026)",
+    "url": "https://www.rts.ch/info/monde/2026/article/finlande-le-missile-abattu-etait-probablement-russe-29459112.html"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « Object shot down in Finnish airspace “highly likely” Russian Kh-101 cruise missile, Stubb says » (25 décembre 2026)",
+    "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-ukraine-treve-finie-missiles-kiev",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Kiev, Ukraine",
+    "label": "Ukraine",
+    "coords": [
+     30.5234,
+     50.4501
+    ]
+   }
+  ],
+  "title": "Une heure après la fin de la trêve de Noël, des missiles russes frappent Kiev et font au moins 11 blessés",
+  "summary": "La trêve de Noël entre la Russie et l'Ukraine s'est terminée vendredi 25 décembre à 22 h 01, heure de Paris. Environ une heure plus tard, des missiles balistiques russes ont visé Kiev. L'administration militaire de la ville compte au moins 11 blessés. Moscou n'a pas voulu prolonger la pause [1][2][3].",
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Residential_building_in_Kyiv_%28Shevchenkivskyi_District%29_after_Russian_attack%2C_2024-07-08_%2805%29.jpg",
+   "alt": "Le maire de Kiev devant un immeuble endommagé par une frappe",
+   "caption": "Le maire de Kiev, Vitali Klitschko, devant un immeuble touché par une attaque de missiles russes, le 8 juillet 2024",
+   "credit": "Photo : Administration de la ville de Kiev, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "« La capitale est attaquée par des missiles balistiques. Restez dans les abris ! », a écrit le maire de Kiev, Vitali Klitschko, sur Telegram [4].",
+   "Un immeuble de cinq étages a été touché dans le quartier de Desnianskyi [5]. Aucun mort n'était signalé dans les premiers bilans [3].",
+   "Le maire a aussi signalé un site d'infrastructure touché. Des milliers de foyers risquent de perdre leur chauffage, en plein hiver [6].",
+   "Volodymyr Zelensky et plusieurs dirigeants européens avaient demandé de garder le cessez-le-feu après Noël. Le président ukrainien voulait une pause sans interruption jusqu'au 7 janvier, le Noël orthodoxe [1][7].",
+   "Le Kremlin a répondu que Vladimir Poutine n'avait reçu « aucune proposition concrète » pour prolonger [1].",
+   "Pendant 48 heures, les grandes attaques avaient nettement diminué. Mais l'Ukraine a compté deux morts dans la région de Donetsk, et l'armée russe a accusé Kiev de 3 210 violations [8][2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la trêve a tenu à peu près le temps prévu, et pas une heure de plus. Les missiles à longue portée se sont tus pendant deux jours, puis sont repartis presque aussitôt. Cela montre que Moscou contrôle bien le rythme de ses frappes, et choisit de les reprendre (lecture Geonomix).",
+   "L'accord, négocié avec l'aide des États-Unis, prévoit trois pauses de deux jours : Noël, le Nouvel An, puis le Noël orthodoxe en janvier [8]. L'idée était de créer de la confiance, étape par étape. Une attaque dès la première heure complique la suite, sans l'annuler : les deux autres dates restent au calendrier.",
+   "L'énergie est au cœur du sujet. Quand une centrale ou un réseau de chaleur est touché en décembre, il faut importer du courant, réparer sous la menace et trouver de l'argent. Une partie de la facture revient aux alliés européens, qui financent l'aide à l'Ukraine (lecture Geonomix).",
+   "Pour les Européens, l'échec de la prolongation est aussi politique. Ils l'avaient réclamée publiquement et n'ont pas été entendus. Les discussions qui comptent passent encore d'abord par Washington et Moscou (lecture Geonomix)."
+  ],
+  "forMe": "Ta facture ne change pas ce matin. Mais tant que la guerre dure, l'Europe achète son gaz plus loin et plus cher, et les budgets de défense grossissent. La prochaine date à surveiller est le 31 décembre : si la deuxième trêve est annulée, l'espoir d'une vraie négociation recule.",
+  "figures": [
+   {
+    "value": "1 heure",
+    "label": "entre la fin de la trêve et les missiles sur Kiev",
+    "src": 2
+   },
+   {
+    "value": "11",
+    "label": "blessés au moins, selon l'administration militaire de Kiev",
+    "src": 3
+   },
+   {
+    "value": "3 210",
+    "label": "violations reprochées à l'Ukraine par l'armée russe",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "31 décembre 2026",
+    "what": "Début prévu de la deuxième trêve de 48 heures, pour le Nouvel An [8]."
+   },
+   {
+    "when": "Vers le 7 janvier 2027",
+    "what": "Troisième pause, pour le Noël orthodoxe [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "RTÉ",
+    "name": "RTÉ, « Christmas ceasefire between Russia and Ukraine ends » (25 décembre 2026)",
+    "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
+   },
+   {
+    "short": "Kyiv Independent",
+    "name": "The Kyiv Independent, « Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends » (26 décembre 2026)",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   },
+   {
+    "short": "GSM Global News",
+    "name": "GSM Global News, « Kyiv Administration Says Russian Missile Attack Injured 11, Hit Apartment Block and Cut Water » (25 décembre 2026)",
+    "url": "https://gsmglobalnews.com/article/d20261225-kyivmissile5.html"
+   },
+   {
+    "short": "CBS News",
+    "name": "CBS News, « Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says » (26 décembre 2026)",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+   },
+   {
+    "short": "World Today Journal",
+    "name": "World Today Journal, « Kyiv Struck by Ballistic Attacks After Christmas Truce Ended, 11 Injured » (26 décembre 2026)",
+    "url": "https://world-today-journal.com/kyiv-struck-ballistic-attacks-christmas-truce-ended-11-injured/"
+   },
+   {
+    "short": "Roya News",
+    "name": "Roya News, « Russian ballistic missiles hit Kyiv after Christmas ceasefire ends » (26 décembre 2026)",
+    "url": "https://en.royanews.tv/news/77635/Russian-ballistic-missiles-hit-Kyiv-after-Christmas-ceasefire-ends"
+   },
+   {
+    "short": "World Today News",
+    "name": "World Today News, « Christmas Truce in Ukraine Over: Russian Raids on Kiev and Disagreements on Extensions » (25 décembre 2026)",
+    "url": "https://www.world-today-news.com/christmas-truce-ukraine-russian-raids-kiev-disagreements-extensions/"
+   },
+   {
+    "short": "NBC News",
+    "name": "NBC News, « Russia-Ukraine Christmas truce ends despite requests for an extension » (25 décembre 2026)",
+    "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-irak-petroliers-bassora-700-millions",
+  "date": "2026-12-26",
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Asie",
+   "Europe"
+  ],
+  "impact": "monde",
+  "geo": [
+   {
+    "name": "Bassora, Irak",
+    "label": "Irak",
+    "coords": [
+     47.7804,
+     30.5085
+    ]
+   }
+  ],
+  "title": "13 drones, 700 millions de dollars de pertes : l'Irak voit ses pétroliers attaqués et demande des comptes à l'Iran",
+  "summary": "Le gouvernement irakien chiffre à environ 700 millions de dollars les dégâts causés par des drones contre des pétroliers près de Bassora depuis la mi-décembre. Le Premier ministre Ali al-Zaidi envoie une délégation à Téhéran. L'Iran accuse les États-Unis, et des élus irakiens contestent le chiffre [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/US_Navy_051111-N-8163B-032_An_oil_tanker_docked_to_the_Al_Basrah_Oil_Terminal_%28ABOT%29_takes_on_crude_oil_in_the_Persian_Gulf.jpg/1280px-US_Navy_051111-N-8163B-032_An_oil_tanker_docked_to_the_Al_Basrah_Oil_Terminal_%28ABOT%29_takes_on_crude_oil_in_the_Persian_Gulf.jpg",
+   "alt": "Un pétrolier amarré à un terminal en mer",
+   "caption": "Un pétrolier charge du brut au terminal d'Al Basrah, au large du sud de l'Irak, le 11 novembre 2005",
+   "credit": "Photo : U.S. Navy / Eben Boothby, domaine public, via Wikimedia Commons"
+  },
+  "points": [
+   "Haider al-Aboudi, porte-parole du gouvernement, parle de 13 drones, tous lancés depuis l'extérieur du pays. Il n'a pas donné le détail des 700 millions [2].",
+   "Le 23 décembre, trois pétroliers ont été visés au large de Bassora : le Floria, le MT Wildbeast et le Stella [4].",
+   "Un responsable de la sécurité a dit à Al Jazeera que les exportations s'étaient arrêtées. Le ministère du Pétrole le conteste [4][5]. Quatre sources portuaires ont assuré à Reuters que les chargements continuaient [3].",
+   "La délégation est menée par Hadi al-Amiri, chef de l'organisation Badr, un mouvement proche de l'Iran. Elle doit établir les « causes et motifs » des attaques [2].",
+   "Le groupe parlementaire de Badr rejette le bilan officiel : selon lui, l'Irak n'a « pas perdu un seul baril » [6].",
+   "Le 15 décembre, Ali al-Zaidi avait ordonné la dissolution de trois brigades liées aux Kataeb Hezbollah, une milice pro-iranienne [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'Irak n'est pas en guerre, mais il en paie le prix. Bagdad répète qu'il ne veut pas être entraîné dans le conflit entre l'Iran, les États-Unis et Israël. Ses navires sont pourtant touchés comme ceux des autres.",
+   "Le pays vit du pétrole : 78 % des recettes de l'État sur les dix premiers mois de 2026, selon le ministère des Finances [5]. En novembre, il exportait environ 3,29 millions de barils par jour, son niveau d'avant-guerre, d'après le cabinet Kpler [8]. Un arrêt de quelques jours suffit à fragiliser les salaires des fonctionnaires.",
+   "Même sans arrêt, les attaques coûtent. Le porte-parole prévient que le transport et l'assurance vont augmenter, et que des acheteurs pourraient hésiter [2]. Pour garder ses clients, l'Irak consent déjà des rabais : 8 dollars par baril sur le Basra Medium et 13 dollars sur le Basra Heavy pour les cargaisons de décembre [9].",
+   "La politique intérieure se mêle à la mer. Le Premier ministre, soutenu par Washington, veut désarmer les milices pro-iraniennes. Envoyer à Téhéran le chef de l'une des plus grandes organisations alliées de l'Iran est un pari : il a l'oreille des Iraniens, mais il n'est pas neutre (lecture Geonomix)."
+  ],
+  "forMe": "L'Irak vend surtout à l'Asie, mais le prix du baril est mondial. Si ses 3 millions de barils par jour manquaient, le litre monterait aussi chez toi. Pour l'instant les bateaux chargent toujours : c'est la raison pour laquelle le baril ne s'est pas envolé (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "700 M$",
+    "label": "les pertes annoncées par Bagdad depuis la mi-décembre",
+    "src": 1
+   },
+   {
+    "value": "78 %",
+    "label": "des recettes de l'État irakien viennent du pétrole",
+    "src": 5
+   },
+   {
+    "value": "3,29 M",
+    "label": "barils exportés par jour en novembre",
+    "src": 8
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Iran International",
+    "name": "Iran International, « Iraq puts tanker attack losses at $700 million ahead of Iran talks » (24 décembre 2026)",
+    "url": "https://www.iranintl.com/en/202612247695"
+   },
+   {
+    "short": "Middle East Online",
+    "name": "Middle East Online, « Attacks on oil tankers deal major blow to Iraqi economy » (décembre 2026)",
+    "url": "https://middle-east-online.com/en/attacks-oil-tankers-deal-major-blow-iraqi-economy"
+   },
+   {
+    "short": "The Arab Weekly",
+    "name": "The Arab Weekly, « Three oil tankers attacked off Basra port as Iraq is caught in regional tensions » (décembre 2026)",
+    "url": "https://thearabweekly.com/three-oil-tankers-attacked-basra-port-iraq-caught-regional-tensions"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Drone attacks target three oil tankers near Basra, Iraq halts oil exports » (23 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+   },
+   {
+    "short": "DroneXL",
+    "name": "DroneXL, « Iraq Couldn't Export Oil, Official Says, After Drones Attack 3 Tankers » (24 décembre 2026)",
+    "url": "https://dronexl.co/2026/12/24/drones-hit-three-tankers-basra-iraq-halts-oil-exports/"
+   },
+   {
+    "short": "Hathalyoum",
+    "name": "Hathalyoum, « Badr bloc challenges Iraq's $700 million tanker loss estimate » (décembre 2026)",
+    "url": "https://en.hathalyoum.net/articles/313235"
+   },
+   {
+    "short": "Iran International",
+    "name": "Iran International, « Why disarming Iraq's militias just got more complicated » (24 décembre 2026)",
+    "url": "https://www.iranintl.com/en/202612240127"
+   },
+   {
+    "short": "Yahoo Finance",
+    "name": "Yahoo Finance, « Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says » (décembre 2026)",
+    "url": "https://finance.yahoo.com/energy/articles/iranian-oil-still-moved-iraq-000000934.html"
+   },
+   {
+    "short": "Iraqi News",
+    "name": "Iraqi News, « Iraq reduces discounts on December oil sales » (décembre 2026)",
+    "url": "https://www.iraqinews.com/iraq/iraq-reduces-discounts-on-december-oil-sales/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-belgique-roi-echec-collectif-sans-budget",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "mix",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Bruxelles, Belgique",
+    "label": "Belgique",
+    "coords": [
+     4.3517,
+     50.8503
+    ]
+   }
+  ],
+  "title": "« Cet échec collectif aurait pu être évité » : le roi des Belges gronde ses partis, le pays entre en 2027 sans budget",
+  "summary": "Dans son discours de Noël du jeudi 24 décembre, le roi Philippe a critiqué les partis au pouvoir, une sévérité rare. Le gouvernement de Bart De Wever est tombé le 12 décembre : ses cinq partis n'ont pas réussi à s'entendre sur 10 milliards d'euros d'économies d'ici à 2029 [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Visit_of_Bart_De_Wever%2C_Belgian_Prime_Minister%2C_to_the_European_Commission.jpg/1280px-Visit_of_Bart_De_Wever%2C_Belgian_Prime_Minister%2C_to_the_European_Commission.jpg",
+   "alt": "Bart De Wever serre la main d'Ursula von der Leyen",
+   "caption": "Bart De Wever, à gauche, avec Ursula von der Leyen à la Commission européenne, à Bruxelles, le 17 mars 2025",
+   "credit": "Photo : Dati Bendo, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "« Je déplore vivement que nous en soyons arrivés là », a dit le roi [4]. Il estime que l'intérêt général est passé après les intérêts des partis et les querelles de personnes [1].",
+   "Il ne nomme personne. Selon la RTBF, il vise surtout les présidents de deux partis : le MR, parti libéral francophone, et Vooruit, les socialistes flamands [1].",
+   "Dans la nuit du 11 au 12 décembre, Conner Rousseau, le chef de Vooruit, avait refusé l'offre « finale » du Premier ministre [5]. Georges-Louis Bouchez dirige le MR [6].",
+   "Le roi a accepté la démission de Bart De Wever le jour même. Son équipe ne gère plus que les affaires courantes [2].",
+   "Les pistes sur la table : des coupes dans la santé et une hausse de la TVA [3].",
+   "Philippe évoque de possibles élections anticipées et prévient que le pays ne peut pas se permettre une longue crise [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : en Belgique, le roi règne mais ne gouverne pas. Quand il hausse le ton en public, c'est que la situation est jugée grave. Il parle au nom de citoyens qu'il décrit comme inquiets pour leur fin de mois, l'intelligence artificielle et la guerre [1].",
+   "Les comptes sont lourds. Le déficit dépasse 5 % du PIB, l'un des plus élevés d'Europe [3]. La Commission européenne attend une dette de 110 % du PIB cette année [3]. Les règles de l'UE fixent la limite à 3 % de déficit, donc l'effort devra venir, avec ou sans ce gouvernement (lecture Geonomix).",
+   "Que se passe-t-il sans budget au 1er janvier ? L'État fonctionne par « douzièmes provisoires » : chaque mois, il dépense un douzième de l'année d'avant [8]. Les salaires et les pensions sont versés, mais aucune nouvelle dépense ni aucune réforme ne démarre.",
+   "La Belgique connaît bien ce scénario. Elle détient le record du monde : 541 jours sans vrai gouvernement en 2010-2011 [2]. Mais avec une dette qui grimpe chaque année, attendre coûte de plus en plus cher (lecture Geonomix)."
+  ],
+  "forMe": "La Belgique est notre voisine, et beaucoup de Français y travaillent ou y font leurs courses. Si la TVA montait, les prix suivraient. Sa crise ressemble aussi à celle de la France : un déficit autour de 5 %, et personne ne veut porter seul les économies.",
+  "figures": [
+   {
+    "value": "10 Md€",
+    "label": "d'économies à trouver d'ici à 2029",
+    "src": 3
+   },
+   {
+    "value": "110 %",
+    "label": "la dette belge attendue cette année, en part du PIB",
+    "src": 3
+   },
+   {
+    "value": "541 jours",
+    "label": "sans gouvernement en 2010-2011, le record du monde",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Sans budget voté, l'État passe aux douzièmes provisoires [8]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "RTBF",
+    "name": "RTBF, « “Cet échec collectif aurait pu être évité” : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir » (24 décembre 2026)",
+    "url": "https://www.rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503"
+   },
+   {
+    "short": "France 24",
+    "name": "France 24, « Belgium government collapses, PM resigns after budget talks fail » (12 décembre 2026)",
+    "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Belgian government collapses as king accepts prime minister's resignation » (12 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+   },
+   {
+    "short": "L'Avenir",
+    "name": "L'Avenir, « Le roi Philippe sur la crise politique dans son discours à l'occasion de Noël et du Nouvel An » (24 décembre 2026)",
+    "url": "https://www.lavenir.net/actu/belgique/2026/12/24/le-roi-philippe-sur-la-crise-politique-dans-son-discours-a-loccasion-de-noel-et-du-nouvel-an-je-deplore-vivement-que-nous-en-soyons-arrives-la-FZKIAHHPIFH4XJHPAOXODDUVCM/"
+   },
+   {
+    "short": "L'Avenir",
+    "name": "L'Avenir, « Comment Bart De Wever a perdu la bataille du budget » (12 décembre 2026)",
+    "url": "https://www.lavenir.net/actu/belgique/2026/12/12/comment-bart-de-wever-a-perdu-la-bataille-du-budget-larizona-face-a-limpossible-compromis-I4TAJ2WLJ5BB3PDQZNJK5USOXA/"
+   },
+   {
+    "short": "L'Avenir",
+    "name": "L'Avenir, « Démission de Bart De Wever, retour aux urnes ou relance de l'Arizona » (13 décembre 2026)",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/13/demission-de-bart-de-wever-retour-aux-urnes-ou-relance-de-larizona-tout-comprendre-dun-week-end-politique-explosif-724M3SOKQRFONPRITE7EWCQQ5Y/"
+   },
+   {
+    "short": "Vie associative",
+    "name": "Vieassociative.be, « Le roi Philippe critique l'échec politique : “Nous ne pouvons pas nous permettre une crise prolongée” » (décembre 2026)",
+    "url": "https://vieassociative.be/actualites/le-roi-philippe-critique-lechec-politique-nous-ne-pouvons-pas-nous-permettre-une-crise-prolongee-discours-de-noel/"
+   },
+   {
+    "short": "Belgium Times",
+    "name": "Belgium Times, « Budget 2027 : la coalition belge au bord de la rupture » (décembre 2026)",
+    "url": "https://belgium-times.be/2026/12/crise-politique-en-belgique-bart-de-wever-joue-lavenir-du-gouvernement-arizona-sur-le-budget-2027/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-serbie-presidentielle-parti-vucic-boycott",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Belgrade, Serbie",
+    "label": "Serbie",
+    "coords": [
+     20.4489,
+     44.7866
+    ]
+   }
+  ],
+  "title": "Serbie : dimanche, le pays élit un président sans Vučić, et son ancien parti demande de rester chez soi",
+  "summary": "Les Serbes votent dimanche 27 décembre pour remplacer Aleksandar Vučić, qui a démissionné le 27 septembre. Trois candidats seulement se présentent. Le favori, l'universitaire Radomir Saicic, est soutenu par le mouvement étudiant. Le SNS, l'ancien parti au pouvoir, appelle au boycott [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg/1280px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg",
+   "alt": "Le Parlement serbe",
+   "caption": "L'Assemblée nationale de Serbie, à Belgrade, le 6 novembre 2023",
+   "credit": "Photo : kallerna, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Face à Radomir Saicic : Ivica Dačić, chef du Parti socialiste et ministre de l'Intérieur par intérim, et l'homme d'affaires Bogoljub Karić [1].",
+   "Le SNS a voté son boycott à l'unanimité le 3 décembre. Aleksandar Vučić demande à ses partisans de ne pas se déplacer [2].",
+   "Aux législatives d'octobre, la liste des étudiants avait gagné 140 sièges sur 250, avec 53,69 % des voix, contre 103 sièges pour celle de Vučić [2].",
+   "Ce vote avait mis fin à 14 ans de domination du SNS [3].",
+   "La vraie inconnue est la participation : 68,9 % en octobre, mais une étude citée par Wikipédia n'en prévoit que 40,1 % dimanche. Aucun minimum n'est exigé pour valider le résultat [2].",
+   "La campagne a été éclipsée par l'explosion de l'usine de munitions de Barič, près de Belgrade, le 12 décembre [4]. Le bilan est d'au moins 11 morts et plus de 1 700 blessés [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le résultat ne fait guère de doute, le chiffre à lire est la participation. Si peu de gens votent, l'ancien parti dira que le nouveau président n'est pas légitime. S'ils viennent en nombre, le mouvement né dans la rue tiendra les deux leviers, le Parlement et la présidence (lecture Geonomix).",
+   "En Serbie, le président a surtout un rôle d'arbitre et de représentant. Mais sous Vučić, c'est lui qui décidait presque tout. L'élection dira si le pouvoir revient au gouvernement et au Parlement, comme le prévoit la Constitution (lecture Geonomix).",
+   "La question de politique étrangère est la plus délicate. La Serbie veut entrer dans l'Union européenne tout en restant proche de la Russie [3]. L'explosion de Barič l'a rendue brûlante : le ministre sortant de la Défense n'écarte pas un sabotage, et l'enquête regarde aussi une erreur humaine [5].",
+   "Pour l'économie, la stabilité compte. Un nouveau gouvernement n'est toujours pas formé [3]. Tant qu'il manque, les grands contrats et les réformes demandées par Bruxelles attendent (lecture Geonomix)."
+  ],
+  "forMe": "La Serbie est un pays candidat à l'Union européenne, au centre des Balkans, où passent des routes, des gazoducs et des migrants. Un pays qui se rapproche de Bruxelles plutôt que de Moscou, c'est un voisinage plus calme pour toute l'Europe.",
+  "figures": [
+   {
+    "value": "3",
+    "label": "candidats seulement pour la présidence",
+    "src": 1
+   },
+   {
+    "value": "140 sièges",
+    "label": "sur 250 pour la liste des étudiants en octobre",
+    "src": 2
+   },
+   {
+    "value": "14 ans",
+    "label": "de domination du SNS terminés en octobre",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "Dimanche 27 décembre 2026",
+    "what": "Jour du vote, premiers résultats attendus dans la soirée [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Balkan Insight",
+    "name": "Balkan Insight, « Serbia Heads to Presidential Polls as Vucic's Once-Dominant Party Boycotts » (25 décembre 2026)",
+    "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/"
+   },
+   {
+    "short": "Wikipédia",
+    "name": "Wikipédia (anglais), « 2026 Serbian presidential election » (consulté le 26 décembre 2026)",
+    "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+   },
+   {
+    "short": "US Muslims (AA)",
+    "name": "USMuslims.com, « EXPLAINER - From street protests to presidential race: What's at stake in Serbia's election? » (décembre 2026)",
+    "url": "https://www.usmuslims.com/explainer-from-street-protests-to-presidential-race-whats-at-stake-in-serbias-389354h.htm"
+   },
+   {
+    "short": "France 24 (AFP)",
+    "name": "France 24, « Serbia's presidential election overshadowed by deadly blast » (25 décembre 2026)",
+    "url": "https://www.france24.com/en/live-news/20261225-serbia-s-presidential-election-overshadowed-by-deadly-blast"
+   },
+   {
+    "short": "Fox News",
+    "name": "Fox News, « Serbia factory explosion kills 11, injures over 1,700, officials say » (décembre 2026)",
+    "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-chine-depenses-2027-sans-chiffre-deficit",
+  "date": "2026-12-26",
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Asie",
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Pékin, Chine",
+    "label": "Chine",
+    "coords": [
+     116.4074,
+     39.9042
+    ]
+   }
+  ],
+  "title": "La Chine promet de dépenser plus en 2027 pour soutenir son économie, mais ne dit pas combien",
+  "summary": "Vendredi 25 décembre, après deux jours de réunion, le ministère chinois des Finances a annoncé une hausse des dépenses publiques en 2027 pour apporter un « soutien fort » à la croissance. Il parle de consommation, de retraites et de garde d'enfants, sans donner le moindre montant [1][2].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Participation_of_Valdis_Dombrovskis%2C_at_the_Autumn_Meetings_of_the_WBG_and_the_IMF_%28P-070633-00-14%29.jpg/1280px-Participation_of_Valdis_Dombrovskis%2C_at_the_Autumn_Meetings_of_the_WBG_and_the_IMF_%28P-070633-00-14%29.jpg",
+   "alt": "Lan Fo'an et Christine Lagarde parmi des responsables financiers",
+   "caption": "Le ministre chinois des Finances, Lan Fo'an, au centre à gauche, près de Christine Lagarde, présidente de la BCE, aux réunions du FMI et de la Banque mondiale, le 16 octobre 2026",
+   "credit": "Photo : Alisa Suwanrumpha, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "La formule officielle : une politique budgétaire « plus proactive et efficace » [1].",
+   "Le ministre Lan Fo'an veut utiliser toute la marge disponible, et mieux surveiller les résultats de chaque dépense [3].",
+   "Au programme : des mesures pour relancer la consommation et l'investissement privé, des aides à l'emploi et à la garde d'enfants, et des retraites relevées [4].",
+   "Les collectivités locales, déjà très endettées, recevront de nouveaux droits à emprunter, mais « de façon mesurée » [4].",
+   "Le ministère n'a publié ni total des dépenses ni objectif de déficit [2]. Ces chiffres sont en général dévoilés au printemps, à la session du Parlement [3].",
+   "Des économistes s'attendent à un déficit d'environ 4 % du PIB, comme cette année ; une agence de notation chinoise avance 4,2 % [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la Chine a promis l'intention, pas le chèque. Pour les marchés et les partenaires commerciaux, c'est le montant qui comptera, et il faudra attendre le printemps pour le connaître.",
+   "Le détail intéressant est la liste des bénéficiaires. Pendant des années, l'argent public chinois est surtout allé aux routes, aux usines et à l'immobilier. Parler de retraites et de garde d'enfants, c'est reconnaître que le problème est du côté des familles, qui épargnent beaucoup et achètent peu (lecture Geonomix).",
+   "L'enjeu est mondial. Si les Chinois consomment peu, leurs usines vendent leur surplus à l'étranger, à bas prix. C'est l'une des raisons des droits de douane et des enquêtes contre leurs voitures, leur acier et leurs panneaux solaires (lecture Geonomix).",
+   "L'annonce tombe dans un moment tendu. Le même jour, le porte-parole de la diplomatie, Guo Jiakun, a promis des « contre-mesures résolues » si Washington n'arrête pas sa loi sur les puces [6]. Compter sur ses propres consommateurs est aussi une façon de se préparer à vendre moins aux Américains (lecture Geonomix)."
+  ],
+  "forMe": "Si la relance marche, les marques françaises de luxe, de vin ou de cosmétiques vendront un peu plus en Chine. Si elle échoue, davantage de produits chinois bon marché chercheront preneur en Europe : bien pour ton panier, moins bien pour les usines d'ici.",
+  "figures": [
+   {
+    "value": "0 chiffre",
+    "label": "publié sur les dépenses ou le déficit de 2027",
+    "src": 2
+   },
+   {
+    "value": "≈ 4 %",
+    "label": "le déficit attendu par des économistes, en part du PIB",
+    "src": 5
+   },
+   {
+    "value": "2 jours",
+    "label": "de réunion au ministère des Finances",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "role-etat",
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Printemps 2027",
+    "what": "La session annuelle du Parlement, où Pékin dévoile en général ses chiffres de déficit et de dépenses [3]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Reuters (Investing.com)",
+    "name": "Investing.com (Reuters), « China plans to boost spending next year to prop up economy » (25 décembre 2026)",
+    "url": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062"
+   },
+   {
+    "short": "Reuters (Yahoo Finance)",
+    "name": "Yahoo Finance (Reuters), « China plans to boost spending next year to prop up economy » (25 décembre 2026)",
+    "url": "https://finance.yahoo.com/economy/policy/articles/china-plans-boost-spending-next-043244656.html"
+   },
+   {
+    "short": "GazeWire",
+    "name": "GazeWire, « China finance ministry flags higher 2027 spending » (décembre 2026)",
+    "url": "https://gazewire.com/economy/china-s-finance-ministry-signals-higher-spending-in-2027-to-support-growth"
+   },
+   {
+    "short": "The Private Banker",
+    "name": "The Private Banker, « China Pledges Higher Fiscal Spending in 2027 but Sets No Deficit Target » (25 décembre 2026)",
+    "url": "https://leprivatebanker.com/2026/12/25/china-pledges-higher-fiscal-spending-in-2027-but-sets-no-deficit-target-promising-measured-local-debt-quotas-and-higher-pensions/"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « China's Central Economic Work Conference Sets 2027 Fiscal Tone: Deficit Ratio Held at 4% » (décembre 2026)",
+    "url": "https://finance.biggo.com/news/6842e693-2dd1-4aab-b66f-81eefa313941"
+   },
+   {
+    "short": "Ministère chinois des Affaires étrangères",
+    "name": "Ministère chinois des Affaires étrangères, conférence de presse de Guo Jiakun (25 décembre 2026)",
+    "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261225_12086533.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-france-1er-janvier-timbre-gaz-smic",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Paris, France",
+    "label": "France",
+    "coords": [
+     2.3522,
+     48.8566
+    ]
+   }
+  ],
+  "title": "Timbre à 1,67 euro, gaz à +3,9 %, Smic inchangé : ce que le 1er janvier va changer pour ton budget",
+  "summary": "Dans six jours, plusieurs tarifs montent en France. La lettre verte passe de 1,52 à 1,67 euro. Le prix repère du gaz, publié par la Commission de régulation de l'énergie, augmente de 3,9 %. Le Smic, lui, ne bouge pas : il a déjà été relevé le 1er décembre [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ault_%28Fr-80%29%2C_bo%C3%AEte_aux_Lettres_de_La_Poste_en_2021.jpg/1280px-Ault_%28Fr-80%29%2C_bo%C3%AEte_aux_Lettres_de_La_Poste_en_2021.jpg",
+   "alt": "Une boîte aux lettres jaune de La Poste",
+   "caption": "Une boîte aux lettres de La Poste à Ault, dans la Somme, le 9 septembre 2021",
+   "credit": "Photo : Pierre André Leclercq, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "La Poste augmente ses tarifs de 6,73 % en moyenne. Le timbre vert prend 15 centimes, soit presque 10 % [1][4].",
+   "Un timbre déjà acheté reste valable après la hausse, sans supplément ni date limite [4]. L'offre « Mon Timbre en Ligne » reste 4 centimes moins chère [5].",
+   "Pour le gaz, le prix repère atteint 214,37 euros le mégawattheure, contre 206,26 en décembre. C'est la cinquième hausse de suite, mais la plus petite des cinq [2][6].",
+   "La Commission estime le surcoût à environ 12 euros en moyenne sur la facture de janvier, pour les contrats indexés sur ce prix [7]. Les offres à prix fixe ne sont pas touchées [7].",
+   "Le Smic reste à 12,51 euros brut de l'heure. Il avait gagné 1,6 % le 1er décembre, une avance sur la hausse habituelle de janvier [3].",
+   "Les retraites de base doivent augmenter de 1,8 %, selon plusieurs guides pratiques [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les prix fixés par des autorités montent plus vite que les revenus. Le timbre prend près de 10 %, le gaz près de 4 %, et le Smic a gagné 1,6 %. Ce sont de petites sommes, mais elles tombent toutes le même jour.",
+   "Pourquoi le timbre grimpe-t-il autant ? La Poste doit desservir toutes les adresses, avec presque les mêmes coûts, alors que les Français envoient de moins en moins de lettres. Moins de timbres vendus, donc chaque timbre doit rapporter plus (lecture Geonomix).",
+   "Pour le gaz, la guerre au Moyen-Orient pèse sur les prix de gros. Mais une partie de la hausse de janvier est française : le coût des certificats de biogaz, que les fournisseurs doivent acheter pour verdir leur gaz, passe de 0,41 à 1,62 euro par mégawattheure [2].",
+   "Le Smic a bougé en avance à cause de l'inflation. En France, dès que les prix ont assez monté depuis la dernière hausse, le salaire minimum est relevé automatiquement, sans attendre janvier. C'est une protection, mais elle arrive toujours après les prix (lecture Geonomix)."
+  ],
+  "forMe": "Deux gestes utiles avant jeudi soir. Si tu envoies du courrier, achète tes timbres verts maintenant : ils resteront valables. Si tu te chauffes au gaz, regarde sur ta facture si ton contrat est « indexé » ou « à prix fixe » : seul le premier augmente.",
+  "figures": [
+   {
+    "value": "1,67 €",
+    "label": "le timbre vert, contre 1,52 € aujourd'hui",
+    "src": 1
+   },
+   {
+    "value": "+3,9 %",
+    "label": "le prix repère du gaz en janvier",
+    "src": 2
+   },
+   {
+    "value": "12,51 €",
+    "label": "le Smic horaire brut, inchangé",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er janvier 2027",
+    "what": "Entrée en vigueur des nouveaux tarifs de La Poste et du gaz [1][2]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "ICI (Radio France)",
+    "name": "ICI, Radio France, « La Poste va augmenter le prix des timbres et des colis de 6,73 % en 2027 » (juillet 2026)",
+    "url": "https://www.ici.fr/infos/economie-social/la-poste-va-augmenter-le-prix-des-timbres-et-des-colis-de-6-73-en-2027-2670231?at_locale=29"
+   },
+   {
+    "short": "JeChange",
+    "name": "JeChange, « Prix du gaz : +3,9 % au 1er janvier 2027, 5e hausse d'affilée et nouveau record à 214 €/MWh selon la CRE » (décembre 2026)",
+    "url": "https://www.jechange.fr/energie/gaz/news/prix-repere-gaz-3-9-pourcent-1er-janvier-2027-facture-chauffage"
+   },
+   {
+    "short": "Le JDF",
+    "name": "Le JDF, « Ce qui change au 1er janvier 2027 : Smic, retraites, timbre, DPE, impôts » (décembre 2026)",
+    "url": "https://lejdf.fr/ce-qui-change-au-1er-janvier-2027/"
+   },
+   {
+    "short": "Tout sur mes finances",
+    "name": "Tout sur mes finances, « Prix du timbre : la lettre verte à 1,67 euro en 2027, soit +9,9 % » (2026)",
+    "url": "https://www.toutsurmesfinances.com/actualites/a/prix-du-timbre-la-lettre-verte-a-167-euro-en-2027-soit-99"
+   },
+   {
+    "short": "Selectra",
+    "name": "Selectra, « La Poste augmente la lettre verte de 9,9 % au 1er janvier : les timbres qui échappent à la hausse » (décembre 2026)",
+    "url": "https://selectra.info/finance/actualites/marche/prix-timbre-1er-janvier-2027-lettre-verte"
+   },
+   {
+    "short": "Choisir.com",
+    "name": "Choisir.com, « Prix du gaz : +3,9 % au 1er janvier 2027, une cinquième hausse consécutive » (décembre 2026)",
+    "url": "https://www.choisir.com/energie/actualites/222983/prix-du-gaz-plus39-au-1er-janvier-2027-une-cinquieme-hausse-consecutive"
+   },
+   {
+    "short": "Europe Business News",
+    "name": "Europe Business News, « Hausse prix du gaz : +3,9 % au 1er janvier 2027 » (11 décembre 2026)",
+    "url": "https://europe-business-news.com/11/12/2026/hausse-prix-gaz-janvier-2027-prix-repere-cre/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-france-eurocast-vaulx-en-velin-dsbj-88-emplois",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Vaulx-en-Velin, France",
+    "label": "France",
+    "coords": [
+     4.9186,
+     45.7786
+    ]
+   }
+  ],
+  "title": "Près de Lyon, une fonderie de 88 salariés va fermer : son propriétaire chinois avait promis de garder tous les emplois",
+  "summary": "À Vaulx-en-Velin, dans le Rhône, l'usine Eurocast Lyon doit fermer d'ici à trois mois et 88 postes disparaître. La direction accuse la perte d'un client, l'allemand ZF. Les salariés rappellent la promesse du groupe chinois DSBJ, qui avait racheté l'entreprise en 2025 [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vaulx-en-Velin_mairie.JPG/1280px-Vaulx-en-Velin_mairie.JPG",
+   "alt": "La mairie de Vaulx-en-Velin",
+   "caption": "L'hôtel de ville de Vaulx-en-Velin, près de Lyon, la commune où se trouve l'usine, le 6 février 2012",
+   "credit": "Photo : Camster, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "points": [
+   "L'annonce date du 9 décembre, à deux semaines de Noël. Eurocast Lyon fabrique des pièces en aluminium pour l'automobile [2].",
+   "Le contrat avec ZF, un géant allemand des pièces détachées, représentait environ 70 % du chiffre d'affaires du site [1].",
+   "DSBJ avait repris GMD, la maison mère d'Eurocast, en s'engageant à maintenir l'emploi et l'activité pendant au moins deux ans, selon les salariés [3].",
+   "Le candidat communiste à la présidentielle, Fabien Roussel, a écrit au ministre de l'Industrie pour que l'État fasse respecter ces engagements [1].",
+   "Les syndicats craignent pour cinq autres sites Eurocast en France [3].",
+   "Une mobilisation est prévue le 7 janvier, jour de la première réunion sur le plan social [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : un seul client faisait vivre l'usine. Quand 70 % des ventes dépendent d'un contrat, le perdre revient à fermer. C'est la fragilité de beaucoup de sous-traitants de l'automobile, qui travaillent pour deux ou trois grands noms (lecture Geonomix).",
+   "L'affaire pose une question plus large : que vaut une promesse de rachat ? Le repreneur d'une entreprise en difficulté s'engage souvent sur l'emploi pour convaincre l'État et les juges. Si la promesse n'est pas écrite avec des pénalités, il est difficile de la faire respecter (lecture Geonomix).",
+   "Le secteur entier recule. Renault a annoncé en novembre 1 090 départs volontaires en France, sur dix usines et un centre d'ingénierie [4]. Bosch ferme le 31 décembre son usine d'Yzeure, dans l'Allier, qui compte 265 salariés [5].",
+   "Les raisons s'additionnent : moins de voitures vendues qu'avant, des moteurs électriques qui demandent moins de pièces en fonderie, une énergie chère. Une fonderie d'aluminium consomme beaucoup de gaz et d'électricité, deux factures qui ont grimpé avec la guerre (lecture Geonomix)."
+  ],
+  "forMe": "Si tu travailles pour un sous-traitant, regarde qui sont ses clients et combien il en a : c'est souvent plus parlant que les bénéfices. Et si ton entreprise change de mains, demande au comité social et économique si les engagements sur l'emploi sont écrits, et pour combien de temps.",
+  "figures": [
+   {
+    "value": "88",
+    "label": "postes supprimés à Vaulx-en-Velin",
+    "src": 1
+   },
+   {
+    "value": "70 %",
+    "label": "des ventes du site dépendaient d'un seul client, ZF",
+    "src": 1
+   },
+   {
+    "value": "2 ans",
+    "label": "de maintien de l'emploi promis en 2025, selon les salariés",
+    "src": 3
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "7 janvier 2027",
+    "what": "Première réunion sur le plan social et rassemblement devant l'usine [2]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Lyon Capitale",
+    "name": "Lyon Capitale, « Fermeture d'Eurocast à Vaulx-en-Velin : Fabien Roussel interpelle le ministre de l'Industrie » (décembre 2026)",
+    "url": "https://www.lyoncapitale.fr/actualite/fermeture-deurocast-a-vaulx-en-velin-fabien-roussel-interpelle-le-ministre-de-lindustrie"
+   },
+   {
+    "short": "Lyon Mag",
+    "name": "Lyon Mag, « Vaulx-en-Velin : fermeture de GMD Eurocast, 88 salariés » (décembre 2026)",
+    "url": "https://www.lyonmag.com/article/155630/vaulx-en-velin-fonderie-gmd-eurocast-va-fermer-88-salaries-incertitude"
+   },
+   {
+    "short": "News Minimalist",
+    "name": "News Minimalist, « Eurocast Lyon foundry near Lyon to close, 88 jobs lost as workers protest broken promises » (décembre 2026)",
+    "url": "https://www.newsminimalist.com/articles/eurocast-lyon-foundry-near-lyon-to-close-88-jobs-lost-as-workers-protest-broken-promises-af21d400"
+   },
+   {
+    "short": "Syndicalisme Hebdo (CFDT)",
+    "name": "Syndicalisme Hebdo, « Renault va supprimer 1 090 emplois en France » (novembre 2026)",
+    "url": "https://www.syndicalismehebdo.fr/article/renault-va-supprimer-1-090-emplois-en-france"
+   },
+   {
+    "short": "Boursorama (AFP)",
+    "name": "Boursorama (AFP), « Équipements auto : Bosch France ferme une usine de 265 salariés » (21 janvier 2026)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/equipements-auto-bosch-france-ferme-une-usine-de-265-salaries-1eedb6fa65d2fb401d8838876c0af25f"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-yemen-ras-isa-navire-carburant-frappe",
+  "date": "2026-12-26",
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Ras Isa, Yémen",
+    "label": "Yémen",
+    "coords": [
+     42.67,
+     15.12
+    ]
+   }
+  ],
+  "title": "Yémen : un navire de carburant bombardé dans le port de Ras Isa, les Houthis menacent les ports saoudiens",
+  "summary": "Vendredi 25 décembre, une frappe aérienne a touché un navire qui déchargeait du carburant à Ras Isa, sur la mer Rouge. La télévision des Houthis annonce deux morts et dix blessés et accuse l'Arabie saoudite. Riyad nie avoir visé des civils [1][2][3].",
+  "points": [
+   "Ras Isa, dans la province d'Hodeïda, est la grande porte d'entrée du carburant pour les zones tenues par les Houthis, dont la capitale Sanaa [1].",
+   "L'identité de l'avion n'est pas établie de façon indépendante, et le bilan vient seulement des Houthis [4].",
+   "Le 19 décembre, la coalition menée par Riyad avait déjà frappé trois navires accusés de contrebande vers ce port [5].",
+   "Les Houthis avaient alors menacé tous les ports saoudiens de la mer Rouge, dont Jeddah, et demandé aux armateurs de « retirer immédiatement leurs navires » [5][6].",
+   "Selon des médias yéménites, les frappes répétées ont forcé le port à arrêter ses activités [4].",
+   "Sur terre, l'armée gouvernementale dit avoir repoussé des attaques autour de Taëz, une grande ville du sud-ouest. Les Houthis, eux, parlent d'avancées. Des familles s'abritent dans des écoles [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les deux camps se battent désormais autour des ports. Riyad veut couper le carburant des Houthis. Les Houthis menacent en retour ce qui compte le plus pour l'Arabie saoudite : ses exportations et ses importations par la mer Rouge.",
+   "Le moment est mal choisi pour le commerce. Avec Ormuz sous tension à l'est, la mer Rouge est la sortie de secours du pétrole saoudien. Un oléoduc traverse le pays d'est en ouest pour éviter le détroit, et les Houthis affirment avoir visé l'une de ses stations de pompage le 20 décembre [6].",
+   "Pour les Yéménites, couper Ras Isa a un effet immédiat. Sans carburant, les camions de nourriture ne roulent pas, les pompes à eau s'arrêtent et les hôpitaux perdent leurs générateurs (lecture Geonomix).",
+   "L'histoire bégaie. En avril 2025, les États-Unis avaient déjà bombardé ce même terminal [1]. Cela n'avait pas fait plier les Houthis, qui ont pris en septembre 2026 des zones stratégiques sur la côte de la mer Rouge [5]."
+  ],
+  "forMe": "Une grande partie de ce que l'Europe achète à l'Asie passe normalement par la mer Rouge. Si les ports saoudiens étaient touchés, le transport et le pétrole coûteraient plus cher, et tu le verrais à la pompe quelques semaines plus tard (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "2 morts",
+    "label": "et 10 blessés, selon la télévision des Houthis",
+    "src": 2
+   },
+   {
+    "value": "3 navires",
+    "label": "déjà frappés le 19 décembre par la coalition",
+    "src": 5
+   },
+   {
+    "value": "Avril 2025",
+    "label": "la précédente frappe, américaine, sur ce terminal",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Air strike hits Yemen fuel port as Houthis claim gains in Taiz » (25 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+   },
+   {
+    "short": "The Times of Israel",
+    "name": "The Times of Israel, « Houthi media reports two people killed in Saudi strike on vessel unloading fuel at Yemen port » (25 décembre 2026)",
+    "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+   },
+   {
+    "short": "The New Arab",
+    "name": "The New Arab, « Vessel struck at Yemen's Ras Isa port » (25 décembre 2026)",
+    "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
+   },
+   {
+    "short": "Newsy Today",
+    "name": "Newsy Today, « An Air Strike Hit a Fuel Vessel at Yemen's Ras Isa Port on Friday » (25 décembre 2026)",
+    "url": "https://www.newsy-today.com/air-strike-hit-fuel-vessel-yemens-ras-isa-port/"
+   },
+   {
+    "short": "Reuters (US News)",
+    "name": "US News (Reuters), « Yemen's Houthis Threaten Saudi Ports After Ras Isa Operation » (19 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+   },
+   {
+    "short": "Tempo",
+    "name": "Tempo, « Houthis Attack Saudi Arabia's Oil Pipeline, Warn Red Sea Ports » (décembre 2026)",
+    "url": "https://en.tempo.co/read/2126084/houthis-attack-saudi-arabias-oil-pipeline-warn-red-sea-ports"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-turquie-s-400-indonesie-f-35",
+  "date": "2026-12-26",
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Asie",
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Ankara, Turquie",
+    "label": "Turquie",
+    "coords": [
+     32.8597,
+     39.9334
+    ]
+   },
+   {
+    "name": "Jakarta, Indonésie",
+    "label": "Indonésie",
+    "coords": [
+     106.8272,
+     -6.1754
+    ]
+   }
+  ],
+  "title": "La Turquie se débarrasse de ses missiles russes S-400 pour récupérer les F-35 américains, direction l'Indonésie, qui dément",
+  "summary": "Selon l'agence Reuters, la Turquie commence à envoyer ses systèmes antiaériens russes S-400 vers l'Indonésie. C'est la condition posée par Washington pour lui vendre de nouveau l'avion F-35. Ankara confirme s'en séparer, sans dire où. Jakarta nie tout achat et toute livraison [1][2][3].",
+  "points": [
+   "Reuters cite deux personnes informées, dont un responsable américain [1].",
+   "Le ministère turc de la Défense dit avoir lancé la procédure pour céder les S-400, sans donner ni destination ni calendrier [1].",
+   "La chaîne CNN Türk affirme que les premiers éléments ont été chargés sur un bateau en partance pour l'Indonésie [3].",
+   "La Russie, qui a fabriqué ces missiles, doit donner son accord à tout transfert [2].",
+   "L'achat des S-400 en 2019 avait coûté cher à Ankara : des sanctions américaines et l'exclusion du programme F-35 [2].",
+   "Six F-35 construits pour la Turquie attendent toujours dans un hangar aux États-Unis. Avant toute vente, le secrétaire d'État Marco Rubio doit certifier au Congrès que les S-400 sont partis [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : c'est peut-être la fin d'une brouille de sept ans dans l'OTAN. La Turquie avait choisi un bouclier russe, Washington l'avait punie. Aujourd'hui, elle rend le bouclier pour ravoir l'avion.",
+   "Pourquoi l'un empêche-t-il l'autre ? Le F-35 est conçu pour être presque invisible aux radars. Si un pays exploite à la fois l'avion et le radar russe, Moscou pourrait apprendre à le repérer. C'est l'argument américain depuis 2019 (lecture Geonomix).",
+   "L'accord de Moscou serait le plus surprenant. La Russie perdrait un symbole, mais garderait un client, car des S-400 demandent des pièces et des techniciens russes. Pour l'Indonésie, le risque est de tomber à son tour sous les sanctions américaines, ce qui peut expliquer son démenti (lecture Geonomix).",
+   "Pour l'industrie, l'enjeu se compte en milliards. La Turquie fabriquait des pièces du F-35 avant 2019. Elle développe aussi son propre avion de chasse. Récupérer le F-35 renforcerait son armée de l'air face à la Grèce et à Israël, deux pays qui l'ont ou l'attendent (lecture Geonomix)."
+  ],
+  "forMe": "La Turquie garde l'entrée de la mer Noire et possède l'une des plus grandes armées de l'OTAN. Si elle se rapproche de Washington, l'alliance qui protège aussi la France est plus solide. Mais la Grèce, membre de l'Union européenne, verra d'un mauvais œil des F-35 turcs.",
+  "figures": [
+   {
+    "value": "2019",
+    "label": "l'achat des S-400, puis l'exclusion du programme F-35",
+    "src": 2
+   },
+   {
+    "value": "6",
+    "label": "F-35 déjà construits pour la Turquie, stockés aux États-Unis",
+    "src": 2
+   },
+   {
+    "value": "2 accords",
+    "label": "encore nécessaires : celui de Moscou et le feu vert américain",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "sanctions"
+  ],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Lockheed Martin",
+     "ticker": "LMT",
+     "why": "Le fabricant du F-35 retrouverait un client de poids si la vente est autorisée [2]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Reuters (US News)",
+    "name": "US News (Reuters), « Turkey to Begin Transfer of Russian S-400s to Indonesia in Coming Hours, Sources Say » (24 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-24/turkey-set-to-transfer-russian-s-400-missile-systems-to-indonesia-sources-say"
+   },
+   {
+    "short": "The Arab Weekly",
+    "name": "The Arab Weekly, « Turkey to begin transfer of Russian S-400s to Indonesia clearing way for F35 deal » (décembre 2026)",
+    "url": "https://thearabweekly.com/turkey-begin-transfer-russian-s-400s-indonesia-clearing-way-f35-deal"
+   },
+   {
+    "short": "Clash Report",
+    "name": "Clash Report, « Türkiye Set to Start S-400 Transfer to Indonesia, Reuters Reports » (décembre 2026)",
+    "url": "https://clashreport.com/defense/articles/turkiye-set-to-start-moving-s-400s-to-indonesia-within-hours-reuters-reports-3bqoon345vg"
+   },
+   {
+    "short": "Al-Monitor",
+    "name": "Al-Monitor, « Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say » (décembre 2026)",
+    "url": "https://www.al-monitor.com/originals/2026/12/turkey-begin-transfer-russian-s-400s-indonesia-coming-hours-sources-say"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-gaza-hamas-trois-mois-pour-desarmer",
+  "date": "2026-12-26",
+  "region": "Moyen-Orient",
+  "theme": "geo",
+  "zones": [
+   "Moyen-Orient",
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Gaza, Territoires palestiniens",
+    "label": "Gaza",
+    "coords": [
+     34.4668,
+     31.5017
+    ]
+   }
+  ],
+  "title": "Gaza : Israël donne au Hamas trois à quatre mois pour rendre ses armes, sinon la guerre reprendra",
+  "summary": "Le nouveau gouvernement israélien fixe une échéance au Hamas. Le ministre de la Défense, Avigdor Liberman, a exigé un désarmement complet en trois mois. Des médias parlent d'un délai de quatre mois pour le Premier ministre Gadi Eisenkot, et de la date du 15 avril. Le Hamas refuse [1][2][3].",
+  "points": [
+   "Avigdor Liberman a posé son délai le 20 décembre devant les envoyés du « Conseil de paix », l'organisme international chargé d'appliquer le plan pour Gaza. Passé ce délai, Israël agira « par tous les moyens » [1][4].",
+   "Nikolaï Mladenov, l'envoyé du Conseil, a salué une discussion « ouverte et franche », sans reprendre la date à son compte [4].",
+   "Après la rencontre entre Donald Trump et Gadi Eisenkot, le Conseil a répété que le Hamas devait rendre toutes ses armes, et que la voie diplomatique n'aurait qu'un temps limité [5].",
+   "« Il n'y a pas de situation » où le Hamas resterait à Gaza, a dit Gadi Eisenkot au président américain [6].",
+   "Une réoccupation de la ville de Gaza serait envisagée en cas d'échec [2].",
+   "Un responsable du Hamas dénonce « un mépris flagrant de tout ce qui a été convenu » [3]. Le mouvement dit qu'Israël ne peut pas choisir les articles du plan qui l'arrangent [1]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : il y a une menace, mais pas encore de date claire. Trois mois pour l'un, quatre pour l'autre, le 15 avril pour des médias : ce flou laisse une marge pour négocier, et un risque de malentendu (lecture Geonomix).",
+   "Le désarmement est la clé du plan, et son point faible. Personne n'a encore pris la place du Hamas sur le terrain : la force internationale de stabilisation prévue pour Gaza n'est toujours pas déployée [1]. Demander à un groupe armé de rendre ses fusils sans dire qui protégera les habitants est très difficile (lecture Geonomix).",
+   "Pour Israël, l'ultimatum a aussi un usage intérieur. Gadi Eisenkot vient d'arriver au pouvoir et ses adversaires bloquaient Tel-Aviv il y a une semaine. Se montrer ferme sur Gaza le protège de l'accusation de faiblesse (lecture Geonomix).",
+   "L'économie est concernée. Une reprise de la guerre rappellerait des milliers de réservistes, donc des salariés, et retarderait la reconstruction. Elle pousserait aussi les alliés de l'Iran à reprendre leurs attaques, au moment où le Golfe est déjà en feu (lecture Geonomix)."
+  ],
+  "forMe": "Une guerre qui reprend à Gaza, c'est plus de tensions dans toute la région, donc plus de risques sur le pétrole et les vols vers l'est de la Méditerranée. C'est aussi une aide humanitaire à financer : la France et l'Europe en paient une part.",
+  "figures": [
+   {
+    "value": "3 mois",
+    "label": "le délai donné par le ministre de la Défense",
+    "src": 1
+   },
+   {
+    "value": "4 mois",
+    "label": "le délai évoqué pour le Premier ministre",
+    "src": 2
+   },
+   {
+    "value": "15 avril",
+    "label": "la date limite citée par des médias",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "20 mars 2027",
+    "what": "Fin des trois mois fixés par Avigdor Liberman le 20 décembre [1]."
+   },
+   {
+    "when": "15 avril 2027",
+    "what": "Date limite rapportée par d'autres médias [3]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "The Defense Post",
+    "name": "The Defense Post, « Israel Gives Hamas Three Months to Disarm or Face Military Action » (21 décembre 2026)",
+    "url": "https://thedefensepost.com/2026/12/21/israel-hamas-three-months-disarm/"
+   },
+   {
+    "short": "Middle East Eye",
+    "name": "Middle East Eye, « Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months » (décembre 2026)",
+    "url": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart"
+   },
+   {
+    "short": "Newsy Today",
+    "name": "Newsy Today, « Israeli Leaders Set April 15 Deadline for Hamas Disarmament » (décembre 2026)",
+    "url": "https://www.newsy-today.com/israeli-leaders-april-15-deadline-hamas-disarmament/"
+   },
+   {
+    "short": "The Spokesman-Review",
+    "name": "The Spokesman-Review, « Israel gives Hamas three months to disarm or face action » (20 décembre 2026)",
+    "url": "https://www.spokesman.com/stories/2026/dec/20/israel-gives-hamas-three-months-to-disarm-or-face-/"
+   },
+   {
+    "short": "Israel National News",
+    "name": "Israel National News, « Board of Peace insists: Hamas must disarm one way or another » (décembre 2026)",
+    "url": "https://www.israelnationalnews.com/news/439329"
+   },
+   {
+    "short": "Middle East Eye",
+    "name": "Middle East Eye, « “No situation” where Hamas will remain in Gaza, Eisenkot tells Trump » (décembre 2026)",
+    "url": "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-maroc-tunisie-exclus-made-in-europe-voitures",
+  "date": "2026-12-26",
+  "region": "Afrique",
+  "theme": "mix",
+  "zones": [
+   "Europe",
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Tanger, Maroc",
+    "label": "Maroc",
+    "coords": [
+     -5.834,
+     35.7595
+    ]
+   },
+   {
+    "name": "Tunis, Tunisie",
+    "label": "Tunisie",
+    "coords": [
+     10.1815,
+     36.8065
+    ]
+   }
+  ],
+  "title": "« Made in Europe » : le Parlement européen laisse dehors les voitures du Maroc et de la Tunisie, des centaines de milliers d'emplois en jeu",
+  "summary": "Le 17 décembre, les eurodéputés ont voté par 318 voix contre 185 leur position sur une loi qui réserve des aides aux produits fabriqués en Europe. Le Maroc, la Tunisie et la Turquie en sont exclus pour l'automobile. Rabat cherche des alliés avant la négociation finale, début 2027 [1][2][3].",
+  "points": [
+   "Pour être « européenne », une voiture électrique devrait contenir 75 % de valeur produite en Europe. La Commission proposait 70 % [4][5].",
+   "Les aides à l'achat et les commandes de l'État iraient en priorité à ces voitures [2].",
+   "Exemple concret : la Sandero électrique, prévue à Tanger d'ici à 2028, n'aurait pas droit à ces avantages [2].",
+   "Le Japon et la Corée du Sud, eux, sont acceptés pour certaines pièces, hors batteries [1].",
+   "Au Maroc, l'automobile fait vivre plus de 250 000 personnes directement, selon le ministère de l'Industrie [6]. En Tunisie, le secteur des composants compte environ 130 000 emplois et 3,9 milliards d'euros d'exportations [3].",
+   "Le ministre marocain de l'Industrie, Ryad Mezzour, juge l'idée d'une préférence européenne « tout à fait légitime », mais regrette un arbitrage à sens unique [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce n'est pas encore la loi. Le vote donne un mandat aux députés pour négocier avec les 27 États et la Commission. Le Maroc et la Tunisie ont donc quelques mois pour convaincre.",
+   "L'Europe veut répondre à la concurrence chinoise. Elle a perdu des usines et ne veut plus que l'argent de ses contribuables serve à acheter des voitures venues d'ailleurs. Le problème est de savoir où tracer la ligne (lecture Geonomix).",
+   "Car les usines du Maroc et de Tunisie sont souvent européennes. Renault et d'autres y ont installé des chaînes, parce que le travail y coûte moins cher et que le port de Tanger est à quelques kilomètres de l'Espagne. Les pénaliser, c'est aussi pénaliser ces groupes (lecture Geonomix).",
+   "Il y a un enjeu politique. L'Union demande à Rabat et à Tunis de retenir les migrants et de rester des partenaires. Fermer la porte de l'industrie en même temps envoie un message contraire. Rabat coordonne déjà sa réponse avec la Turquie, exclue elle aussi [7]."
+  ],
+  "forMe": "Beaucoup de voitures bon marché vendues en France sortent d'usines marocaines. Si elles perdent le bonus à l'achat, elles te coûteront plus cher. En échange, l'argent public soutiendrait davantage d'usines en Europe. C'est un choix entre petits prix et emplois ici.",
+  "figures": [
+   {
+    "value": "318 contre 185",
+    "label": "le vote du Parlement européen",
+    "src": 1
+   },
+   {
+    "value": "75 %",
+    "label": "de valeur européenne exigée pour une voiture électrique",
+    "src": 5
+   },
+   {
+    "value": "250 000",
+    "label": "emplois directs dans l'automobile au Maroc",
+    "src": 6
+   }
+  ],
+  "dossiers": [
+   "droits-de-douane"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "Début 2027",
+    "what": "Négociation finale entre le Parlement, la Commission et les États membres [1]."
+   }
+  ],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Renault",
+     "ticker": "RNO",
+     "why": "Sa marque Dacia doit produire la Sandero électrique à Tanger d'ici à 2028 : le modèle serait privé d'aides à l'achat [2]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Médias24",
+    "name": "Médias24, « “Made in Europe” : le Parlement européen valide son mandat sans le Maroc » (17 décembre 2026)",
+    "url": "https://medias24.com/2026/12/17/made-in-europe-le-parlement-europeen-valide-son-mandat-sans-le-maroc-1804213/"
+   },
+   {
+    "short": "Afrik.com",
+    "name": "Afrik.com, « Made in Europe : le Parlement européen exclut le Maroc de l'automobile » (décembre 2026)",
+    "url": "https://www.afrik.com/made-in-europe-les-grands-groupes-du-parlement-europeen-s-accordent-sur-un-texte-qui-laisse-le-maroc-a-l-ecart"
+   },
+   {
+    "short": "Managers",
+    "name": "Managers, « Automobile : le coup de massue européen qui menace 130 000 emplois en Tunisie » (15 décembre 2026)",
+    "url": "https://managers.tn/2026/12/15/automobile-le-coup-de-massue-europeen-qui-menace-130-000-emplois-en-tunisie/"
+   },
+   {
+    "short": "Agence Europe",
+    "name": "Agence Europe, « Industrial Accelerator Act - European Parliament confirms mandate approved by parliamentary committees » (décembre 2026)",
+    "url": "https://agenceurope.eu/en/bulletin/article/14006/3/industrial-accelerator-act-european-parliament-confirms-mandate-approved-by-parliamentary-committees"
+   },
+   {
+    "short": "The European Post",
+    "name": "The European Post, « Industrial Accelerator Act Passes First Test on Made in EU » (décembre 2026)",
+    "url": "https://theeuropeanpost.eu/brussels-today/industrial-accelerator-act-passes-first-test-on-made-in-eu/"
+   },
+   {
+    "short": "Industrie du Maroc",
+    "name": "Industrie du Maroc, « La guerre de positionnement dans l'industrie automobile au Maghreb tourne à l'avantage du Maroc » (2026)",
+    "url": "https://industries.ma/la-guerre-de-positionnement-dans-lindustrie-automobile-au-maghreb-tourne-a-lavantage-du-maroc/"
+   },
+   {
+    "short": "LesEco.ma",
+    "name": "LesEco.ma, « Préférence industrielle européenne : le Maroc refuse de rester à quai » (décembre 2026)",
+    "url": "https://leseco.ma/business/preference-industrielle-europeenne-le-maroc-refuse-de-rester-a-quai.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-etats-unis-tempete-noel-240-000-foyers",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Augusta, Maine, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -69.7795,
+     44.3106
+    ]
+   }
+  ],
+  "title": "États-Unis : la tempête de Noël prive près de 240 000 foyers de courant et cloue des centaines d'avions au sol",
+  "summary": "Une tempête d'hiver a traversé les États-Unis pour les fêtes. Vendredi 25 décembre au matin, près de 240 000 clients étaient sans électricité, surtout dans le Nord-Est. Le New Jersey s'est déclaré en état d'urgence. Deux morts sont attribuées aux intempéries [1][2][3].",
+  "points": [
+   "Le Maine est l'État le plus touché : plus de 118 000 clients dans le noir vendredi matin [1].",
+   "À la tombée de la nuit, il restait encore plus de 90 000 foyers sans courant dans la région [4].",
+   "Jeudi 24 décembre, plus de 780 vols ont été annulés et près de 8 000 retardés dans le pays [5]. Le jour de Noël, environ 400 vols ont encore été annulés [4].",
+   "Les aéroports JFK et Newark, près de New York, ont suspendu un temps leurs décollages. Celui de Boston a perdu plus de 100 vols [5].",
+   "Dans le New Jersey, la gouverneure Mikie Sherrill a placé les 21 comtés en état d'urgence. Cela permet d'ouvrir des abris et d'appeler la Garde nationale [2].",
+   "Des dizaines de rivières de Nouvelle-Angleterre ont atteint un niveau de crue modéré ou majeur [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le plus gros dégât n'est pas la neige, c'est le réseau électrique. Aux États-Unis, beaucoup de lignes passent sur des poteaux, au milieu des arbres. Un vent fort suffit à couper une ville, et la réparation prend des jours dans les zones rurales (lecture Geonomix).",
+   "La tempête tombe au pire moment pour les compagnies aériennes. Les avions sont pleins, donc un passager bloqué ne trouve pas de place sur le vol suivant. Chaque annulation coûte des nuits d'hôtel, des équipages déplacés et des remboursements (lecture Geonomix).",
+   "Certains y gagnent. À Wall Street, le fabricant de groupes électrogènes Generac a pris 6,4 % jeudi, la plus forte hausse du S&P 500 [6]. À chaque grande panne, des ménages décident d'acheter un appareil de secours.",
+   "La question de fond est l'investissement. Enterrer les lignes ou renforcer les poteaux coûte très cher, et la facture finit chez les abonnés. Au même moment, les centres de données de l'IA réclament toujours plus de courant au même réseau (lecture Geonomix)."
+  ],
+  "forMe": "Si tu voyages vers New York ou Boston d'ici au Nouvel An, vérifie ton vol : d'autres perturbations sont annoncées. En cas d'annulation d'un vol au départ d'Europe, le règlement européen te donne droit à un autre vol ou au remboursement, même si la météo exclut l'indemnité.",
+  "figures": [
+   {
+    "value": "240 000",
+    "label": "clients sans électricité vendredi matin",
+    "src": 1
+   },
+   {
+    "value": "780",
+    "label": "vols annulés jeudi aux États-Unis",
+    "src": 5
+   },
+   {
+    "value": "21 comtés",
+    "label": "sur 21 en état d'urgence dans le New Jersey",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Generac",
+     "ticker": "GNRC",
+     "move": "+6,4 %",
+     "why": "Le fabricant de groupes électrogènes a signé la plus forte hausse du S&P 500 jeudi 24 décembre [6]."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "short": "Latin Times",
+    "name": "Latin Times, « A Christmas storm leaves nearly 240,000 U.S. utility customers without power » (25 décembre 2026)",
+    "url": "https://latintimes.com/christmas-storm-us-flooding-snow-power-outages-603423"
+   },
+   {
+    "short": "Quartz",
+    "name": "Quartz, « New Jersey state of emergency declared ahead of Christmas Eve storm » (23 décembre 2026)",
+    "url": "https://qz.com/new-jersey-state-emergency-christmas-eve-storm-122326"
+   },
+   {
+    "short": "Time",
+    "name": "Time, « Cross-Country Storm Disrupts Christmas Travel, And More Storms Are On the Way » (25 décembre 2026)",
+    "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
+   },
+   {
+    "short": "NBC News",
+    "name": "NBC News, « Flights canceled and thousands without power as storms stretch into Christmas Day » (25 décembre 2026)",
+    "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
+   },
+   {
+    "short": "ABC11",
+    "name": "ABC11, « Winter storm brings flooding and power outages to Northeast, disrupts Christmas holiday travel across US » (25 décembre 2026)",
+    "url": "https://abc11.com/post/weather-today-winter-storm-brings-flooding-power-outages-northeast-disrupts-christmas-holiday-travel-us/20195172/"
+   },
+   {
+    "short": "Swingfolio",
+    "name": "Swingfolio, « US Close 24 Dec 2026: S&P 500 +0.71% » (24 décembre 2026)",
+    "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-pakistan-funerailles-attentat-khyber-afghanistan",
+  "date": "2026-12-26",
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Bara, Khyber, Pakistan",
+    "label": "Pakistan",
+    "coords": [
+     71.45,
+     33.92
+    ]
+   },
+   {
+    "name": "Paktika, Afghanistan",
+    "label": "Afghanistan",
+    "coords": [
+     69,
+     32.6
+    ]
+   }
+  ],
+  "title": "Pakistan : un attentat pendant des funérailles, des frappes croisées avec l'Afghanistan, la guerre de frontière s'emballe",
+  "summary": "Jeudi 24 décembre, un kamikaze a tué au moins 22 personnes pendant une prière funéraire à Bara, dans le nord-ouest du Pakistan. La veille, l'armée pakistanaise avait bombardé l'est de l'Afghanistan. Les talibans au pouvoir à Kaboul disent avoir riposté [1][2][3].",
+  "points": [
+   "L'explosion a eu lieu juste après la prière, dans le secteur de Qambar Khel. Le journal Dawn compte 22 morts, Al Jazeera au moins 27, et plus de 50 blessés [1][4].",
+   "La police a arrêté 12 suspects [5].",
+   "Elle accuse le TTP, les talibans pakistanais. Le groupe a démenti toute participation [6].",
+   "Le 23 décembre, l'aviation pakistanaise avait frappé le district de Barmal, dans la province afghane de Paktika. Islamabad annonce 19 combattants tués [2].",
+   "L'ONU a compté de son côté au moins huit civils tués, dont des enfants, et 19 blessés [2]. Kaboul parle de 12 morts, surtout des femmes et des enfants [2].",
+   "Les talibans afghans affirment avoir visé dans la nuit un site du renseignement pakistanais. Le Pakistan juge cette annonce « sans fondement » [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : deux voisins qui étaient alliés se bombardent maintenant. Le Pakistan accuse Kaboul d'abriter le TTP, qui attaque ses soldats et ses policiers. Kaboul répond que c'est un problème pakistanais. Les combats de l'année écoulée ont fait des centaines de morts [3].",
+   "La frontière est presque fermée depuis plus d'un an [7]. Pour l'Afghanistan, pays sans accès à la mer, c'est un étranglement : ses fruits, son charbon et ses médicaments passaient surtout par le Pakistan et le port de Karachi (lecture Geonomix).",
+   "Le Pakistan y perd aussi. Il vend moins à son voisin et voit s'éloigner un vieux rêve : relier par la route et le gaz l'Asie centrale à l'océan Indien, à travers l'Afghanistan. Aucun investisseur ne pose un tuyau sous les bombes (lecture Geonomix).",
+   "Plusieurs pays de la région ont essayé d'obtenir un cessez-le-feu durable, sans succès [3]. La Chine, qui a des projets des deux côtés, est l'une des seules à pouvoir parler aux deux capitales (lecture Geonomix)."
+  ],
+  "forMe": "Cette crise fait peu de bruit en France, mais elle compte : le Pakistan est l'un des pays les plus peuplés du monde, et il a l'arme nucléaire. Une frontière en guerre, c'est aussi davantage de familles afghanes sur les routes de l'exil, jusqu'en Europe (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "22",
+    "label": "morts au moins à Bara, selon le journal Dawn",
+    "src": 1
+   },
+   {
+    "value": "8",
+    "label": "civils tués par les frappes pakistanaises, selon l'ONU",
+    "src": 2
+   },
+   {
+    "value": "+ d'un an",
+    "label": "de frontière presque fermée entre les deux pays",
+    "src": 7
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Dawn",
+    "name": "Dawn, « Grief turns into carnage for 22 Khyber mourners » (25 décembre 2026)",
+    "url": "https://dawn.com/news/2053654/grief-turns-into-carnage-for-22-khyber-mourners"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Afghanistan claims attacks on Pakistan after deadly air raids in Paktika » (23 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+   },
+   {
+    "short": "AP (US News)",
+    "name": "US News (AP), « Afghanistan Claims Retaliatory Overnight Strikes on a Pakistani Intelligence Site » (24 décembre 2026)",
+    "url": "https://www.usnews.com/news/world/articles/2026-12-24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan » (24 décembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+   },
+   {
+    "short": "Dawn",
+    "name": "Dawn, « 12 suspects arrested, case registered in connection with suicide attack in Khyber » (25 décembre 2026)",
+    "url": "https://www.dawn.com/news/2053707/12-suspects-arrested-case-registered-in-connection-with-suicide-attack-in-khyber"
+   },
+   {
+    "short": "Nacionale",
+    "name": "Nacionale, « Who was behind the Pakistan funeral bombing? » (décembre 2026)",
+    "url": "https://www.nacionale.com/en/articles/who-was-behind-pakistan-funeral-bombing-khyber-bara-suicide-attack-27-killed"
+   },
+   {
+    "short": "Arab News",
+    "name": "Arab News, « Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site » (24 décembre 2026)",
+    "url": "https://www.arabnews.com/world/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site-3017607"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-bresil-lula-4-trabuco-dette-ministres",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "Brasília, Brésil",
+    "label": "Brésil",
+    "coords": [
+     -47.8825,
+     -15.7942
+    ]
+   }
+  ],
+  "title": "Brésil : un banquier pour rassurer les marchés, Lula prépare son 4e mandat avec une dette à 84 % du PIB",
+  "summary": "Lula doit annoncer de nouveaux ministres ce samedi 26 décembre, dans une vidéo en direct à 11 heures, heure de Brasília. Dix-huit postes sur 41 sont déjà pourvus. Le plus surveillé est celui de Luiz Carlos Trabuco, un banquier qui prendra les Finances en janvier, avec une dette record à contenir [1][2][3].",
+  "points": [
+   "Luiz Carlos Trabuco préside le conseil d'administration de Bradesco, l'une des plus grandes banques privées du pays [4].",
+   "À l'annonce de son nom, le 26 novembre, la Bourse de São Paulo avait bondi de 6 %, et le dollar reculé de 1,25 % [5].",
+   "La dette publique brute atteint 11 300 milliards de reais, soit 83,7 % du PIB en octobre [6].",
+   "Le futur ministre vise un excédent de 0,5 % du PIB en 2027, avant intérêts. L'IFI, l'organisme budgétaire indépendant du Sénat, estime qu'il faudrait 2,7 % pour arrêter la hausse de la dette [3].",
+   "Un plan de 161,2 milliards de reais d'économies et de recettes est prévu pour 2027. Des analystes le jugent insuffisant [7].",
+   "Dans son message de Noël, Lula a mis en avant un salaire minimum relevé de 7,5 %, à 1 743 reais [8]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : Lula envoie deux messages à la fois. Aux marchés, il montre un banquier. À ses électeurs, il montre le salaire minimum. Les deux promesses coûtent de l'argent, et la dette dira laquelle l'emporte (lecture Geonomix).",
+   "Le nœud est le taux d'intérêt. La banque centrale garde son taux à 13,75 %, l'un des plus élevés des grandes économies [9]. L'État paie donc très cher chaque real emprunté. Sans budget crédible, les taux ne baissent pas ; et tant qu'ils ne baissent pas, la dette gonfle toute seule.",
+   "L'enthousiasme de novembre s'est déjà refroidi. Les analystes se demandent surtout si le nouveau ministre aura les mains libres face au président et à son parti [7]. Un nom rassurant fait monter la Bourse un jour, un budget tenu la fait monter des années (lecture Geonomix).",
+   "Reste à construire une majorité. Lula négocie les postes encore libres avec les partis du centre, dont il a besoin pour faire voter ses réformes [10]."
+  ],
+  "forMe": "Le Brésil est un géant du café, du soja, du sucre et du fer. Si sa monnaie baisse, ces produits deviennent moins chers à l'achat pour l'Europe ; si le pays entre en crise, c'est l'inverse pour les entreprises françaises très présentes là-bas, comme Carrefour (lecture Geonomix).",
+  "figures": [
+   {
+    "value": "83,7 %",
+    "label": "la dette publique brésilienne, en part du PIB",
+    "src": 6
+   },
+   {
+    "value": "0,5 % contre 2,7 %",
+    "label": "l'excédent visé et celui qu'il faudrait pour stabiliser la dette",
+    "src": 3
+   },
+   {
+    "value": "18 sur 41",
+    "label": "ministres déjà nommés avant ce samedi",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "26 décembre 2026",
+    "what": "Vidéo en direct de Lula, avec de nouveaux noms attendus [1]."
+   },
+   {
+    "when": "Janvier 2027",
+    "what": "Début du quatrième mandat et entrée en fonction du nouveau ministre des Finances [4]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "O Tempo",
+    "name": "O Tempo, « Lula faz live com Janones neste sábado (26/12) em meio à expectativa de mais anúncio de ministros » (25 décembre 2026)",
+    "url": "https://www.otempo.com.br/politica/governo/2026/12/25/lula-faz-live-com-janones-neste-sabado-26-12-em-meio-a-expectativa-de-mais-anuncio-de-ministros"
+   },
+   {
+    "short": "TV Sim Brasil",
+    "name": "TV Sim Brasil, « Novos ministros de Lula: 18 de 41 pastas definidas antes da posse » (25 décembre 2026)",
+    "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/25/novos-ministros-lula-18-41-pastas-definidas-posse"
+   },
+   {
+    "short": "TV Sim Brasil",
+    "name": "TV Sim Brasil, « Meta fiscal de Trabuco é 5 vezes menor do que a dívida exige, diz IFI » (25 décembre 2026)",
+    "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/25/meta-fiscal-trabuco-5-vezes-menor-divida-ifi"
+   },
+   {
+    "short": "Portal do Agronegócio",
+    "name": "Portal do Agronegócio, « Lula anuncia Luiz Carlos Trabuco para o Ministério da Fazenda em 2027 » (novembre 2026)",
+    "url": "https://www.portaldoagronegocio.com.br/politica-rural/governo/noticias/lula-anuncia-luiz-carlos-trabuco-para-o-ministerio-da-fazenda-em-2027"
+   },
+   {
+    "short": "Amado Mundo",
+    "name": "Amado Mundo, « O que esperar de Trabuco no Ministério da Fazenda do Lula 4 » (décembre 2026)",
+    "url": "https://amadomundo.com/o-que-esperar-ministerio-da-fazenda-trabuco-mercado/"
+   },
+   {
+    "short": "O Cafezinho",
+    "name": "O Cafezinho, « Nova equipe da Fazenda herda dívida bruta de R$ 11,3 trilhões » (25 décembre 2026)",
+    "url": "https://www.ocafezinho.com/2026-12-25/equipe-economica-de-lula-4-herda-divida-de-r-113-trilhoes"
+   },
+   {
+    "short": "Forbes Brasil",
+    "name": "Forbes Brasil, « Trabuco no Governo: Analistas Veem Incertezas após Pacote Fiscal Considerado Insuficiente » (décembre 2026)",
+    "url": "https://forbes.com.br/forbes-money/2026/12/trabuco-no-governo-analistas-veem-incertezas-apos-pacote-fiscal-considerado-insuficiente/"
+   },
+   {
+    "short": "Agência Brasil",
+    "name": "Agência Brasil, « Lula faz balanço do governo em pronunciamento de Natal » (décembre 2026)",
+    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-faz-balanco-do-governo-em-pronunciamento-de-natal"
+   },
+   {
+    "short": "Piranot",
+    "name": "Piranot, « Luiz Carlos Trabuco promete conter gastos na Fazenda com Selic a 13,75% » (1er décembre 2026)",
+    "url": "https://www.piranot.com.br/2026/12/01/noticias/economia/trabuco-promete-conter-gastos-fazenda-selic-1375/"
+   },
+   {
+    "short": "BRA 1",
+    "name": "BRA 1, « Lula anuncia novos ministros e negocia com o Centrão para montar seu governo » (décembre 2026)",
+    "url": "https://www.bra1.com.br/geral/id-744071/lula_anuncia_novos_ministros_e_negocia_com_o_centrao_para_montar_seu_governo"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-argentine-reserves-record-53-milliards",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "eco",
+  "zones": [
+   "Amérique latine"
+  ],
+  "geo": [
+   {
+    "name": "Buenos Aires, Argentine",
+    "label": "Argentine",
+    "coords": [
+     -58.3816,
+     -34.6037
+    ]
+   }
+  ],
+  "title": "Argentine : près de 53 milliards de dollars en caisse, un record depuis 2019, mais le peso n'a jamais valu si peu",
+  "summary": "Jeudi 24 décembre, les réserves de la Banque centrale argentine ont atteint 52,978 milliards de dollars, leur plus haut niveau depuis septembre 2019. Le même jour, il fallait environ 1 630 pesos pour un dollar, un record. Dans deux semaines, le pays doit rembourser 4,37 milliards [1][2][3].",
+  "points": [
+   "Sur toute l'année 2026, la Banque centrale a acheté 17,1 milliards de dollars nets, plus que son objectif [2].",
+   "Deux prêts récents ont aidé : 845 millions de dollars du FMI le 17 décembre, puis un versement de la Banque interaméricaine de développement le 21 [2].",
+   "Le pays a aussi utilisé l'équivalent de 1,788 milliard de dollars de sa ligne d'échange de monnaies avec la Chine [2].",
+   "Jeudi, la Banque centrale n'a rien acheté, après sept séances d'achats de suite [3].",
+   "Le 9 janvier, il faudra payer environ 4,37 milliards aux porteurs de deux familles d'obligations, les Bonares et les Globales [2].",
+   "Fin novembre, le « risque pays », qui mesure la méfiance des prêteurs, avait repassé la barre des 1 000 points [4]. En janvier, il était tombé à 566 [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : il y a deux chiffres records, et ils racontent deux histoires. Les réserves montrent que la caisse se remplit. Le peso au plus bas montre que les Argentins préfèrent toujours garder des dollars.",
+   "Les réserves sont le compte en devises d'un pays. Elles servent à payer les importations et les dettes en dollars, et à défendre la monnaie. En Argentine, leur niveau est suivi comme la température d'un malade : quand elles baissent, la panique n'est jamais loin (lecture Geonomix).",
+   "Mais une réserve empruntée n'est pas une réserve gagnée. Une partie de la hausse vient du FMI, d'une banque de développement et de la Chine. Cet argent devra être rendu. La part vraiment solide est celle que la Banque centrale achète sur le marché, grâce au soja, au pétrole et au gaz exportés (lecture Geonomix).",
+   "Le calendrier politique pèse aussi. Des élections ont lieu en 2027, et le président Javier Milei veut arriver au vote avec une monnaie calme. Un remboursement sans accroc le 9 janvier serait un bon signal pour emprunter de nouveau à l'étranger (lecture Geonomix)."
+  ],
+  "forMe": "L'Argentine doit beaucoup d'argent au FMI, auquel la France contribue. Si elle paie ses dettes, tout le monde respire. Pour un voyageur, un peso très bas rend le pays moins cher, mais les prix locaux grimpent vite et peuvent effacer l'avantage.",
+  "figures": [
+   {
+    "value": "52,978 Md$",
+    "label": "de réserves, un record depuis 2019",
+    "src": 2
+   },
+   {
+    "value": "1 630",
+    "label": "pesos pour un dollar sur le marché de gros",
+    "src": 3
+   },
+   {
+    "value": "4,37 Md$",
+    "label": "à rembourser le 9 janvier",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "dollar"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "9 janvier 2027",
+    "what": "Paiement d'environ 4,37 milliards de dollars aux créanciers [2]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "El Liberal",
+    "name": "El Liberal, « Las reservas del Banco Central superaron los US$52.900 millones y marcaron un récord » (décembre 2026)",
+    "url": "https://www.elliberal.com.ar/nota/102183/2026/12/las-reservas-del-banco-central-superaron-los-us52900-millones-y-marcaron-un-record"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones » (24 décembre 2026)",
+    "url": "https://www.infobae.com/economia/2026/12/24/la-bolsa-portena-subio-en-una-rueda-reducida-y-las-reservas-rozaron-los-usd-53000-millones-por-primera-vez-desde-2019/"
+   },
+   {
+    "short": "El Argentino",
+    "name": "El Argentino, « El BCRA cortó su racha compradora, pero las reservas tocaron US$52.978 millones » (24 décembre 2026)",
+    "url": "https://elargentino.com.ar/economia/24/12/2026/el-bcra-corto-su-racha-compradora-pero-las-reservas-tocaron-us52-978-millones/"
+   },
+   {
+    "short": "iProfesional",
+    "name": "iProfesional, « Riesgo país hoy: por qué volvió a superar los 1.000 puntos y qué pasa con los bonos » (novembre 2026)",
+    "url": "https://www.iprofesional.com/finanzas/470650-riesgo-pais-por-que-volvio-superar-1000-puntos-que-pasa-bonos"
+   },
+   {
+    "short": "Infobae",
+    "name": "Infobae, « Jornada financiera: los bonos subieron y el riesgo país bajó tras el pago de deuda por USD 4.200 millones » (9 janvier 2026)",
+    "url": "https://www.infobae.com/economia/2026/01/09/jornada-financiera-los-bonos-subieron-y-el-riesgo-pais-bajo-tras-el-pago-de-deuda-por-usd-4200-millones/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-onu-pollard-interim-guyana-blocage",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "geo",
+  "zones": [
+   "Amérique du Nord",
+   "Amérique latine",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "New York, siège de l'ONU, États-Unis",
+    "label": "ONU",
+    "coords": [
+     -73.968,
+     40.7489
+    ]
+   },
+   {
+    "name": "Georgetown, Guyana",
+    "label": "Guyana",
+    "coords": [
+     -58.1553,
+     6.8013
+    ]
+   }
+  ],
+  "title": "ONU : faute d'accord entre les grandes puissances, une diplomate du Guyana dirigera l'organisation pendant deux mois",
+  "summary": "Catherine Pollard, une diplomate du Guyana, prendra la tête de l'ONU le 1er janvier, mais seulement jusqu'au 28 février. Le Conseil de sécurité n'a pas réussi à choisir un successeur à António Guterres, une première depuis 1961. Elle devient la première femme à occuper ce poste [1][2][3].",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Shore_of_the_East_River_with_Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231005_1131_2224.jpg/1280px-Shore_of_the_East_River_with_Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231005_1131_2224.jpg",
+   "alt": "Le siège de l'ONU au bord de l'East River",
+   "caption": "Le siège des Nations unies, à gauche, au bord de l'East River à New York, le 5 octobre 2023",
+   "credit": "Photo : Jakub Hałun, CC BY 4.0, via Wikimedia Commons"
+  },
+  "points": [
+   "Elle a prêté serment le 23 décembre, après une nomination par acclamation à l'Assemblée générale [1][4].",
+   "Comptable de formation, elle dirigeait jusqu'ici la gestion et les règles internes de l'ONU [1].",
+   "La résolution 2846 du Conseil de sécurité précise qu'elle ne pourra pas être candidate au poste définitif [4].",
+   "Onze votes d'essai ont eu lieu. Au dernier, le 16 décembre, la Costaricienne Rebeca Grynspan a eu dix avis favorables, mais deux pays à droit de veto s'y sont opposés [5].",
+   "L'Argentin Rafael Grossi, patron de l'agence de l'énergie atomique, recule : huit voix pour, sept contre [5].",
+   "« Le plus haut plafond de verre de la diplomatie mondiale a volé en éclats », a dit António Guterres [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le monde n'arrive pas à se mettre d'accord sur un nom. Pour être élu, un candidat a besoin de neuf voix sur quinze au Conseil et d'aucun veto des cinq membres permanents : États-Unis, Chine, Russie, France et Royaume-Uni [6]. Un seul « non » suffit à tout bloquer.",
+   "Le poste n'a pas d'armée, mais il a de l'influence. Le secrétaire général envoie des médiateurs, lance les appels de fonds et choisit les responsables des grandes agences. Une dirigeante de passage aura moins de poids pour forcer une porte à Gaza, au Soudan ou à Ormuz (lecture Geonomix).",
+   "Le blocage dit l'état des relations entre puissances. Chacune veut éviter un secrétaire général trop proche de l'autre. En 1961, après la mort de Dag Hammarskjöld, la guerre froide avait produit le même genre de solution provisoire (lecture Geonomix).",
+   "L'argent est l'autre souci. L'ONU vit des contributions de ses membres, et plusieurs paient en retard ou moins qu'avant. Mettre à sa tête une spécialiste de la gestion, même pour deux mois, n'est sans doute pas un hasard (lecture Geonomix)."
+  ],
+  "forMe": "La France est l'un des cinq pays qui peuvent dire non. L'ONU nourrit des millions de réfugiés et encadre des missions où servent des soldats français. Une direction provisoire, c'est souvent des décisions reportées, donc des crises qui durent un peu plus.",
+  "figures": [
+   {
+    "value": "2 mois",
+    "label": "de mandat, du 1er janvier au 28 février",
+    "src": 1
+   },
+   {
+    "value": "11 votes",
+    "label": "d'essai sans résultat au Conseil de sécurité",
+    "src": 5
+   },
+   {
+    "value": "1961",
+    "label": "la dernière fois que l'ONU n'avait pas réussi à choisir à temps",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "28 février 2027",
+    "what": "Fin de l'intérim : le Conseil doit avoir trouvé un nom, ou prolonger [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "France 24",
+    "name": "France 24, « Guyana's Catherine Pollard sworn in as caretaker UN secretary-general » (23 décembre 2026)",
+    "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+   },
+   {
+    "short": "RTÉ",
+    "name": "RTÉ, « Catherine Pollard sworn in as UN interim leader » (23 décembre 2026)",
+    "url": "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/"
+   },
+   {
+    "short": "AP (Local 10)",
+    "name": "Local 10 (AP), « UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 » (24 décembre 2026)",
+    "url": "https://www.local10.com/news/politics/2026/12/24/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/"
+   },
+   {
+    "short": "Security Council Report",
+    "name": "Security Council Report, « Secretary-General Selection Process: Adoption of a Draft Resolution Recommending a Caretaker Secretary-General » (décembre 2026)",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+   },
+   {
+    "short": "Security Council Report",
+    "name": "Security Council Report, « Eleventh Security Council Straw Poll on UN Secretary-General Candidates » (décembre 2026)",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
+   },
+   {
+    "short": "Al Jazeera",
+    "name": "Al Jazeera, « Secret votes and vetoes: How will the next UN chief be picked? » (15 novembre 2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/15/secret-votes-and-vetoes-how-will-the-next-un-chief-be-picked"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-cgi-aubay-opa-80-euros-prime-42",
+  "date": "2026-12-26",
+  "region": "Europe",
+  "theme": "fin",
+  "zones": [
+   "Europe",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Boulogne-Billancourt, France",
+    "label": "France",
+    "coords": [
+     2.2399,
+     48.8397
+    ]
+   },
+   {
+    "name": "Montréal, Canada",
+    "label": "Canada",
+    "coords": [
+     -73.5673,
+     45.5017
+    ]
+   }
+  ],
+  "title": "Le canadien CGI s'offre le français Aubay pour un milliard d'euros : l'action bondit de 40 % en un jour",
+  "summary": "Le groupe informatique canadien CGI veut racheter Aubay, 9 500 salariés, à 80 euros par action. C'est 42,6 % de plus que le cours du 16 décembre, soit environ un milliard d'euros. Les fondateurs disent oui, et la Bourse se demande déjà qui sera le prochain [1][2][3].",
+  "points": [
+   "Le jour de l'annonce, le 17 décembre, Aubay a gagné 39,57 % [4]. Le 24 décembre, l'action cotait 78,10 euros, tout près de l'offre [5].",
+   "Les fondateurs et les principaux dirigeants se sont engagés à vendre 5 563 222 actions, soit 44,3 % du capital [6].",
+   "L'offre réussit si CGI dépasse 50 %. Il demandera ensuite la sortie de la Bourse si la loi le permet [1].",
+   "Le prix représente 14 fois le résultat opérationnel attendu en 2026, contre 11,5 fois en moyenne par le passé [3].",
+   "Aucune condition de financement n'est posée. Aubay devrait verser 2 % à CGI si un concurrent l'emportait [2].",
+   "Les cousins d'Aubay ont grimpé aussi : Infotel +16 %, Sword +9,39 %, Neurones +6,38 % et Wavestone +5,71 % [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : CGI achète des clients et des ingénieurs, pas une technologie. Aubay place des informaticiens chez de grandes entreprises. Les remplacer un par un prendrait des années ; acheter l'entreprise prend six mois (lecture Geonomix).",
+   "Le moment n'est pas un hasard. L'intelligence artificielle écrit une partie du code, et les Bourses se méfient des sociétés de services informatiques. Quand un secteur est boudé, les plus gros font leurs courses (lecture Geonomix).",
+   "C'est une nouvelle entreprise française qui passe sous pavillon étranger, après Umanis, déjà avalée par CGI en 2022 [7]. Le risque social est connu : deux sièges, deux services de paie, deux équipes commerciales, et rarement besoin des deux (lecture Geonomix)."
+  ],
+  "forMe": "Si tu as des actions Aubay, l'offre te laisse le choix de vendre ou non, mais une sortie de Bourse peut t'y obliger ensuite, au même prix. Si tu travailles dans l'informatique, retiens la leçon : les entreprises de taille moyenne sont des cibles.",
+  "figures": [
+   {
+    "value": "80 €",
+    "label": "par action, l'offre de CGI",
+    "src": 1
+   },
+   {
+    "value": "+39,57 %",
+    "label": "la hausse d'Aubay le 17 décembre",
+    "src": 4
+   },
+   {
+    "value": "44,3 %",
+    "label": "du capital déjà promis à CGI",
+    "src": 6
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "1er trimestre 2027",
+    "what": "Dépôt de l'offre devant l'Autorité des marchés financiers [6]."
+   },
+   {
+    "when": "2e trimestre 2027",
+    "what": "Fin prévue de l'opération [6]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'offre publique d'achat et la prime",
+    "text": "Pour acheter une société cotée, il faut convaincre ses actionnaires de vendre, tous en même temps. On leur propose donc plus que le cours : c'est la prime. Aussitôt, l'action monte vers le prix offert. Elle reste souvent un peu en dessous, car l'argent n'arrive que des mois plus tard et tout peut encore échouer. En France, un acheteur qui dépasse 90 % peut obliger les derniers actionnaires à vendre : c'est le retrait obligatoire (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Les informaticiens se rachètent entre eux",
+   "items": [
+    {
+     "when": "2022",
+     "what": "CGI rachète Umanis à 17,15 euros par action, une prime de 45,96 % sur le dernier cours [7][8].",
+     "lesson": "CGI est monté à 91,54 % du capital, puis a retiré l'action de la Bourse le 29 juillet 2022 [8][9]."
+    },
+    {
+     "when": "2019-2020",
+     "what": "Capgemini lance une offre amicale sur Altran à 14 euros par action, une prime de 22 %, pour environ 5 milliards d'euros avec la dette [10][11].",
+     "lesson": "L'offre annoncée en juin 2019 ne s'est fermée que le 22 janvier 2020 : ces dossiers sont longs [12]."
+    },
+    {
+     "when": "Novembre 2026",
+     "what": "Le fonds HLD Europe lance une offre sur Clariane à 4,60 euros par action : le titre bondit de plus de 37 % [13].",
+     "lesson": "À Paris, les valeurs moyennes mal aimées attirent les acheteurs (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Aubay",
+     "ticker": "AUB",
+     "move": "+39,57 %",
+     "why": "L'action a rejoint presque d'un coup le prix de l'offre, le 17 décembre [4]."
+    },
+    {
+     "name": "Infotel",
+     "ticker": "INF",
+     "move": "+16 %",
+     "why": "Le marché cherche la prochaine cible parmi les petites sociétés informatiques [4]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : le prix payé face aux bénéfices, et ce que CGI devra économiser pour s'y retrouver.",
+   "cours": {
+    "name": "Aubay",
+    "unit": "€",
+    "points": [
+     {
+      "d": "16 déc.",
+      "v": 56.1,
+      "src": 2
+     },
+     {
+      "d": "17 déc.",
+      "v": 78.3,
+      "src": 4
+     },
+     {
+      "d": "24 déc.",
+      "v": 78.1,
+      "src": 5
+     }
+    ],
+    "ref": {
+     "label": "Offre de CGI",
+     "v": 80,
+     "src": 1
+    },
+    "note": "Les cours des 16 et 17 décembre sont recalculés à partir de la prime de 42,6 % et de la hausse de 39,57 % (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "AUB.PA",
+     "name": "Aubay",
+     "bench": "^FCHI",
+     "at": "2026-12-17"
+    }
+   ],
+   "valo": [
+    {
+     "value": "14 ×",
+     "label": "le résultat opérationnel attendu en 2026 [3]"
+    },
+    {
+     "value": "11,5 ×",
+     "label": "la moyenne historique d'Aubay [3]"
+    },
+    {
+     "value": "2,4 %",
+     "label": "ce qui manque entre le cours du 24 décembre et l'offre (calcul Geonomix) [5]"
+    }
+   ],
+   "calc": {
+    "unit": "Md€",
+    "price": 1,
+    "priceLabel": "le prix total",
+    "base": 0.072,
+    "baseLabel": "le résultat opérationnel de départ",
+    "years": 10,
+    "rate": 8,
+    "growth": 4,
+    "conv": 70,
+    "exit": 12,
+    "text": "CGI paie environ 1 milliard d'euros, soit 14 fois le résultat opérationnel attendu en 2026 [2][3].",
+    "hyp": [
+     "Résultat de départ de 72 millions d'euros : le prix divisé par 14 (calcul Geonomix)",
+     "70 % du résultat transformé en argent après impôts et investissements (hypothèse Geonomix)",
+     "Revente à 12 fois le résultat, proche de la moyenne passée (hypothèse Geonomix)"
+    ],
+    "scenarios": [
+     {
+      "name": "Mariage réussi",
+      "tone": "up",
+      "what": "Les coûts en double disparaissent, les clients restent",
+      "set": {
+       "rate": 8,
+       "growth": 8,
+       "conv": 75,
+       "exit": 13
+      }
+     },
+     {
+      "name": "Rythme de croisière",
+      "tone": "up",
+      "what": "Une croissance tranquille",
+      "set": {
+       "rate": 8,
+       "growth": 4,
+       "conv": 70,
+       "exit": 12
+      }
+     },
+     {
+      "name": "L'IA casse les prix",
+      "tone": "down",
+      "what": "Moins d'heures vendues, des clients qui partent",
+      "set": {
+       "rate": 8,
+       "growth": -3,
+       "conv": 60,
+       "exit": 8
+      }
+     }
+    ]
+   },
+   "pros": {
+    "items": [
+     {
+      "who": "Jean-Pierre Tabart",
+      "role": "TP ICAP Midcap",
+      "stance": "neutre",
+      "rating": "objectif 80 €",
+      "what": "pense que l'opération aboutira sans difficulté et conseille d'apporter ses titres [3]."
+     },
+     {
+      "who": "Invest Securities",
+      "stance": "neutre",
+      "rating": "objectif 80 €",
+      "what": "aligne son objectif sur l'offre, avec une opinion neutre [4]."
+     },
+     {
+      "who": "Le conseil d'Aubay",
+      "stance": "achat",
+      "what": "accueille le projet à l'unanimité, avant l'avis d'un expert indépendant [2]."
+     }
+    ],
+    "lecture": "Tout le monde vise 80 euros : cela veut dire qu'aucun concurrent n'est attendu [3][4]."
+   },
+   "risques": [
+    "Les autorités doivent encore donner leur feu vert [6].",
+    "Une offre concurrente est possible, mais 44,3 % du capital est déjà promis [6].",
+    "Le conseil d'Aubay n'a pas encore rendu son avis définitif [2]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "XTB",
+    "name": "XTB, « Action Aubay : CGI lance une OPA à 80 euros, les ESN s'envolent » (décembre 2026)",
+    "url": "https://www.xtb.com/fr/analyses-marches/action-aubay-opa-cgi-80-euros"
+   },
+   {
+    "short": "Securities.io",
+    "name": "Securities.io, « CGI Proposes €80-Per-Share Cash Tender Offer for Aubay Shares » (décembre 2026)",
+    "url": "https://www.securities.io/cgi-proposes-80-per-share-cash-tender-offer-for-aubay-shares/"
+   },
+   {
+    "short": "Boursorama",
+    "name": "Boursorama, « OPA sur Aubay : un électrochoc boursier et trois gagnants potentiels » (18 décembre 2026)",
+    "url": "https://www.boursorama.com/bourse/actualites/opa-sur-aubay-un-electrochoc-boursier-et-trois-gagnants-potentiels-0da012ed9c77ff860b0d20b6ab623bb3"
+   },
+   {
+    "short": "Option Finance",
+    "name": "Option Finance, « OPA sur Aubay : un électrochoc boursier et trois gagnants potentiels » (18 décembre 2026)",
+    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-opa-sur-aubay-un-electrochoc-boursier-et-trois-gagnants-potentiels.html"
+   },
+   {
+    "short": "Boursorama",
+    "name": "Boursorama, cours de l'action Aubay (24 décembre 2026)",
+    "url": "https://www.boursorama.com/cours/1rPAUB/"
+   },
+   {
+    "short": "France Épargne",
+    "name": "France Épargne, « OPA de CGI sur Aubay : 80 € par action, prime de 42,6 % » (décembre 2026)",
+    "url": "https://www.france-epargne.fr/news/cgi-propose-80-euros-par-action-pour-racheter-aubay-une-offre-dun-milliard-deuros"
+   },
+   {
+    "short": "BFM Bourse",
+    "name": "BFM Bourse, « Aubay : après Umanis en 2022, le canadien CGI lance une offre amicale sur Aubay » (décembre 2026)",
+    "url": "https://www.tradingsat.com/aubay-FR0000063737/actualites/aubay-apres-umanis-en-2022-le-canadien-cgi-lance-une-offre-amicale-sur-aubay-qui-senvole-de-40-et-ravive-lattrait-speculatif-des-esn-cotees-dont-infotel-1175845.html"
+   },
+   {
+    "short": "Umanis",
+    "name": "Umanis, note en réponse à l'offre de CGI (juin 2022)",
+    "url": "https://www.cgi.com/sites/default/files/2022-06/umanis-note-en-reponse.pdf"
+   },
+   {
+    "short": "ABC Bourse",
+    "name": "ABC Bourse, communiqué relatif au retrait obligatoire des actions Umanis (19 juillet 2022)",
+    "url": "https://www.abcbourse.com/marches/communique-de-presse-du-19-juillet-2022-relatif-a-la-mise-en-oeuvre-du-retrait-o_570896"
+   },
+   {
+    "short": "Boursorama (Reuters)",
+    "name": "Boursorama, « Capgemini va racheter Altran dans une opération à €5 mds » (juin 2019)",
+    "url": "https://www.boursorama.com/bourse/actualites/capgemini-va-racheter-altran-dans-une-operation-a-5-mds-77be01c1fc7d2440d517b753afd8e603"
+   },
+   {
+    "short": "BFM Bourse",
+    "name": "BFM Bourse, « Capgemini veut racheter Altran pour 3,6 milliards d'euros avec une prime de 22 % » (juin 2019)",
+    "url": "https://www.tradingsat.com/altran-techn-FR0000034639/actualites/altran-techn-altran-techn-capgemini-veut-racheter-altran-pour-36-milliards-d-euros-avec-une-prime-de-22-867979.html"
+   },
+   {
+    "short": "Capgemini",
+    "name": "Capgemini, « OPA amicale de Capgemini sur Altran : date de clôture le 22 janvier 2020 » (janvier 2020)",
+    "url": "https://www.capgemini.com/ca-fr/actualites/communiques-de-presse/opa-amicale-de-capgemini-sur-altran-date-de-cloture-le-22-janvier-2020/"
+   },
+   {
+    "short": "Boursorama",
+    "name": "Boursorama, « L'action Clariane s'envole après le lancement d'une OPA par HLD Europe » (24 novembre 2026)",
+    "url": "https://www.boursorama.com/bourse/actualites/l-action-clariane-s-envole-apres-le-lancement-d-une-opa-par-hld-europe-32455182eabf3db2e7e149d89b832ee5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-innolight-chute-73-pour-cent-puces-ia-chine",
+  "date": "2026-12-26",
+  "region": "Asie",
+  "theme": "fin",
+  "zones": [
+   "Asie",
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Shenzhen, Chine",
+    "label": "Chine",
+    "coords": [
+     114.0579,
+     22.5431
+    ]
+   }
+  ],
+  "title": "L'ex-star chinoise de l'IA, Innolight, a perdu 73 % depuis son sommet, et la Bourse de Shenzhen plonge le jour de Noël",
+  "summary": "Le 25 décembre, le ChiNext, l'indice chinois des valeurs de croissance, a perdu 2,18 %. Zhongji Innolight, qui relie entre elles les machines des centres de données, est tombée à un nouveau plus bas de l'année. Le groupe dément avoir perdu des commandes [1][2][3].",
+  "points": [
+   "Le 23 décembre, l'action avait déjà fini à 375,83 yuans, en chute de plus de 73 % depuis son record [3]. Elle avait perdu près de 18 % en quatre séances [3].",
+   "L'entreprise a réuni des investisseurs le même jour : aucun client n'a réduit une commande déjà passée, assure-t-elle [3].",
+   "Un homme de 33 ans a été placé en détention pour de fausses rumeurs sur la direction du groupe [4].",
+   "Innolight rachète ses propres actions : 67 300 titres le 21 décembre, pour près de 30 millions de yuans [5].",
+   "Vendredi, plus de 4 700 actions ont baissé en Chine et 90 ont touché la baisse maximale autorisée [1].",
+   "À l'inverse, les terres rares ont brillé : Shenghe Resources et Huahong Technology ont atteint la hausse maximale du jour [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une baisse de 73 % peut arriver à une entreprise qui vend toujours ses produits. Le marché ne juge pas les ventes d'hier, il juge celles de dans deux ans. Et il doute que les géants américains continuent à construire autant de centres de données (lecture Geonomix).",
+   "Innolight fabrique des modules optiques, de petites pièces qui transforment l'électricité en lumière pour transporter les données très vite. Ses grands clients sont liés à l'IA américaine. L'action dépend donc des dépenses de la Silicon Valley, mais aussi de la guerre des puces entre Washington et Pékin (lecture Geonomix).",
+   "La même séance montre l'autre face de cette guerre. Les terres rares montent parce que Pékin pourrait les utiliser comme arme si la loi américaine sur les puces est signée. En Chine, la géopolitique fait des gagnants et des perdants dans la même journée (lecture Geonomix)."
+  ],
+  "forMe": "Un fonds « Asie » ou « marchés émergents » dans ton assurance-vie peut contenir ces valeurs. La leçon vaut partout : une action qui a été multipliée par dix peut en perdre les trois quarts sans que l'entreprise ferme.",
+  "figures": [
+   {
+    "value": "−73 %",
+    "label": "l'action Innolight depuis son record",
+    "src": 3
+   },
+   {
+    "value": "−2,18 %",
+    "label": "le ChiNext le 25 décembre",
+    "src": 1
+   },
+   {
+    "value": "4 700",
+    "label": "actions chinoises en baisse le même jour",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs",
+   "morale-marches"
+  ],
+  "culture": [],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : pourquoi perdre 73 % est pire que ça en a l'air",
+    "text": "Une action qui passe de 100 à 27 a perdu 73 %. Pour revenir à 100, elle doit alors gagner 270 %, pas 73 %. Plus la chute est forte, plus la remontée est longue. C'est pour cela que les investisseurs regardent la « pire baisse » d'un placement, et pas seulement son gain moyen. En Chine, des limites quotidiennes de hausse et de baisse étalent le choc sur plusieurs jours, sans l'empêcher (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "La Bourse chinoise, habituée aux montagnes russes",
+   "items": [
+    {
+     "when": "Été 2015",
+     "what": "Après un record à 5 166 points à la mi-juin 2015, la Bourse de Shanghai perd 32 % en moins d'un mois [7][8].",
+     "lesson": "Le 24 août 2015, elle chute encore de 8,5 % en une séance, la pire depuis 2007 [9]."
+    },
+    {
+     "when": "Janvier 2016",
+     "what": "Un « coupe-circuit » censé calmer les ventes provoque l'inverse : tout le monde vend avant l'arrêt, et la séance du 7 janvier est stoppée [7].",
+     "lesson": "Une barrière mal conçue peut créer la panique qu'elle veut éviter (lecture Geonomix)."
+    },
+    {
+     "when": "30 septembre 2024",
+     "what": "Après un plan de relance, l'indice CSI 300 gagne 8,48 % en un jour, sa plus forte hausse depuis 2008 [10].",
+     "lesson": "À Pékin, une annonce de l'État peut retourner le marché en quelques heures (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Zhongji Innolight",
+     "ticker": "300308",
+     "move": "−73 %",
+     "why": "C'est la baisse depuis le record, à 375,83 yuans le 23 décembre ; un nouveau plus bas de l'année a suivi le 25 [3][2]."
+    },
+    {
+     "name": "Shenghe Resources",
+     "ticker": "600392",
+     "why": "Le producteur de terres rares a atteint la hausse maximale du jour vendredi [6]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la vitesse de la chute, et si les commandes suivent ou non.",
+   "cours": {
+    "name": "Zhongji Innolight",
+    "unit": "¥",
+    "points": [
+     {
+      "d": "21 déc.",
+      "v": 446.89,
+      "src": 5
+     },
+     {
+      "d": "23 déc.",
+      "v": 375.83,
+      "src": 3
+     }
+    ],
+    "note": "Le point du 21 décembre est le prix le plus haut payé par l'entreprise pour racheter ses actions ce jour-là, pas un cours de clôture."
+   },
+   "graph": [
+    {
+     "sym": "300308.SZ",
+     "name": "Zhongji Innolight",
+     "bench": "000001.SS",
+     "at": "2026-12-23"
+    }
+   ],
+   "valo": [
+    {
+     "value": "2 189 pts",
+     "label": "le ChiNext à la clôture du 25 décembre [1]"
+    },
+    {
+     "value": "3 558 pts",
+     "label": "l'indice de Shanghai, en baisse de 0,72 % [1]"
+    },
+    {
+     "value": "1 230 Md¥",
+     "label": "échangés à Shanghai et Shenzhen dans la journée [1]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "L'entreprise",
+      "stance": "achat",
+      "what": "dément toute coupe dans les commandes passées et rachète ses actions [3][5]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "vente",
+      "what": "continue de vendre malgré le démenti : nouveau plus bas annuel le 25 décembre [2]."
+     }
+    ],
+    "lecture": "Un démenti porte sur les commandes déjà passées, le marché s'inquiète de celles qui ne sont pas encore signées [3]."
+   },
+   "risques": [
+    "Un ralentissement des dépenses des géants de l'IA (lecture Geonomix).",
+    "La loi américaine sur les puces et une riposte chinoise, comme promis par Pékin [11].",
+    "Des rumeurs, dans un marché où les particuliers pèsent lourd [4]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "PANews",
+    "name": "PANews, « A-Share Close: STAR and ChiNext Indices Swing Lower, Both Down Over 2% » (25 décembre 2026)",
+    "url": "https://panews.io/articles/01a2ac0c-2f22-76c4-bee2-42cadd105f85"
+   },
+   {
+    "short": "Longbridge",
+    "name": "Longbridge, « ChiNext opens lower and slides further, dropping over 2% » (25 décembre 2026)",
+    "url": "https://longbridge.com/en/news/309731758"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « After Four-Day Drop of Nearly 18%, China's Zhongji Innolight Clarifies: No Placed Orders Have Been Cut » (décembre 2026)",
+    "url": "https://finance.biggo.com/news/1a0106ab-d700-4e4c-bdd4-3d12134c2ea1"
+   },
+   {
+    "short": "Longbridge",
+    "name": "Longbridge, « Zhongji Innolight A-Shares Drop 1%; 33-Year-Old Man Detained for Spreading Rumors About Management » (décembre 2026)",
+    "url": "https://longbridge.com/en/news/309143356"
+   },
+   {
+    "short": "Moomoo",
+    "name": "Moomoo, « Zhongji Innolight repurchased 67,300 A-shares for RMB 29.9708 million on December 21 » (décembre 2026)",
+    "url": "https://www.moomoo.com/news/post/1008167768/zhongji-innolight-03308-repurchased-67300-a-shares-for-rmb-29"
+   },
+   {
+    "short": "Longbridge",
+    "name": "Longbridge, « Midday Market Review on December 25: ChiNext Falls 1.52% in Half-Day Session » (25 décembre 2026)",
+    "url": "https://longbridge.com/en/news/309722654"
+   },
+   {
+    "short": "Wikipédia",
+    "name": "Wikipédia (anglais), « 2015–2016 Chinese stock market turbulence »",
+    "url": "https://en.wikipedia.com/wiki/2015_Chinese_stock_market_crash"
+   },
+   {
+    "short": "Commission États-Unis-Chine",
+    "name": "U.S.-China Economic and Security Review Commission, « China's Stock Market Collapse and Government's Response » (13 juillet 2015)",
+    "url": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
+   },
+   {
+    "short": "Fortune",
+    "name": "Fortune, « China's Black Monday as stock market slides 8.5% » (24 août 2015)",
+    "url": "https://fortune.com/2015/08/24/chinas-black-monday-as-stock-market-slides-8-5"
+   },
+   {
+    "short": "Yahoo Finance (Reuters)",
+    "name": "Yahoo Finance, « China stocks surge in biggest single-day rally since 2008 on stimulus cheer » (30 septembre 2024)",
+    "url": "https://sg.finance.yahoo.com/news/china-stocks-set-best-month-050744164.html"
+   },
+   {
+    "short": "Ministère chinois des Affaires étrangères",
+    "name": "Ministère chinois des Affaires étrangères, conférence de presse de Guo Jiakun (25 décembre 2026)",
+    "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261225_12086533.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-or-argent-chute-depuis-record-janvier",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord",
+   "Europe",
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "New York, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -74.0113,
+     40.7069
+    ]
+   }
+  ],
+  "title": "L'or perd 15 % en 2026, l'argent 40 % : pourquoi les valeurs refuges ont chuté en pleine guerre",
+  "summary": "L'once d'or valait environ 3 650 dollars à la veille de Noël, loin de son record de près de 5 600 dollars fin janvier. L'argent est tombé de 121 à environ 42,50 dollars. La guerre au Moyen-Orient aurait dû les soutenir. Les hausses de taux américaines les ont fait plonger [1][2][3].",
+  "points": [
+   "Le record de l'or date du 29 janvier 2026 : 5 598,58 dollars en séance. L'argent a touché 121,67 dollars le même jour [2].",
+   "Depuis le début de l'année, l'or recule d'environ 15,5 % et l'argent d'environ 40,6 % [1].",
+   "C'est la pire année de l'or depuis plus de dix ans [4].",
+   "La Fed, la banque centrale américaine, a relevé son taux en septembre, puis en décembre [5].",
+   "Le marché voit environ 85 % de chances d'une nouvelle hausse en janvier, après une inflation de fond à 3,4 % [3].",
+   "Pour fin 2027, Goldman Sachs attend 4 650 dollars et JPMorgan 4 600 [6]. Commerzbank est plus prudente, vers 4 100 dollars [7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'or protège de la peur, mais il ne verse aucun intérêt. Quand l'État américain propose 5 % par an sans risque ou presque, garder un lingot revient à renoncer à ces 5 %. Le taux a battu la peur (lecture Geonomix).",
+   "Le dollar joue aussi. L'or se paie en dollars. Si le dollar monte, l'once coûte plus cher pour un acheteur indien ou chinois, qui en achète moins (lecture Geonomix).",
+   "L'argent tombe plus fort parce que son marché est plus petit et qu'il attire davantage de paris. En janvier, beaucoup avaient acheté à crédit. Quand le prix baisse, ils doivent vendre vite, ce qui fait encore baisser le prix (lecture Geonomix).",
+   "Pour les pays producteurs, la chute compte. Des États d'Afrique et d'Asie centrale avaient bâti leur budget sur un or très cher (lecture Geonomix)."
+  ],
+  "forMe": "Si tu as acheté une pièce d'or en janvier, tu es en perte, même si le métal reste cher par rapport aux années passées. Un « refuge » n'est pas une garantie : son prix bouge comme celui d'une action. Pour un bijou, en revanche, la baisse est une petite bonne nouvelle.",
+  "figures": [
+   {
+    "value": "3 650 $",
+    "label": "l'once d'or à la veille de Noël",
+    "src": 1
+   },
+   {
+    "value": "−40,6 %",
+    "label": "le prix de l'argent depuis le début de l'année",
+    "src": 1
+   },
+   {
+    "value": "5 598,58 $",
+    "label": "le record de l'or, le 29 janvier",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "inflation-taux",
+   "dollar"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "27 janvier 2027",
+    "what": "Décision de la Fed : une hausse de plus pèserait encore sur l'or [3]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'or face aux taux d'intérêt",
+    "text": "L'or ne rapporte rien tant qu'on ne le vend pas. Une obligation, elle, verse un intérêt. Ce qui compte est le « taux réel » : le taux moins l'inflation. S'il est proche de zéro ou négatif, l'or n'a pas de concurrent et monte. S'il devient nettement positif, l'argent quitte l'or pour les obligations. En 2026, les taux ont monté plus vite que l'inflation : le vent a tourné (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Quand le métal précieux se casse la figure",
+   "items": [
+    {
+     "when": "Janvier 1980",
+     "what": "L'or touche 850 dollars à Londres le 21 janvier 1980, puis retombe à 650 dollars deux jours plus tard [8].",
+     "lesson": "Les grands sommets se forment souvent dans l'euphorie, et se défont en quelques jours (lecture Geonomix)."
+    },
+    {
+     "when": "27 mars 1980",
+     "what": "Le « Jeudi de l'argent » : le métal passe de 21,62 à 10,80 dollars en un jour, après le pari raté des frères Hunt [9].",
+     "lesson": "Ils ne pouvaient plus verser les 100 millions de dollars de garantie réclamés par leur courtier [9]."
+    },
+    {
+     "when": "2013",
+     "what": "L'or perd 28 % dans l'année, sa pire performance depuis 1981 [10], après un record au-dessus de 1 900 dollars en 2011 [11].",
+     "lesson": "L'argent avait perdu encore plus, environ 36 % : il amplifie toujours les mouvements de l'or [10]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Or",
+     "move": "−15,5 %",
+     "why": "C'est la baisse depuis le début de l'année, d'après les cours du 24 décembre [1]."
+    },
+    {
+     "name": "Argent",
+     "move": "−40,6 %",
+     "why": "Le métal, aussi utilisé dans les panneaux solaires, a rendu une grande partie de sa flambée [1]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la distance au record, et le taux américain qui fait la pluie et le beau temps.",
+   "cours": {
+    "name": "Once d'or",
+    "unit": "$",
+    "points": [
+     {
+      "d": "29 janv.",
+      "v": 5598.58,
+      "src": 2
+     },
+     {
+      "d": "17 déc.",
+      "v": 3680,
+      "src": 12
+     },
+     {
+      "d": "24 déc.",
+      "v": 3657.77,
+      "src": 3
+     }
+    ],
+    "ref": {
+     "label": "Prévision Goldman Sachs fin 2027",
+     "v": 4650,
+     "src": 6
+    },
+    "note": "Le point de janvier est le plus haut en séance ; celui du 24 décembre est un relevé du matin, heure de Pékin."
+   },
+   "graph": [
+    {
+     "sym": "GC=F",
+     "name": "Or (contrat à terme)",
+     "bench": "^GSPC",
+     "at": "2026-01-29"
+    },
+    {
+     "sym": "^TNX",
+     "kind": "rate",
+     "name": "Taux de l'État américain à 10 ans",
+     "why": "le concurrent direct de l'or (lecture Geonomix)"
+    }
+   ],
+   "valo": [
+    {
+     "value": "−35 %",
+     "label": "l'or depuis son record de janvier (calcul Geonomix) [2][3]"
+    },
+    {
+     "value": "−65 %",
+     "label": "l'argent depuis son record (calcul Geonomix) [2][3]"
+    },
+    {
+     "value": "86",
+     "label": "onces d'argent pour acheter une once d'or (calcul Geonomix) [3]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Goldman Sachs",
+      "stance": "achat",
+      "rating": "4 650 $ fin 2027",
+      "what": "voit l'or remonter, puis 5 600 dollars fin 2028 quand les taux baisseront [6]."
+     },
+     {
+      "who": "JPMorgan",
+      "stance": "achat",
+      "rating": "4 600 $",
+      "what": "attend aussi un rebond en 2027 [6]."
+     },
+     {
+      "who": "Commerzbank",
+      "stance": "neutre",
+      "rating": "4 100 $",
+      "what": "prévoit une remontée plus modeste [7]."
+     }
+    ],
+    "lecture": "Presque toutes ces prévisions reposent sur une même idée : que la Fed cesse de monter ses taux. Si elle continue, elles tombent [6][7]."
+   },
+   "risques": [
+    "Une nouvelle hausse de la Fed le 27 janvier [3].",
+    "Un dollar encore plus fort (lecture Geonomix).",
+    "À l'inverse, une escalade brutale au Moyen-Orient pourrait faire bondir le métal (lecture Geonomix)."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Streetwise (Before It's News)",
+    "name": "Streetwise Reports, « Gold and Silver Tumbled From Record Highs - What Happens After Christmas? » (décembre 2026)",
+    "url": "https://beforeitsnews.com/gold-and-precious-metals/2026/12/gold-and-silver-tumbled-from-record-highs-what-happens-after-christmas-3227296.html"
+   },
+   {
+    "short": "GoldSilver",
+    "name": "GoldSilver, « Gold and Silver All-Time Highs: The Dates, the Prices and How Far Each Is From Its Peak » (décembre 2026)",
+    "url": "https://goldsilver.com/industry-news/article/gold-silver-all-time-highs/"
+   },
+   {
+    "short": "FX Broker Trust",
+    "name": "FX Broker Trust, « Spot Gold Rebounds Above US$3,650 as US Dollar Rally Pauses » (24 décembre 2026)",
+    "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+   },
+   {
+    "short": "Nation Press",
+    "name": "Nation Press, « Gold price outlook 2027: Can bullion rebound after 16% slide? » (décembre 2026)",
+    "url": "https://www.nationpress.com/business/golds-2026-slump-will-2027-bring-a-rebound"
+   },
+   {
+    "short": "GoldSilver",
+    "name": "GoldSilver, « Gold and Silver After Fed Rate Hikes in 2026 » (décembre 2026)",
+    "url": "https://goldsilver.com/industry-news/article/gold-silver-fed-rate-hikes-2026/"
+   },
+   {
+    "short": "TLDR Daily News",
+    "name": "TLDR Daily News, « Gold Slumps 30% From Record High as Strategists Forecast 2027 Rebound » (décembre 2026)",
+    "url": "https://tldrdailynews.com/news/business/markets/gold-slumps-30percent-from-record-high-as-strategists-forecast-2027-rebound-jnmwyglfer"
+   },
+   {
+    "short": "Discovery Alert",
+    "name": "Discovery Alert, « Gold Price Outlook 2027: Forecasts Span $4,100 to $5,400 » (2026)",
+    "url": "https://discoveryalert.com/analysis/gold-price-outlook-2027-fed-november-2026/"
+   },
+   {
+    "short": "Fed de Cleveland",
+    "name": "Federal Reserve Bank of Cleveland, « After silver and gold: some sober thoughts on speculative bubbles » (5 mai 1980)",
+    "url": "https://www.clevelandfed.org/en/newsroom-and-events/publications/economic-commentary/economic-commentary-archives/1980-economic-commentaries/ec-19800505-after-silver-and-gold-some-sober-thoughts-on-speculative-bubbles.aspx"
+   },
+   {
+    "short": "Wikipédia",
+    "name": "Wikipédia (anglais), « Silver Thursday »",
+    "url": "https://en.wikipedia.com/wiki/Silver_Thursday"
+   },
+   {
+    "short": "CBS News",
+    "name": "CBS News, « Gold Gets Pummeled In 2013 » (31 décembre 2013)",
+    "url": "https://www.cbsnews.com/amp/miami/news/gold-gets-pummeled-in-2013"
+   },
+   {
+    "short": "Mining.com",
+    "name": "Mining.com, « The gold rush is over: 2013 the worst in 32 years » (2014)",
+    "url": "https://www.mining.com/?p=765515"
+   },
+   {
+    "short": "USAGOLD",
+    "name": "USAGOLD, « Silver Jumps 2.7% To $43.94 As Dollar Retreats; Gold Firms At $3,680 » (17 décembre 2026)",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-brookfield-barrages-pennsylvanie-google-3-4-milliards",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Holtwood, Pennsylvanie, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -76.3316,
+     39.8268
+    ]
+   },
+   {
+    "name": "Toronto, Canada",
+    "label": "Canada",
+    "coords": [
+     -79.3832,
+     43.6532
+    ]
+   }
+  ],
+  "title": "3,4 milliards de dollars pour trois barrages : Brookfield vend l'électricité que Google a déjà réservée pour vingt ans",
+  "summary": "Le canadien Brookfield vend l'essentiel de ses barrages de Pennsylvanie. Le fonds ArcLight en prend 65 % pour le compte des retraites publiques de Caroline du Nord. L'ensemble, 714 mégawatts, est valorisé 3,4 milliards de dollars. Google a promis d'acheter presque tout le courant [1][2][3].",
+  "points": [
+   "L'accord a été annoncé le 22 décembre. La Caroline du Nord engage près d'un milliard de dollars [1].",
+   "Un autre investisseur, dont le nom n'est pas public, prendrait 25 %. Brookfield garderait 10 % et continuerait d'exploiter les barrages [2].",
+   "Google a signé en juillet 2025 un contrat de vingt ans pour deux sites, Holtwood et Safe Harbor : 670 mégawatts, plus de 3 milliards de dollars [3].",
+   "Le courant alimentera ses activités dans la zone du réseau PJM, le grand réseau électrique de l'est des États-Unis [3].",
+   "Cela fait environ 4,76 millions de dollars par mégawatt [4]. En 2015, Holtwood et un autre barrage avaient été vendus autour de 2,9 millions le mégawatt [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce n'est pas le béton qui vaut cher, c'est le contrat. Un barrage qui vend au prix du marché a des revenus qui changent chaque jour. Le même barrage avec Google pour client pendant vingt ans devient presque une rente (lecture Geonomix).",
+   "Brookfield fait un métier ancien : acheter, améliorer, signer un bon contrat, puis revendre à quelqu'un qui cherche du calme. Le fonds de retraite accepte un rendement plus faible en échange de revenus prévisibles, qui paieront des pensions (lecture Geonomix).",
+   "Derrière, il y a la course à l'électricité. Les centres de données de l'IA tournent jour et nuit, et le réseau PJM manque de capacités [6]. Un barrage, qui produit sans gaz ni charbon et peut être ajusté, est devenu un bien rare.",
+   "Le risque est pour les autres clients. Si les géants du numérique réservent le courant le plus propre et le plus stable, les ménages et les usines se partagent le reste (lecture Geonomix)."
+  ],
+  "forMe": "En France, la question arrive aussi : les barrages d'EDF sont au centre d'un vieux débat avec Bruxelles, et les centres de données se multiplient. Savoir qui réserve l'électricité bon marché, et pour combien de temps, finira par compter sur ta facture.",
+  "figures": [
+   {
+    "value": "3,4 Md$",
+    "label": "la valeur des trois barrages",
+    "src": 1
+   },
+   {
+    "value": "20 ans",
+    "label": "d'électricité promise à Google",
+    "src": 3
+   },
+   {
+    "value": "65 %",
+    "label": "pour ArcLight et les retraités de Caroline du Nord",
+    "src": 1
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : le contrat d'achat d'électricité",
+    "text": "Un « PPA » est un accord par lequel une entreprise s'engage à acheter le courant d'une centrale pendant dix, quinze ou vingt ans, à un prix convenu. L'acheteur se protège des hausses et peut dire qu'il utilise une énergie propre. Le vendeur, lui, sait ce qu'il gagnera chaque année. Il peut donc emprunter facilement, ou revendre la centrale plus cher : l'acheteur paie des revenus déjà signés (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Le prix des barrages américains",
+   "items": [
+    {
+     "when": "2015",
+     "what": "Brookfield achète Holtwood et Wallenpaupack, 292 mégawatts, pour 860 millions de dollars [5].",
+     "lesson": "Onze ans plus tard, un mégawatt de barrage se vend bien plus cher, contrat avec Google compris [4][5]."
+    },
+    {
+     "when": "2016-2017",
+     "what": "ArcLight, déjà lui, achète les barrages du canadien TransCanada en Nouvelle-Angleterre pour plus d'un milliard de dollars [7].",
+     "lesson": "Le Vermont avait envisagé de les acheter, mais jugeait le prix trop élevé [8]."
+    },
+    {
+     "when": "2025",
+     "what": "Consumers Energy cède 13 barrages du Michigan pour un dollar symbolique chacun, et s'engage à racheter leur courant [9].",
+     "lesson": "Un vieux barrage à réparer vaut un dollar, un barrage moderne avec un bon client en vaut des milliards (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Brookfield Asset Management",
+     "ticker": "BAM",
+     "why": "Le groupe encaisse la vente et garde 10 % ainsi que l'exploitation des barrages [2]."
+    },
+    {
+     "name": "Alphabet (Google)",
+     "ticker": "GOOGL",
+     "why": "L'acheteur du courant reste engagé pour vingt ans, quel que soit le propriétaire [3]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : le prix par mégawatt, la façon la plus simple de comparer deux centrales.",
+   "graph": [
+    {
+     "sym": "BAM",
+     "name": "Brookfield Asset Management",
+     "bench": "^GSPC",
+     "at": "2026-12-22"
+    }
+   ],
+   "valo": [
+    {
+     "value": "4,76 M$",
+     "label": "par mégawatt dans cette vente [4]"
+    },
+    {
+     "value": "2,9 M$",
+     "label": "par mégawatt lors de l'achat de 2015 [5]"
+    },
+    {
+     "value": "+64 %",
+     "label": "d'écart entre les deux prix, sans compter l'inflation (calcul Geonomix) [4][5]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "La Caroline du Nord",
+      "stance": "achat",
+      "what": "engage près d'un milliard de dollars de l'argent de ses retraités [1]."
+     },
+     {
+      "who": "Brookfield",
+      "stance": "neutre",
+      "what": "vend 90 % mais garde 10 % et l'exploitation : il encaisse sans partir tout à fait [2]."
+     }
+    ],
+    "lecture": "L'un cherche des revenus calmes, l'autre veut de l'argent frais pour de nouveaux projets : les deux peuvent y gagner (lecture Geonomix) [1][2]."
+   },
+   "risques": [
+    "Une sécheresse réduit la production d'un barrage (lecture Geonomix).",
+    "Le nom du deuxième acheteur n'est pas connu [2].",
+    "Tout repose sur la solidité d'un seul grand client pendant vingt ans [3]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Brookfield (SEC)",
+    "name": "Brookfield Asset Management, document déposé à la SEC (22 décembre 2026)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001937926/000117184326008231/exh_991.htm"
+   },
+   {
+    "short": "Private Equity Wire (Reuters)",
+    "name": "Private Equity Wire, « Brookfield sells stake in $3.4bn hydropower portfolio » (décembre 2026)",
+    "url": "https://privateequitywire.com/news/brookfield-sells-stake-in-3-4bn-hydropower-portfolio"
+   },
+   {
+    "short": "Brookfield (SEC)",
+    "name": "Brookfield Renewable, « Brookfield and Google Sign Hydro Framework Agreement » (juillet 2025)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1533232/000117184325004464/exh_991.htm"
+   },
+   {
+    "short": "Trend and Ticker",
+    "name": "Trend and Ticker, « Brookfield hydro sale values Pennsylvania plants at $3.4B » (22 décembre 2026)",
+    "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-22/brookfield-bam-sells-65-percent-pennsylvania-hydro-3-4-billion"
+   },
+   {
+    "short": "FourWeekMBA",
+    "name": "FourWeekMBA, « Brookfield sells Google hydro plants to North Carolina pension fund » (décembre 2026)",
+    "url": "https://fourweekmba.com/ai-brookfield-sells-google-hydro-plants-to-north-carolina-pension-fund/"
+   },
+   {
+    "short": "Bloomberg (Investing.com)",
+    "name": "Investing.com (Bloomberg), « Brookfield sells $3B hydropower stake as PJM grid shortfall deepens » (décembre 2026)",
+    "url": "https://investing.com/news/stock-market-news/brookfield-sells-3b-hydropower-stake-as-pjm-grid-shortfall-deepens--bloomberg-5101170"
+   },
+   {
+    "short": "Vermont Business Magazine",
+    "name": "Vermont Business Magazine, « ArcLight to buy TransCanada's hydro portfolio for over $1 billion » (2016)",
+    "url": "https://vermontbiz.com/node/179337"
+   },
+   {
+    "short": "AP (Washington Times)",
+    "name": "The Washington Times (AP), « Deal completed to buy 13 TransCanada hydro power dams » (21 avril 2017)",
+    "url": "https://m.washingtontimes.com/news/2017/apr/21/deal-completed-to-buy-13-transcanada-hydro-power-d/"
+   },
+   {
+    "short": "Bridge Michigan",
+    "name": "Bridge Michigan, « Consumers: Selling Michigan dams, paying double for power cheapest route » (octobre 2025)",
+    "url": "https://bridgemi.com/michigan-environment-watch/consumers-selling-michigan-dams-paying-double-for-power-cheapest-route/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-generac-tempete-action-groupes-electrogenes",
+  "date": "2026-12-26",
+  "region": "Amériques",
+  "theme": "fin",
+  "zones": [
+   "Amérique du Nord"
+  ],
+  "geo": [
+   {
+    "name": "Waukesha, Wisconsin, États-Unis",
+    "label": "États-Unis",
+    "coords": [
+     -88.2315,
+     43.0117
+    ]
+   }
+  ],
+  "title": "La tempête coupe le courant, Generac gagne 6,4 % : l'action qui monte quand les lumières s'éteignent",
+  "summary": "Jeudi 24 décembre, le fabricant américain de groupes électrogènes Generac a signé la plus forte hausse du S&P 500 : +6,4 %. La tempête de Noël privait de courant le Nord-Est, et la banque TD Cowen recommandait l'action. Mais le vrai moteur est ailleurs : les centres de données [1][2][3].",
+  "points": [
+   "Vers 10 h 23 à New York, l'action valait 239,48 dollars [2].",
+   "Le New Jersey venait de déclarer l'état d'urgence dans tout l'État [2].",
+   "L'entreprise estime que chaque grande tempête lui rapporte entre 50 et 100 millions de dollars de ventes en plus [4].",
+   "Pour les centres de données, elle vise au moins 2 milliards de dollars de ventes en 2027 [3].",
+   "TD Cowen vise 300 dollars. La moyenne des analystes suivis par FactSet était de 293,18 dollars début décembre [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : une tempête fait bouger l'action quelques jours, pas quelques années. Les ménages achètent un appareil après une panne, puis oublient. Le patron de Generac le dit lui-même : après chaque pic, les ventes retombent, mais un peu plus haut qu'avant [4].",
+   "L'intelligence artificielle change l'histoire. Un centre de données ne peut pas s'arrêter une seconde. Il lui faut donc d'énormes moteurs de secours, commandés longtemps à l'avance. C'est un client plus régulier que la météo (lecture Geonomix).",
+   "L'autre raison est l'état du réseau américain, vieux et fragile, dans un climat plus violent. Plus les coupures sont fréquentes, plus des familles jugent normal d'avoir leur propre petite centrale. C'est bon pour Generac, moins bon pour ceux qui n'ont pas les moyens (lecture Geonomix)."
+  ],
+  "forMe": "En Europe, les réseaux sont plus souvent enterrés et les pannes plus rares. Mais la question du secours se pose aussi pour les hôpitaux, les commerces et les éleveurs. Et côté épargne, méfie-toi des actions « météo » : quand tu lis la nouvelle, la hausse est déjà passée.",
+  "figures": [
+   {
+    "value": "+6,4 %",
+    "label": "Generac, meilleure hausse du S&P 500 jeudi",
+    "src": 1
+   },
+   {
+    "value": "2 Md$",
+    "label": "de ventes visées en 2027 pour les centres de données",
+    "src": 3
+   },
+   {
+    "value": "50 à 100 M$",
+    "label": "de ventes en plus à chaque grande tempête",
+    "src": 4
+   }
+  ],
+  "dossiers": [
+   "morale-marches"
+  ],
+  "culture": [],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : une action portée par un événement",
+    "text": "Quand une tempête approche, des investisseurs achètent les entreprises qui en profiteront : groupes électrogènes, matériaux, bâches. L'action monte avant même la première vente. Si la tempête déçoit, elle rebaisse. On parle de prix « d'anticipation » : la Bourse paie aujourd'hui ce qu'elle imagine pour demain. Pour gagner, il ne suffit donc pas d'avoir raison, il faut avoir raison avant les autres (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Generac au gré des tempêtes",
+   "items": [
+    {
+     "when": "Octobre 2012",
+     "what": "Après l'ouragan Sandy, l'action gagne 5,67 dollars en une séance, à 34 dollars [6].",
+     "lesson": "La Bourse avait anticipé une ruée sur les appareils portables [6]."
+    },
+    {
+     "when": "Octobre 2022",
+     "what": "Generac abaisse sa prévision de croissance annuelle, de 36-40 % à 22-24 %, et l'action perd jusqu'à 25 % dans la journée [7].",
+     "lesson": "Sur l'ensemble du mois, la chute atteint 34,9 % : les booms finissent souvent mal [8]."
+    },
+    {
+     "when": "Octobre 2024",
+     "what": "L'action grimpe à son plus haut en un an à l'approche de l'ouragan Milton [9].",
+     "lesson": "Milton a fait moins de dégâts que prévu, et l'action a reperdu 4 % [10]."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Generac",
+     "ticker": "GNRC",
+     "move": "+6,4 %",
+     "why": "L'action a fini en tête du S&P 500 jeudi 24 décembre [1]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : ce qui vient de la météo, qui passe, et ce qui vient des centres de données, qui dure.",
+   "cours": {
+    "name": "Generac",
+    "unit": "$",
+    "points": [
+     {
+      "d": "23 déc.",
+      "v": 225.1,
+      "src": 2
+     },
+     {
+      "d": "24 déc. (matin)",
+      "v": 239.48,
+      "src": 2
+     }
+    ],
+    "ref": {
+     "label": "Objectif TD Cowen",
+     "v": 300,
+     "src": 5
+    },
+    "note": "Le cours du 23 décembre est recalculé à partir de la hausse de 6,38 % relevée jeudi à 10 h 23 (calcul Geonomix)."
+   },
+   "graph": [
+    {
+     "sym": "GNRC",
+     "name": "Generac",
+     "bench": "^GSPC",
+     "at": "2026-12-24"
+    }
+   ],
+   "valo": [
+    {
+     "value": "+25 %",
+     "label": "l'écart entre le cours de jeudi matin et l'objectif de TD Cowen (calcul Geonomix) [2][5]"
+    },
+    {
+     "value": "293,18 $",
+     "label": "l'objectif moyen des analystes début décembre [5]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "Jeffrey Osborne",
+      "role": "TD Cowen",
+      "stance": "achat",
+      "rating": "objectif 300 $",
+      "what": "mise sur le secours électrique des centres de données [5][11]."
+     },
+     {
+      "who": "Investing.com",
+      "stance": "neutre",
+      "what": "rappelle dans son analyse que les ventes aux ménages dépendent beaucoup de la météo [12]."
+     }
+    ],
+    "lecture": "Les optimistes parlent des centres de données, les prudents des ménages : ce sont deux métiers dans la même entreprise [5][12]."
+   },
+   "risques": [
+    "Un hiver calme ferait reculer les ventes aux ménages [12].",
+    "Si les géants de l'IA construisent moins, le nouveau moteur s'essouffle (lecture Geonomix).",
+    "L'action a déjà monté très vite, comme avant sa chute de 2022 [8]."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Swingfolio",
+    "name": "Swingfolio, « US Close 24 Dec 2026: S&P 500 +0.71% » (24 décembre 2026)",
+    "url": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
+   },
+   {
+    "short": "Pomegra",
+    "name": "Pomegra, « Generac (GNRC) Jumps Almost 7% on NJ Storm Emergency » (24 décembre 2026)",
+    "url": "https://pomegra.io/news/generac-gnrc-jumps-almost-7-on-nj-storm-emergency"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « TD Cowen raises Generac stock price target on data center growth » (novembre 2026)",
+    "url": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-generac-stock-price-target-on-data-center-growth-93CH-5039417"
+   },
+   {
+    "short": "AOL (Reuters)",
+    "name": "AOL, « US maker of generators sees demand surge in wake of hurricanes » (octobre 2024)",
+    "url": "https://aol.com/news/us-maker-generators-sees-demand-173200440.html"
+   },
+   {
+    "short": "MarketScreener",
+    "name": "MarketScreener, « TD Cowen Adjusts Price Target on Generac Holdings to $300 From $295 » (4 décembre 2026)",
+    "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-generac-holdings-to-300-from-295-ce7959dbd981ff24"
+   },
+   {
+    "short": "BizTimes",
+    "name": "BizTimes, « All hands on deck at Generac » (2012)",
+    "url": "https://biztimes.com/all-hands-on-deck-at-generac"
+   },
+   {
+    "short": "Invezz",
+    "name": "Invezz, « Generac shares down 25% on Wednesday » (19 octobre 2022)",
+    "url": "https://invezz.com/news/2022/10/19/generac-shares-down-25-on-wednesday/"
+   },
+   {
+    "short": "The Motley Fool",
+    "name": "The Motley Fool, « Why Generac's Stock Plummeted 34.9% in October » (6 novembre 2022)",
+    "url": "https://www.fool.com/investing/2022/11/06/why-generacs-stock-plummeted-349-in-october"
+   },
+   {
+    "short": "Bloomberg (BNN)",
+    "name": "BNN Bloomberg, « Generac Running Low on Backup Generators as Milton Approaches » (8 octobre 2024)",
+    "url": "https://bnnbloomberg.ca/investing/2024/10/08/generac-running-low-on-backup-generators-as-milton-approaches"
+   },
+   {
+    "short": "TipRanks",
+    "name": "TipRanks, « Generac loses ground as Milton proves less than feared » (octobre 2024)",
+    "url": "https://tipranks.com/news/generac-nysegnrc-loses-ground-as-milton-proves-less-than-feared"
+   },
+   {
+    "short": "MarketBeat",
+    "name": "MarketBeat, « Generac Stock Price Target Raised at TD Cowen » (19 novembre 2026)",
+    "url": "https://www.marketbeat.com/instant-alerts/analyst-generac-nyse-gnrc-stock-price-target-raised-at-td-cowen-2026-11-19/"
+   },
+   {
+    "short": "Investing.com",
+    "name": "Investing.com, « Generac Holdings' SWOT analysis: stock faces storm activity headwinds » (2026)",
+    "url": "https://www.investing.com/news/swot-analysis/generac-holdings-swot-analysis-stock-faces-storm-activity-headwinds-93CH-4708081"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-hong-kong-introductions-bourse-2026-robots",
+  "date": "2026-12-26",
+  "region": "Asie",
+  "theme": "fin",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Hong Kong, Chine",
+    "label": "Hong Kong",
+    "coords": [
+     114.158,
+     22.283
+    ]
+   }
+  ],
+  "title": "Hong Kong : 52,8 milliards de dollars levés en 2026, la meilleure année depuis 2010, mais la fête s'essouffle",
+  "summary": "Quatre entreprises chinoises de puces et de robots doivent entrer en Bourse à Hong Kong mercredi 30 décembre. Elles cherchent jusqu'à 275 millions de dollars. La place finit sa meilleure année depuis 2010, avec 52,8 milliards levés. Mais le dernier trimestre s'est effondré [1][2].",
+  "points": [
+   "Les quatre candidates : PRM Technology, Hefei Youibot Robotics, XTX Technology et Shenzhen CVA Innovation [1].",
+   "Youibot, qui fabrique des robots pour les usines, vend 34,7 millions d'actions à 16,20 dollars de Hong Kong, soit environ 72 millions de dollars américains [3].",
+   "Ses ventes montent, de 108 millions de yuans en 2023 à 340 millions en 2025. Ses pertes aussi : 384 millions [4].",
+   "Au quatrième trimestre, les entrées en Bourse n'ont rapporté qu'un peu plus de 3 milliards de dollars, contre 22,4 milliards au troisième [2].",
+   "Plus de 600 entreprises attendent encore leur tour [5].",
+   "Le record reste celui de 2010, avec 427 milliards de dollars de Hong Kong. Fin novembre, 2026 en était à 410,3 milliards [6][7]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : l'argent est revenu à Hong Kong parce que Pékin veut financer ses propres puces, ses robots et ses batteries sans passer par Wall Street. Quand New York se ferme aux entreprises chinoises, Hong Kong devient leur vitrine (lecture Geonomix).",
+   "Mais l'appétit s'use. Une entreprise qui perd plus qu'elle ne vend, comme Youibot, doit convaincre que ses pertes d'aujourd'hui préparent ses gains de demain. C'est facile quand tout monte, beaucoup moins quand les valeurs de l'IA chutent (lecture Geonomix).",
+   "La file de 600 candidats est un signal double. Elle montre la confiance des entreprises. Elle menace aussi les cours : chaque nouvelle action vendue absorbe de l'argent qui aurait pu soutenir les anciennes (lecture Geonomix)."
+  ],
+  "forMe": "Les actions qui arrivent en Bourse font rêver, mais les premiers jours sont très agités. Un particulier européen y est surtout exposé par des fonds. Le reste te concerne quand même : ces robots et ces puces équipent déjà des usines qui concurrencent les nôtres.",
+  "figures": [
+   {
+    "value": "52,8 Md$",
+    "label": "levés à Hong Kong en 2026",
+    "src": 2
+   },
+   {
+    "value": "3 contre 22,4 Md$",
+    "label": "le quatrième trimestre face au troisième",
+    "src": 2
+   },
+   {
+    "value": "600",
+    "label": "entreprises dans la file d'attente",
+    "src": 5
+   }
+  ],
+  "dossiers": [
+   "semi-conducteurs"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "30 décembre 2026",
+    "what": "Premier jour de cotation prévu pour les quatre entreprises [1]."
+   }
+  ],
+  "deep": {
+   "explainer": {
+    "title": "Comment ça marche : l'entrée en Bourse",
+    "text": "Une entreprise vend une partie de son capital au public pour trouver de l'argent sans emprunter. Des banques fixent un prix, ou une fourchette, en sondant les gros investisseurs. Trop haut, l'action chute dès le premier jour et tout le monde se souvient de l'échec. Trop bas, l'entreprise laisse de l'argent sur la table. Un prix fixe, comme pour Youibot, est plus rare : il dit aux acheteurs qu'il n'y aura pas d'enchères (lecture Geonomix)."
+   }
+  },
+  "past": {
+   "title": "Les grands soirs, et le grand raté, de Hong Kong",
+   "items": [
+    {
+     "when": "Octobre 2010",
+     "what": "L'assureur AIA lève 20,5 milliards de dollars et gagne 17 % le premier jour [8].",
+     "lesson": "Cette opération a fait de 2010 l'année record de la place, toujours pas battue [6][8]."
+    },
+    {
+     "when": "Novembre 2019",
+     "what": "Alibaba se cote à Hong Kong en plus de New York et prend 6,6 % le premier jour [9].",
+     "lesson": "Une double cotation protège une entreprise chinoise si l'Amérique lui ferme la porte (lecture Geonomix)."
+    },
+    {
+     "when": "Novembre 2020",
+     "what": "Pékin suspend l'entrée en Bourse d'Ant Group, plus de 34 milliards de dollars, deux jours avant la date prévue [10].",
+     "lesson": "En Chine, le dernier mot appartient à l'État, pas au marché (lecture Geonomix)."
+    }
+   ]
+  },
+  "markets": {
+   "text": "Pour comprendre, pas un conseil pour acheter ou vendre.",
+   "items": [
+    {
+     "name": "Hong Kong Exchanges and Clearing",
+     "ticker": "388",
+     "why": "La société qui gère la Bourse vit du nombre d'opérations : 116 entrées en Bourse étaient déjà comptées fin septembre [11]."
+    }
+   ]
+  },
+  "analyse": {
+   "intro": "Ce qu'il faut regarder : la taille des dossiers et le rythme, plus que le total de l'année.",
+   "graph": [
+    {
+     "sym": "0388.HK",
+     "name": "Hong Kong Exchanges and Clearing",
+     "bench": "^HSI",
+     "at": "2026-12-24"
+    }
+   ],
+   "valo": [
+    {
+     "value": "−87 %",
+     "label": "les montants levés au quatrième trimestre face au troisième (calcul Geonomix) [2]"
+    },
+    {
+     "value": "+57 %",
+     "label": "les montants levés sur onze mois, par rapport à 2025 [7]"
+    }
+   ],
+   "pros": {
+    "items": [
+     {
+      "who": "KPMG",
+      "stance": "neutre",
+      "what": "voyait 500 milliards de dollars de Hong Kong en octobre, avant de viser plus de 410 milliards en décembre [6][12]."
+     },
+     {
+      "who": "Le marché",
+      "stance": "vente",
+      "what": "a presque fermé le robinet au dernier trimestre [2]."
+     }
+    ],
+    "lecture": "Une année record en apparence peut cacher une fin d'année très faible : regarder les trimestres, pas seulement le total [2]."
+   },
+   "risques": [
+    "Une nouvelle chute des valeurs technologiques chinoises (lecture Geonomix).",
+    "Des entreprises qui perdent beaucoup d'argent, comme Youibot [4].",
+    "Des sanctions américaines contre les fabricants de puces (lecture Geonomix)."
+   ]
+  },
+  "sources": [
+   {
+    "short": "Reuters (NewsBreak)",
+    "name": "NewsBreak (Reuters), « Four Chinese tech firms seek up to $275 million in Hong Kong IPOs » (21 décembre 2026)",
+    "url": "https://www.newsbreak.com/reuters-555486/5082197469698-four-chinese-tech-firms-seek-up-to-275-million-in-hong-kong-ipos"
+   },
+   {
+    "short": "Asia Daily (Bloomberg)",
+    "name": "Asia Daily, « Hong Kong IPOs Raise $52.8 Billion as Quarterly Fundraising Slows Sharply » (décembre 2026)",
+    "url": "https://asiadaily.org/news/23482/"
+   },
+   {
+    "short": "TechNode Global",
+    "name": "TechNode Global, « Youibot seeks $72M in Hong Kong IPO » (22 décembre 2026)",
+    "url": "https://technode.global/2026/12/22/youibot-seeks-72-million-hong-kong-ipo/"
+   },
+   {
+    "short": "Longbridge",
+    "name": "Longbridge, « IPO Tracker » (décembre 2026)",
+    "url": "https://longbridge.com/en/news/309348971"
+   },
+   {
+    "short": "BigGo Finance",
+    "name": "BigGo Finance, « Hong Kong's Record IPO Haul Stalls as 600-Plus Listings Wait in the Wings » (décembre 2026)",
+    "url": "https://finance.biggo.com/news/a0f428ae-05a2-483e-9268-7048a589a5fb"
+   },
+   {
+    "short": "KPMG",
+    "name": "KPMG, « Hong Kong expected to record its highest IPO fundraising since 2010 » (décembre 2026)",
+    "url": "https://kpmg.com/cn/en/media/press-releases/2026/12/hk-s-full-year-ipo-fundraising-is-expected-to-hit-its-highest-level-since-2010.html"
+   },
+   {
+    "short": "Companies History",
+    "name": "Companies History, « Hong Kong's Record IPO Boom Stalls As Over 600 Companies Await Listings » (décembre 2026)",
+    "url": "https://www.companieshistory.com/hong-kongs-record-ipo-boom-stalls-as-over-600-companies-await-listings"
+   },
+   {
+    "short": "Bloomberg",
+    "name": "Bloomberg, « AIA Gains in Hong Kong Debut After City's Biggest IPO » (octobre 2010)",
+    "url": "https://www.bloomberg.com/news/2010-10-28/aia-will-have-hong-kong-trading-debut-today-after-rising-in-gray-market-.html"
+   },
+   {
+    "short": "SCMP",
+    "name": "South China Morning Post, « Alibaba shares rise in Hong Kong debut » (26 novembre 2019)",
+    "url": "https://amp.scmp.com/business/banking-finance/article/3039329/alibaba-shares-rise-63-cent-hong-kong-market-debut-after"
+   },
+   {
+    "short": "NPR",
+    "name": "NPR, « Regulators Squash Giant Ant Group IPO » (3 novembre 2020)",
+    "url": "https://www.npr.org/2020/11/03/930799521/regulators-squash-giant-ant-ipo"
+   },
+   {
+    "short": "Caproasia (KPMG)",
+    "name": "Caproasia, « KPMG: Hong Kong IPO Market Raised $49 Billion from 116 Listings in 2026 YTD » (9 octobre 2026)",
+    "url": "https://www.caproasia.com/2026/10/09/kpmg-hong-kong-ipo-market-raised-49-billion-hkd-388-billion-from-116-listings-in-2026-ytd-january-to-september-global-total-ipos-raised-289-9-billion-from-944-listings/"
+   },
+   {
+    "short": "KPMG",
+    "name": "KPMG, « Hong Kong IPO fundraising could reach HK$500 billion in 2026 » (octobre 2026)",
+    "url": "https://kpmg.com/cn/en/media/press-releases/2026/10/chinese-mainland-and-hk-ipo-markets-2026-q3-review-press-release.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-ormuz-iran-14-navires-mines-washington-mensonge",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Moyen-Orient",
+  "theme": "mix",
+  "zones": [
+   "Moyen-Orient",
+   "Asie",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Détroit d'Ormuz",
+    "label": "Ormuz",
+    "coords": [
+     56.5,
+     26.5
+    ]
+   }
+  ],
+  "title": "Ormuz : l'Iran dit que 14 navires ont sauté sur des mines en deux jours, Washington crie au mensonge",
+  "summary": "Vendredi 25 décembre, la marine iranienne a annoncé que deux pétroliers de plus avaient pris feu après avoir touché des mines à l'est du détroit d'Ormuz. Cela porterait le total à 14 navires en deux jours. Le ministre américain des Finances, Scott Bessent, dément [1][2].",
+  "points": [
+   "Téhéran n'a donné ni le nom des navires, ni les dégâts, ni le nombre de victimes [1].",
+   "« La direction en ruine des Gardiens de la révolution ment », a écrit Scott Bessent [1].",
+   "L'armée américaine affirme qu'aucun navire n'a jamais touché de mine dans les couloirs de navigation reconnus, qu'elle dit avoir nettoyés [3].",
+   "Des experts pensent plutôt à des drones et à des missiles [2]. Sur 200 attaques étudiées par l'AFP, la plupart des navires n'avaient pas les dégâts typiques d'une mine [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le mot « mine » est une arme en soi. Un drone vise un bateau. Une mine peut toucher n'importe qui, n'importe quand. Faire croire que le détroit en est plein suffit à éloigner les armateurs et à faire monter les assurances (lecture Geonomix).",
+   "Pour Washington, l'enjeu est inverse : montrer que la route est ouverte. Aucun des deux récits n'a pu être vérifié de façon indépendante [4]. Les vrais arbitres sont les assureurs et les capitaines, qui décident chaque jour de passer ou d'attendre (lecture Geonomix)."
+  ],
+  "forMe": "C'est l'une des principales routes du pétrole mondial. Tant que les navires passent, le prix à la pompe bouge peu. Méfie-toi des annonces de guerre des deux côtés : regarde plutôt le nombre de bateaux qui traversent.",
+  "figures": [
+   {
+    "value": "14",
+    "label": "navires touchés en deux jours, selon l'Iran seulement",
+    "src": 2
+   },
+   {
+    "value": "200",
+    "label": "attaques de navires étudiées par l'AFP",
+    "src": 4
+   }
+  ],
+  "dossiers": [
+   "routes-maritimes"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "The Defense Post",
+    "name": "The Defense Post, « US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz » (25 décembre 2026)",
+    "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+   },
+   {
+    "short": "HNGN",
+    "name": "HNGN, « Two Sailors Missing as US, Iran Clash Over Hormuz Mines » (25 décembre 2026)",
+    "url": "https://www.hngn.com/articles/274237/20261225/us-rejects-irans-claim-that-14-ships-hit-hormuz-mines.htm"
+   },
+   {
+    "short": "CBS News",
+    "name": "CBS News, « Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection » (décembre 2026)",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+   },
+   {
+    "short": "Barlekha Today (AFP)",
+    "name": "Barlekha Today, « IRGC Claims 14 Tankers Hit by Mines in the Strait of Hormuz; US Treasury Secretary Calls It a Lie » (25 décembre 2026)",
+    "url": "https://barlekhatoday.com/en/news/bn-20261225-26441"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-espagne-roi-felipe-vi-feijoo-investiture-janvier",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Europe",
+  "theme": "geo",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Madrid, Espagne",
+    "label": "Espagne",
+    "coords": [
+     -3.7038,
+     40.4168
+    ]
+   }
+  ],
+  "title": "Espagne : le roi demande un « pacte de concorde », Feijóo vise un vote en janvier pour gouverner avec Vox",
+  "summary": "Dans son message de Noël du 24 décembre, Felipe VI a appelé les partis au respect et à la concorde. Il les recevra les 28 et 29 décembre avant de proposer un candidat au poste de chef du gouvernement. Le conservateur Alberto Núñez Feijóo vise un vote en janvier [1][2].",
+  "points": [
+   "Le roi a rappelé que la décision revient au Congrès, l'équivalent de notre Assemblée nationale [1].",
+   "Alberto Núñez Feijóo a salué un « diagnostic juste, lucide et réconfortant » [3].",
+   "Le Parti socialiste regrette que le roi n'ait pas parlé des violences faites aux femmes [4].",
+   "Pedro Sánchez reste au pouvoir en attendant. Santiago Abascal, chef de Vox, parti d'extrême droite, dira au roi qu'il soutient Feijóo, sans que la forme de leur alliance soit fixée [1][2].",
+   "Le débat d'investiture pourrait avoir lieu la deuxième semaine de janvier [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : la question n'est plus de savoir si la droite va gouverner, mais à quel prix. Vox peut entrer au gouvernement, ou rester dehors et marchander chaque vote. La deuxième formule est plus discrète, mais plus fragile (lecture Geonomix).",
+   "L'Espagne est la quatrième économie de la zone euro et sa croissance tire ses voisins. Les entreprises attendent surtout deux dossiers : le logement, devenu hors de prix, et la main-d'œuvre étrangère, dont dépendent l'agriculture et le tourisme (lecture Geonomix)."
+  ],
+  "forMe": "Si tu travailles avec l'Espagne ou si tu y passes tes vacances, rien ne change avant plusieurs semaines. À surveiller : un accord avec Vox pourrait durcir la politique migratoire et changer le ton de Madrid à Bruxelles.",
+  "figures": [
+   {
+    "value": "28 et 29 déc.",
+    "label": "le roi reçoit les partis",
+    "src": 1
+   },
+   {
+    "value": "Janvier",
+    "label": "le vote d'investiture visé par Feijóo",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "28 et 29 décembre 2026",
+    "what": "Consultations du roi avec les partis [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Demócrata",
+    "name": "Demócrata, « Discurso de Navidad del Rey 2026: las claves del mensaje » (24 décembre 2026)",
+    "url": "https://democrata.es/politica/congreso-y-senado/discurso-rey-navidad-2026-claves-mensaje-nochebuena"
+   },
+   {
+    "short": "Catalunya Press",
+    "name": "Catalunya Press, « Sánchez, Feijóo y el Rey: la incógnita que rodea el discurso de Nochebuena » (24 décembre 2026)",
+    "url": "https://www.catalunyapress.es/articulo/politica-nacional/2026-12-24/6144184-sanchez-feijoo-rey-incognita-rodea-discurso-nochebuena"
+   },
+   {
+    "short": "El Independiente",
+    "name": "El Independiente, « Feijóo, sobre el discurso del rey: “Ha sido un diagnóstico certero, lúcido y reconfortante” » (25 décembre 2026)",
+    "url": "https://elindependiente.com/espana/2026/12/25/feijoo-sobre-el-discurso-del-rey-ha-sido-un-diagnostico-certero-lucido-y-reconfortante"
+   },
+   {
+    "short": "elDiario.es",
+    "name": "elDiario.es, « El discurso del rey » (décembre 2026)",
+    "url": "https://www.eldiario.es/contracorriente/discurso-rey_132_13759195.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-japon-inflation-tokyo-3-1-yen",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Tokyo, Japon",
+    "label": "Japon",
+    "coords": [
+     139.6917,
+     35.6895
+    ]
+   }
+  ],
+  "title": "Japon : l'inflation repasse les 3 % à Tokyo, au plus haut depuis un an et demi",
+  "summary": "Les prix hors produits frais ont augmenté de 3,1 % sur un an à Tokyo en décembre, après 2,9 % en novembre. C'est un peu moins que les 3,2 % attendus, mais le plus haut niveau en 18 mois. Vendredi 25 décembre, la Bourse de Tokyo a perdu 0,6 % [1][2][3].",
+  "points": [
+   "En retirant aussi l'énergie, la hausse est de 2,6 %, contre 2,5 % en novembre [1].",
+   "Deux causes : l'énergie chère et le yen faible, qui renchérit tout ce que le Japon importe [1].",
+   "La banque centrale a relevé son taux trois fois en 2026, jusqu'à 1,5 %, un niveau jamais vu en 31 ans [1].",
+   "Le gouverneur Kazuo Ueda se dit prêt à continuer. Beaucoup d'économistes attendent quand même une pause en janvier [1].",
+   "L'indice Nikkei a fini à 60 247 points [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : pendant trente ans, le Japon a eu le problème inverse, des prix qui ne montaient plus. Une hausse de 3 % paraît modeste vue d'Europe, mais elle surprend des ménages et des retraités qui n'y sont pas habitués (lecture Geonomix).",
+   "Les chiffres de Tokyo sortent avant ceux du pays entier et servent d'avant-goût. Si la banque centrale relève encore son taux, le crédit immobilier coûtera plus cher, et la dette de l'État aussi. Si elle attend, le yen peut encore baisser et les prix importés monter (lecture Geonomix)."
+  ],
+  "forMe": "Le Japon prête énormément à l'étranger, y compris à la France. Si ses propres taux deviennent intéressants, une partie de cet argent rentre à la maison, et emprunter coûte un peu plus cher chez nous. En attendant, un yen faible rend le voyage moins cher.",
+  "figures": [
+   {
+    "value": "3,1 %",
+    "label": "l'inflation à Tokyo en décembre, hors produits frais",
+    "src": 1
+   },
+   {
+    "value": "1,5 %",
+    "label": "le taux de la Banque du Japon, au plus haut en 31 ans",
+    "src": 1
+   }
+  ],
+  "dossiers": [
+   "inflation-taux"
+  ],
+  "culture": [],
+  "next": [
+   {
+    "when": "22 janvier 2027",
+    "what": "Prochaine décision de la Banque du Japon [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "BusinessToday",
+    "name": "BusinessToday, « Tokyo Core Inflation Accelerates To 3.1%, Keeping BOJ Rate Hike In View » (25 décembre 2026)",
+    "url": "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/"
+   },
+   {
+    "short": "IndexBox",
+    "name": "IndexBox, « Tokyo Core Inflation Hits 18-Month High, Strengthening BOJ Rate-Hike Outlook » (25 décembre 2026)",
+    "url": "https://www.indexbox.io/blog/tokyo-core-inflation-speeds-up-to-31-in-december/"
+   },
+   {
+    "short": "AP (WSLS)",
+    "name": "WSLS (AP), « Shares fall in Japan and China after US stocks finish a second straight winning week » (25 décembre 2026)",
+    "url": "https://www.wsls.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-bangladesh-hasina-lundi-benapole-48-heures-blocage",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Asie",
+  "theme": "geo",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Benapole, Bangladesh",
+    "label": "Bangladesh",
+    "coords": [
+     88.88,
+     23.04
+    ]
+   }
+  ],
+  "title": "Bangladesh : Sheikh Hasina repousse son retour à lundi, barbelés et gardes en plus à la frontière indienne",
+  "summary": "L'ancienne Première ministre, condamnée à mort par contumace, devait rentrer ce samedi. Son parti, la Ligue Awami, annonce maintenant lundi 28 décembre, par le poste-frontière de Benapole. Il appelle à un blocage du pays les 26 et 27 décembre. Dacca a envoyé des renforts [1][2].",
+  "points": [
+   "Des gardes-frontières supplémentaires sont déployés dans 11 districts, avec des barrières et des barbelés [3].",
+   "Des militants du BNP, le parti du Premier ministre Tarique Rahman, aident la police autour de Benapole [2].",
+   "Le Bangladesh veut que l'Inde la livre « comme condamnée ». New Delhi étudie encore la demande et distingue un retour volontaire d'une extradition [3].",
+   "Selon un diplomate bangladais, elle n'a ni passeport valide ni laissez-passer [4].",
+   "Les affrontements autour de Gopalganj, son fief, ont fait au moins 10 morts et près de 100 blessés [3]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : c'est au moins la troisième date annoncée. Reculer sans renoncer permet à la Ligue Awami de rester à la une et de tester les forces du gouvernement. Mais chaque journée de tension fait des morts (lecture Geonomix).",
+   "L'économie a horreur de cette attente. Le Bangladesh habille une bonne partie de l'Europe, et ses usines dépendent de routes et de ports ouverts. Un blocage de 48 heures retarde des camions de vêtements et peut pousser des marques à commander ailleurs (lecture Geonomix)."
+  ],
+  "forMe": "Regarde l'étiquette de ton tee-shirt : il y a une bonne chance qu'il vienne de là. Quelques jours de blocage ne videront pas les rayons, mais une crise longue ferait bouger les prix et les emplois, surtout ceux des ouvrières.",
+  "figures": [
+   {
+    "value": "28 décembre",
+    "label": "la nouvelle date annoncée pour le retour",
+    "src": 1
+   },
+   {
+    "value": "11 districts",
+    "label": "où les gardes-frontières sont renforcés",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "next": [
+   {
+    "when": "28 décembre 2026",
+    "what": "Retour annoncé à Benapole [1]."
+   }
+  ],
+  "sources": [
+   {
+    "short": "Dawn (Reuters)",
+    "name": "Dawn, « Ex-B'desh PM Sheikh Hasina plans to return on Monday » (26 décembre 2026)",
+    "url": "https://dawn.com/news/2053849"
+   },
+   {
+    "short": "Yahoo News",
+    "name": "Yahoo News, « Bangladesh fortifies Benapole land port as Awami League names Hasina return date » (décembre 2026)",
+    "url": "https://www.yahoo.com/news/politics/articles/bangladesh-fortifies-benapole-land-port-002124911.html"
+   },
+   {
+    "short": "France 24",
+    "name": "France 24, « What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh » (25 décembre 2026)",
+    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence"
+   },
+   {
+    "short": "The Federal",
+    "name": "The Federal, « Hasina plotting border unrest, India won't allow her illegal return: Bangladesh diplomat » (décembre 2026)",
+    "url": "https://thefederal.com/category/news/hasina-plotting-border-unrest-india-wont-allow-her-illegal-return-bangladesh-diplomat-267495"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-thailande-cambodge-frontiere-fermee-anutin",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Asie",
+  "theme": "mix",
+  "zones": [
+   "Asie"
+  ],
+  "geo": [
+   {
+    "name": "Bangkok, Thaïlande",
+    "label": "Thaïlande",
+    "coords": [
+     100.5018,
+     13.7563
+    ]
+   },
+   {
+    "name": "Phnom Penh, Cambodge",
+    "label": "Cambodge",
+    "coords": [
+     104.9282,
+     11.5564
+    ]
+   }
+  ],
+  "title": "Thaïlande-Cambodge : un an après le cessez-le-feu, la frontière reste fermée et 3 milliards de dollars de commerce ont disparu",
+  "summary": "Le 24 décembre, le Premier ministre thaïlandais, Anutin Charnvirakul, a démenti préparer un rétablissement des relations avec le Cambodge. Rouvrir la frontière sera « la dernière question » à traiter. Le commerce entre les deux pays, près de 100 milliards de bahts par an, est tombé à zéro [1][2].",
+  "points": [
+   "Les postes-frontières sont fermés depuis juin 2025 [3]. Le cessez-le-feu date du 27 décembre 2025 [4].",
+   "Anutin pose deux conditions : régler le tracé de la frontière et rétablir les relations diplomatiques [1].",
+   "Il reconnaît que la fermeture fait très mal aux régions frontalières, comme Trat [2]. Elle coûte même plus cher à la Thaïlande qu'au Cambodge, selon lui [5].",
+   "La Thaïlande accuse son voisin de ne pas coopérer assez sur le déminage [4].",
+   "Le conflit sur les frontières terrestre et maritime pourrait être réglé en 12 à 18 mois, espère-t-il [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : les armes se taisent, mais la paix ne rapporte encore rien. Des marchands, des transporteurs et des ouvriers cambodgiens ont perdu leur gagne-pain, sans date de retour (lecture Geonomix).",
+   "Anutin gagne des points chez lui en restant ferme : la frontière est un sujet de fierté nationale. Sous la mer contestée, il y a aussi du gaz. Celui qui cède sur le tracé perd peut-être un trésor (lecture Geonomix)."
+  ],
+  "forMe": "Si tu prévois un voyage dans la région, tu ne peux plus passer d'Angkor à Bangkok par la route : il faut un avion. Et cela rappelle qu'une frontière peut se fermer en un jour et rester fermée des années.",
+  "figures": [
+   {
+    "value": "≈ 3 Md$",
+    "label": "de commerce annuel arrêté",
+    "src": 2
+   },
+   {
+    "value": "27 déc. 2025",
+    "label": "la date du cessez-le-feu",
+    "src": 4
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "The Nation",
+    "name": "The Nation (Thaïlande), « Anutin rules out early reopening of Thai-Cambodian border checkpoints » (24 décembre 2026)",
+    "url": "https://www.nationthailand.com/news/politics/40075020"
+   },
+   {
+    "short": "Khmer Times",
+    "name": "Khmer Times, « Border closures halt nearly $3 billion in Thai-Cambodian trade, Anutin says » (décembre 2026)",
+    "url": "https://www.khmertimeskh.com/502079169/border-closures-halt-nearly-3-billion-in-thai-cambodian-trade-anutin-says"
+   },
+   {
+    "short": "Khmer Times",
+    "name": "Khmer Times, « Anutin says “no reopening” of border with Cambodia despite economic strain » (2026)",
+    "url": "https://www.khmertimeskh.com/501905085/anutin-says-no-reopening-of-border-with-cambodia-despite-economic-strain/"
+   },
+   {
+    "short": "Thai PBS",
+    "name": "Thai PBS World, « Anutin's hardball stance tests peace with Cambodia a year after ceasefire » (décembre 2026)",
+    "url": "https://www.thaipbsworld.com/analysis/574657"
+   },
+   {
+    "short": "Thai PBS",
+    "name": "Thai PBS World, « PM says border closure hurts Thai trade more than Cambodia » (décembre 2026)",
+    "url": "https://www.thaipbsworld.com/thailand-cambodia-standoff/574699"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-centrafrique-touadera-croissance-2-5-strategie",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Afrique",
+  "theme": "eco",
+  "zones": [
+   "Afrique"
+  ],
+  "geo": [
+   {
+    "name": "Bangui, Centrafrique",
+    "label": "Centrafrique",
+    "coords": [
+     18.5582,
+     4.3947
+    ]
+   }
+  ],
+  "title": "Centrafrique : « je ne me satisfais pas de 2,5 % », le président Touadéra promet une nouvelle stratégie économique",
+  "summary": "Devant l'Assemblée nationale, le président Faustin-Archange Touadéra a reconnu que l'économie ralentit : 2,5 % de croissance en 2026, contre 3,5 % en 2025. Il promet une nouvelle stratégie pour 2027, fondée sur les mines et les routes [1][2].",
+  "points": [
+   "« Elle ne suffit pas à changer la vie quotidienne de nos compatriotes », dit-il de cette croissance [2].",
+   "Il cite quatre causes : l'attente liée aux élections, les pénuries de carburant, la fin du programme du FMI et des chantiers en retard [1].",
+   "Les prix ont augmenté d'environ 3,1 % en moyenne [2].",
+   "La dette publique atteint 1 174 milliards de francs CFA, soit 69,6 % du PIB [2].",
+   "Le budget 2027 prévoit un trou de 92,5 milliards de francs CFA [2]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le pays a de l'or, des diamants et du bois, mais presque pas de routes pour les sortir. Sans carburant régulier, même une mine riche tourne au ralenti. C'est pour cela que le président lie mines et transports (lecture Geonomix).",
+   "La fin du programme du FMI est un vrai souci. Cet argent était un prêt, mais aussi un signal : quand le FMI est là, d'autres bailleurs suivent. Sans lui, l'État doit emprunter plus cher dans la région ou chercher d'autres partenaires (lecture Geonomix)."
+  ],
+  "forMe": "La Centrafrique utilise le franc CFA, dont la valeur est fixée face à l'euro. Quand l'euro monte, ses exportations coûtent plus cher. C'est aussi un pays où l'influence russe a remplacé celle de la France, et où l'économie reste le vrai test.",
+  "figures": [
+   {
+    "value": "2,5 %",
+    "label": "de croissance en 2026, contre 3,5 % en 2025",
+    "src": 1
+   },
+   {
+    "value": "69,6 %",
+    "label": "la dette publique, en part du PIB",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "APAnews",
+    "name": "APAnews, « Centrafrique : Touadéra annonce une nouvelle stratégie économique en 2027 » (décembre 2026)",
+    "url": "https://fr.apanews.net/governance/centrafrique-touadera-annonce-une-nouvelle-strategie-economique-en-2027/"
+   },
+   {
+    "short": "Radio Ndeke Luka",
+    "name": "Radio Ndeke Luka, « Centrafrique : les questions économiques abordées par le chef de l'État dans son discours sur l'état de la Nation » (décembre 2026)",
+    "url": "https://www.radiondekeluka.org/110235-centrafrique-les-questions-economiques-abordees-par-le-chef-de-letat-dans-son-discours-sur-letat-de-la-nation"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-ouzbekistan-mirziyoyev-460-milliards-dix-ans",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Asie",
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Tachkent, Ouzbékistan",
+    "label": "Ouzbékistan",
+    "coords": [
+     69.2401,
+     41.2995
+    ]
+   }
+  ],
+  "title": "Ouzbékistan : le président promet de doubler l'économie en dix ans, l'or et les investisseurs étrangers aident",
+  "summary": "Devant le Parlement, le 25 décembre, Shavkat Mirziyoyev a fixé un cap : une économie de 460 milliards de dollars dans dix ans, contre 206 milliards fin 2026. Dès 2027, il vise plus de 7 % de croissance et 70 milliards de dollars d'investissements étrangers [1][2].",
+  "points": [
+   "Le revenu par habitant est d'environ 5 300 dollars par an. L'objectif est de 10 000 [1][3].",
+   "L'inflation doit descendre à 6 % en 2027, puis à 5 % à partir de 2028 [3].",
+   "Selon le président, 11 millions de personnes sont sorties de la pauvreté [4].",
+   "Le 20 novembre, l'agence S&P a relevé la note du pays à BB+, à un cran de la catégorie des emprunteurs jugés sûrs [5].",
+   "Mais S&P rappelle deux faiblesses : le pays dépend beaucoup de l'or, et plus de 80 % de la dette de l'État est en monnaies étrangères [6]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ce pays sans accès à la mer veut devenir l'atelier de l'Asie centrale. Il profite d'une place rare : la Russie, la Chine, l'Europe et les États-Unis le courtisent en même temps (lecture Geonomix).",
+   "Les promesses restent celles d'un pouvoir très concentré, où l'opposition est quasi absente. Et l'or, qui a gonflé les réserves, vaut environ un tiers de moins qu'à son record de janvier : le plan suppose que d'autres exportations prennent le relais (lecture Geonomix)."
+  ],
+  "forMe": "L'Europe cherche des fournisseurs de métaux et d'uranium qui ne soient ni russes ni chinois. L'Ouzbékistan est l'un d'eux. Le français Orano y travaille déjà. C'est un nom que tu entendras plus souvent.",
+  "figures": [
+   {
+    "value": "460 Md$",
+    "label": "l'économie visée dans dix ans, contre 206 aujourd'hui",
+    "src": 1
+   },
+   {
+    "value": "+ de 7 %",
+    "label": "de croissance visée en 2027",
+    "src": 3
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address » (25 décembre 2026)",
+    "url": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a"
+   },
+   {
+    "short": "TAFS",
+    "name": "TAFS, « President says Uzbekistan's GDP will exceed $206 billion by year-end » (25 décembre 2026)",
+    "url": "https://tafs.uz/en/2026/12/25/president-announces-uzbekistans-gdp-will-exceed-206-billion-by-year-end"
+   },
+   {
+    "short": "AnewZ",
+    "name": "AnewZ, « Mirziyoyev sets targets for 2027, year of quality education and advanced science » (décembre 2026)",
+    "url": "https://anewz.tv/region/central-asia/28514/uzbekistan-president-speech-plans-for-2027/news"
+   },
+   {
+    "short": "TAFS",
+    "name": "TAFS, « President says 11 million Uzbekistan residents have overcome poverty » (25 décembre 2026)",
+    "url": "https://tafs.uz/en/2026/12/25/president-says-11-million-uzbekistan-residents-have-overcome-poverty"
+   },
+   {
+    "short": "bne IntelliNews",
+    "name": "bne IntelliNews, « S&P moves Uzbekistan to one notch below investment grade » (novembre 2026)",
+    "url": "https://www.intellinews.com/sandp-moves-uzbekistan-to-one-notch-below-investment-grade-487382"
+   },
+   {
+    "short": "The Times of Central Asia",
+    "name": "The Times of Central Asia, « S&P Upgrades Uzbekistan's Credit Rating as GDP Revision and Gold Reserves Strengthen Finances » (novembre 2026)",
+    "url": "https://timesca.com/sp-upgrades-uzbekistans-credit-rating-as-gdp-revision-and-gold-reserves-strengthen-finances/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-australie-ongerup-feu-de-brousse-noel",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Asie",
+  "theme": "eco",
+  "zones": [
+   "Océanie"
+  ],
+  "geo": [
+   {
+    "name": "Ongerup, Australie-Occidentale",
+    "label": "Australie",
+    "coords": [
+     118.48,
+     -33.97
+    ]
+   }
+  ],
+  "title": "Australie : le jour de Noël, 100 pompiers sauvent la ville d'Ongerup d'un feu qui a brûlé 5 000 hectares",
+  "summary": "Un feu de brousse a menacé vendredi 25 décembre Ongerup, une petite ville céréalière d'Australie-Occidentale. À 16 h 32, les habitants ont reçu l'alerte la plus grave : « trop tard pour partir ». Une centaine de pompiers ont protégé les maisons. Le feu n'est toujours pas maîtrisé [1][2].",
+  "points": [
+   "Environ 5 000 hectares de terres agricoles ont brûlé [2].",
+   "La route principale restait coupée par des arbres et des lignes électriques tombés [2].",
+   "L'alerte a été abaissée samedi matin, mais le feu reste incontrôlé [1].",
+   "Le même jour, un autre incendie a menacé la ferme-prison de Pardelup [3].",
+   "À l'autre bout du pays, trois maisons ont été détruites près de Ballarat, dans le Victoria [4]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : ici, ce ne sont pas des forêts qui brûlent, mais des champs. L'Australie-Occidentale est une grande région du blé, exporté surtout vers l'Asie. Un incendie en pleine fin de récolte détruit du grain, des clôtures et du bétail (lecture Geonomix).",
+   "Décembre est le début de l'été austral, pas la fin de la saison des feux. Les assureurs relèvent leurs prix après chaque été difficile, et des fermes finissent par ne plus pouvoir se couvrir. Le coût du feu continue donc bien après les flammes (lecture Geonomix)."
+  ],
+  "forMe": "Le prix du pain en France dépend du blé mondial, et l'Australie en est un gros exportateur. Un seul feu ne change rien. Une saison entière d'incendies et de sécheresse, si.",
+  "figures": [
+   {
+    "value": "5 000 ha",
+    "label": "de terres agricoles brûlées",
+    "src": 2
+   },
+   {
+    "value": "100",
+    "label": "pompiers mobilisés, avec des avions",
+    "src": 2
+   }
+  ],
+  "dossiers": [],
+  "culture": [],
+  "sources": [
+   {
+    "short": "ABC News (Australie)",
+    "name": "ABC News, « Firefighters praised for saving Ongerup from Christmas Day fire » (26 décembre 2026)",
+    "url": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690"
+   },
+   {
+    "short": "ByteWire News",
+    "name": "ByteWire News, « Firefighters battle Ongerup Bushfire on Christmas Day That Burned About 5,000 Hectares » (26 décembre 2026)",
+    "url": "https://bytewire.news/firefighters-battle-ongerup-bushfire-christmas-burned-5-000-hectares/"
+   },
+   {
+    "short": "IBTimes Singapore",
+    "name": "IBTimes Singapore, « Christmas Day Bushfires Threaten Western Australia Prison Farm » (décembre 2026)",
+    "url": "https://www.ibtimes.sg/christmas-day-bushfires-threaten-western-australia-prison-farm-residents-told-leave-now-98066"
+   },
+   {
+    "short": "The New Daily",
+    "name": "The New Daily, « Two men questioned over bushfire as families lose everything » (24 décembre 2026)",
+    "url": "https://www.thenewdaily.com.au/weather-2/2026/12/24/victoria-bushfire-and-sydney-storm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-hongrie-budget-magyar-retraites-aide-alimentaire",
+  "date": "2026-12-26",
+  "level": 2,
+  "region": "Europe",
+  "theme": "eco",
+  "zones": [
+   "Europe"
+  ],
+  "geo": [
+   {
+    "name": "Budapest, Hongrie",
+    "label": "Hongrie",
+    "coords": [
+     19.0402,
+     47.4979
+    ]
+   }
+  ],
+  "title": "Hongrie : à Noël, des retraités font la queue pour un repas, le premier budget de Péter Magyar promet mieux",
+  "summary": "Du 24 au 26 décembre, une communauté religieuse distribue 1 000 repas par jour en Hongrie, avec de plus en plus de retraités parmi les bénéficiaires, raconte Euronews. Le budget 2027, voté le 14 décembre par 137 voix contre 48, relève la retraite minimale [1][2].",
+  "points": [
+   "La retraite minimale passera de 77 à 326 euros par mois. Peu de personnes en profiteront vraiment [3].",
+   "Environ 15 % des deux millions de retraités touchent moins de 407 euros par mois [3].",
+   "C'est le premier budget annuel du gouvernement de Péter Magyar, qui a succédé à Viktor Orbán [2].",
+   "Il vise un déficit de 4,9 % du PIB. La Commission européenne attend plutôt 5,2 % [4].",
+   "Pour les salariés au salaire minimum, l'impôt sur le revenu baissera à 9 % [5]."
+  ],
+  "why": [
+   "Ce qu'il faut retenir : le nouveau pouvoir a promis à la fois plus d'aide sociale et moins de déficit. Pour tenir les deux, il compte sur l'argent européen, bloqué pendant des années à cause des conflits entre Viktor Orbán et Bruxelles (lecture Geonomix).",
+   "L'autre but est l'euro. Pour l'adopter, un pays doit ramener son déficit sous 3 % du PIB. À 4,9 %, la Hongrie en est loin. Chaque forint donné aux retraités éloigne un peu la date, mais les électeurs, eux, attendent maintenant (lecture Geonomix)."
+  ],
+  "forMe": "L'argent européen débloqué pour la Hongrie vient en partie de la France. C'est aussi un test : si le pays va mieux en se rapprochant de Bruxelles, d'autres électeurs d'Europe centrale regarderont le résultat.",
+  "figures": [
+   {
+    "value": "326 €",
+    "label": "la nouvelle retraite minimale, contre 77 €",
+    "src": 3
+   },
+   {
+    "value": "4,9 %",
+    "label": "le déficit visé en 2027, en part du PIB",
+    "src": 2
+   }
+  ],
+  "dossiers": [
+   "role-etat"
+  ],
+  "culture": [],
+  "sources": [
+   {
+    "short": "Euronews",
+    "name": "Euronews, « Hongrie : les retraités précarisés de plus en plus nombreux à l'aide alimentaire de Noël » (25 décembre 2026)",
+    "url": "https://fr.euronews.com/2026/12/25/hongrie-les-retraites-precarises-de-plus-en-plus-nombreux-a-laide-alimentaire-de-noel"
+   },
+   {
+    "short": "GSM Global News",
+    "name": "GSM Global News, « Hungary's Parliament Passes 2027 Budget Targeting a Deficit of 4.9% of GDP, by 137 Votes to 48 » (15 décembre 2026)",
+    "url": "https://gsmglobalnews.com/article/d20261215-hu2.html"
+   },
+   {
+    "short": "Rapporteur (Euractiv)",
+    "name": "Rapporteur, « Le premier budget de Magyar : le démantèlement du modèle économique d'Orbán a un prix » (2026)",
+    "url": "https://www.rapporteur.com/fr/news/le-premier-budget-de-magyar-le-demantelement-du-modele-economique-dorban-a-un-prix/"
+   },
+   {
+    "short": "Bytes Europe (IntelliNews)",
+    "name": "Bytes Europe, « Hungary passes 2027 budget, targets 4.9% deficit » (décembre 2026)",
+    "url": "https://www.byteseu.com/2588763/"
+   },
+   {
+    "short": "Budapest Business Journal",
+    "name": "Budapest Business Journal, « Hungary Plans 9% Income Tax for Minimum Wage Earners in 2027 Budget » (2026)",
+    "url": "https://bbj.hu/politics/domestic/government/hungary-plans-9-income-tax-for-minimum-wage-earners-in-2027-budget/"
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-trump-signera-loi-puces-chine-terres-rares",
   "date": "2026-12-25",
   "region": "Asie",

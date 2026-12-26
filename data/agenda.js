@@ -8,29 +8,6 @@
 window.GEOCO = window.GEOCO || {};
 window.GEOCO.agenda = [
   {
-    "id": "2026-12-24-ukraine-treve-de-noel",
-    "date": "2026-12-24",
-    "end": "2026-12-25",
-    "theme": "geo",
-    "region": "Europe",
-    "place": "Ukraine et Russie",
-    "title": "Ukraine : première des trois trêves de fin d'année",
-    "why": "Le cessez-le-feu de 48 heures court jusqu'au vendredi 25 décembre au soir [1]. S'il tient, deux autres pauses doivent suivre, au Nouvel An puis du 6 au 8 janvier [2]. S'il casse, les discussions pour un arrêt plus long perdent leur crédit.",
-    "news": "2026-12-24-ukraine-frappes-treve-de-noel-commence",
-    "sources": [
-      {
-        "short": "Gulf News",
-        "name": "Gulf News, « Ukraine and Russia Begin Fragile Christmas Truce Amid Escalating Tensions » (24 décembre 2026)",
-        "url": "https://gulfnews.com/world/europe/ukraine-truce-starts-after-day-of-massive-russian-attacks-1.500794507"
-      },
-      {
-        "short": "AOL",
-        "name": "AOL, « Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say » (23 décembre 2026)",
-        "url": "https://www.aol.co.uk/articles/russian-attacks-ukraine-kill-least-063842000.html"
-      }
-    ]
-  },
-  {
     "id": "2026-12-27-serbie-presidentielle",
     "date": "2026-12-27",
     "theme": "geo",
@@ -49,30 +26,8 @@ window.GEOCO.agenda = [
         "name": "Anadolu Agency, « Serbia to hold early presidential election on Dec. 27 »",
         "url": "https://www.aa.com.tr/en/politics/serbia-to-hold-early-presidential-election-on-dec-27/4138670"
       }
-    ]
-  },
-  {
-    "id": "2026-12-27-bangladesh-hasina-vol-ou-route",
-    "date": "2026-12-27",
-    "end": "2026-12-28",
-    "theme": "geo",
-    "region": "Asie",
-    "place": "Dacca, Bangladesh",
-    "title": "Bangladesh : Sheikh Hasina annonce son retour, en avion ou par la route",
-    "why": "Condamnée à mort par contumace, l'ex-Première ministre envisage un vol le 27 décembre, ou un passage de la frontière le 28 [1]. Dacca refuse ce plan. Des violences pourraient bloquer un pays qui habille une partie de l'Europe.",
-    "news": "2026-12-25-bangladesh-20-chasseurs-chinois-j10",
-    "sources": [
-      {
-        "short": "India TV (PTI)",
-        "name": "India TV (PTI), « Sheikh Hasina may return to Bangladesh on December 27 via flight; land route is Plan B » (25 décembre 2026)",
-        "url": "https://www.indiatvnews.com/news/world/sheikh-hasina-may-return-to-bangladesh-on-december-27-flight-route-likely-land-route-is-plan-b-2026-12-25-1062793"
-      },
-      {
-        "short": "The Week (AFP)",
-        "name": "The Week (AFP), « Will Sheikh Hasina return to Bangladesh this weekend? » (24 décembre 2026)",
-        "url": "https://www.theweek.in/news/world/2026/12/24/sheikh-hasina-return-to-bangladesh-weekend.html"
-      }
-    ]
+    ],
+    "news": "2026-12-26-serbie-presidentielle-parti-vucic-boycott"
   },
   {
     "id": "2026-12-27-bhv-fermeture",
@@ -128,7 +83,7 @@ window.GEOCO.agenda = [
     "place": "Madrid, Espagne",
     "title": "Espagne : le roi reçoit les partis pour choisir un candidat au gouvernement",
     "why": "Felipe VI consulte les partis les 28 et 29 décembre [1]. Il devrait désigner Alberto Núñez Feijóo, qui espère être élu la semaine du 11 janvier avec les voix de Vox [2]. L'Espagne changerait alors de cap sur les impôts, le climat et l'immigration.",
-    "news": "2026-12-24-espagne-congres-alvarez-de-toledo-186-voix",
+    "news": "2026-12-26-espagne-roi-felipe-vi-feijoo-investiture-janvier",
     "sources": [
       {
         "short": "El Progreso",
@@ -139,6 +94,28 @@ window.GEOCO.agenda = [
         "short": "The Objective",
         "name": "The Objective, direct sur la constitution des nouvelles Cortes (23 décembre 2026)",
         "url": "https://theobjective.com/espana/politica/2026-12-23/constitucion-nuevas-cortes-pp-vox/directo/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-28-bangladesh-hasina-benapole",
+    "date": "2026-12-28",
+    "theme": "geo",
+    "region": "Asie",
+    "place": "Benapole, Bangladesh",
+    "title": "Bangladesh : Sheikh Hasina dit rentrer par la frontière indienne",
+    "why": "Condamnée à mort par contumace, l'ex-Première ministre annonce son retour lundi par le poste de Benapole, après plusieurs reports [1]. Des renforts l'attendent [2]. Une arrestation ou des violences pourraient bloquer un pays qui habille une partie de l'Europe.",
+    "news": "2026-12-26-bangladesh-hasina-lundi-benapole-48-heures-blocage",
+    "sources": [
+      {
+        "short": "Dawn (Reuters)",
+        "name": "Dawn, « Ex-B'desh PM Sheikh Hasina plans to return on Monday » (26 décembre 2026)",
+        "url": "https://dawn.com/news/2053849"
+      },
+      {
+        "short": "Yahoo News",
+        "name": "Yahoo News, « Bangladesh fortifies Benapole land port as Awami League names Hasina return date » (décembre 2026)",
+        "url": "https://www.yahoo.com/news/politics/articles/bangladesh-fortifies-benapole-land-port-002124911.html"
       }
     ]
   },
@@ -165,18 +142,24 @@ window.GEOCO.agenda = [
     ]
   },
   {
-    "id": "2026-12-31-onu-fin-mandat-guterres",
-    "date": "2026-12-31",
-    "theme": "geo",
-    "region": "Amériques",
-    "place": "New York, États-Unis",
-    "title": "ONU : fin du mandat d'António Guterres, sans successeur désigné",
-    "why": "Le mandat du secrétaire général de l'ONU s'achève le 31 décembre ; après un nouveau vote indicatif sans vainqueur au Conseil de sécurité, des diplomates cités par Reuters n'excluent pas que l'organisation se retrouve sans chef, ce qui imposerait une solution provisoire [1]. Un vide affaiblirait l'ONU au moment des négociations sur l'Ukraine, Gaza et l'Iran.",
+    "id": "2026-12-30-hong-kong-quatre-introductions",
+    "date": "2026-12-30",
+    "theme": "fin",
+    "region": "Asie",
+    "place": "Hong Kong",
+    "title": "Hong Kong : quatre entreprises de puces et de robots entrent en Bourse",
+    "why": "PRM, Youibot, XTX et CVA veulent lever jusqu'à 275 millions de dollars [1]. Leur premier jour dira si les investisseurs croient encore à la technologie chinoise, après un trimestre très faible [2].",
+    "news": "2026-12-26-hong-kong-introductions-bourse-2026-robots",
     "sources": [
       {
-        "short": "Reuters",
-        "name": "Reuters (via The Korea Herald), course au secrétariat général de l'ONU (21 novembre 2026)",
-        "url": "https://www.koreaherald.com/article/10943238"
+        "short": "Reuters (NewsBreak)",
+        "name": "NewsBreak (Reuters), « Four Chinese tech firms seek up to $275 million in Hong Kong IPOs » (21 décembre 2026)",
+        "url": "https://www.newsbreak.com/reuters-555486/5082197469698-four-chinese-tech-firms-seek-up-to-275-million-in-hong-kong-ipos"
+      },
+      {
+        "short": "Asia Daily (Bloomberg)",
+        "name": "Asia Daily, « Hong Kong IPOs Raise $52.8 Billion as Quarterly Fundraising Slows Sharply » (décembre 2026)",
+        "url": "https://asiadaily.org/news/23482/"
       }
     ]
   },
@@ -233,7 +216,7 @@ window.GEOCO.agenda = [
     "place": "Ukraine et Russie",
     "title": "Ukraine : deuxième trêve, jusqu'au 2 janvier",
     "why": "Un nouvel arrêt des combats de deux jours est prévu sur tout le front, avant un troisième du 6 au 8 janvier [1]. S'il tient, il donne du poids à ceux qui veulent une trêve continue.",
-    "news": "2026-12-25-ukraine-treve-de-noel-violations-prolongation",
+    "news": "2026-12-26-ukraine-treve-finie-missiles-kiev",
     "sources": [
       {
         "short": "Yahoo Actualités",
@@ -310,6 +293,72 @@ window.GEOCO.agenda = [
         "short": "UPI",
         "name": "UPI, « Trump says he will sign AI chip export control bill into law » (24 décembre 2026)",
         "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-onu-pollard-interim",
+    "date": "2027-01-01",
+    "theme": "geo",
+    "region": "Amériques",
+    "place": "New York, siège de l'ONU",
+    "title": "ONU : Catherine Pollard prend la tête de l'organisation pour deux mois",
+    "why": "Faute d'accord sur un successeur d'António Guterres, la Guyanienne assure l'intérim jusqu'au 28 février [1]. Le Conseil de sécurité garde deux mois pour s'entendre, au moment où l'ONU doit gérer Gaza, l'Ukraine et l'Iran.",
+    "news": "2026-12-26-onu-pollard-interim-guyana-blocage",
+    "sources": [
+      {
+        "short": "France 24",
+        "name": "France 24, « Guyana's Catherine Pollard sworn in as caretaker UN secretary-general » (23 décembre 2026)",
+        "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+      },
+      {
+        "short": "AP (Local 10)",
+        "name": "Local 10 (AP), « UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 » (24 décembre 2026)",
+        "url": "https://www.local10.com/news/politics/2026/12/24/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-france-tarifs-timbre-gaz",
+    "date": "2027-01-01",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "France",
+    "title": "France : le timbre vert à 1,67 euro et le gaz en hausse de 3,9 %",
+    "why": "La Poste relève ses tarifs de 6,73 % en moyenne [1]. Le prix repère du gaz monte pour la cinquième fois de suite, soit environ 12 euros de plus sur la facture de janvier pour les contrats indexés [2].",
+    "news": "2026-12-26-france-1er-janvier-timbre-gaz-smic",
+    "sources": [
+      {
+        "short": "ICI (Radio France)",
+        "name": "ICI, Radio France, « La Poste va augmenter le prix des timbres et des colis de 6,73 % en 2027 » (juillet 2026)",
+        "url": "https://www.ici.fr/infos/economie-social/la-poste-va-augmenter-le-prix-des-timbres-et-des-colis-de-6-73-en-2027-2670231?at_locale=29"
+      },
+      {
+        "short": "Europe Business News",
+        "name": "Europe Business News, « Hausse prix du gaz : +3,9 % au 1er janvier 2027 » (11 décembre 2026)",
+        "url": "https://europe-business-news.com/11/12/2026/hausse-prix-gaz-janvier-2027-prix-repere-cre/"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-belgique-douziemes-provisoires",
+    "date": "2027-01-01",
+    "theme": "mix",
+    "region": "Europe",
+    "place": "Bruxelles, Belgique",
+    "title": "Belgique : l'année commence sans budget ni vrai gouvernement",
+    "why": "Le gouvernement est tombé le 12 décembre sur 10 milliards d'euros d'économies [1]. Sans budget, l'État dépense chaque mois un douzième de l'année d'avant [2]. Plus cela dure, plus les prêteurs peuvent demander cher à un pays déjà très endetté.",
+    "news": "2026-12-26-belgique-roi-echec-collectif-sans-budget",
+    "sources": [
+      {
+        "short": "Al Jazeera",
+        "name": "Al Jazeera, « Belgian government collapses as king accepts prime minister's resignation » (12 décembre 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+      },
+      {
+        "short": "Belgium Times",
+        "name": "Belgium Times, « Budget 2027 : la coalition belge au bord de la rupture » (décembre 2026)",
+        "url": "https://belgium-times.be/2026/12/crise-politique-en-belgique-bart-de-wever-joue-lavenir-du-gouvernement-arizona-sur-le-budget-2027/"
       }
     ]
   },
@@ -657,6 +706,27 @@ window.GEOCO.agenda = [
     ]
   },
   {
+    "id": "2027-01-27-banque-du-canada-taux",
+    "date": "2027-01-27",
+    "theme": "eco",
+    "region": "Amériques",
+    "place": "Ottawa, Canada",
+    "title": "Canada : première décision de taux de l'année",
+    "why": "La Banque du Canada se prononce le même jour que la Fed [1]. Si les droits de douane de 50 % sur les voitures s'appliquent au 1er janvier, elle devra choisir entre aider l'emploi et freiner les prix.",
+    "sources": [
+      {
+        "short": "Interest Rate Decision",
+        "name": "InterestRateDecision.com, « Central Bank Calendar 2027 Printable: Every Rate Decision Date » (décembre 2026)",
+        "url": "https://interestratedecision.com/central-bank-calendar-2027/"
+      },
+      {
+        "short": "Tradesider Terminal",
+        "name": "Tradesider Terminal, « Central bank calendar 2027: Fed, ECB, BoE, BoJ meeting dates » (décembre 2026)",
+        "url": "https://www.tradesiderterminal.com/en/central-banks/"
+      }
+    ]
+  },
+  {
     "id": "2027-01-28-nexans-assemblee-xignux",
     "date": "2027-01-28",
     "theme": "fin",
@@ -675,6 +745,27 @@ window.GEOCO.agenda = [
         "short": "Upside24",
         "name": "Upside24, « Nexans ne demande plus que 1,5Md€ à ses actionnaires pour racheter Viakable » (décembre 2026)",
         "url": "https://www.upside24.com/articles/nexans-reduit-augmentation-capital-xignux-actionnaire"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-30-allemagne-election-president",
+    "date": "2027-01-30",
+    "theme": "geo",
+    "region": "Europe",
+    "place": "Berlin, Allemagne",
+    "title": "Allemagne : élection du nouveau président fédéral",
+    "why": "L'Assemblée fédérale choisit le successeur de Frank-Walter Steinmeier, dont le mandat s'achève en mars [1]. Le poste est surtout symbolique, mais le vote montrera la solidité de la coalition de Friedrich Merz.",
+    "sources": [
+      {
+        "short": "Dukagjini",
+        "name": "Dukagjini, « Steinmeier urges gratitude and community action in final Christmas address » (décembre 2026)",
+        "url": "https://www.dukagjini.com/en/2026/12/steinmeier-urges-gratitude-community-action-final-christmas-address/"
+      },
+      {
+        "short": "Periskopi",
+        "name": "Periskopi, « Steinmeier's final Christmas address casts gratitude as an answer to hatred » (décembre 2026)",
+        "url": "https://periskopi.com/en/2026/12/steinmeiers-final-christmas-address-casts-gratitude-answer-hatred"
       }
     ]
   },
@@ -719,6 +810,27 @@ window.GEOCO.agenda = [
         "short": "Börse Global",
         "name": "Börse Global, « Commerzbank Aktie: UniCredit will kräftig Stellen abbauen » (décembre 2026)",
         "url": "https://www.boerse-global.de/commerzbank-aktie-unicredit-will-kraeftig-stellen-abbauen/846684"
+      }
+    ]
+  },
+  {
+    "id": "2027-02-04-bce-taux",
+    "date": "2027-02-04",
+    "theme": "eco",
+    "region": "Europe",
+    "place": "Francfort, Allemagne",
+    "title": "Zone euro : première décision de taux de la BCE en 2027",
+    "why": "Le taux de dépôt de la Banque centrale européenne est à 2,75 % [1]. Une hausse rendrait les crédits plus chers en France, alors que le pays sort à peine d'une année de croissance très faible.",
+    "sources": [
+      {
+        "short": "Tradesider Terminal",
+        "name": "Tradesider Terminal, « Central bank calendar 2027: Fed, ECB, BoE, BoJ meeting dates » (décembre 2026)",
+        "url": "https://www.tradesiderterminal.com/en/central-banks/"
+      },
+      {
+        "short": "Interest Rate Decision",
+        "name": "InterestRateDecision.com, « Central Bank Calendar 2027 Printable: Every Rate Decision Date » (décembre 2026)",
+        "url": "https://interestratedecision.com/central-bank-calendar-2027/"
       }
     ]
   }
